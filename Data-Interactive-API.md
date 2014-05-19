@@ -1,3 +1,5 @@
+**Note about terminology:** This API was originally defined for use in the Data Games project. Thus, the API refers consistently to a 'game' as in 'initGame' and the single global instance of CODAP is known as DG. This may change in the very near future!
+
 The data interactive API has a single entry point for requests from the interactive -- a doCommand() method which takes either a JavaScript object that describes the command to be executed or a JSON-formatted string representation of such a JavaScript object. The general form of this command object is:
 
 **CODAP JavaScript command object**
