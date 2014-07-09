@@ -3,7 +3,7 @@
 Build 0252 was completed Tuesday July 8. It can be found here: http://codap.concord.org/releases/build_0252. It includes the following additions or changes to the codeline since build_0248:
 
 * Dependency on Protovis library removed. Fixes: [PT #58197034](https://www.pivotaltracker.com/story/show/58197034)
-Enable import of CODAP document from file system. This replaces import from a selection string. Completes [PT #73842232](https://www.pivotaltracker.com/story/show/73842232)
+* Enable import of CODAP document from file system. This replaces import from a selection string. Completes [PT #73842232](https://www.pivotaltracker.com/story/show/73842232)
 * Enable export of CODAP document as a file. This replaces export to a selection string. Completes [PT #73843462](https://www.pivotaltracker.com/story/show/73843462)
 * Always expose developer menu items in the "File" menu. Previously these were suppressed in the production web sites. This is a transitional change until work on the document server is completed and rules for the file open and file save menu items are settled.
 * Added windows build instructions to github readme. Fixes [PT# 70523472](https://www.pivotaltracker.com/story/show/70523472).
