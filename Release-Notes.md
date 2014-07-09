@@ -1,0 +1,11 @@
+# Build 252
+
+Build 0252 was completed Tuesday July 8. It can be found here: http://codap.concord.org/releases/build_0252. It includes the following additions or changes to the codeline since build_0248:
+
+* Dependency on Protovis library removed. Fixes: https://www.pivotaltracker.com/story/show/58197034
+Enable import of CODAP document from file system. This replaces import from a selection string. Completes https://www.pivotaltracker.com/story/show/73842232
+* Enable export of CODAP document as a file. This replaces export to a selection string. Completes https://www.pivotaltracker.com/story/show/73843462
+* Always expose developer menu items in the "File" menu. Previously these were suppressed in the production web sites. This is a transitional change until work on the document server is completed and rules for the file open and file save menu items are settled.
+* Added windows build instructions to github readme. Fixes https://www.pivotaltracker.com/story/show/70523472.
+Uniformly handle empty values in simple popups. We now disable the submit button. Before various dialogs handled the situation in a variety of ways.
+* Remove misleading hint from unvariate graph "plot value" feature. Fixes https://www.pivotaltracker.com/story/show/70093080 and https://github.com/concord-consortium/codap/issues/3. 
