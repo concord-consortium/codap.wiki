@@ -1,3 +1,13 @@
+# Build 253
+
+Build 0253 was completed Wednesday July 16. It can be found here: http://codap.concord.org/releases/build_0253. It includes the following additions or changes to the codeline since build_0252:
+
+* Remove references to Data Games. Replace with "CODAP". [PT #74730314](https://www.pivotaltracker.com/story/show/74730314) and [PT #74730648] (https://www.pivotaltracker.com/story/show/74730648)
+* Fix bug in graphs with Legends, cases with no value should be colored gray. [PT #74260978}(https://www.pivotaltracker.com/story/show/74260978)
+* Enable runtime configuration in general, and configuration of what buttons and menus appear on the tool-shelf and in what order in particular. [PT #69466388](https://www.pivotaltracker.com/story/show/69466388) and [PT #73645766](https://www.pivotaltracker.com/story/show/73645766)
+* Fix bug affecting dot plots and dot charts when space is small. [PT #73005260](https://www.pivotaltracker.com/story/show/73005260)
+* Display map regions colored by aggregate attribute. [PT #74314524](https://www.pivotaltracker.com/story/show/74314524)
+
 # Build 252
 
 Build 0252 was completed Tuesday July 8. It can be found here: http://codap.concord.org/releases/build_0252. It includes the following additions or changes to the codeline since build_0248:
