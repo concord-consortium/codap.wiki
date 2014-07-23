@@ -1,3 +1,13 @@
+# Build 254
+
+Build 0254 was completed Wednesday July 16. It can be found here: http://codap.concord.org/releases/build_0254. It includes the following additions or changes to the codeline since build_0253:
+
+* Page title is no longer "Data Games". Now it is "CODAP - " and the name of the current activity. [PT #74730648](https://www.pivotaltracker.com/story/show/74730648)
+
+* Fix bug affecting maps with area bounds which causes the map to do an extreme zoom in unintentionally.[PT #74886150](https://www.pivotaltracker.com/story/show/74886150)
+
+* Fix bug causing crash when executing "delete selected cases" on an empty case table. [PT #72571004](https://www.pivotaltracker.com/story/show/72571004)
+
 # Build 253
 
 Build 0253 was completed Wednesday July 16. It can be found here: http://codap.concord.org/releases/build_0253. It includes the following additions or changes to the codeline since build_0252:
