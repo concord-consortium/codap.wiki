@@ -1,6 +1,6 @@
 # Build 254
 
-Build 0254 was completed Wednesday July 16. It can be found here: http://codap.concord.org/releases/build_0254. It includes the following additions or changes to the codeline since build_0253:
+Build 0254 was completed Wednesday July 23. It can be found here: http://codap.concord.org/releases/build_0254. It includes the following additions or changes to the codeline since build_0253:
 
 * Page title is no longer "Data Games". Now it is "CODAP - " and the name of the current activity. [PT #74730648](https://www.pivotaltracker.com/story/show/74730648)
 
