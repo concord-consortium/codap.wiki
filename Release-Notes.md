@@ -1,3 +1,17 @@
+# Build 256
+
+Build 0256 was completed Wednesday July 30. It can be found here: http://codap.concord.org/releases/build_0256. It includes the following additions or changes to the codeline since build_0254:
+
+* Fix to Raphael Extensions library, raphaelExt.js. The methods, addClass and removeClass handled string operations improperly. [PT 74247542](https://www.pivotaltracker.com/story/show/74247542)
+
+* Make activity log server URL configurable. [PT 74726882](https://www.pivotaltracker.com/story/show/74726882)
+
+* Match log message syntax to that expected by Data Analytics Log Server. [PT 74726922](https://www.pivotaltracker.com/story/show/74726922)
+
+* Fix bug in which data tips no longer showed on maps. [PT 74983698](https://www.pivotaltracker.com/story/show/74983698)
+
+* Fix bug where categorical attributes were displayed as if numeric in map legends.
+
 # Build 254
 
 Build 0254 was completed Wednesday July 23. It can be found here: http://codap.concord.org/releases/build_0254. It includes the following additions or changes to the codeline since build_0253:
