@@ -10,7 +10,7 @@ Build 0256 was completed Wednesday July 30. It can be found here: http://codap.c
 
 * Fix bug in which data tips no longer showed on maps. [PT 74983698](https://www.pivotaltracker.com/story/show/74983698)
 
-* Fix bug where categorical attributes were displayed as if numeric in map legends.
+* Fix bug where categorical attributes were displayed as if numeric in map legends.[PT 75815320](https://www.pivotaltracker.com/story/show/75815320)
 
 # Build 254
 
