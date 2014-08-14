@@ -1,4 +1,16 @@
-# Build 256
+# Build 0258
+
+Build 0258 was completed Wednesday August 13. It can be found here: http://codap.concord.org/releases/build_0258. It includes the following additions or changes to the codeline since Build 0256:
+
+* Integration of changes that permit CODAP users to save and restore CODAP documents to the new document server. 
+
+* Integration of improvements to the CODAP Data Interactives API to permit Data Interactives to communicate with their containing CODAP instance via PostMessage. This overcomes same origin issues, and makes it easier for CODAP to run Data Interactives from affiliated partners without special server configuration.
+
+* Fixed regression caused by RaphaelExt:removeClass fix. PlotLayer was using broken removeClass improperly.
+
+* Permit area map to display boundaries in parent collection. [PT #76153432](https://www.pivotaltracker.com/story/show/76153432)
+
+# Build 0256
 
 Build 0256 was completed Wednesday July 30. It can be found here: http://codap.concord.org/releases/build_0256. It includes the following additions or changes to the codeline since build_0254:
 
