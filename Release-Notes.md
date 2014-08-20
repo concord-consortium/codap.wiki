@@ -1,3 +1,14 @@
+# Build 0259
+
+Build 0259 was completed Wednesday August 20. It can be found here: http://codap.concord.org/releases/build_0259. It includes the following additions or changes to the codeline since Build 0258:
+
+* Usability: Improved tool tips: they now disappear when mouse is out of area.[PT 74788562](https://www.pivotaltracker.com/story/show/74788562)
+* Bug fix: Maps: When you'd added an attribute you couldn't remove it. [PT 74886372](https://www.pivotaltracker.com/story/show/74886372)
+* Bug fix: When a new map is displayed the area of interest would not fill the screen space, as intended. [PT 74888286](https://www.pivotaltracker.com/story/show/74888286).
+* Bug fix: Exception thrown by Data Interactive during document save was not being caught, causing the document save to fail. Now it is caught and logged. [PT 75364516](https://www.pivotaltracker.com/story/show/75364516)
+* Bug fix: Access to Mongo document store was broken. This was a regression introduced by a merge error when introducing the document store feature. [PT 76807090](https://www.pivotaltracker.com/story/show/76807090)
+* Bug fix: Redirection was broken for relocatable CODAP. Replaced html redirection with javascript redirection. [PT 77210916](https://www.pivotaltracker.com/story/show/77210916) 
+
 # Build 0258
 
 Build 0258 was completed Wednesday August 13. It can be found here: http://codap.concord.org/releases/build_0258. It includes the following additions or changes to the codeline since Build 0256:
