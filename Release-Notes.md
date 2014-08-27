@@ -1,3 +1,14 @@
+# Build 0261
+
+Build 0261 was completed Wednesday, August 27. It can be found here: http://codap.concord.org/releases/build_0261. It includes the following additions or changes to the codeline since Build 0259:
+
+* Usability: Enlarged the initial map size. [PT 77589472](https://www.pivotaltracker.com/story/show/77589472)
+* Usability: Support multiple selectable map backgrounds [PT 77589672](https://www.pivotaltracker.com/story/show/77589672)
+* Usability: Implement save and restore of map state [PT 74789326](https://www.pivotaltracker.com/story/show/74789326)
+* Bug fix: Fixed bug where map zoom controls were always on top, even with respect to other components. [PT 72746948](https://www.pivotaltracker.com/story/show/72746948)
+* Bug fix: Column names 'LAT' and 'LONG' were not recognized as indicating coordinate types. [PT 77589342](https://www.pivotaltracker.com/story/show/77589342)
+
+ 
 # Build 0259
 
 Build 0259 was completed Wednesday August 20. It can be found here: http://codap.concord.org/releases/build_0259. It includes the following additions or changes to the codeline since Build 0258:
