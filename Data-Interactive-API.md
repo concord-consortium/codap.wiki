@@ -348,6 +348,26 @@ The return value is a JavaScript object of the form:
 }
 ```
 
+**reset**
+
+Resets the data context. This is used when the Data Interactive needs to invalidate the existing collections and the component displays based on the collections. For example, if a Data Interactive is interactively filtering a larger data set for display in CODAP, then the new filter configuration may 
+invalidate certain attributes, or cases. The reset command causes the collections to be dropped on the assumption that they will be reintroduced in a possibly changed form.
+
+```javascript
+      CODAP.doCommand({
+        action: 'reset',
+        args: {
+        }
+      });
+```
+
+The return value is a JavaScript object of the form:
+```javascript
+{
+  success: [true|false indicating success/failure]
+}
+```
+
 **CODAP-to-Interactive (or CODAP-to-simulation) Callbacks**
 
 The main CODAP Interactive API supports callbacks from the interactive or simulation to the CODAP application.
