@@ -140,6 +140,7 @@ The return value is a JavaScript object of the form:
 ```
 
 **createComponent**
+
 Creates a new component, e.g. a case table or graph. This can be used to create a default set of components when a particular interactive or simulation is viewed. A similar effect can also be achieved by saving a document that references a particular interactive with a particular set of components in it, but this can be used when the document method is undesirable for some reason.
 
 ```javascript
