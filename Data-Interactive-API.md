@@ -2,7 +2,7 @@
 
 The data interactive API has a single entry point for requests from the interactive -- a doCommand() method which takes either a JavaScript object that describes the command to be executed or a JSON-formatted string representation of such a JavaScript object. The general form of this command object is:
 
-**CODAP JavaScript command object**
+# CODAP JavaScript command object
 
 ```javascript
 {
@@ -11,7 +11,7 @@ The data interactive API has a single entry point for requests from the interact
 }
 ```
 
-**CODAP JavaScript command result object**
+# CODAP JavaScript command result object
 
 ```javascript
 {
@@ -20,7 +20,7 @@ The data interactive API has a single entry point for requests from the interact
 }
 ```
 
-**CODAP JavaScript command target**
+# CODAP JavaScript command target
 
 CODAP JavaScript commands can be sent to the CODAP application via the use of a couple of CODAP globals.
 This currently relies on the ability of code in the CODAP application and code in the iframe containing
