@@ -4,6 +4,7 @@ Build 0265 was completed Wednesday, September 10. It can be found here: http://c
 
 * Data Interactives API: Add ability to reset data collections [PT 74726740](https://www.pivotaltracker.com/story/show/74726740)
 * Usability: Delay appearance of data tips over map areas [PT 75753028](https://www.pivotaltracker.com/story/show/75753028)
+* Usability: Display counts of parent and child collections in case table [74002794](https://www.pivotaltracker.com/story/show/74002794)
 * Bug Fix: "Latest" release link was broken. Fixed. [PT 78067876](https://www.pivotaltracker.com/story/show/78067876) 
 * Bug Fix: Login dialog should provide feedback for unsuccessful login [PT 77822642](https://www.pivotaltracker.com/story/show/77822642)
 
