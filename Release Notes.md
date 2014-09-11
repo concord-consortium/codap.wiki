@@ -1,0 +1,87 @@
+# Build 0265
+
+Build 0265 was completed Wednesday, September 10. It can be found here: http://codap.concord.org/releases/build_0265. It includes the following additions or changes to the code line since Build 0261:
+
+* Data Interactives API: Add ability to reset data collections [PT 74726740](https://www.pivotaltracker.com/story/show/74726740)
+* Usability: Delay appearance of data tips over map areas [PT 75753028](https://www.pivotaltracker.com/story/show/75753028)
+* Bug Fix: Login dialog should provide feedback for unsuccessful login [PT 77822642](https://www.pivotaltracker.com/story/show/77822642)
+
+# Build 0261
+
+Build 0261 was completed Wednesday, August 27. It can be found here: http://codap.concord.org/releases/build_0261. It includes the following additions or changes to the code line since Build 0259:
+
+* Usability: Enlarged the initial map size. [PT 77589472](https://www.pivotaltracker.com/story/show/77589472)
+* Usability: Support multiple selectable map backgrounds [PT 77589672](https://www.pivotaltracker.com/story/show/77589672)
+* Usability: Implement save and restore of map state [PT 74789326](https://www.pivotaltracker.com/story/show/74789326)
+* Bug fix: Fixed bug where map zoom controls were always on top, even with respect to other components. [PT 72746948](https://www.pivotaltracker.com/story/show/72746948)
+* Bug fix: Column names 'LAT' and 'LONG' were not recognized as indicating coordinate types. [PT 77589342](https://www.pivotaltracker.com/story/show/77589342)
+
+ 
+# Build 0259
+
+Build 0259 was completed Wednesday August 20. It can be found here: http://codap.concord.org/releases/build_0259. It includes the following additions or changes to the code line since Build 0258:
+
+* Usability: Improved tool tips: they now disappear when mouse is out of area.[PT 74788562](https://www.pivotaltracker.com/story/show/74788562)
+* Bug fix: Maps: When you'd added an attribute you couldn't remove it. [PT 74886372](https://www.pivotaltracker.com/story/show/74886372)
+* Bug fix: When a new map is displayed the area of interest would not fill the screen space, as intended. [PT 74888286](https://www.pivotaltracker.com/story/show/74888286).
+* Bug fix: Exception thrown by Data Interactive during document save was not being caught, causing the document save to fail. Now it is caught and logged. [PT 75364516](https://www.pivotaltracker.com/story/show/75364516)
+* Bug fix: Access to Mongo document store was broken. This was a regression introduced by a merge error when introducing the document store feature. [PT 76807090](https://www.pivotaltracker.com/story/show/76807090)
+* Bug fix: Redirection was broken for relocatable CODAP. Replaced html redirection with javascript redirection. [PT 77210916](https://www.pivotaltracker.com/story/show/77210916) 
+
+# Build 0258
+
+Build 0258 was completed Wednesday August 13. It can be found here: http://codap.concord.org/releases/build_0258. It includes the following additions or changes to the code line since Build 0256:
+
+* Integration of changes that permit CODAP users to save and restore CODAP documents to the new document server. 
+
+* Integration of improvements to the CODAP Data Interactives API to permit Data Interactives to communicate with their containing CODAP instance via PostMessage. This overcomes same origin issues, and makes it easier for CODAP to run Data Interactives from affiliated partners without special server configuration.
+
+* Fixed regression caused by RaphaelExt:removeClass fix. PlotLayer was using broken removeClass improperly.
+
+* Permit area map to display boundaries in parent collection. [PT #76153432](https://www.pivotaltracker.com/story/show/76153432)
+
+# Build 0256
+
+Build 0256 was completed Wednesday July 30. It can be found here: http://codap.concord.org/releases/build_0256. It includes the following additions or changes to the code line since build_0254:
+
+* Fix to Raphael Extensions library, raphaelExt.js. The methods, addClass and removeClass handled string operations improperly. [PT 74247542](https://www.pivotaltracker.com/story/show/74247542)
+
+* Make activity log server URL configurable. [PT 74726882](https://www.pivotaltracker.com/story/show/74726882)
+
+* Match log message syntax to that expected by Data Analytics Log Server. [PT 74726922](https://www.pivotaltracker.com/story/show/74726922)
+
+* Fix bug in which data tips no longer showed on maps. [PT 74983698](https://www.pivotaltracker.com/story/show/74983698)
+
+* Fix bug where categorical attributes were displayed as if numeric in map legends.[PT 75815320](https://www.pivotaltracker.com/story/show/75815320)
+
+# Build 254
+
+Build 0254 was completed Wednesday July 23. It can be found here: http://codap.concord.org/releases/build_0254. It includes the following additions or changes to the code line since build_0253:
+
+* Page title is no longer "Data Games". Now it is "CODAP - " and the name of the current activity. [PT #74730648](https://www.pivotaltracker.com/story/show/74730648)
+
+* Fix bug affecting maps with area bounds which causes the map to do an extreme zoom in unintentionally.[PT #74886150](https://www.pivotaltracker.com/story/show/74886150)
+
+* Fix bug causing crash when executing "delete selected cases" on an empty case table. [PT #72571004](https://www.pivotaltracker.com/story/show/72571004)
+
+# Build 253
+
+Build 0253 was completed Wednesday July 16. It can be found here: http://codap.concord.org/releases/build_0253. It includes the following additions or changes to the code line since build_0252:
+
+* Remove references to Data Games. Replace with "CODAP". [PT #74730314](https://www.pivotaltracker.com/story/show/74730314) and [PT #74730648] (https://www.pivotaltracker.com/story/show/74730648)
+* Fix bug in graphs with Legends, cases with no value should be colored gray. [PT #74260978](https://www.pivotaltracker.com/story/show/74260978)
+* Enable runtime configuration in general, and configuration of what buttons and menus appear on the tool-shelf and in what order in particular. [PT #69466388](https://www.pivotaltracker.com/story/show/69466388) and [PT #73645766](https://www.pivotaltracker.com/story/show/73645766)
+* Fix bug affecting dot plots and dot charts when space is small. [PT #73005260](https://www.pivotaltracker.com/story/show/73005260)
+* Display map regions colored by aggregate attribute. [PT #74314524](https://www.pivotaltracker.com/story/show/74314524)
+
+# Build 252
+
+Build 0252 was completed Tuesday July 8. It can be found here: http://codap.concord.org/releases/build_0252. It includes the following additions or changes to the code line since build_0248:
+
+* Dependency on Protovis library removed. Fixes: [PT #58197034](https://www.pivotaltracker.com/story/show/58197034)
+* Enable import of CODAP document from file system. This replaces import from a selection string. Completes [PT #73842232](https://www.pivotaltracker.com/story/show/73842232)
+* Enable export of CODAP document as a file. This replaces export to a selection string. Completes [PT #73843462](https://www.pivotaltracker.com/story/show/73843462)
+* Always expose developer menu items in the "File" menu. Previously these were suppressed in the production web sites. This is a transitional change until work on the document server is completed and rules for the file open and file save menu items are settled.
+* Added windows build instructions to github readme. Fixes [PT# 70523472](https://www.pivotaltracker.com/story/show/70523472).
+Uniformly handle empty values in simple popups. We now disable the submit button. Before various dialogs handled the situation in a variety of ways.
+* Remove misleading hint from unvariate graph "plot value" feature. Fixes [PT #70093080](https://www.pivotaltracker.com/story/show/70093080) and [github #3](https://github.com/concord-consortium/codap/issues/3). 
