@@ -73,7 +73,7 @@ The Data Interactives API uses
 [IFramePhone](https://github.com/concord-consortium/iframe-phone) as a transport
 library to implement communication between an installed Data Interactive and
 CODAP.
-IFramePhone is a wrapper for the PostMessage API. It simplifies the establishment of the connection and implements a simple RPC interface.
+IFramePhone is a wrapper for the PostMessage API. It simplifies the establishment of the connection and implements a simple remote procedure call(RPC) interface.
 
 CODAP defines command object structures and response object structures
 that are passed through the IFramePhone connectors to the CODAP instance.
@@ -154,7 +154,7 @@ this.codapPhone = new iframePhone.IframePhoneRpcEndpoint(
 Arguments:
 
   * handler: a function to respond to commands initiated from CODAP, see, [CODAP-Initiated Actions](#codap-initiated-actions).
-  * name: a string identifying the Data Interactive to CODAP.
+  * name: a string identifying the Data Interactive to CODAP. The value **must** be "codap-game".
   * target: the parent element. Generally you will pass *window.parent*.
 
 Returns: an IFramePhone instance. This object has a method, *call*,
@@ -680,6 +680,7 @@ The Data Interactive should register a dispatch function by providing it as an a
 ```javascript
 this.codapPhone = new iframePhone.IframePhoneRpcEndpoint(requestHandler, "codap-game", window.parent);
 ```
+Here, 'requestHandler' is a function that will be called to handle requests from CODAP.
 
 The form of the callback function looks like this:
 
