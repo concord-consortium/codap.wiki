@@ -1,12 +1,27 @@
+# Build 0269
+
+Build 0269 was completed Wednesday, October 9. It can be found here: http://codap.concord.org/releases/build_0269. It includes the following additions or changes to the code line since Build 0265:
+
+* *Pull Request*: Merge work from wip-autosave. This is a batch of changes including support for auto-save and improved integration between CODAP, and Concord Consortium's LARA, and the Document Manager. User controls around document management were adjusted accordingly. When autosave is active, the normal save button is suppressed. A title bar was added above the toolshelf. See [Pivotal Tracker Epic](https://www.pivotaltracker.com/epic/show/1378916) for details.
+* *Pull Request*: Save and restore cross-domain interactives via postMessage. Add support for save and restore of Data Interactive state when using the PostMessage Data Interactive API.
+
+* *Usability*: [PT #80161868](https:i//www.pivotaltracker.com/story/show/80161868) In DG.mainPage.addGraph removed check for &#39;gameIsReady&#39; as an obstacle to being able to creating a graph in these documents.
+* *Formulas*: [PT #80229148](https:i//www.pivotaltracker.com/story/show/80229148) Added *secondsToDate* and *month* to the list of functions available in the formula editor. Implemented these functions in FormulaContext.
+* *Performance*: [PT #80227482](https:i//www.pivotaltracker.com/story/show/80227482) Removed call to DG.store.commitRecords in DG.Component.createComponent because it caused (apparently unnecessary) performance degradation in creation of components.
+* *Bug Fix*: [PT #80161868](https:i//www.pivotaltracker.com/story/show/80161868) Connect documents to their proper contexts when opening.
+* *Bug Fixes*: Fix several bugs where CODAP state changes did not mark
+the current document as 'dirty' and in need of save. These bugs were exposed by the auto-save changes.
+* *Bug Fix*: "sum function is fooled by numbers masquerading as strings" [PT 76152402](https://www.pivotaltracker.com/story/show/76152402)
+
 # Build 0265
 
 Build 0265 was completed Wednesday, September 10. It can be found here: http://codap.concord.org/releases/build_0265. It includes the following additions or changes to the code line since Build 0261:
 
-* Data Interactives API: Add ability to reset data collections [PT 74726740](https://www.pivotaltracker.com/story/show/74726740)
-* Usability: Delay appearance of data tips over map areas [PT 75753028](https://www.pivotaltracker.com/story/show/75753028)
-* Usability: Display counts of parent and child collections in case table [74002794](https://www.pivotaltracker.com/story/show/74002794)
-* Bug Fix: "Latest" release link was broken. Fixed. [PT 78067876](https://www.pivotaltracker.com/story/show/78067876) 
-* Bug Fix: Login dialog should provide feedback for unsuccessful login [PT 77822642](https://www.pivotaltracker.com/story/show/77822642)
+* *Data Interactives API*: Add ability to reset data collections [PT 74726740](https://www.pivotaltracker.com/story/show/74726740)
+* *Usability*: Delay appearance of data tips over map areas [PT 75753028](https://www.pivotaltracker.com/story/show/75753028)
+* *Usability*: Display counts of parent and child collections in case table [74002794](https://www.pivotaltracker.com/story/show/74002794)
+* *Bug Fix*: "Latest" release link was broken. Fixed. [PT 78067876](https://www.pivotaltracker.com/story/show/78067876)
+* *Bug Fix*: Login dialog should provide feedback for unsuccessful login [PT 77822642](https://www.pivotaltracker.com/story/show/77822642)
 
 # Build 0261
 
@@ -18,7 +33,7 @@ Build 0261 was completed Wednesday, August 27. It can be found here: http://coda
 * Bug fix: Fixed bug where map zoom controls were always on top, even with respect to other components. [PT 72746948](https://www.pivotaltracker.com/story/show/72746948)
 * Bug fix: Column names 'LAT' and 'LONG' were not recognized as indicating coordinate types. [PT 77589342](https://www.pivotaltracker.com/story/show/77589342)
 
- 
+
 # Build 0259
 
 Build 0259 was completed Wednesday August 20. It can be found here: http://codap.concord.org/releases/build_0259. It includes the following additions or changes to the code line since Build 0258:
@@ -28,13 +43,13 @@ Build 0259 was completed Wednesday August 20. It can be found here: http://codap
 * Bug fix: When a new map is displayed the area of interest would not fill the screen space, as intended. [PT 74888286](https://www.pivotaltracker.com/story/show/74888286).
 * Bug fix: Exception thrown by Data Interactive during document save was not being caught, causing the document save to fail. Now it is caught and logged. [PT 75364516](https://www.pivotaltracker.com/story/show/75364516)
 * Bug fix: Access to Mongo document store was broken. This was a regression introduced by a merge error when introducing the document store feature. [PT 76807090](https://www.pivotaltracker.com/story/show/76807090)
-* Bug fix: Redirection was broken for relocatable CODAP. Replaced html redirection with javascript redirection. [PT 77210916](https://www.pivotaltracker.com/story/show/77210916) 
+* Bug fix: Redirection was broken for relocatable CODAP. Replaced html redirection with javascript redirection. [PT 77210916](https://www.pivotaltracker.com/story/show/77210916)
 
 # Build 0258
 
 Build 0258 was completed Wednesday August 13. It can be found here: http://codap.concord.org/releases/build_0258. It includes the following additions or changes to the code line since Build 0256:
 
-* Integration of changes that permit CODAP users to save and restore CODAP documents to the new document server. 
+* Integration of changes that permit CODAP users to save and restore CODAP documents to the new document server.
 
 * Integration of improvements to the CODAP Data Interactives API to permit Data Interactives to communicate with their containing CODAP instance via PostMessage. This overcomes same origin issues, and makes it easier for CODAP to run Data Interactives from affiliated partners without special server configuration.
 
@@ -86,4 +101,4 @@ Build 0252 was completed Tuesday July 8. It can be found here: http://codap.conc
 * Always expose developer menu items in the "File" menu. Previously these were suppressed in the production web sites. This is a transitional change until work on the document server is completed and rules for the file open and file save menu items are settled.
 * Added windows build instructions to github readme. Fixes [PT# 70523472](https://www.pivotaltracker.com/story/show/70523472).
 Uniformly handle empty values in simple popups. We now disable the submit button. Before various dialogs handled the situation in a variety of ways.
-* Remove misleading hint from unvariate graph "plot value" feature. Fixes [PT #70093080](https://www.pivotaltracker.com/story/show/70093080) and [github #3](https://github.com/concord-consortium/codap/issues/3). 
+* Remove misleading hint from unvariate graph "plot value" feature. Fixes [PT #70093080](https://www.pivotaltracker.com/story/show/70093080) and [github #3](https://github.com/concord-consortium/codap/issues/3).
