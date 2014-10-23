@@ -2,9 +2,9 @@
 
 Build 0270 was completed Tuesday, October 21. It can be found here: http://codap.concord.org/releases/build_0270. It includes the following additions or changes to the code line since Build 0269:
 
-* Revert optimization [PT 80227482](https://www.pivotaltracker.com/story/show/80227482). It was found that this optimization caused saved documents to omit some components.
-* Usability: Run number toggles in graph displays now behave as true toggles [PT #80848944](https://www.pivotaltracker.com/story/show/80848944)
-* Performance: Implemented a couple of optimizations to existing data model: (a) avoid cloning cases when creating model, and (b) remove is-sorted test from DG.query.[PT 80867286](https://www.pivotaltracker.com/story/show/80867286)
+* Revert [PT 80227482](https://www.pivotaltracker.com/story/show/80227482). It was found that this optimization caused saved documents to omit some components.
+* Usability: Run number toggles in graph displays now behave as true toggles. [PT 80848944](https://www.pivotaltracker.com/story/show/80848944)
+* Performance: Implemented a couple of optimizations to existing data model: (a) avoid cloning cases when creating model, and (b) remove is-sorted test from DG.query. [PT 80867286](https://www.pivotaltracker.com/story/show/80867286)
 
 # Build 0269
 
