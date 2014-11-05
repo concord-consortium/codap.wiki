@@ -1,6 +1,6 @@
 # Build 0271
 
-Build 0270 was completed Wednesday, November 5. It can be found here: http://codap.concord.org/releases/build_0271. It includes the following additions or changes to the code line since Build 0270:
+Build 0271 was completed Wednesday, November 5. It can be found here: http://codap.concord.org/releases/build_0271. It includes the following additions or changes to the code line since Build 0270:
 
 * *Feature*: Map Grids. Defines a grid overlay on a map. The grid cells are colored proportionally to the population of cases within. The size of grid cells is adjustable from a slider control. When a grid is present, the dots representing cases can be hidden or displayed.
 
