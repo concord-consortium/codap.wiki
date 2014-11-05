@@ -1,10 +1,18 @@
+# Build 0271
+
+Build 0270 was completed Wednesday, November 5. It can be found here: http://codap.concord.org/releases/build_0271. It includes the following additions or changes to the code line since Build 0270:
+
+* *Feature*: Map Grids. Defines a grid overlay on a map. The grid cells are colored proportionally to the population of cases within. The size of grid cells is adjustable from a slider control. When a grid is present, the dots representing cases can be hidden or displayed.
+
+* Favicon has been updated to the new CODAP logo.
+
 # Build 0270
 
 Build 0270 was completed Tuesday, October 21. It can be found here: http://codap.concord.org/releases/build_0270. It includes the following additions or changes to the code line since Build 0269:
 
 * Revert [PT 80227482](https://www.pivotaltracker.com/story/show/80227482). It was found that this optimization caused saved documents to omit some components.
-* Usability: Run number toggles in graph displays now behave as true toggles. [PT 80848944](https://www.pivotaltracker.com/story/show/80848944)
-* Performance: Implemented a couple of optimizations to existing data model: (a) avoid cloning cases when creating model, and (b) remove is-sorted test from DG.query. [PT 80867286](https://www.pivotaltracker.com/story/show/80867286)
+* *Usability*: Run number toggles in graph displays now behave as true toggles. [PT 80848944](https://www.pivotaltracker.com/story/show/80848944)
+* *Performance*: Implemented a couple of optimizations to existing data model: (a) avoid cloning cases when creating model, and (b) remove is-sorted test from DG.query. [PT 80867286](https://www.pivotaltracker.com/story/show/80867286)
 
 # Build 0269
 
@@ -35,23 +43,23 @@ Build 0265 was completed Wednesday, September 10. It can be found here: http://c
 
 Build 0261 was completed Wednesday, August 27. It can be found here: http://codap.concord.org/releases/build_0261. It includes the following additions or changes to the code line since Build 0259:
 
-* Usability: Enlarged the initial map size. [PT 77589472](https://www.pivotaltracker.com/story/show/77589472)
-* Usability: Support multiple selectable map backgrounds [PT 77589672](https://www.pivotaltracker.com/story/show/77589672)
-* Usability: Implement save and restore of map state [PT 74789326](https://www.pivotaltracker.com/story/show/74789326)
-* Bug fix: Fixed bug where map zoom controls were always on top, even with respect to other components. [PT 72746948](https://www.pivotaltracker.com/story/show/72746948)
-* Bug fix: Column names 'LAT' and 'LONG' were not recognized as indicating coordinate types. [PT 77589342](https://www.pivotaltracker.com/story/show/77589342)
+* *Usability*: Enlarged the initial map size. [PT 77589472](https://www.pivotaltracker.com/story/show/77589472)
+* *Usability*: Support multiple selectable map backgrounds [PT 77589672](https://www.pivotaltracker.com/story/show/77589672)
+* *Usability*: Implement save and restore of map state [PT 74789326](https://www.pivotaltracker.com/story/show/74789326)
+* *Bug fix*: Fixed bug where map zoom controls were always on top, even with respect to other components. [PT 72746948](https://www.pivotaltracker.com/story/show/72746948)
+* *Bug fix*: Column names 'LAT' and 'LONG' were not recognized as indicating coordinate types. [PT 77589342](https://www.pivotaltracker.com/story/show/77589342)
 
 
 # Build 0259
 
 Build 0259 was completed Wednesday August 20. It can be found here: http://codap.concord.org/releases/build_0259. It includes the following additions or changes to the code line since Build 0258:
 
-* Usability: Improved tool tips: they now disappear when mouse is out of area.[PT 74788562](https://www.pivotaltracker.com/story/show/74788562)
-* Bug fix: Maps: When you'd added an attribute you couldn't remove it. [PT 74886372](https://www.pivotaltracker.com/story/show/74886372)
-* Bug fix: When a new map is displayed the area of interest would not fill the screen space, as intended. [PT 74888286](https://www.pivotaltracker.com/story/show/74888286).
-* Bug fix: Exception thrown by Data Interactive during document save was not being caught, causing the document save to fail. Now it is caught and logged. [PT 75364516](https://www.pivotaltracker.com/story/show/75364516)
-* Bug fix: Access to Mongo document store was broken. This was a regression introduced by a merge error when introducing the document store feature. [PT 76807090](https://www.pivotaltracker.com/story/show/76807090)
-* Bug fix: Redirection was broken for relocatable CODAP. Replaced html redirection with javascript redirection. [PT 77210916](https://www.pivotaltracker.com/story/show/77210916)
+* *Usability*: Improved tool tips: they now disappear when mouse is out of area.[PT 74788562](https://www.pivotaltracker.com/story/show/74788562)
+* *Bug fix*: Maps: When you'd added an attribute you couldn't remove it. [PT 74886372](https://www.pivotaltracker.com/story/show/74886372)
+* *Bug fix*: When a new map is displayed the area of interest would not fill the screen space, as intended. [PT 74888286](https://www.pivotaltracker.com/story/show/74888286).
+* *Bug fix*: Exception thrown by Data Interactive during document save was not being caught, causing the document save to fail. Now it is caught and logged. [PT 75364516](https://www.pivotaltracker.com/story/show/75364516)
+* *Bug fix*: Access to Mongo document store was broken. This was a regression introduced by a merge error when introducing the document store feature. [PT 76807090](https://www.pivotaltracker.com/story/show/76807090)
+* *Bug fix*: Redirection was broken for relocatable CODAP. Replaced html redirection with javascript redirection. [PT 77210916](https://www.pivotaltracker.com/story/show/77210916)
 
 # Build 0258
 
