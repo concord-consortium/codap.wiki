@@ -198,6 +198,7 @@ this.codapPhone.call({
       dimensions: { width: 400, height: 250 },
       collections: [{
           name: "Rounds",
+          caseName: "Round",
           attrs: [{
             name: "game",
             type: "numeric",
@@ -217,6 +218,7 @@ this.codapPhone.call({
           childAttrName: "round"
         },{
           name: "Guesses",
+          caseName: "Guess",
           attrs: [{
               name: "trial",
               type: 'numeric',
@@ -369,6 +371,7 @@ this.codapPhone.call( {
     action: 'createCollection',
     args: {
       name: 'Logs',
+      caseName: 'Log',
       attrs: [{ name: 'cases' }],
       childAttrName: "import",
       log: false
