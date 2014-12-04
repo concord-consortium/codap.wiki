@@ -1,3 +1,17 @@
+# Build 0274
+
+Build 0274 was completed Thursday, December 4. It can be found here: http://codap.concord.org/releases/build_0274. It includes the following additions or changes to the code line since Build 0271:
+
+* *Performance* Reformed and simplified how CODAP manages case data collections. [PT 80746938](https://www.pivotaltracker.com/story/show/80746938)
+* *Usability* Synchronize page title with document name. Previously page title was associated with the Data Interactive and did not necessarily update properly. [PT 79811988](https://www.pivotaltracker.com/story/show/79811988)
+* *Usability* Options Menu updated [PT 74730434]((https://www.pivotaltracker.com/story/show/74730434)
+* *Bug Fix* Remove reference to games from "clear data" button. [PT 77890436](https://www.pivotaltracker.com/story/show/77890436)
+* *Bug Fix* Fix crash on unsuccessful rename. [PT 81497420](https://www.pivotaltracker.com/story/show/81497420)
+* *Bug Fix* Map component changes not triggering autosave. [PT 80417690](https://www.pivotaltracker.com/story/show/80417690)
+* *Bug Fix* Hiding all cases in a map caused a crash [PT 82219920](https://www.pivotaltracker.com/story/show/82219920)
+* *Bug Fix* Show connecting lines caused a crash [PT 83343306](https://www.pivotaltracker.com/story/show/83343306)
+* *Bug Fix* Improved Importer handling of malformed or unexpected CSV format.
+
 # Build 0271
 
 Build 0271 was completed Wednesday, November 5. It can be found here: http://codap.concord.org/releases/build_0271. It includes the following additions or changes to the code line since Build 0270:
