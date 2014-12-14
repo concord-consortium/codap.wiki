@@ -194,65 +194,45 @@ interactive is first selected by the user.
 this.codapPhone.call({
     action: 'initGame',
     args: {
-      name: "Guess My Number",
-      dimensions: { width: 400, height: 250 },
-      collections: [{
-          name: "Rounds",
-          caseName: "Round",
-          attrs: [{
-            name: "game",
-            type: "numeric",
-            description: "The game number",
-            precision: 0,
-            defaultMin: 1,
-            defaultMax: 10
-          },{
-            name: "guesses",
-            type: "numeric",
-            description: "The number of guesses",
-            precision: 0,
-            defaultMin: 1,
-            defaultMax: 8  
+        name: "Guess My Number",
+        version: "1.1",
+        dimensions: { width: 400, height: 250 },
+        collections: [
+          {
+            name: "Games",
+            attrs: [
+              { name: "game", type: 'numeric', description: "The game number", precision: 0 },
+              { name: "guesses", type: 'numeric', description: "The number of guesses", precision: 0 }
+            ],
+            childAttrName: "Trials",
+            labels: {
+              singleCase: "game",
+              pluralCase: "games",
+              singleCaseWithArticle: "a game",
+              setOfCases: "match",
+              setOfCasesWithArticle: "a match"
             }
-          ],
-          childAttrName: "round"
-        },{
-          name: "Guesses",
-          caseName: "Guess",
-          attrs: [{
-              name: "trial",
-              type: 'numeric',
-              description: "The trial number",
-              precision: 0,
-              defaultMin: 1,
-              defaultMax: 8
-            },{
-              name: "guess",
-              type: "numeric",
-              description: "The number guessed",
-              precision: 0,
-              defaultMin: 0,
-              defaultMax: 100
-            },{
-              name: "result",
-              type: 'nominal',
-              description: "The result of the trial"
-            }
-          ],
-          labels: {
-            singleCase: "guess",
-            pluralCase: "guesses",
-            singleCaseWithArticle: "a guess",
-            setOfCases: "trial",
-            setOfCasesWithArticle: "a trial"
           },
-          // defaults are used to determine the default attributes on graphs, for instance
-          defaults: {
-            xAttr: "trial",
-            yAttr: "guess"
+          {
+            name: "Trials",
+            attrs: [
+              { name: "trial", type: 'numeric', description: "The trial number", precision: 0 },
+              { name: "guess", type: 'numeric', description: "The number guessed", precision: 0 },
+              { name: "result", type: 'nominal', description: "The result of the trial" }
+            ],
+            labels: {
+              singleCase: "trial",
+              pluralCase: "trials",
+              singleCaseWithArticle: "a trial",
+              setOfCases: "game",
+              setOfCasesWithArticle: "a game"
+            },
+            defaults: {
+              xAttr: "trial",
+              yAttr: "guess"
+            }
           }
-        }
-      ],
+        ],
       doCommandFunc: GuessMyNumber.doAppCommand
     }
   },
