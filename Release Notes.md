@@ -1,38 +1,96 @@
+# Build 0276
+
+Build 0276 was completed Monday, December 15. It can be found here:
+http://codap.concord.org/releases/build_0276. It includes the following
+additions or changes to the code line since Build 0274:
+
+* *Feature* Drag and drop to import CODAP Documents: Drag a document from the
+file system to the CODAP work area to open the document. [PT
+74242252](https://www.pivotaltracker.com/story/show/74242252)
+
+* *Feature* Drag and drop to import CSV Documents: Drag a CSV file (comma separated values) or a tab delimited file from the
+file system to the CODAP work area to open as a new CODAP document. [PT
+74242252](https://www.pivotaltracker.com/story/show/74242252)
+
+* *Usability* Reorder items in case table gear menu to be more natural. Add column to parent table now comes before add column to child table.
+
+* *Usability* Category labels align with bottom of univariate stacks. [PT 79906178](https://www.pivotaltracker.com/story/show/79906178)
+* *Bug Fixes* 'prev', 'next', 'first', and 'last' formula functions, and the 'caseIndex' formula value now produce correct results. [PT 84052752](https://www.pivotaltracker.com/story/show/84052752), [PT 84108898](https://www.pivotaltracker.com/story/show/84108898), [PT 84146702](https://www.pivotaltracker.com/story/show/84146702), and [PT 84069882](https://www.pivotaltracker.com/story/show/84069882).
+
+* *Bug Fix* Close document after rename now works. [PT
+84134420](https://www.pivotaltracker.com/story/show/84134420)
+
+* *Bug Fix* Suppress inappropriate file menu items for documents not yet saved.
+[PT 81150058](https://www.pivotaltracker.com/story/show/81150058)
+
+* *Bug Fix* Delay autosave to prevent race conditions on slow networks. [PT
+83217612](https://www.pivotaltracker.com/story/show/83217612)
+
 # Build 0274
 
-Build 0274 was completed Thursday, December 4. It can be found here: http://codap.concord.org/releases/build_0274. It includes the following additions or changes to the code line since Build 0271:
+Build 0274 was completed Thursday, December 4. It can be found here:
+http://codap.concord.org/releases/build_0274. It includes the following
+additions or changes to the code line since Build 0271:
 
-* *Performance* Reformed and simplified how CODAP manages case data collections. [PT 80746938](https://www.pivotaltracker.com/story/show/80746938)
-* *Usability* Synchronize page title with document name. Previously page title was associated with the Data Interactive and did not necessarily update properly. [PT 79811988](https://www.pivotaltracker.com/story/show/79811988)
-* *Usability* Options Menu updated [PT 74730434]((https://www.pivotaltracker.com/story/show/74730434)
-* *Bug Fix* Remove reference to games from "clear data" button. [PT 77890436](https://www.pivotaltracker.com/story/show/77890436)
-* *Bug Fix* Fix crash on unsuccessful rename. [PT 81497420](https://www.pivotaltracker.com/story/show/81497420)
-* *Bug Fix* Map component changes not triggering autosave. [PT 80417690](https://www.pivotaltracker.com/story/show/80417690)
-* *Bug Fix* Hiding all cases in a map caused a crash [PT 82219920](https://www.pivotaltracker.com/story/show/82219920)
-* *Bug Fix* Show connecting lines caused a crash [PT 83343306](https://www.pivotaltracker.com/story/show/83343306)
+* *Performance* Reformed and simplified how CODAP manages case data collections.
+[PT 80746938](https://www.pivotaltracker.com/story/show/80746938)
+* *Usability* Synchronize page title with document name. Previously page title
+was associated with the Data Interactive and did not necessarily update
+properly. [PT 79811988](https://www.pivotaltracker.com/story/show/79811988)
+* *Usability* Options Menu updated [PT
+74730434]((https://www.pivotaltracker.com/story/show/74730434)
+* *Bug Fix* Remove reference to games from "clear data" button. [PT
+77890436](https://www.pivotaltracker.com/story/show/77890436)
+* *Bug Fix* Fix crash on unsuccessful rename. [PT
+81497420](https://www.pivotaltracker.com/story/show/81497420)
+* *Bug Fix* Map component changes not triggering autosave. [PT
+80417690](https://www.pivotaltracker.com/story/show/80417690)
+* *Bug Fix* Hiding all cases in a map caused a crash [PT
+82219920](https://www.pivotaltracker.com/story/show/82219920)
+* *Bug Fix* Show connecting lines caused a crash [PT
+83343306](https://www.pivotaltracker.com/story/show/83343306)
 * *Bug Fix* Improved Importer handling of malformed or unexpected CSV format.
 
 # Build 0271
 
-Build 0271 was completed Wednesday, November 5. It can be found here: http://codap.concord.org/releases/build_0271. It includes the following additions or changes to the code line since Build 0270:
+Build 0271 was completed Wednesday, November 5. It can be found here:
+http://codap.concord.org/releases/build_0271. It includes the following
+additions or changes to the code line since Build 0270:
 
-* *Feature*: Map Grids. Defines a grid overlay on a map. The grid cells are colored proportionally to the population of cases within. The size of grid cells is adjustable from a slider control. When a grid is present, the dots representing cases can be hidden or displayed.
+* *Feature*: Map Grids. Defines a grid overlay on a map. The grid cells are
+colored proportionally to the population of cases within. The size of grid cells
+is adjustable from a slider control. When a grid is present, the dots
+representing cases can be hidden or displayed.
 
 * Favicon has been updated to the new CODAP logo.
 
 # Build 0270
 
-Build 0270 was completed Tuesday, October 21. It can be found here: http://codap.concord.org/releases/build_0270. It includes the following additions or changes to the code line since Build 0269:
+Build 0270 was completed Tuesday, October 21. It can be found here:
+http://codap.concord.org/releases/build_0270. It includes the following
+additions or changes to the code line since Build 0269:
 
-* Revert [PT 80227482](https://www.pivotaltracker.com/story/show/80227482). It was found that this optimization caused saved documents to omit some components.
-* *Usability*: Run number toggles in graph displays now behave as true toggles. [PT 80848944](https://www.pivotaltracker.com/story/show/80848944)
-* *Performance*: Implemented a couple of optimizations to existing data model: (a) avoid cloning cases when creating model, and (b) remove is-sorted test from DG.query. [PT 80867286](https://www.pivotaltracker.com/story/show/80867286)
+* Revert [PT 80227482](https://www.pivotaltracker.com/story/show/80227482). It
+was found that this optimization caused saved documents to omit some components.
+* *Usability*: Run number toggles in graph displays now behave as true toggles.
+[PT 80848944](https://www.pivotaltracker.com/story/show/80848944)
+* *Performance*: Implemented a couple of optimizations to existing data model:
+(a) avoid cloning cases when creating model, and (b) remove is-sorted test from
+DG.query. [PT 80867286](https://www.pivotaltracker.com/story/show/80867286)
 
 # Build 0269
 
-Build 0269 was completed Wednesday, October 9. It can be found here: http://codap.concord.org/releases/build_0269. It includes the following additions or changes to the code line since Build 0265:
+Build 0269 was completed Wednesday, October 9. It can be found here:
+http://codap.concord.org/releases/build_0269. It includes the following
+additions or changes to the code line since Build 0265:
 
-* *Pull Request*: Merge work from wip-autosave. This is a batch of changes including support for auto-save and improved integration between CODAP, and Concord Consortium's LARA, and the Document Manager. User controls around document management were adjusted accordingly. When autosave is active, the normal save button is suppressed. A title bar was added above the toolshelf. See [Pivotal Tracker Epic](https://www.pivotaltracker.com/epic/show/1378916) for details.
+* *Pull Request*: Merge work from wip-autosave. This is a batch of changes
+including support for auto-save and improved integration between CODAP, and
+Concord Consortium's LARA, and the Document Manager. User controls around
+document management were adjusted accordingly. When autosave is active, the
+normal save button is suppressed. A title bar was added above the toolshelf. See
+[Pivotal Tracker Epic](https://www.pivotaltracker.com/epic/show/1378916) for
+details.
 * *Pull Request*: Save and restore cross-domain interactives via postMessage. Add support for save and restore of Data Interactive state when using the PostMessage Data Interactive API.
 
 * *Usability*: [PT #80161868](https:i//www.pivotaltracker.com/story/show/80161868) In DG.mainPage.addGraph removed check for &#39;gameIsReady&#39; as an obstacle to being able to creating a graph in these documents.
