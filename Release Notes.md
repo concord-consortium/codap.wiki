@@ -10,7 +10,7 @@ file system to the CODAP work area to open the document. [PT
 
 * *Feature* Drag and drop to import CSV Documents: Drag a CSV file (comma separated values) or a tab delimited file from the
 file system to the CODAP work area to open as a new CODAP document. [PT
-74242252](https://www.pivotaltracker.com/story/show/74242252)
+84590044](https://www.pivotaltracker.com/story/show/84590044)
 
 * *Usability* Reorder items in case table gear menu to be more natural. Add column to parent table now comes before add column to child table.
 
