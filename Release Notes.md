@@ -7,22 +7,16 @@ additions or changes to the code line since Build 0274:
 * *Feature* Drag and drop to import CODAP Documents: Drag a document from the
 file system to the CODAP work area to open the document. [PT
 74242252](https://www.pivotaltracker.com/story/show/74242252)
-
 * *Feature* Drag and drop to import CSV Documents: Drag a CSV file (comma separated values) or a tab delimited file from the
 file system to the CODAP work area to open as a new CODAP document. [PT
 84590044](https://www.pivotaltracker.com/story/show/84590044)
-
 * *Usability* Reorder items in case table gear menu to be more natural. Add column to parent table now comes before add column to child table.
-
 * *Usability* Category labels align with bottom of univariate stacks. [PT 79906178](https://www.pivotaltracker.com/story/show/79906178)
 * *Bug Fixes* 'prev', 'next', 'first', and 'last' formula functions, and the 'caseIndex' formula value now produce correct results. [PT 84052752](https://www.pivotaltracker.com/story/show/84052752), [PT 84108898](https://www.pivotaltracker.com/story/show/84108898), [PT 84146702](https://www.pivotaltracker.com/story/show/84146702), and [PT 84069882](https://www.pivotaltracker.com/story/show/84069882).
-
 * *Bug Fix* Close document after rename now works. [PT
 84134420](https://www.pivotaltracker.com/story/show/84134420)
-
 * *Bug Fix* Suppress inappropriate file menu items for documents not yet saved.
 [PT 81150058](https://www.pivotaltracker.com/story/show/81150058)
-
 * *Bug Fix* Delay autosave to prevent race conditions on slow networks. [PT
 83217612](https://www.pivotaltracker.com/story/show/83217612)
 
