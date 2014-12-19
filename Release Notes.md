@@ -1,11 +1,13 @@
-# Build 0276
+# Build 0277
 
 Build 0277 was completed Friday, December 19. It can be found here:
 http://codap.concord.org/releases/build_0277. It includes the following
 additions or changes to the code line since Build 0276:
 
-* *Bug Fix* It is now possible to specify http or https links in the Guide 
+* *Bug Fix* It is now possible to specify http or https links in the Guide
 authoring dialog. [PT 84773846](https://www.pivotaltracker.com/story/show/84773846)
+
+# Build 0277
 
 Build 0276 was completed Monday, December 15. It can be found here:
 http://codap.concord.org/releases/build_0276. It includes the following
