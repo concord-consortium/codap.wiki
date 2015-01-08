@@ -1,3 +1,28 @@
+# Build 0279
+
+Build 0277 was completed Wednesday, January 7. It can be found here:
+http://codap.concord.org/releases/build_0279. It includes the following
+additions or changes to the code line since Build 0277:
+
+* *Feature* Various enhancements to improve handling of autosave.
+  * Transfers to and from the document server are compressed.
+  [PT 85099042](https://www.pivotaltracker.com/story/show/85099042)
+  * Data portion of document is handled separately so changes to data do not
+  require autosave of main document and changes not involving data do not
+  require autosave of the data portion.
+  [PT 84488450](https://www.pivotaltracker.com/story/show/84488450)
+  * The data portion can save incrementally. The unchanging portion no longer
+  is transferred every time.
+  [PT 84489824](https://www.pivotaltracker.com/story/show/84489824)
+* *Feature* Add the ability to drag the URL for a Data Interactive or web page
+to the workspace. [PT
+84647078](https://www.pivotaltracker.com/story/show/84647078)
+* *Feature* When not in Document Server environment, default to guest
+authorization and omit login page.[PT
+85035120](https://www.pivotaltracker.com/story/show/85035120)
+* *Bug Fix* Global Values could break document save.
+[PT 85331400](https://www.pivotaltracker.com/story/show/85331400)
+
 # Build 0277
 
 Build 0277 was completed Friday, December 19. It can be found here:
@@ -16,12 +41,20 @@ additions or changes to the code line since Build 0274:
 * *Feature* Drag and drop to import CODAP Documents: Drag a document from the
 file system to the CODAP work area to open the document. [PT
 74242252](https://www.pivotaltracker.com/story/show/74242252)
-* *Feature* Drag and drop to import CSV Documents: Drag a CSV file (comma separated values) or a tab delimited file from the
+* *Feature* Drag and drop to import CSV Documents: Drag a CSV file (comma
+separated values) or a tab delimited file from the
 file system to the CODAP work area to open as a new CODAP document. [PT
 84590044](https://www.pivotaltracker.com/story/show/84590044)
-* *Usability* Reorder items in case table gear menu to be more natural. Add column to parent table now comes before add column to child table.
-* *Usability* Category labels align with bottom of univariate stacks. [PT 79906178](https://www.pivotaltracker.com/story/show/79906178)
-* *Bug Fixes* 'prev', 'next', 'first', and 'last' formula functions, and the 'caseIndex' formula value now produce correct results. [PT 84052752](https://www.pivotaltracker.com/story/show/84052752), [PT 84108898](https://www.pivotaltracker.com/story/show/84108898), [PT 84146702](https://www.pivotaltracker.com/story/show/84146702), and [PT 84069882](https://www.pivotaltracker.com/story/show/84069882).
+* *Usability* Reorder items in case table gear menu to be more natural. Add
+column to parent table now comes before add column to child table.
+* *Usability* Category labels align with bottom of univariate stacks.
+[PT 79906178](https://www.pivotaltracker.com/story/show/79906178)
+* *Bug Fixes* 'prev', 'next', 'first', and 'last' formula functions, and the
+'caseIndex' formula value now produce correct results. [PT
+84052752](https://www.pivotaltracker.com/story/show/84052752), [PT
+84108898](https://www.pivotaltracker.com/story/show/84108898), [PT
+84146702](https://www.pivotaltracker.com/story/show/84146702), and [PT
+84069882](https://www.pivotaltracker.com/story/show/84069882).
 * *Bug Fix* Close document after rename now works. [PT
 84134420](https://www.pivotaltracker.com/story/show/84134420)
 * *Bug Fix* Suppress inappropriate file menu items for documents not yet saved.
@@ -94,15 +127,27 @@ document management were adjusted accordingly. When autosave is active, the
 normal save button is suppressed. A title bar was added above the toolshelf. See
 [Pivotal Tracker Epic](https://www.pivotaltracker.com/epic/show/1378916) for
 details.
-* *Pull Request*: Save and restore cross-domain interactives via postMessage. Add support for save and restore of Data Interactive state when using the PostMessage Data Interactive API.
+* *Pull Request*: Save and restore cross-domain interactives via postMessage.
+Add support for save and restore of Data Interactive state when using the
+PostMessage Data Interactive API.
 
-* *Usability*: [PT #80161868](https:i//www.pivotaltracker.com/story/show/80161868) In DG.mainPage.addGraph removed check for &#39;gameIsReady&#39; as an obstacle to being able to creating a graph in these documents.
-* *Formulas*: [PT #80229148](https:i//www.pivotaltracker.com/story/show/80229148) Added *secondsToDate* and *month* to the list of functions available in the formula editor. Implemented these functions in FormulaContext.
-* *Performance*: [PT #80227482](https:i//www.pivotaltracker.com/story/show/80227482) Removed call to DG.store.commitRecords in DG.Component.createComponent because it caused (apparently unnecessary) performance degradation in creation of components.
-* *Bug Fix*: [PT #80161868](https:i//www.pivotaltracker.com/story/show/80161868) Connect documents to their proper contexts when opening.
+* *Usability*: [PT #80161868](https:i//www.pivotaltracker.com/story/show/80161868)
+In DG.mainPage.addGraph removed check for &#39;gameIsReady&#39; as an obstacle
+to being able to creating a graph in these documents.
+* *Formulas*: [PT #80229148](https:i//www.pivotaltracker.com/story/show/80229148)
+Added *secondsToDate* and *month* to the list of functions available in the
+formula editor. Implemented these functions in FormulaContext.
+* *Performance*: [PT #80227482](https:i//www.pivotaltracker.com/story/show/80227482)
+Removed call to DG.store.commitRecords in DG.Component.createComponent because
+it caused (apparently unnecessary) performance degradation in creation of
+components.
+* *Bug Fix*: [PT #80161868](https:i//www.pivotaltracker.com/story/show/80161868)
+Connect documents to their proper contexts when opening.
 * *Bug Fixes*: Fix several bugs where CODAP state changes did not mark
-the current document as 'dirty' and in need of save. These bugs were exposed by the auto-save changes.
-* *Bug Fix*: "sum function is fooled by numbers masquerading as strings" [PT 76152402](https://www.pivotaltracker.com/story/show/76152402)
+the current document as 'dirty' and in need of save. These bugs were exposed by
+the auto-save changes.
+* *Bug Fix*: "sum function is fooled by numbers masquerading as strings" [PT
+76152402](https://www.pivotaltracker.com/story/show/76152402)
 
 # Build 0265
 
