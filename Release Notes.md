@@ -1,6 +1,6 @@
 # Build 0279
 
-Build 0277 was completed Wednesday, January 7. It can be found here:
+Build 0279 was completed Wednesday, January 7. It can be found here:
 http://codap.concord.org/releases/build_0279. It includes the following
 additions or changes to the code line since Build 0277:
 
