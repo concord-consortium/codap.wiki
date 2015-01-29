@@ -4,7 +4,10 @@ Build 0280 was completed Tuesday, January 27. It can be found here:
 http://codap.concord.org/releases/build_0280. It includes the following
 additions or changes to the code line since Build 0279:
 
-
+* *Feature* Native CODAP form for users to provide feedback and report bugs.
+* *Bug Fix* Graph, Map, and Table buttons were active during document load. Deactivate to prevent broken components. [PT 83354032](https://www.pivotaltracker.com/story/show/83354032)
+* *Bug Fix* Data tips for map grid use collection-specified labels for showing the count [PT 85743504](https://www.pivotaltracker.com/story/show/85743504)
+* *Bug Fix* Make Guide URLs schemes case insensitive. [PT 85620698](https://www.pivotaltracker.com/story/show/85620698)
 
 # Build 0279
 
