@@ -272,6 +272,7 @@ Uses hex RGB color values or
   }
 ]
 ```
+The order in which values are listed in the color map will also determine the order they appear in the legend.
 
 ### logAction
 
