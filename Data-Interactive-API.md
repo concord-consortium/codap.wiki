@@ -13,6 +13,7 @@
 * [Data Interactive-Initiated Commands](#data-interactive-initiated-commands)
   * [initGame](#initgame)
     * [Custom attribute colors](#custom-attribute-colors)
+    * [Preventing Display of Empty Categories](#preventing-display-of-empty-categories)
   * [logAction](#logaction)
   * [createComponent](#createcomponent)
   * [createCollection](#createcollection)
