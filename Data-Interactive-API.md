@@ -272,7 +272,27 @@ Uses hex RGB color values or
   }
 ]
 ```
-The order in which values are listed in the color map will also determine the order they appear in the legend.
+The order in which values are listed in the color map will also determine the order they appear in the legend and on a categorical axis.
+
+#### Preventing Display of Empty Categories
+
+In some situations categories may be specified for which there are no corresponding cases and in which the display of those categories in a legend or on an axis is undesirable. To prevent display, set blockDisplayOfEmptyCategories to true.
+```javascript
+[
+  {
+    name: "Marital_status" ,
+    type: "nominal" ,
+    description: "The person's marital status",
+    colormap: {
+      "Single/Never Married": 'green',
+      "Married": 'blue',
+      "Divorced": 'lightblue',
+      "Widowed": 'brown'
+    },
+    blockDisplayOfEmptyCategories: true
+  }
+]
+```
 
 ### logAction
 
