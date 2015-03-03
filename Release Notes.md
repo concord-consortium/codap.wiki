@@ -1,3 +1,57 @@
+# Build 0286
+
+CODAP build 0286 was completed Monday, March 2. It can be found here:
+http://codap.concord.org/releases/build_0286. It includes the following
+additions or changes to the code line since Build 0280:
+
+* *Feature* Multiple Data Contexts and Data Interactives: CODAP had been
+restricted to a single one- or two-level data hierarchy and to a single Data
+Interactive providing this data. These restrictions have been removed. Now,
+an instance of CODAP can manage multiple Data Contexts (data sets) and multiple
+Data Interactives simultaneously. This work was done to support the Building
+Models project. This change incorporates a number of UI changes, including:
+
+  * The "Case Table" button has been changed to "Case Tables" and will display
+one Case Table for each existing Data Context.
+  * Case Tables now has a heading with the name of its data context.
+  * The "Clear All Data" button has been removed.
+  * A Case Table gear menu item, "select all",  has been added.
+  * Graphs will only display their default axes if there is only one Data
+Context.
+  * Each graph presents data from a single Data Context, so if you drag
+an attribute from a different Case Table than the attributes on other
+axes, all existing attribute associations will be removed.
+* *Feature* Graphs initialize with an "explosion of dots" animation.
+* *Feature* Better error handling for errors on file load or import [PT
+86659222](https://www.pivotaltracker.com/story/show/86659222)
+* *Feature* Splash screen [PT 87225000](https://www.pivotaltracker
+.com/story/show/87225000)
+* *Feature* Busy cursor during document load.[PT 83859012](https://www.pivotaltracker
+.com/story/show/83859012)
+* *Feature* URL syntax for Data Interactives simplified. Formerly:
+`?moreGames=[{name=..., url=...}]`. Now: `?di-...`.
+* *Integration* The "help" menu item is now directed to the new CODAP help site.
+* *Integration* CODAP now logs user messages to the Log Manager.
+* *Integration* Tracking of production CODAP enabled for Google Analytics.
+* *Bug Fix* Attributes marked as categorical in initGame are plotted as such.
+ [PT 88927776](https://www.pivotaltracker.com/story/show/88927776)
+* *Bug Fixes* Numerous improvements to document operations involving the
+Document Server, including
+  * [PT 87584868](https://www.pivotaltracker.com/story/show/87584868) CODAP crash attempting to autosave after session time out
+  * [PT 88182120](https://www.pivotaltracker.com/story/show/88182120),
+  * [PT 88253392](https://www.pivotaltracker.com/story/show/88253392) Firefox doesn't support synchronous sub-document loading
+  * [PT 88750194](https://www.pivotaltracker.com/story/show/88750194) Untitled document in URL causes error message to pop up
+  * [PT 87726326](https://www.pivotaltracker.com/story/show/87726326)
+  * [PT ](https://www.pivotaltracker.com/story/show/) Data fork and resource fork files should be deleted at the same time in the document server
+  * [PT 87583594](https://www.pivotaltracker.com/story/show/87583594) Revert to original of an imported document reverts to the first auto-saved state
+  * [PT 88253392](https://www.pivotaltracker.com/story/show/88253392)
+  * [PT 88660014](https://www.pivotaltracker.com/story/show/88660014) Ensure the document server url has a trailing slash
+  * [PT 85027774](https://www.pivotaltracker.com/story/show/85027774) Proactively update the url shown in the browser nav bar
+  * [PT  87580028](https://www.pivotaltracker.com/story/show/87580028) Export through the file menu should export everything within one file
+  * [PT 86637300](https://www.pivotaltracker.com/story/show/86637300) Only call rename on the document server if we have an external document id
+* [PT 88960384](https://www.pivotaltracker.com/story/show/88960384) Parent and child case counts do not come up in the table title bar if no change has happened to the data.
+* *Bug Fix* Workaround for Safari refusal to download export [PT 77733392](https://www.pivotaltracker.com/story/show/77733392)
+
 # Build 0280
 
 Build 0280 was completed Tuesday, January 27. It can be found here:
