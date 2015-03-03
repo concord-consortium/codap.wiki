@@ -17,10 +17,12 @@
   * [logAction](#logaction)
   * [createComponent](#createcomponent)
   * [createCollection](#createcollection)
+  * [createCase](#createcase)
   * [createCases](#createcases)
   * [openCase](#opencase)
   * [updateCase](#updatecase)
   * [closeCase](#closecase)
+  * [deleteCases](#deletecases)
   * [requestFormulaObject](#requestformulaobject)
   * [updateFormulaObject](#updateformulaobject)
   * [requestFormulaValue](#requestformulavalue)
@@ -38,14 +40,17 @@
 
 ## Introduction
 
-This document is intended to aid developers of CODAP Data Interactives. It describes the API by which Data Interactives interact with their CODAP host environment and send data for presentation by other CODAP components.
+This document is intended to aid developers of CODAP Data Interactives.
+It describes the API by which Data Interactives interact with their CODAP
+host environment and send data for presentation by other CODAP components.
 
 ### About Data Interactives
 
 Data Interactives are a class of components that may be employed
 in a CODAP workspace.
 Their role is to provide to CODAP data for analysis.
-For example, [Data Games](http://app.codap.concord.org/interactives/) are Data Interactives that export to CODAP the internal data generated
+For example, [Data Games](http://app.codap.concord.org/interactives/)
+are Data Interactives that export to CODAP the internal data generated
 during the execution of simple video games.
 By analyzing this data students can learn how
 to improve his or her performance in the game.
@@ -74,12 +79,16 @@ The Data Interactives API uses
 [IFramePhone](https://github.com/concord-consortium/iframe-phone) as a transport
 library to implement communication between an installed Data Interactive and
 CODAP.
-IFramePhone is a wrapper for the PostMessage API. It simplifies the establishment of the connection and implements a simple remote procedure call(RPC) interface.
+IFramePhone is a wrapper for the PostMessage API. It simplifies the
+establishment of the connection and implements a simple remote procedure call
+ (RPC) interface.
 
 CODAP defines command object structures and response object structures
 that are passed through the IFramePhone connectors to the CODAP instance.
-In most cases, the Data Interactive initiates a command and passes a callback to receive the response object.
-Some commands are initiated from the CODAP side. The mechanics of IFramePhone interchange are the same in either case.
+In most cases, the Data Interactive initiates a command and passes a callback
+to receive the response object.
+Some commands are initiated from the CODAP side. The mechanics of IFramePhone
+interchange are the same in either case.
 
 ### Definitions
 
@@ -89,7 +98,8 @@ Some commands are initiated from the CODAP side. The mechanics of IFramePhone in
   Cases of a given Collection all have the same set of Attributes.
   * **Collection:** A set of Cases with the same set of Attributes. Typically,
   Data Interactives will define a parent and a child Collection where zero, one,
-  or many child Cases are associated with each parent case and exactly one parent case associate with each child case.
+  or many child Cases are associated with each parent case and exactly one
+  parent case associate with each child case.
 
 ## API Overview
 
@@ -103,10 +113,12 @@ experiment.
 The parent collections will describe the overall conditions and
 parameters of experiments, and the child collections,
 the samples taken during the execution of each experiment.
-Similarly, Data Games hierarchies are built on the natural repetitions built into game play.
+Similarly, Data Games hierarchies are built on the natural repetitions built
+into game play.
 A Game Data Interactive will have parent collections that represent the
 conditions and outcomes of the games,
-and the child collections will describe the moves or other events that occured during the play of an individual game.
+and the child collections will describe the moves or other events that occurred
+during the play of an individual game.
 The execution of such a program will be like this:
 
   * Set up environment
@@ -144,8 +156,10 @@ resizable component within the CODAP workspace.
 
 ### Establishing a IFramePhone link to CODAP
 
-As soon as possible during the initialization process of the javascript you should initiate a communication link with the CODAP application.
-This permits exchange of messages between the Data Interactive and CODAP. Like this:
+As soon as possible during the initialization process of the javascript you
+should initiate a communication link with the CODAP application.
+This permits exchange of messages between the Data Interactive and CODAP.
+Like this:
 
 ```javascript
 this.codapPhone = new iframePhone.IframePhoneRpcEndpoint(
@@ -242,6 +256,13 @@ this.codapPhone.call({
 ```
 Note that all properties of an attribute are optional except the name.
 
+The return value provided to the callback is a JavaScript object of the form:
+
+```javascript
+{
+  success: [true|false indicating success/failure]
+}
+```
 #### Custom attribute colors
 
 To set the graph legend's colors on a per-attribute or per-category basis,
@@ -321,7 +342,7 @@ this.codapPhone.call({
 );
 ```
 
-The return value is a JavaScript object of the form:
+The return value provided to the callback is a JavaScript object of the form:
 ```javascript
 {
   success: [true|false indicating success/failure]
@@ -350,7 +371,7 @@ this.codapPhone.call( {
 );
 ```
 
-The return value is a JavaScript object of the form:
+The return value provided to the callback is a JavaScript object of the form:
 ```javascript
 {
   success: [true|false indicating success/failure]
@@ -383,7 +404,7 @@ this.codapPhone.call( {
 );
 ```
 
-The return value is a JavaScript object of the form:
+The return value provided to the callback is a JavaScript object of the form:
 ```javascript
 {
   success: [true|false indicating success/failure],
@@ -391,9 +412,45 @@ The return value is a JavaScript object of the form:
 }
 ```
 
+### createCase
+
+Creates a new case -- generally a child case in a hierarchical data model.
+This command has been deprecated in favor of the 'createCases' command.
+Clients are encouraged to batch up multiple cases where possible, with the
+proviso that all cases must be children of the same parent case.
+
+```javascript
+this.codapPhone.call( {
+    action: 'createCases',
+    args: {
+      collection: "Guesses",
+      parent: this.openRoundID,
+      values: [
+        [ this.trialNum[0], this.guess[0], this.result[0] ]
+      ]
+    }
+  },
+  callback
+);
+```
+
+Note that the data values are currently specified as an array of arrays of
+values, where the values are assumed to be in the same order as the order in
+which the attributes were listed in the collection in the call to 'initGame'
+or 'createCollection'.
+
+The return value provided to the callback is a JavaScript object of the form:
+```javascript
+{
+  success: [true|false indicating success/failure],
+  caseID: [ID of the first newly created case],
+  caseIDs: [Array of IDs for the newly created cases]
+}
+```
+
 ### createCases
 
-Creates new cases -- generally child cases in a hierarchical data model.\\
+Creates new cases -- generally child cases in a hierarchical data model.
 The 'createCase' command for creating a single case has been deprecated in
 favor of this command which has performance as well as convenience advantages.
 Clients are encouraged to batch up multiple cases where possible, with the
@@ -419,9 +476,10 @@ this.codapPhone.call( {
 
 Note that the data values are currently specified as an array of arrays of
 values, where the values are assumed to be in the same order as the order in
-which the attributes were listed in the collection in the call to 'initGame'.
+which the attributes were listed in the collection in the call to 'initGame'
+or 'createCollection'.
 
-The return value is a JavaScript object of the form:
+The return value provided to the callback is a JavaScript object of the form:
 ```javascript
 {
   success: [true|false indicating success/failure],
@@ -455,7 +513,7 @@ Note that the data values are currently specified in an array, which is
 assumed to be in the same order as the order in which the attributes were
 listed in the collection in the call to 'initGame'.
 
-The return value is a JavaScript object of the form:
+The return value provided to the callback is a JavaScript object of the form:
 ```javascript
 {
   success: [true|false indicating success/failure],
@@ -487,7 +545,7 @@ this.codapPhone.call({
 callback);
 ```
 
-The return value is a JavaScript object of the form:
+The return value provided to the callback is a JavaScript object of the form:
 ```javascript
 {
   success: [true|false indicating success/failure],
@@ -514,7 +572,31 @@ this.codapPhone.call({
 );
 ```
 
-The return value is a JavaScript object of the form:
+The return value provided to the callback is a JavaScript object of the form:
+```javascript
+{
+  success: [true|false indicating success/failure],
+}
+```
+
+### deleteCases
+
+Deletes a collection of cases. If a case is a parent case, will also delete
+all this case's child cases.
+
+```javascript
+this.codapPhone.call({
+    action: 'deleteCases',
+    args: {
+      collection: "Rounds",
+      caseIDs: [this.openRoundID],
+    }
+  },
+  callback
+);
+```
+
+The return value provided to the callback is a JavaScript object of the form:
 ```javascript
 {
   success: [true|false indicating success/failure],
@@ -547,7 +629,7 @@ this.codapPhone.call({
   callback
 );
 ```
-The return value is a JavaScript object of the form:
+The return value provided to the callback is a JavaScript object of the form:
 ```javascript
 {
   success: [true|false indicating success/failure],
@@ -580,7 +662,7 @@ this.codapPhone.call({
   callback
 );
 ```
-The return value is a JavaScript object of the form:
+The return value provided to the callback is a JavaScript object of the form:
 ```javascript
 {
   success: [true|false indicating success/failure],
@@ -609,7 +691,7 @@ this.codapPhone.call({
 )
 ```
 
-The return value is a JavaScript object of the form:
+The return value provided to the callback is a JavaScript object of the form:
 ```javascript
 {
   success: [true|false indicating success/failure],
@@ -637,7 +719,7 @@ CODAP.doCommand({
 );
 ```
 
-The return value is a JavaScript object of the form:
+The return value provided to the callback is a JavaScript object of the form:
 ```javascript
 {
   success: [true|false indicating success/failure],
@@ -664,7 +746,7 @@ CODAP.doCommand({
 );
 ```
 
-The return value is a JavaScript object of the form:
+The return value provided to the callback is a JavaScript object of the form:
 ```javascript
 {
   success: [true|false indicating success/failure]
