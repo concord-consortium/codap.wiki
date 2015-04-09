@@ -1,3 +1,23 @@
+# Build 0292
+
+CODAP build 0292 was completed Thursday, April 9. It can be found here:
+http://codap.concord.org/releases/build_0288. It includes the following
+additions or changes to the code line since Build 0286:
+
+* *Feature* Second vertical axis. For numeric graphs you can drag an attribute
+to create a new axis on the right side, the range of which is independent of the
+lefthand axis.
+* *Feature* 'User Entry' dialog. At start-up or document close we present a dialog that presents all the ways a user can find a new document to work with,
+including example documents, file system documents, and Concord cloud documents.
+* *Feature* Add a wait cursor during document load.[PT 83859012]
+* *Infrastructure* Reorganize document related functionality to be more modular
+and support storage plugins.
+* *Data Interactive API* Add deleteCases action. Supports Ocean Tracks Track Selector Tool.
+* *Bug Fixes* [PT 89563146, 89464236, 89715094, 89563146, 89714850, 85718994,
+88171616, 89224096, 89563146, 89568576,
+89570550, 89576510, 89966622, 90154940, 90201376, 90315114, 90530596,
+90595014, 90595172, 90733844, 90786658, 91229718, 91286396, 91612558 ]
+
 # Build 0286
 
 CODAP build 0286 was completed Monday, March 2. It can be found here:
