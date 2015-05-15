@@ -1,7 +1,50 @@
+# Build 0294
+
+CODAP build 0294 was completed Wednesday, May 13, 2015. It can be found here:
+http://codap.concord.org/releases/build_0294. It includes the following
+additions or changes to the code line since Build 0293:
+
+Features:
+* [94464126] Case Table scrolls to expose selected objects.
+* [92390340] Validate internal references and expected top level members of
+a document before loading
+
+Optimizations:
+* [93705044] Delete Selected Objects in the Case Table
+* [77257940] Expand/Collapse child Case Tables
+* Create case
+* [91793276] Marquee selection in maps (and, to a lesser extent, graphs)
+
+Bug Fixes:
+* [93849168] User entry dialog briefly appeared even when document known
+* [90653112] Fix crash when changing axes and certain graph adornments
+were present.
+* [90755756] Fix crash when changing axes and plot count shown.
+* [84431058] Fix case table: was sometimes displaying new data as blank.
+* [92170232] Remove misleading confirmation panel when importing data files.
+* [92169536] Document revert was not working.
+
+
+# Build 0293
+
+CODAP build 0293 was completed Tuesday, April 21. It can be found here:
+http://codap.concord.org/releases/build_0293. It includes the following
+additions or changes to the code line since Build 0292:
+
+Bug fixes:
+* [92247588]     Deleting hidden cases breaks maps and graphs.
+* [92175708]     Tool shelf Login button should be disabled when not connecting to the document server
+* [92169536]     [document:save/restore,qa-done] Revert to Original  comes up with the "An Error occured ..." message
+* [92064078]     [document:save/restore,qa-test] Open CSV from User Entry panel crashes CODAP
+* [91624432]     CODAP failed opening a case table from data interactive.
+* [90736724]     Unicode characters interfered with data export.
+* [88718516]     [document server,qa-done] User should not lose document data when logging into the document server
+* [87582150]     [document server] Revert to original of an opened document from the document server reverts to the state of the first auto save.
+
 # Build 0292
 
 CODAP build 0292 was completed Thursday, April 9. It can be found here:
-http://codap.concord.org/releases/build_0288. It includes the following
+http://codap.concord.org/releases/build_0292. It includes the following
 additions or changes to the code line since Build 0286:
 
 * *Feature* Second vertical axis. For numeric graphs you can drag an attribute
