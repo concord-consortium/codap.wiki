@@ -1,3 +1,16 @@
+# Build 0295
+
+CODAP build 0295 was completed Wednesday, May 20, 2015. It can be found here:
+http://codap.concord.org/releases/build_0295. It includes the following
+additions or changes to the code line since Build 0294:
+
+Bug Fixes: 
+* [93849168] User entry dialog box comes up even while CODAP is trying to load a saved document.
+
+Optimizations:
+* [94970208] Opening BHS Documents slow on chromebook
+* [93705044] Deleting cases is slow
+
 # Build 0294
 
 CODAP build 0294 was completed Wednesday, May 13, 2015. It can be found here:
