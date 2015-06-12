@@ -1,3 +1,37 @@
+# Build 0296
+
+CODAP build 0296 was completed Wednesday, June 3, 2015. It can be found here:
+http://codap.concord.org/releases/build_0296. It includes the following
+additions or changes to the code line since Build 0295:
+
+Features:
+*  [89568890] When user chooses File/Close, present confirmation dialog box if there have been unsaved changes. 
+
+Optimizations:
+*  [93568886] Apply RTree and Incremental optimizations to graphs
+*  [95665374] Splash screen image file too big. Make it smaller so it loads faster.
+
+Bug Fixes:
+* [93831782] Adding attribute to graph while it is animating causes crash.
+* [92563998] Title line in text file should not be required
+* [95369884] Categorical attribute plots as numeric in presence of multiple data contexts.
+* [95738376] Data Interactives can fail to load without trailing slash
+* [94132014] Show Count is Right Aligned and does not correspond to columns.
+* [92564542] Zeroes not importing properly from text file
+* [94894640] Table does not re-open in the same state as when saved
+* [93207814] User cannot enter data into a table cell once document has been saved
+* [92728164] User Entry crash when user does not pick an example document
+* [86661712] Closing the Document without Saving Notification Message comes up at inappropriate times.
+* [95169764] IS CODAP: CODAP crashes when user clicks on Graph button before data has be sent from the interactive
+
+Test:
+*  [93042392] Create a spreadsheet to store performance results
+*  [93663190] Add additional command line controls for Performance Test
+*  [93663344] Add defaults to Performance Test
+* [94506416] Add details to codap selenium repository ReadMe with details on how to run the performance harness automation.
+* [93042060] Run Performance Test with Table Open
+* [93666402] Tests should be runnable by anyone
+
 # Build 0295
 
 CODAP build 0295 was completed Wednesday, May 20, 2015. It can be found here:
@@ -8,8 +42,8 @@ Bug Fixes:
 * [93849168] User entry dialog box comes up even while CODAP is trying to load a saved document.
 
 Optimizations:
-* [94970208] Opening BHS Documents slow on chromebook
-* [93705044] Deleting cases is slow
+* [94970208] Opening BHS Documents was slow on chromebook
+* [93705044] Deleting cases was slow
 
 # Build 0294
 
