@@ -1,3 +1,23 @@
+# Build 0298
+
+CODAP build 0298 was completed Thursday, June 11, 2015. It can be found here:
+http://codap.concord.org/releases/build_0298. It includes the following
+additions or changes to the code line since Build 0296:
+
+Features: 
+* [96097214] CODAP should have a way to "screen capture" a component tile that can be exported as png or JPEG
+
+Bug Fixes:
+* [96096506] Data tip should not come up while marquee selecting in a graph
+* [90742594] Categorical vs. Categorical graph axis are mispositioned depending on the data
+* [96155650] Categorical vs. categorical loses the x-axis column delimiter
+* [94132014] Show Count is Right Aligned and does not correspond to columns.
+* [96156452] One can't select a single point on the map
+* [96155866] Narrow categorical x-axis cases column and count numbers do not align with data points
+* [88965868] Categorical x-axis with vertical labels chops off half of leftmost label
+* [96506252] prev function is broken
+* [89480136] Graphs with no y-axis attribute has data points halfway below the x-axis when first plotted
+
 # Build 0296
 
 CODAP build 0296 was completed Wednesday, June 3, 2015. It can be found here:
