@@ -1,3 +1,55 @@
+# Build 0300
+
+CODAP build 0300 was completed Friday, July 10, 2015. It can be found here:
+http://codap.concord.org/releases/build_0300. It includes the following
+additions or changes to the code line since Build 0298:
+
+This release includes a partial implementation of Undo/Redo. To avoid confusion,
+the feature is disabled by default. It can be enabled by appending the
+query parameter, "Undo=true", to the CODAP URL. The undo/redo feature keeps
+an undo history of unlimited depth, so a user can theoretically undo actions 
+back to the beginning of their current CODAP session. In the current 
+implementation, however, any action that does not yet implement undo will cause
+the undo history to be cleared. This is to prevent corruption of the document.
+Here are stories related to undo:
+
+* [96193934] Buttons in the tools shelf labeled \"Undo\" and \"Redo\" enable and disable according to whether there is an action available.
+* [96194856] Undo/redo of a single move or resize of a component (tile) frame is possible.
+* [96195672] Undo/redo of dragging an attribute to a graph axis
+* [96196194] Undo history can be longer than one command.
+* [96678768] Undo/Redo—Create graph, map, slider, text
+* [96679174] Undo/redo 'Tables'
+* [96679234] Undo/redo 'Calc'
+* [96680608] Undo/redo of graph gear menu commands
+* [96680770] Undo/redo of Delete Selected Cases command
+* [96698306] An error should be raised if an unexpected command is received by Undo/Redo.
+* [96701234] Undo/redo close component (data interactive)
+* [97330262] Problems with slider undo
+* [97839646] Undo/Redo should be capable of being disabled
+
+Features:
+* [96096506] Data tip should not come up while marquee selecting in a graph
+* [96097214] CODAP should have a way to \"screen capture\" a component tile that can be exported as png or JPEG
+* [98116266] With an empty graph, dropping an attribute in the plot area should be equivalent to dropping on the x-axis.
+* [98161538] Provide function greatCircleDistance
+
+Bug Fixes:
+* [84069882] Row number for data in CODAP now read NaN.
+* [96155866] Narrow categorical x-axis cases column and count numbers do not align with data points
+* [96157690] If URL has a run key or record id, cannot open a document after closing current document.
+* [96941770] Graphs saved as images should show selection
+* [97054304] Scale graph to data animate-option is buggy
+* [97250778] Saves fail if document includes a web view.
+* [97536050] Collection's caseIDToIndexMap seems broken
+* [97587192] Using the slider to change the size of the grid in a map causes a crash(299)
+* [97669190] Default case name of 'children' is confusing
+* [97735800] Title bar in guide window does not show the title when document is first loaded.
+* [97861140] CSVs with numeric headers are not handled correctly.
+* [97935474] Drop CSV file waits for mouse move to show table.
+* [98023842] Categorical attributes do not work on the second vertical axis, and when they are removed it throws an exception
+* [98031548] Rescale does not work for a plotted function
+* [98053562] If parent case is deleted, Data Interactive may throw exception when new cases are created
+
 # Build 0298
 
 CODAP build 0298 was completed Thursday, June 11, 2015. It can be found here:
@@ -8,15 +60,15 @@ Features:
 * [96097214] CODAP should have a way to "screen capture" a component tile that can be exported as png or JPEG
 
 Bug Fixes:
-* [96096506] Data tip should not come up while marquee selecting in a graph
-* [90742594] Categorical vs. Categorical graph axis are mispositioned depending on the data
-* [96155650] Categorical vs. categorical loses the x-axis column delimiter
-* [94132014] Show Count is Right Aligned and does not correspond to columns.
-* [96156452] One can't select a single point on the map
-* [96155866] Narrow categorical x-axis cases column and count numbers do not align with data points
 * [88965868] Categorical x-axis with vertical labels chops off half of leftmost label
-* [96506252] prev function is broken
 * [89480136] Graphs with no y-axis attribute has data points halfway below the x-axis when first plotted
+* [90742594] Categorical vs. Categorical graph axis are mispositioned depending on the data
+* [94132014] Show Count is Right Aligned and does not correspond to columns.
+* [96096506] Data tip should not come up while marquee selecting in a graph
+* [96155650] Categorical vs. categorical loses the x-axis column delimiter
+* [96155866] Narrow categorical x-axis cases column and count numbers do not align with data points
+* [96156452] One can't select a single point on the map
+* [96506252] prev function is broken
 
 # Build 0296
 
