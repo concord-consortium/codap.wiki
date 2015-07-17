@@ -1,3 +1,17 @@
+# Build 0301
+
+CODAP build 0301 was completed Friday, July 17, 2015. It can be found here:
+http://codap.concord.org/releases/build_0301. It includes the following
+additions or changes to the code line since Build 0300:
+
+Bug Fixes:
+* [96902504] When a graph is showing non-numeric data, the Hide Selected and Hide Unselected Cases options do not hide the correct data
+* [97330262] Problems with slider undo
+* [97759012] If in Building Models a starting node is deleted after an initial CODAP run, the values just shift left in CODAP, which means they are in the wrong columns.
+* [97771674] Attribute addition from Data Interactives not handled correctly
+* [99080594] InquirySpace Parachute model has missing parent parameters
+* [99092112] Attributes are getting populated incorrectly.
+
 # Build 0300
 
 CODAP build 0300 was completed Friday, July 10, 2015. It can be found here:
