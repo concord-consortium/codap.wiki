@@ -8,4 +8,14 @@ This page consists of guidelines for getting this all to happen. Though NetLogo 
 
 If you're a NetLogo enthusiast, you know that there are thousands of NetLogo models available on the Web, especially at the [NetLogo Models Library](http://ccl.northwestern.edu/netlogo/models/community/index.cgi). Several hundred models come directly with the NetLogo download. Your first step is to choose one that you think will generate data that is interesting to look at with CODAP. (Of course it might be a model that you yourself have created.) Generally, if the model has parameters that control it, it generates time series data, and there is something of interest to measure about the result of a run, the model will generate data will lead to fruitful investigations in CODAP.
 
-Once you have chosen a model, go to 
+Once you have chosen a model, go to the [NetLogo Web Create Standalone](http://li425-91.members.linode.com:9000/create-standalone) page. There you will choose a library model or a local file from your computer to submit. The result will be a web page that recreates the model without the need for the NetLogo desktop application.
+
+# Preparing to Edit
+
+Make a folder on your local hard drive and from your browser save the full html of the standalone model in it. You need this project folder because there are going to be a couple other files in it as well.
+
+Download this folder <_No location for this yet_>. It has two Javascript files in it: `iframe-phone.js` and `nl_codap_helper.js`. Move these two files into your project folder along with html file.
+
+You won't have to edit `iframe-phone.js`. It's all set up to provide the low level communication between the iFrame that will hold your model and the surrounding CODAP web application.
+
+# Editing `nl_codap_helper.js`
