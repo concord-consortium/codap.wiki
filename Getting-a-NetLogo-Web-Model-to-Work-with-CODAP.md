@@ -19,3 +19,5 @@ Download this folder <_No location for this yet_>. It has two Javascript files i
 You won't have to edit `iframe-phone.js`. It's all set up to provide the low level communication between the iFrame that will hold your model and the surrounding CODAP web application.
 
 # Editing `nl_codap_helper.js`
+
+_to be continued …_
