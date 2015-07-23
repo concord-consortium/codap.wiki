@@ -1,3 +1,16 @@
+# Build 0302
+
+CODAP build 0302 was completed Thursday, July 23, 2015. It can be found here:
+http://codap.concord.org/releases/build_0302. It includes the following
+additions or changes to the code line since Build 0301:
+
+Bug Fixes:
+* [98322092] Gradient legends do not show up in snapshots
+* [99079710] Logging fails when invoked from HTTPS
+* [99617616] Reduce description text for sample documents in user entry dialog box
+* [99716630] Clicking on "save" in the file menu does nothing if the only changes are in the data interactive.
+
+
 # Build 0301
 
 CODAP build 0301 was completed Friday, July 17, 2015. It can be found here:
