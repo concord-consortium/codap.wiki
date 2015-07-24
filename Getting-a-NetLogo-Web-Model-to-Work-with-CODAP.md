@@ -12,12 +12,27 @@ Once you have chosen a model, go to the [NetLogo Web Create Standalone](http://l
 
 # Preparing to Edit
 
-Make a folder on your local hard drive and from your browser save the full html of the standalone model in it. You need this project folder because there are going to be a couple other files in it as well.
+Make a folder on your local hard drive and from your browser save the full html of the standalone model in it. You need this project folder because there are going to be a couple other files in it as well. You should give the file a name reflecting what you are modeling. For now we'll just assume it's called `MyModel.html`.
 
 Download this folder <_No location for this yet_>. It has two Javascript files in it: `iframe-phone.js` and `nl_codap_helper.js`. Move these two files into your project folder along with html file.
 
 You won't have to edit `iframe-phone.js`. It's all set up to provide the low level communication between the iFrame that will hold your model and the surrounding CODAP web application.
 
 # Editing `nl_codap_helper.js`
+
+This file is where you put all the smarts about how and what to communicate to CODAP. There are pretty extensive comments about what to edit.
+
+# Editing `MyModel.html`
+
+This is a big file, about 55,000 lines long! It will bring some text editors to their knees. You don't have a _lot_ of editing to do here, but enough to make it important that the text editor you use is reasonably responsive.
+
+## The Header
+
+You want to reference the two files you downloaded so they get included.
+
+`<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+      <script type="text/javascript" src="../Common/js/iframe-phone.js"></script>
+      <script type="text/javascript" src="./nl_codap_helper.js"></script>
+  </head>`
 
 _to be continued …_
