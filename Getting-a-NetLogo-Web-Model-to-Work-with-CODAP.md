@@ -28,11 +28,19 @@ This is a big file, about 55,000 lines long! It will bring some text editors to 
 
 ## The Header
 
-You want to reference the two files you downloaded so they get included.
+You want to reference the two files you downloaded so they get included. The second line of `MyModel.html` will look something like:
 
-`<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-      <script type="text/javascript" src="../Common/js/iframe-phone.js"></script>
-      <script type="text/javascript" src="./nl_codap_helper.js"></script>
-  </head>`
+    <html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"></head>
+
+Add the two line shown here:
+
+    <html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+          <script type="text/javascript" src="./iframe-phone.js"></script>
+          <script type="text/javascript" src="./nl_codap_helper.js"></script>
+      </head>
+
+## Three calls
+
+
 
 _to be continued …_
