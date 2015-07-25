@@ -2,7 +2,7 @@
 
 [NetLogo](https://ccl.northwestern.edu/netlogo/) models typically produce data. [NetLogo Web](https://github.com/NetLogo/NetLogo/wiki/NetLogo-Web) can export models created with the NetLogo desktop application to standalone, HTML5 web pages. With a bit of modification, these web pages can appear within CODAP as iFrame data interactives that stream their data to CODAP. Try out the [Wolf-Sheep Predation](http://codap.concord.org/releases/latest/static/dg/en/cert/index.html?moreGames=%5B%7B%22name%22:%22Wolf-Sheep%20Predation%22,%22dimensions%22:%7B%22width%22:550,%22height%22:500%7D,%22url%22:%22http://concord-consortium.github.io/codap-data-interactives//WolfSheep/index.html%22%7D%5D) model as an example.
 
-This page consists of guidelines for getting this all to happen. Though NetLogo models vary, so there isn't any fixed set of steps that can be followed to do the modification. But there is enough common structure that these guidelines should prove helpful.
+This page consists of guidelines for getting this all to happen. NetLogo models vary, so there isn't any fixed set of steps that can be followed to do the modification. But there is enough common structure that these guidelines should prove helpful.
 
 # Choosing a Model and Making a Standalone from It
 
