@@ -37,10 +37,33 @@ Add the two line shown here:
     <html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
           <script type="text/javascript" src="./iframe-phone.js"></script>
           <script type="text/javascript" src="./nl_codap_helper.js"></script>
-      </head>
+    </head>
 
 ## Three calls
 
+Though the suffix to the file is `.html`, most of the standalone file is actually Javascript. You will be inserting three calls to the routines in the `nl_codap_helper.js` file.
 
+### `codapCallInitGame`
+The last of these calls is the easiest. It's at the very bottom of the file and is the call to `codapCallInitGame`. Scroll down and insert the call so the end of the file looks something like this:
+
+    ...
+          session.startLoop()
+          codapCallInitGame();
+        </script>
+    </body></html>
+
+After the NetLogo model has initialized everything, we ask it to give CODAP a chance to initialize.
+
+### `codapReset'
+
+The model interface has a Setup button, and in the code there is a corresponding `setup` function. Use your text editor's Find command to find this function, and edit the beginning of it so that it calls `codapReset`. It will probably look something like this:
+
+    ...
+      var setup = function() {
+          codapReset();
+          world.clearAll();
+    ...
+
+### `codapGo`
 
 _to be continued …_
