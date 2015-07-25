@@ -89,5 +89,3 @@ Press the Tables button on the tool shelf. You should see a case table with the 
 ## Investigations
 
 The great thing about having a NetLogo model in CODAP is that CODAP keeps all the data from all the runs. This means that you can compare the time series and see how they vary just based on chance, and how they vary based on the settings of the model parameters.
-
-_to be continued …_
