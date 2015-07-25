@@ -54,7 +54,7 @@ The last of these calls is the easiest. It's at the very bottom of the file and 
 
 After the NetLogo model has initialized everything, we ask it to give CODAP a chance to initialize.
 
-### `codapReset'
+### `codapReset`
 
 The model interface has a Setup button, and in the code there is a corresponding `setup` function. Use your text editor's Find command to find this function, and edit the beginning of it so that it calls `codapReset`. It will probably look something like this:
 
