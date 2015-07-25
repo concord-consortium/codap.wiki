@@ -76,7 +76,7 @@ Lastly, the Go button in the interface has a corresponding `go` function in the 
 
 # Trying It Out
 
-## Does It Still Work Standalone
+## Does It Still Work Standalone?
 
 Launch the edited standalone model in the browser. (Usually this just means double-clicking the file.) It should still work just fine.
 
