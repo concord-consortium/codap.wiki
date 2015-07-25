@@ -1,6 +1,6 @@
 # Overview
 
-[NetLogo](https://ccl.northwestern.edu/netlogo/) models typically produce data. [NetLogo Web](https://github.com/NetLogo/NetLogo/wiki/NetLogo-Web) can export models created with the NetLogo desktop application to standalone, HTML5 web pages. With a bit of modification, these web pages can appear within CODAP as iFrame data interactives that stream their data to CODAP.
+[NetLogo](https://ccl.northwestern.edu/netlogo/) models typically produce data. [NetLogo Web](https://github.com/NetLogo/NetLogo/wiki/NetLogo-Web) can export models created with the NetLogo desktop application to standalone, HTML5 web pages. With a bit of modification, these web pages can appear within CODAP as iFrame data interactives that stream their data to CODAP. Try out the [Wolf-Sheep Predation](http://codap.concord.org/releases/latest/static/dg/en/cert/index.html?moreGames=%5B%7B%22name%22:%22Wolf-Sheep%20Predation%22,%22dimensions%22:%7B%22width%22:550,%22height%22:500%7D,%22url%22:%22http://concord-consortium.github.io/codap-data-interactives//WolfSheep/index.html%22%7D%5D) model as an example.
 
 This page consists of guidelines for getting this all to happen. Though NetLogo models vary, so there isn't any fixed set of steps that can be followed to do the modification. But there is enough common structure that these guidelines should prove helpful.
 
@@ -65,5 +65,29 @@ The model interface has a Setup button, and in the code there is a corresponding
     ...
 
 ### `codapGo`
+
+Lastly, the Go button in the interface has a corresponding `go` function in the code. Edit it so that it looks something like this:
+
+    ...
+      var go = function() {
+        codapGo();
+        world.turtles().ask(function() {
+    ...
+
+# Trying It Out
+
+## Does It Still Work Standalone
+
+Launch the edited standalone model in the browser. (Usually this just means double-clicking the file.) It should still work just fine.
+
+## Getting It to Work with CODAP
+
+In a new browser window, launch the [latest release of CODAP](http://codap.concord.org/releases/latest/). Now drag the URL showing in the model window into CODAP's window and drop it there. This should open the model as a component in CODAP.
+
+Press the Tables button on the tool shelf. You should see a case table with the attributes you defined, but no data yet. In the model, press Setup and then Go. Data should start appearing in the table.
+
+## Investigations
+
+The great thing about having a NetLogo model in CODAP is that CODAP keeps all the data from all the runs. This means that you can compare the time series and see how they vary just based on chance, and how they vary based on the settings of the model parameters.
 
 _to be continued …_
