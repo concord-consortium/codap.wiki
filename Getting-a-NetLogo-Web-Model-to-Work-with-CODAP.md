@@ -14,7 +14,7 @@ Once you have chosen a model, go to the [NetLogo Web Create Standalone](http://l
 
 Make a folder on your local hard drive and from your browser save the full html of the standalone model in it. You need this project folder because there are going to be a couple other files in it as well. You should give the file a name reflecting what you are modeling. For now we'll just assume it's called `MyModel.html`.
 
-Download this folder <_No location for this yet_>. It has two Javascript files in it: `iframe-phone.js` and `nl_codap_helper.js`. Move these two files into your project folder along with html file.
+Right click (control-click on Mac) each of these two links and choose **Download Linked File**: <a href="https://concord-consortium.github.io/codap-data-interactives/NetLogo%20Web%20Helper%20Files/iframe-phone.js" download=""> iframe-phone.js</a> and <a href="https://concord-consortium.github.io/codap-data-interactives/NetLogo%20Web%20Helper%20Files/nl_codap_helper.js" download=""> nl_codap_helper.js</a>. Move these two files into your project folder along with the `html` file.
 
 You won't have to edit `iframe-phone.js`. It's all set up to provide the low level communication between the iFrame that will hold your model and the surrounding CODAP web application.
 
