@@ -1,3 +1,19 @@
+# Build 0304
+
+CODAP build 0304 was completed Wednesday, August 5, 2015. It can be found here:
+http://codap.concord.org/releases/build_0304. It includes the following
+additions or changes to the code line since Build 0302:
+
+Bug Fixes:
+* [73430686] Movable line mouse cursor does not change in IE
+* [90746374] Scrolling through the document takes priority over scrolling through a component window
+* [98325702] Changing x-axis from numerical to categorical after adding a categorical  2nd y-axis crashes CODAP
+* [98600688] Changing guide configuration does not register as a dirty document.
+* [98694896] Open and close maps in documents with no lat/long data causes crash.
+* [98744438] Can't drag attribute to legend area to change it
+* [99004458] Restored document has graph with wrongly assigned multiple attributes on y-axis.
+* [99058012] IE: Hovering over points does not change their color
+
 # Build 0302
 
 CODAP build 0302 was completed Thursday, July 23, 2015. It can be found here:
