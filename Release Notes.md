@@ -1,3 +1,22 @@
+# Build 0305
+
+CODAP build 0305 was completed Thursday, August 20, 2015. It can be found here:
+http://codap.concord.org/releases/build_0305. It includes the following
+additions or changes to the code line since Build 0304:
+
+Bug Fixes
+* [87620592] Somehow recovering old document server session when trying to back out of logging in.
+* [98959702] Cannot add multiple attributes to y-axis
+* [99354852] Can't open shared document (probably related to expired session?)
+* [99920980] Expired session message confusing when opening new doc, pressing \"login\" and immediately being told session expired.
+* [99921316] Opening shared doc twice as logged in user causes error when trying to save.
+* [100172786] Cannot save shared document when document of same name already exists in user's doc store.
+* [100454360] When running from localhost:4020, cannot open example document. There is an \"Error retrieving\"
+* [100695988] Doc Server listing of original document has copy's context file.
+* [100696640] Not Save alert comes up after saving a new document
+* [101139886] User Entry Dialogue Example Doc: Map Data Graph does not animate.
+* [101248210] Message saying that changes will not be saved comes up right after saving and then trying to close a document.
+
 # Build 0304
 
 CODAP build 0304 was completed Wednesday, August 5, 2015. It can be found here:
