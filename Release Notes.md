@@ -1,3 +1,30 @@
+# Build 0309
+
+CODAP build 0309 was completed Thursday, September 25, 2015. It can be found here:
+http://codap.concord.org/releases/build_0309. It includes the following
+additions or changes to the code line since Build 0305:
+
+Features:
+* [81150492] When connected to document server, as soon as you have a new document, it should be saved.
+* [98506210] There should be a way to have documents not in the document store that can be opened in CODAP.
+* [96197680] Data interactive from Building Models project (Ivy) passes undoable commands to CODAP for inclusion in its UndoHistory.
+
+Bugs:
+* [101165080] Reset to original causes error message.
+* [100745056] Copy loses context when original is deleted.
+* [101726390] Original document has copy's data .
+* [100696640] "Not Save" alert comes up after saving a new document.
+* [101248210] Message saying that changes will not be saved comes up right after saving and then trying to close a document.
+* [100695988] Doc Server listing of original document has copy's context file.
+* [103870050] Something still broken with copy and/or rename.
+* [99457514] Can't launch CODAP data interactives when coming from https.
+* [101513208] Closing map causes crash.
+* [101726180] Renaming a document creates a copy of current document.
+* [100172786] Cannot save shared document when document of same name already exists in user's doc store.
+* [99921316] Opening shared doc twice as logged in user causes error when trying to save.
+* [102971502] Case Table Should be able to handle many level hierarchies.
+* [101139886] User Entry Dialogue Example Doc: Map Data Graph does not animate.
+
 # Build 0305
 
 CODAP build 0305 was completed Thursday, August 20, 2015. It can be found here:
