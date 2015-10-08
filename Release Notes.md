@@ -1,3 +1,22 @@
+# Build 0312
+
+CODAP build 0312 was completed Tuesday, October 6, 2015. It can be found here:
+http://codap.concord.org/releases/build_0312. It includes the following
+additions or changes to the code line since Build 0309:
+
+Features:
+* Principally, this release includes the new, more modern, skin. Fonts, icons, and colors have all been changed. Global-level operations have been rationalized and grouped thematically. Component-level gear menus are exposed in a new inspector panel.
+* [98420708] Inspector palette—basic: legend colors are selectable from the inpector panel.
+* [104033122] Selecting point in graph should **animate** case table scrolling.
+* [104101610] Automatically trigger dirtyDocument any time a Command gets executed, undone, or redone.
+
+* [104200062] Copy and Revert remain disabled after a save.
+* [101166322] Shared documents with same name crashes CODAP.
+* [104498508] Drop area for 2nd y-axis is mostly obscured in build 0309.
+* [104498142] Point size control only affects the size of the first series of points, not the size of a second series on the y-axis or a second series on the 2nd y-axis.
+* [104591754] Movable value always displays at 1. It needs to respect axis bounds.
+* [103923022] Can't open Markov sample document when codap is https.
+
 # Build 0309
 
 CODAP build 0309 was completed Thursday, September 25, 2015. It can be found here:
