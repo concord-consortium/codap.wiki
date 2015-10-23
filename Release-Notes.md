@@ -12,6 +12,7 @@ implemented. This constraint is in place to avoid corruption of the document.
 * [104674906] If data interactive has no title, user has no way of knowing they can name the tile
 
 Bugs:
+* [#105699908] When user makes copy of the document prevent them from using a name that is the same as an existing name.
 * [104648952] Editable tile title conflicts with dragging tile. Should be able to click and drag in title without triggering editing mode.
 * [105698400] The document ID should always match the document content.
 * [105865536] Selected cases in an exported file are not selected when file is re-opened
