@@ -1,3 +1,50 @@
+# Build 0316
+
+CODAP build 0316 was completed Friday, October 23, 2015. It can be found here:
+http://codap.concord.org/releases/build_0316. It includes the following
+additions or changes to the code line since Build 0313:
+
+Features: 
+* Undo/Redo is enabled by default. Most user significant actions can be
+undone and redone. The undo stack has no upper limit, but can be cleared if
+a user performs a significant action for which undo/redo has not yet been 
+implemented. This constraint is in place to avoid corruption of the document.
+* [104674906] If data interactive has no title, user has no way of knowing they can name the tile
+
+Bugs:
+* [104648952] Editable tile title conflicts with dragging tile. Should be able to click and drag in title without triggering editing mode.
+* [105698400] The document ID should always match the document content.
+* [105865536] Selected cases in an exported file are not selected when file is re-opened
+* [104671544] Can't click on axis label to change it 
+* [105812718] Can't double-click slider name to edit
+* [104590756] Graph with 2 attributes on y-axis plus an attribute on 2nd y-axis does not restore properly.
+* [105684150] Wrongly colored key to attribute color with multiple attributes on y-axis
+* [105266378] Can't change graph legend when dropping attribute in legend area.
+* [104664476] Can't click on points that are close to the right edge of the graph
+* [105152272] Icons problems
+* [104669060] Hover on points are not the same color if user changes point colors
+* [105247632] Remove snapshot option from inspector for map (until we get it implemented)
+* [105867104] Axis point color does not match the color of the associated points on the graph
+* [105882210] Display Web page is limited to concord.org sites only
+* [105608976] Tile list menu should use moonicon font, not svg's.
+* [105886546] Moves with new components do not make it to the undo redo stack
+* [106337060] Minimized tiles don't unminimize after export or save
+
+# Build 0313
+
+CODAP build 0313 was completed Thursday, October 15, 2015. It can be found here:
+http://codap.concord.org/releases/build_0313. It includes the following
+additions or changes to the code line since Build 0312:
+
+Features:
+* [104032600] Provide an option to turn off the data tips that appear when hovering over points.
+* There have been ongoing improvements to undo/redo. Undo and Redo are not yet exposed in the user interface, but can be enabled with the URL query parameter, "undo=true".
+
+Bugs:
+* [105275248] Problems capturing data interactive state when saving documents
+* [105146594] Firefox and IE11: Tiles Minimize icon are squares instead of lines like in Chrome
+* [104673936] Guide window appears in the tile list even if it is not open
+
 # Build 0312
 
 CODAP build 0312 was completed Tuesday, October 6, 2015. It can be found here:
