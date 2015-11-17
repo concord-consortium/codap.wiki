@@ -753,6 +753,23 @@ The return value provided to the callback is a JavaScript object of the form:
 }
 ```
 
+### undoableActionPerformed
+
+Notifies CODAP that the DI has performed an undoable action. This is used when the DI expects CODAP
+to take control over undoing and redoing actions.
+
+No arguments are sent, CODAP simply adds a "data interactive undoable action" to its undo stack, and
+when a user clicks Undo and Redo at the appropriate point in the stack, CODAP sends `undoAction` or
+`redoAction` to the DI as appropriate. The Data Interactive is responsible for maintaining its own
+undo stack, CODAP is simply responsible for initiating the undo or redo events.
+
+```javascript
+CODAP.doCommand({
+    action: 'undoableActionPerformed'
+  }
+);
+```
+
 ## CODAP-Initiated Actions
 
 The IFramePhone-based API is entirely symmetric.
@@ -839,3 +856,47 @@ CODAP expects a reply object like this:
   success: [true|false]
 }
 ```
+
+### undoAction
+
+CODAP will send an Undo Action command when the user has initiated Undo and the
+current undoable action was an action sent by the Data Interactive (using `undoableActionPerformed`).
+
+```javascript
+{
+  operation: 'undoAction'
+}
+```
+
+CODAP expects the reply as an object like this:
+
+```javascript
+{
+  success: [true|false]
+}
+```
+
+If the DI did not successfully undo the action and returned `false`, CODAP will assume that its
+undo stack is in an error state, and clear the stack.
+
+### redoAction
+
+CODAP will send an Redo Action command when the user has initiated Redo and the
+current redoable action was an action sent by the Data Interactive (using `undoableActionPerformed`).
+
+```javascript
+{
+  operation: 'redoAction'
+}
+```
+
+CODAP expects the reply as an object like this:
+
+```javascript
+{
+  success: [true|false]
+}
+```
+
+If the DI did not successfully redo the action and returned `false`, CODAP will assume that its
+undo stack is in an error state, and clear the stack.
