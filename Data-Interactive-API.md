@@ -34,6 +34,8 @@
   * [restoreState](#restorestate)
   * [undoAction](#undoaction)
   * [redoAction](#redoaction)
+  * [clearUndo](#clearundo)
+  * [clearRedo](#clearredo)
 
 <!-- toc stop -->
 
@@ -871,7 +873,7 @@ current undoable action was an action sent by the Data Interactive (using `undoa
 }
 ```
 
-CODAP expects the reply as an object like this:
+CODAP expects the reply as:
 
 ```javascript
 {
@@ -893,7 +895,7 @@ current redoable action was an action sent by the Data Interactive (using `undoa
 }
 ```
 
-CODAP expects the reply as an object like this:
+CODAP expects the reply as:
 
 ```javascript
 {
@@ -903,3 +905,27 @@ CODAP expects the reply as an object like this:
 
 If the DI did not successfully redo the action and returned `false`, CODAP will assume that its
 undo stack is in an error state, and clear the stack.
+
+### clearUndo
+
+CODAP will send an `clearUndo` when it clears its own undo stack. If CODAP is managing the initiation
+of undoable actions, then at this point there will be no way to access the DI's undo stack. CODAP
+informs the DI of this so that it can clear its own stack if desired.
+
+```javascript
+{
+  operation: 'clearUndo'
+}
+```
+
+### clearRedo
+
+CODAP will send an `clearRedo` when it clears its own redo stack. If CODAP is managing the initiation
+of undoable actions, then at this point there will be no way to access the DI's redo stack. CODAP
+informs the DI of this so that it can clear its own stack if desired.
+
+```javascript
+{
+  operation: 'clearRedo'
+}
+```
