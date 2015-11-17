@@ -770,7 +770,10 @@ undo stack, CODAP is simply responsible for initiating the undo or redo events.
 
 ```javascript
 CODAP.doCommand({
-    action: 'undoableActionPerformed'
+    action: 'undoableActionPerformed',
+    args: {
+        logMessage: 'Optional message to be logged'
+    }
   }
 );
 ```
