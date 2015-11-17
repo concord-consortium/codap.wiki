@@ -28,9 +28,12 @@
   * [requestFormulaValue](#requestformulavalue)
   * [requestAttributeValues](#requestattributevalues)
   * [reset](#reset)
+  * [undoableActionPerformed](#undoableactionperformed)
 * [CODAP-Initiated Actions](#codap-initiated-actions)
   * [saveState](#savestate)
   * [restoreState](#restorestate)
+  * [undoAction](#undoaction)
+  * [redoAction](#redoaction)
 
 <!-- toc stop -->
 
