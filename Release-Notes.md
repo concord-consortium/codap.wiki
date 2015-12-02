@@ -91,8 +91,8 @@ Bugs:
 * [108361090] Maps do not highlight points and vice versa when there are more than two table levels 
 * [107935276] Restored document shows parents on right side of table and children on left side. Works correctly in Chrome, but shows bug in Safari.
 * [100693120] Logging back in after session time out doesn't let user save document after logging back in.
-* [108388828] \"Document saved\" that flashes when you save a document just shows \"Document\"
-* [97652558] No error message when user attempts to import a non .csv file type into the \"import data\" dialogue
+* [108388828] "Document saved" that flashes when you save a document just shows "Document"
+* [97652558] No error message when user attempts to import a non .csv file type into the "import data" dialogue
 
 # Build 0316
 
