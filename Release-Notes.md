@@ -1,3 +1,99 @@
+# Build 0321
+
+CODAP build 0321 was completed Thursday, November 26, 2015. 
+It can be found here:
+http://codap.concord.org/releases/build_0321. It includes the following
+additions or changes to the code line since Build 0316:
+
+Features:
+* This build includes initial support for flexible grouping. Case tables can 
+be reorganized by the user. A user can drag a column header to a new position
+ in the same case table, from one table to another, or to the left to create a new case table in the same hierarchy. [97052848], [107435904], [98748712], [107434014]
+* With this build, the undo and redo feature is substantially complete. 
+    * [107315094] Undo minimize tile
+    * [107316766] Change in transparency of plot within a graph should be undoable
+    * [107315618] Change in point size using the graph or map inspectors should be undoable
+    * [107315952] Change in point color should be undoable
+    * [107317100] Change in categorical legend category color should be undoable
+    * [97261870] animate undo/redo of manual axis scaling
+    * [107315274] Editing title of tile should be undoable
+    * [104009308] Make the UndoHistory the locus for **all** logging of undoable user events.
+    * [107433676] Undo/Redo of attribute drag
+* Map improvements
+    * [96682136] Map command for deleting selected cases
+    * [108339046] On maps, do not show data tips with latitude and longitude. Only show data tips when there is a legend.
+    * [108339212] For map grid keep the aspect ratio of rectangles ~1:1
+    * [108339874] Data tip for map grid rectangle gives the number/percentage of each category represented
+    * [96681400] In map, the Hide Points command should not hide connecting lines.
+    * [108339628] Allow Click, Shift-click, and marquee selection with the map grid
+* Saving and Sharing improvements
+    * [105699908] When user makes copy of the document prevent them from using a name that is the same as an existing name.
+    * [105699432] Store documents opened by shared links in memory and require save to have them saved to the user's document store.
+    * [105698040] When saving a file the user is told if an existing document with that name already exists and allows them to choose another name or overwrite the existing file.
+* [104946244] Need to be able to change order of Axis Labels in Graph
+* [105050722] Can point outline default color be gray instead of white?
+
+Bugs:
+* [107406906] Data Interactives do not load after flexible grouping feature added
+* [103092282] Document title is lost when logging back in after a time out
+* [102404020] Problems launching CODAP document in Safari and IE 11.
+* [94587388] Axis labels changes order when changing which legend to show
+* [88938696] Clicking on a child case after clicking on the parent case does not highlight point on track map
+* [107836698] Changing axis from parent vs. child to any child vs. any child back to parent vs. child corrupts the data in the case table. 
+* [99445594] Can't dismiss login dialog box
+* [109030878] Case table group order can become jumbled.
+* [108410662] Undo a delete of a selected data point does not repopulate table correctly
+* [106244660] Change Launch Link in document server to launch CODAP with https by default.
+* [108890114] Parent to child case table bracketing and population gets confused when there are more than 10 parent cases
+* [106025918] CSV file not reading first line for column headers
+* [106330448] Legend area is transparent
+* [108344274] Flexible grouping-moving a category out of the parent group into a child group does not save correctly
+* [108901660] Removing cat y-axis causes graph error
+* [105887922] Undoing an add legend to a graph crashes CODAP
+* [106338278] Get stuck with login panel when launching from the document manager
+* [105866934] Yellow bar the top when adding a 2nd left vertical axis stays after the axis has been placed.
+* [100046364] Adding categorical child attribute to graph with a parent attribute already in the graph empties the graph.
+* [105055204] Selecting a child case in table after a marquee select in graph cause child cases to disappear.\n
+* [82218620] IE11: Selected data point on a map stays big and does not show data tip
+* [105880630] Text tile move is not in undo stream if more text is added to the text tile.
+* [76162844] Category x-axis does not plot correctly
+* [98764506] Legend mixup after hiding selected cases
+* [77891374] Lower bound for map numeric legend is not the true lower bound of the data. It should be.
+* [108410044] Legend gradient does not come up
+* [107446994] Hard to find editable tile title field when tile has no initial title
+* [108378460] Moving a column from a table level with only one column to an end column loses that column 
+* [107515014] Flexible Grouping: Graph plots Parent vs Child *n* correctly, but Child 1 to Child *n*-1 vs. Child n plots just the first data point in Child *n*
+* [105889740] Redoing right vertical axis brings back the axis but not the points
+* [92360138] IE User Entry does not take you back to the currently open document
+* [104119986] Logging in after a document has been loaded causes guide to go blank
+* [99059330] IE: Timed out session in LARA puts the doc server login in page instead of Open CODAP.
+* [105774876] The tile list reverses the order when you add something.
+* [105875942] Undo button is enabled when you first open a document
+* [106785384] Tile title edit box opens elsewhere in the document
+* [91608202] Grid data tip appear behind data points making them hard to read
+* [105253778] Flexible grouping: Adding a child numerical attribute to a parent categorical attribute on a graph causes parent/child mismatch error
+* [98757830] Points do not update when undoing an axis change
+* [106343574] Undoing a remove legend adds legend back but not color the graph
+* [78838762] When user deletes an attribute from table, a graph using that attribute throws an error.
+* [107515400] Flex Group: Axis label selection only shows the two rightmost tables
+* [107834770] Regrouping tables in flexible grouping  is slow even for files that are 180kb
+* [105881532] Guide window does not load if navigate away from the first page.
+* [107838928] Moving a column while it is in a graph does not show correctly
+* [107434508] Map only gets lat/long data from the two right most tables
+* [108380818] CODAP crashes when a column that is being used as a graph legend is moved to a different table level
+* [108389924] Map does not update when adding or removing tracks with OT data interactive.
+* [108390562] Cat vs Cat graphs do not plot correctly 
+* [97764768] Axes for categorical graphs are not recalculated after undo.
+* [108024766] Second y-axis disappears when a second attribute is dragged onto it.
+* [108412924] Deleting cases does not delete the data points from the track map
+* [103035110] Graph text on Windows is too big. Especially IE. See example screen captures.
+* [107601830] Axis labels, legend text fonts are different in graphs and maps. 
+* [108361090] Maps do not highlight points and vice versa when there are more than two table levels 
+* [107935276] Restored document shows parents on right side of table and children on left side. Works correctly in Chrome, but shows bug in Safari.
+* [100693120] Logging back in after session time out doesn't let user save document after logging back in.
+* [108388828] \"Document saved\" that flashes when you save a document just shows \"Document\"
+* [97652558] No error message when user attempts to import a non .csv file type into the \"import data\" dialogue
+
 # Build 0316
 
 CODAP build 0316 was completed Friday, October 23, 2015. It can be found here:
@@ -105,7 +201,7 @@ Bug Fixes
 * [99920980] Expired session message confusing when opening new doc, pressing \"login\" and immediately being told session expired.
 * [99921316] Opening shared doc twice as logged in user causes error when trying to save.
 * [100172786] Cannot save shared document when document of same name already exists in user's doc store.
-* [100454360] When running from localhost:4020, cannot open example document. There is an \"Error retrieving\"
+* [100454360] When running from localhost:4020, cannot open example document. There is an \"Error retrieving\
 * [100695988] Doc Server listing of original document has copy's context file.
 * [100696640] Not Save alert comes up after saving a new document
 * [101139886] User Entry Dialogue Example Doc: Map Data Graph does not animate.
