@@ -1,3 +1,35 @@
+# Build 0322
+
+CODAP build 0322 was completed Friday, December 4, 2015. 
+It can be found here:
+http://codap.concord.org/releases/build_0322. It includes 
+the following
+additions or changes to the code line since Build 0322:
+
+Features:
+* [108987616] Remove right-hand drop zone from case table
+* [98217546] CODAP should notify the interactive when it clears its undo or 
+redo stack.
+* [108019510] Capture Building Models log messages when Ivy sends undoable 
+events.
+* [107437596] Save Case Table Component State
+
+Bugs:
+* [108392148] Map legend color changes when hiding and showing data points
+* [109367710] Double click on map to zoom does not redraw points when user pans
+* [106506964] Gradient legend should not go too light as they are hard to see
+* [108412072] Can't enter values into created cells after re-open
+* [109193646] Marquee selection of grid is messed up by resizing component 
+and/or panning/zooming map
+* [109036560] Attribute units are not being saved in document.
+* [108340232] In map, if the user hides points, don’t show them again when 
+data is added
+* [80421744] Closing a data interactive cannot be undone
+* [108358142] Grid data tips appear in a further location when map window is 
+resized
+* [108815218] Map does not show grid when map has a legend
+* [108910464] Data points may become invisible when there is a numeric legend.
+
 # Build 0321
 
 CODAP build 0321 was completed Thursday, November 26, 2015. 
