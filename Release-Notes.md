@@ -1,10 +1,35 @@
+# Build 0324
+
+CODAP build 0324 was completed Friday, December 14, 2015. 
+It can be found here:
+http://codap.concord.org/releases/build_0324.
+It includes the following
+additions or changes to the code line since Build 0322:
+
+Features:
+* [106032276] When user selects a tile from tile list and tile is not visible in the screen, scroll to make tile visible.
+* [109670782] When closing and re-opening a case table the layout and column widths should be unchanged.
+* [97261670] Animate undo/redo of move and resize components
+
+Bugs:
+* [110095276] Map does not show grid for added tracks
+* [109193316] InquirySpace data interactive 'Row' attribute doesn't get graphed correctly
+* [109199592] Can't re-open this saved PUMAS file
+* [109382074] Connecting lines do not come up if points are not showing
+* [109382794] Point style palette shows wrong colors when legend is on map
+* [108899034] Undo of adding a y-axis redraws data points off the x-axis
+* [108355594] Categorical data points are cut off by x-axis
+* [107436770] Parent table does not scroll to the selection
+* [109649504] Adding and removing tracks takes overlong if there is a track  highlighted
+* [109653522] On a touch device the minimize and close icons do not show in the component title bar.
+
 # Build 0322
 
 CODAP build 0322 was completed Friday, December 4, 2015. 
 It can be found here:
 http://codap.concord.org/releases/build_0322. It includes 
 the following
-additions or changes to the code line since Build 0322:
+additions or changes to the code line since Build 0321:
 
 Features:
 * [108987616] Remove right-hand drop zone from case table
