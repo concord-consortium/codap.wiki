@@ -1,3 +1,37 @@
+# Build 0326
+
+CODAP build 0326 was completed Wednesday, January 13, 2016. 
+It can be found here:
+http://codap.concord.org/releases/build_0326.
+It includes the following
+additions or changes to the code line since Build 0324:
+
+Features:
+* [110594718] Ability to rename all attributes through case table column header menu
+* [110595344] Ability to delete any attribute through case table column header menu
+* [103213368] Highlight the legend attribute icon when a user clicks on it
+
+Bugs:
+
+* [108401340] Collection rename should be undo/redoable
+* [110108566] Point highlights do not stay highlighted when point below the selected points are hidden
+* [111557642] Selecting in an area map crashes CODAP
+* [110100380] Hidden points do not stay hidden when axis label is removed.
+* [105266534] Child cases disappear when child table is in the middle
+* [94038346] Child cases are sometimes not visible when moving from under another component.
+* [80414806] Graph components that do not trigger autosave
+* [109194254] Grid rectangle selection does not reflect selection of cases in other views, or selection of map points
+* [110090788] Case table remembers width of column for map documents.
+* [93849168] User entry dialog box comes up even while CODAP is trying to load a saved document.
+* [108989676] When data interactive has predefined attributes and an attribute is moved to a different table group, the attribute reappears in the predefined table group
+* [110916068] Stroke color and transparency for graphs not responding to changes made in inspector.
+* [109970178] Highlighted data in case table does not stay highlighted when table is closed
+* [111074146] Can't change a numerical to categorical in graph
+* [111085898] Removing an axis label crashes CODAP
+* [105233558] Table redraws when table window is resized
+* [110009942] OT: Removing a highlighted track highlights the next track in map and graph
+* [110537726] In map, clicking on legend to select can cause crash.
+
 # Build 0324
 
 CODAP build 0324 was completed Friday, December 14, 2015. 
