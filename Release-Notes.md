@@ -1,6 +1,40 @@
+# Build 0329
+
+CODAP build 0329 was completed Monday, February 9, 2016.
+It can be found here:
+http://codap.concord.org/releases/build_0329.
+It includes the following
+additions or changes to the code line since Build 0326:
+
+features...
+* [88629224](http://www.pivotaltracker.com/projects/1055240/stories/88629224) Graph gear menu should be disabled until points have been graphed.
+
+bugs...
+* [73090204](http://www.pivotaltracker.com/projects/1055240/stories/73090204) Scroll bar for table is visible through the graph window
+* [108469958](http://www.pivotaltracker.com/projects/1055240/stories/108469958) Graph still displays user deleted attribute
+* [109970178](http://www.pivotaltracker.com/projects/1055240/stories/109970178) Highlighted data in case table does not stay highlighted when table is closed
+* [110006978](http://www.pivotaltracker.com/projects/1055240/stories/110006978) Connecting lines for hidden tracks  do not come up when user shows all
+* [110362306](http://www.pivotaltracker.com/projects/1055240/stories/110362306) Area Map when choosing Hide Selected
+* [110362468](http://www.pivotaltracker.com/projects/1055240/stories/110362468) Area Map with Legend (Changing Stroke Does Not Work)
+* [110498988](http://www.pivotaltracker.com/projects/1055240/stories/110498988) Selecting lock intercept when there is no movable line crashes CODAP
+* [110980660](http://www.pivotaltracker.com/projects/1055240/stories/110980660) Feedback form adjustments
+* [110998352](http://www.pivotaltracker.com/projects/1055240/stories/110998352) In a graph, Points drawn in incorrect position when dragging axes rows or columns.
+* [111000798](http://www.pivotaltracker.com/projects/1055240/stories/111000798) Random connecting line gets drawn when hiding selected cases in map
+* [111001386](http://www.pivotaltracker.com/projects/1055240/stories/111001386) Map drag and drop does not register if user mouses up before pan happens,
+* [111090392](http://www.pivotaltracker.com/projects/1055240/stories/111090392) Points are not highlighted if graph is opened after selecting cases in table.
+* [111321260](http://www.pivotaltracker.com/projects/1055240/stories/111321260) Hide area map cases causes mismatch between table and map data.
+* [111344650](http://www.pivotaltracker.com/projects/1055240/stories/111344650) Case table menu: delete attribute has ellipsis
+* [111556452](http://www.pivotaltracker.com/projects/1055240/stories/111556452) Hide/Show cases in map with connecting lines showing does not hide the lines
+* [111561458](http://www.pivotaltracker.com/projects/1055240/stories/111561458) Legend on map is not highlighted even though points are highlighted when legend is changed.
+* [111563512](http://www.pivotaltracker.com/projects/1055240/stories/111563512) OT DI - Map legend does not update when tracks are removed.
+* [112485897](http://www.pivotaltracker.com/projects/1055240/stories/112485897) Area map colored by legend does not update when legend values change
+* [112557563](http://www.pivotaltracker.com/projects/1055240/stories/112557563) Disable auto-save if there are already pending save requests
+* [112992153](http://www.pivotaltracker.com/projects/1055240/stories/112992153) Error retrieving sample documents
+
+
 # Build 0326
 
-CODAP build 0326 was completed Wednesday, January 13, 2016. 
+CODAP build 0326 was completed Wednesday, January 13, 2016.
 It can be found here:
 http://codap.concord.org/releases/build_0326.
 It includes the following
@@ -34,7 +68,7 @@ Bugs:
 
 # Build 0324
 
-CODAP build 0324 was completed Friday, December 14, 2015. 
+CODAP build 0324 was completed Friday, December 14, 2015.
 It can be found here:
 http://codap.concord.org/releases/build_0324.
 It includes the following
@@ -59,17 +93,17 @@ Bugs:
 
 # Build 0322
 
-CODAP build 0322 was completed Friday, December 4, 2015. 
+CODAP build 0322 was completed Friday, December 4, 2015.
 It can be found here:
-http://codap.concord.org/releases/build_0322. It includes 
+http://codap.concord.org/releases/build_0322. It includes
 the following
 additions or changes to the code line since Build 0321:
 
 Features:
 * [108987616] Remove right-hand drop zone from case table
-* [98217546] CODAP should notify the interactive when it clears its undo or 
+* [98217546] CODAP should notify the interactive when it clears its undo or
 redo stack.
-* [108019510] Capture Building Models log messages when Ivy sends undoable 
+* [108019510] Capture Building Models log messages when Ivy sends undoable
 events.
 * [107437596] Save Case Table Component State
 
@@ -78,29 +112,29 @@ Bugs:
 * [109367710] Double click on map to zoom does not redraw points when user pans
 * [106506964] Gradient legend should not go too light as they are hard to see
 * [108412072] Can't enter values into created cells after re-open
-* [109193646] Marquee selection of grid is messed up by resizing component 
+* [109193646] Marquee selection of grid is messed up by resizing component
 and/or panning/zooming map
 * [109036560] Attribute units are not being saved in document.
-* [108340232] In map, if the user hides points, don’t show them again when 
+* [108340232] In map, if the user hides points, don’t show them again when
 data is added
 * [80421744] Closing a data interactive cannot be undone
-* [108358142] Grid data tips appear in a further location when map window is 
+* [108358142] Grid data tips appear in a further location when map window is
 resized
 * [108815218] Map does not show grid when map has a legend
 * [108910464] Data points may become invisible when there is a numeric legend.
 
 # Build 0321
 
-CODAP build 0321 was completed Thursday, November 26, 2015. 
+CODAP build 0321 was completed Thursday, November 26, 2015.
 It can be found here:
 http://codap.concord.org/releases/build_0321. It includes the following
 additions or changes to the code line since Build 0316:
 
 Features:
-* This build includes initial support for flexible grouping. Case tables can 
+* This build includes initial support for flexible grouping. Case tables can
 be reorganized by the user. A user can drag a column header to a new position
  in the same case table, from one table to another, or to the left to create a new case table in the same hierarchy. [97052848], [107435904], [98748712], [107434014]
-* With this build, the undo and redo feature is substantially complete. 
+* With this build, the undo and redo feature is substantially complete.
     * [107315094] Undo minimize tile
     * [107316766] Change in transparency of plot within a graph should be undoable
     * [107315618] Change in point size using the graph or map inspectors should be undoable
@@ -130,7 +164,7 @@ Bugs:
 * [102404020] Problems launching CODAP document in Safari and IE 11.
 * [94587388] Axis labels changes order when changing which legend to show
 * [88938696] Clicking on a child case after clicking on the parent case does not highlight point on track map
-* [107836698] Changing axis from parent vs. child to any child vs. any child back to parent vs. child corrupts the data in the case table. 
+* [107836698] Changing axis from parent vs. child to any child vs. any child back to parent vs. child corrupts the data in the case table.
 * [99445594] Can't dismiss login dialog box
 * [109030878] Case table group order can become jumbled.
 * [108410662] Undo a delete of a selected data point does not repopulate table correctly
@@ -152,7 +186,7 @@ Bugs:
 * [77891374] Lower bound for map numeric legend is not the true lower bound of the data. It should be.
 * [108410044] Legend gradient does not come up
 * [107446994] Hard to find editable tile title field when tile has no initial title
-* [108378460] Moving a column from a table level with only one column to an end column loses that column 
+* [108378460] Moving a column from a table level with only one column to an end column loses that column
 * [107515014] Flexible Grouping: Graph plots Parent vs Child *n* correctly, but Child 1 to Child *n*-1 vs. Child n plots just the first data point in Child *n*
 * [105889740] Redoing right vertical axis brings back the axis but not the points
 * [92360138] IE User Entry does not take you back to the currently open document
@@ -173,13 +207,13 @@ Bugs:
 * [107434508] Map only gets lat/long data from the two right most tables
 * [108380818] CODAP crashes when a column that is being used as a graph legend is moved to a different table level
 * [108389924] Map does not update when adding or removing tracks with OT data interactive.
-* [108390562] Cat vs Cat graphs do not plot correctly 
+* [108390562] Cat vs Cat graphs do not plot correctly
 * [97764768] Axes for categorical graphs are not recalculated after undo.
 * [108024766] Second y-axis disappears when a second attribute is dragged onto it.
 * [108412924] Deleting cases does not delete the data points from the track map
 * [103035110] Graph text on Windows is too big. Especially IE. See example screen captures.
-* [107601830] Axis labels, legend text fonts are different in graphs and maps. 
-* [108361090] Maps do not highlight points and vice versa when there are more than two table levels 
+* [107601830] Axis labels, legend text fonts are different in graphs and maps.
+* [108361090] Maps do not highlight points and vice versa when there are more than two table levels
 * [107935276] Restored document shows parents on right side of table and children on left side. Works correctly in Chrome, but shows bug in Safari.
 * [100693120] Logging back in after session time out doesn't let user save document after logging back in.
 * [108388828] "Document saved" that flashes when you save a document just shows "Document"
@@ -191,10 +225,10 @@ CODAP build 0316 was completed Friday, October 23, 2015. It can be found here:
 http://codap.concord.org/releases/build_0316. It includes the following
 additions or changes to the code line since Build 0313:
 
-Features: 
+Features:
 * Undo/Redo is enabled by default. Most user significant actions can be
 undone and redone. The undo stack has no upper limit, but can be cleared if
-a user performs a significant action for which undo/redo has not yet been 
+a user performs a significant action for which undo/redo has not yet been
 implemented. This constraint is in place to avoid corruption of the document.
 * [104674906] If data interactive has no title, user has no way of knowing they can name the tile
 
@@ -203,7 +237,7 @@ Bugs:
 * [104648952] Editable tile title conflicts with dragging tile. Should be able to click and drag in title without triggering editing mode.
 * [105698400] The document ID should always match the document content.
 * [105865536] Selected cases in an exported file are not selected when file is re-opened
-* [104671544] Can't click on axis label to change it 
+* [104671544] Can't click on axis label to change it
 * [105812718] Can't double-click slider name to edit
 * [104590756] Graph with 2 attributes on y-axis plus an attribute on 2nd y-axis does not restore properly.
 * [105684150] Wrongly colored key to attribute color with multiple attributes on y-axis
@@ -350,8 +384,8 @@ additions or changes to the code line since Build 0298:
 This release includes a partial implementation of Undo/Redo. To avoid confusion,
 the feature is disabled by default. It can be enabled by appending the
 query parameter, "Undo=true", to the CODAP URL. The undo/redo feature keeps
-an undo history of unlimited depth, so a user can theoretically undo actions 
-back to the beginning of their current CODAP session. In the current 
+an undo history of unlimited depth, so a user can theoretically undo actions
+back to the beginning of their current CODAP session. In the current
 implementation, however, any action that does not yet implement undo will cause
 the undo history to be cleared. This is to prevent corruption of the document.
 Here are stories related to undo:
@@ -399,7 +433,7 @@ CODAP build 0298 was completed Thursday, June 11, 2015. It can be found here:
 http://codap.concord.org/releases/build_0298. It includes the following
 additions or changes to the code line since Build 0296:
 
-Features: 
+Features:
 * [96097214] CODAP should have a way to "screen capture" a component tile that can be exported as png or JPEG
 
 Bug Fixes:
@@ -420,7 +454,7 @@ http://codap.concord.org/releases/build_0296. It includes the following
 additions or changes to the code line since Build 0295:
 
 Features:
-*  [89568890] When user chooses File/Close, present confirmation dialog box if there have been unsaved changes. 
+*  [89568890] When user chooses File/Close, present confirmation dialog box if there have been unsaved changes.
 
 Optimizations:
 *  [93568886] Apply RTree and Incremental optimizations to graphs
@@ -453,7 +487,7 @@ CODAP build 0295 was completed Wednesday, May 20, 2015. It can be found here:
 http://codap.concord.org/releases/build_0295. It includes the following
 additions or changes to the code line since Build 0294:
 
-Bug Fixes: 
+Bug Fixes:
 * [93849168] User entry dialog box comes up even while CODAP is trying to load a saved document.
 
 Optimizations:
