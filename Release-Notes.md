@@ -14,9 +14,13 @@ features...
 * [115344879](http://www.pivotaltracker.com/projects/1055240/stories/115344879) User should get a warning if closing a data interactive.
 
 bugs...
+* [74985592](http://www.pivotaltracker.com/projects/1055240/stories/74985592) Deleting data shows data tips  with undefined data and polygons on area maps, and does not clear grids on track map
+* [108467970](http://www.pivotaltracker.com/projects/1055240/stories/108467970) Redoing a legend remove does not remove the legend colors on the data points.
 * [112518565](http://www.pivotaltracker.com/projects/1055240/stories/112518565) Table Group edit box is bigger than the table view port.
+* [112609987](http://www.pivotaltracker.com/projects/1055240/stories/112609987) Deleting a column does not resize a maximized table
 * [112640461](http://www.pivotaltracker.com/projects/1055240/stories/112640461) Table gets precedence over graph drop zones even if graph is on top.
 * [112999317](http://www.pivotaltracker.com/projects/1055240/stories/112999317) Can't expand rightmost column.
+* [113113519](http://www.pivotaltracker.com/projects/1055240/stories/113113519) In case table, in presence of horizontal scrollbar, the last row cannot be made visible. Covered by scrollbar.
 * [113197587](http://www.pivotaltracker.com/projects/1055240/stories/113197587) Can't edit a cell after a certain row.
 * [114150119](http://www.pivotaltracker.com/projects/1055240/stories/114150119) If data is selected in the table while streaming in new data the table keeps jumping around to show the selected data.
 * [114418985](http://www.pivotaltracker.com/projects/1055240/stories/114418985) Undo of delete cases does not restore cases in graph
