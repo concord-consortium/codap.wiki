@@ -28,7 +28,7 @@ Response objects look like this:
 
 Causes CODAP to create, update, get, or delete one of several kinds of objects.
 
-#### interactive
+#### interactiveFrame
 
 Used to pass information relevant to the embedding of the interactive's iFrame in CODAP. Only 'create' is applicable to interactive.
 
