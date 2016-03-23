@@ -1,3 +1,26 @@
+# Build 0331
+
+CODAP build 0330 was completed Monday, March 21, 2016.
+It can be found here:
+http://codap.concord.org/releases/build_0331.
+It includes the following
+additions or changes to the code line since Build 0330:
+
+features...
+* [107436996](http://www.pivotaltracker.com/projects/1055240/stories/107436996) Collapsing the children of a case should collapse all descendants as well and remove the +/- control. Opening the collapsed children should be such that you can expand those children. 
+* [109922324](http://www.pivotaltracker.com/projects/1055240/stories/109922324) Case tables should be sized as the sum of column widths with horizontal scrolling at the component level
+* [114243799](http://www.pivotaltracker.com/projects/1055240/stories/114243799) Case Table performance problems selecting and scrolling
+* [114406533](http://www.pivotaltracker.com/projects/1055240/stories/114406533) Upgrade to Sproutcore 1.11.
+* [115344879](http://www.pivotaltracker.com/projects/1055240/stories/115344879) User should get a warning if closing a data interactive.
+
+bugs...
+* [112518565](http://www.pivotaltracker.com/projects/1055240/stories/112518565) Table Group edit box is bigger than the table view port.
+* [112640461](http://www.pivotaltracker.com/projects/1055240/stories/112640461) Table gets precedence over graph drop zones even if graph is on top.
+* [112999317](http://www.pivotaltracker.com/projects/1055240/stories/112999317) Can't expand rightmost column.
+* [113197587](http://www.pivotaltracker.com/projects/1055240/stories/113197587) Can't edit a cell after a certain row.
+* [114150119](http://www.pivotaltracker.com/projects/1055240/stories/114150119) If data is selected in the table while streaming in new data the table keeps jumping around to show the selected data.
+* [114418985](http://www.pivotaltracker.com/projects/1055240/stories/114418985) Undo of delete cases does not restore cases in graph
+
 # Build 0330
 
 CODAP build 0330 was completed Tuesday, March 8, 2016.
