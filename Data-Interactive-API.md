@@ -1,3 +1,136 @@
+# The Data Interactive API
+
+## Introduction
+
+This document is intended to aid developers of CODAP Data Interactives.
+It describes the API by which Data Interactives interact with their CODAP
+host environment and send data for presentation by other CODAP components.
+
+### About Data Interactives
+
+Data Interactives are a class of components that may be employed
+in a CODAP workspace.
+Their role is to provide to CODAP data for analysis.
+For example, [Data Games](http://app.codap.concord.org/interactives/)
+are Data Interactives that export to CODAP the internal data generated
+during the execution of simple video games.
+By analyzing this data students can learn how
+to improve his or her performance in the game.
+The [Inquiry Space project](http://concord.org/projects/inquiryspace)
+created
+[a number of Data Interactives](http://lab.concord.org/interactives.html)
+for sensor- or simulation-based investigation of the physical world.
+A student can perform an experiment and then export the data he or she
+created to CODAP for immediate analysis.
+
+Data Interactives are loosely coupled with CODAP. They can be considered to be
+plug-ins in this respect.
+They need not have the same origin web server as the CODAP instance in which
+they are run.
+They are contained in IFrames and communicate with the CODAP engine through
+PostMessage-based transport.
+
+## About IFramePhone
+
+The Data Interactives API uses
+[IFramePhone](https://github.com/concord-consortium/iframe-phone) as a transport
+library to implement communication between an installed Data Interactive and
+CODAP.
+IFramePhone is a wrapper for the PostMessage API. It simplifies the
+establishment of the connection and implements a simple remote procedure call
+ (RPC) interface.
+
+CODAP defines command object structures and response object structures
+that are passed through the IFramePhone connectors to the CODAP instance.
+In most cases, the Data Interactive initiates a command and passes a callback
+to receive the response object.
+Some commands are initiated from the CODAP side. The mechanics of IFramePhone
+interchange are the same in either case.
+
+### Definitions
+
+  * **Case:** An individual record or relation.
+  Cases have attributes.
+  * **Attribute:** A field of a Case record.
+  Cases of a given Collection all have the same set of Attributes.
+  * **Collection:** A set of Cases with the same set of Attributes. Typically,
+  Data Interactives will define a parent and a child Collection where zero, one,
+  or many child Cases are associated with each parent case and exactly one
+  parent case associate with each child case.
+
+## API Overview
+
+### About Data Interactive-CODAP Communication Patterns
+
+CODAP is oriented to the handling of hierarchically structured data.
+Often, the hierarchy is a natural consequence of the repetition of a
+process in the Data Interactive. For example, in scientific data
+interactives, the hierarchy will come about from the repetition of an
+experiment.
+The parent collections will describe the overall conditions and
+parameters of experiments, and the child collections,
+the samples taken during the execution of each experiment.
+Similarly, Data Games hierarchies are built on the natural repetitions built
+into game play.
+A Game Data Interactive will have parent collections that represent the
+conditions and outcomes of the games,
+and the child collections will describe the moves or other events that occurred
+during the play of an individual game.
+The execution of such a program will be like this:
+
+  * Set up environment
+  * In a loop repeat:
+    * Begin an experiment (or game)
+    * Collect experimental samples (or game moves)
+    * Conclude experiment (or game)
+
+A Data Interactive following the above pattern would look like this:
+
+  * *Set up environment*
+    * Initialize IFramePhone connection
+    * Initialize the Data Interactive in CODAP by calling *initGame*
+  * *In a loop repeat*:
+    * *Begin an experiment (or game)*
+      * Call *openCase* to create the parent case.
+        In the callback, fetch and store the case id.
+    * *Collect experimental samples (or game moves)*
+      * Call *createCase* to create a child case for each sample or game move.
+    * *Conclude experiment (or game)*
+      * Call *closeCase* to close the parent case.
+
+
+### Required Dependencies
+
+This API requires the
+[IFramePhone Library](https://github.com/concord-consortium/iframe-phone.git).
+It may be included in your HTML page, like this:
+```html
+  <script src="js/iframe-phone.js" language="javascript"></script>
+```
+There are no other dependencies for a Data Interactive.
+The Data Interactive will be placed in an IFrame and will be a draggable,
+resizable component within the CODAP workspace.
+
+### Establishing a IFramePhone link to CODAP
+
+As soon as possible during the initialization process of the javascript you
+should initiate a communication link with the CODAP application.
+This permits exchange of messages between the Data Interactive and CODAP.
+Like this:
+
+```javascript
+this.codapPhone = new iframePhone.IframePhoneRpcEndpoint(
+  doCommandHandler, "data-interactive", window.parent);
+```
+
+Arguments:
+
+  * handler: a function to respond to commands initiated from CODAP, see, [CODAP-Initiated Actions](#codap-initiated-actions).
+  * name: a string identifying the Data Interactive to CODAP. The value **must** be "codap-game".
+  * target: the parent element. Generally you will pass *window.parent*.
+
+Returns: an IFramePhone instance. This object has a method, *call*,
+that is used to issue commands to CODAP.
 ## Data Interactive-Initiated Commands
 
 The command-specific arguments are documented by example in the sections
