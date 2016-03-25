@@ -131,6 +131,7 @@ Arguments:
 
 Returns: an IFramePhone instance. This object has a method, *call*,
 that is used to issue commands to CODAP.
+
 ## Data Interactive-Initiated Commands
 
 The command-specific arguments are documented by example in the sections
@@ -163,7 +164,7 @@ Causes CODAP to create, update, get, or delete one of several kinds of objects.
 
 #### interactiveFrame
 
-Used to pass information relevant to the embedding of the interactive's iFrame in CODAP. Only 'create' is applicable to interactive.
+Used to pass information relevant to the embedding of the interactive's iFrame in CODAP. The 'create' action is not supported, because, the frame will have already been created for the Data Interactive to exist. If the action is 'delete', CODAP will delete the Data Interactive's component, causing the Data Interactive to be deleted.
 
 ```JavaScript
 {
@@ -464,4 +465,3 @@ Tells CODAP to create a webView component.
 ### Guess My Number Game
 
 Here we show the use of Version 2 API for the Guess My Number game.
-
