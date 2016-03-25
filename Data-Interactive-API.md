@@ -34,7 +34,7 @@ Used to pass information relevant to the embedding of the interactive's iFrame i
 
 ```JavaScript
 {
-  action: 'create',
+  action: 'update | get | delete',
   what: {
     type: 'interactiveFrame'
   },
