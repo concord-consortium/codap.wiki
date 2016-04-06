@@ -1,3 +1,77 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [The Data Interactive API](#the-data-interactive-api)
+  - [Introduction](#introduction)
+    - [About Data Interactives](#about-data-interactives)
+  - [About IFramePhone](#about-iframephone)
+    - [Definitions](#definitions)
+  - [API Overview](#api-overview)
+    - [About Data Interactive-CODAP Communication Patterns](#about-data-interactive-codap-communication-patterns)
+    - [Required Dependencies](#required-dependencies)
+    - [Establishing a IFramePhone link to CODAP](#establishing-a-iframephone-link-to-codap)
+    - [Names, IDs, and Titles](#names-ids-and-titles)
+  - [Data Interactive-Initiated Commands](#data-interactive-initiated-commands)
+    - [interactiveFrame](#interactiveframe)
+      - [The interactiveFrame object](#the-interactiveframe-object)
+      - [Example: interactiveFrame update](#example-interactiveframe-update)
+      - [Example: interactiveFrame get](#example-interactiveframe-get)
+      - [Example: interactiveFrame delete](#example-interactiveframe-delete)
+    - [dataContext](#datacontext)
+      - [The dataContext object](#the-datacontext-object)
+      - [Example: data context create](#example-data-context-create)
+      - [Example: dataContext update](#example-datacontext-update)
+      - [Example: dataContext get](#example-datacontext-get)
+      - [Example: dataContext get list](#example-datacontext-get-list)
+      - [Example: dataContext delete](#example-datacontext-delete)
+    - [collection](#collection)
+      - [The collection object](#the-collection-object)
+      - [Example: collection create](#example-collection-create)
+      - [Example: collection update](#example-collection-update)
+      - [Example: collection get](#example-collection-get)
+      - [Example: collection get list](#example-collection-get-list)
+      - [Example: collection delete](#example-collection-delete)
+    - [attribute](#attribute)
+      - [The attribute object](#the-attribute-object)
+      - [Example: attribute create](#example-attribute-create)
+      - [Example: attribute update](#example-attribute-update)
+      - [Example: attribute get](#example-attribute-get)
+      - [Example: attribute get list](#example-attribute-get-list)
+      - [Example: attribute delete](#example-attribute-delete)
+    - [Cases](#cases)
+      - [The Case Object](#the-case-object)
+      - [Example: case create](#example-case-create)
+      - [Example: case update](#example-case-update)
+      - [Example: case get](#example-case-get)
+      - [Example: case get list](#example-case-get-list)
+      - [Example: case delete](#example-case-delete)
+    - [colormap](#colormap)
+      - [The colormap object](#the-colormap-object)
+      - [Example: colormap create for category attribute](#example-colormap-create-for-category-attribute)
+      - [Example: colormap create for numeric attribute](#example-colormap-create-for-numeric-attribute)
+      - [Example: colormap update](#example-colormap-update)
+      - [Example: colormap get](#example-colormap-get)
+      - [Example: colormap delete](#example-colormap-delete)
+  - [Components](#components)
+      - [The graph object](#the-graph-object)
+      - [The caseTable object](#the-casetable-object)
+      - [The Map object](#the-map-object)
+      - [The Slider object](#the-slider-object)
+      - [The Calculator object](#the-calculator-object)
+      - [The Text object](#the-text-object)
+      - [The Web object](#the-web-object)
+      - [Example: create graph component](#example-create-graph-component)
+      - [Example: update map component](#example-update-map-component)
+      - [Example: get caseTable component](#example-get-casetable-component)
+      - [Example: delete slider component](#example-delete-slider-component)
+    - [logAction](#logaction)
+      - [The logAction object](#the-logaction-object)
+      - [Example: create logAction](#example-create-logaction)
+- [](#)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # The Data Interactive API
 
 ## Introduction
@@ -57,6 +131,10 @@ interchange are the same in either case.
   Data Interactives will define a parent and a child Collection where zero, one,
   or many child Cases are associated with each parent case and exactly one
   parent case associate with each child case.
+  * **Data Context** A set of collections. Data contexts define a chain of 
+  parent/child relationships among collections. There can be any number of 
+  collections in a data context. A typical data interactive will interact 
+  with a single data context.
 
 ## API Overview
 
@@ -132,6 +210,25 @@ Arguments:
 Returns: an IFramePhone instance. This object has a method, *call*,
 that is used to issue commands to CODAP.
 
+### Names, IDs, and Titles
+
+CODAP has a two parallel schemes for referencing objects. Data Interactives may 
+refer to objects by the value of their 'name' property. Data Interactives will 
+generally specify the value of this property and are responsible for its 
+uniqueness within its scope. Internally, CODAP will also assign an 'id' 
+property and will use these values in references. The purpose of this dual 
+naming is to facilitate the writing of data interactives without having to 
+deal with the complexities of chaining asynchronous requests.
+
+Generally, objects will be required to be created with names and these names 
+are immutable once created. Names should be composed of letters, digits, 
+or underscores, with the initial character being a letter. Often 
+objects will also define a 'title' property.
+Titles are generally mutable. Titles are arbitrary strings. The title
+ is 
+employed whereever the object is referred to in the user interface, but, if 
+absent, the name will be used.
+
 ## Data Interactive-Initiated Commands
 
 The command-specific arguments are documented by example in the sections
@@ -140,31 +237,48 @@ Command objects generally look like this:
 
 ```javascript
 {
-  action: 'commandName',
-  what: {JavaScript object containing command-specific arguments},
-  values: {Optional JavaScript object containing data relevant to the action}
+  action: 'create',
+  what: {
+    resource: 'doc.component'
+  },
+  values: {
+    type: 'graph',
+    name: 'myGraph',
+    dimensions: {width: 320, height: 240},
+    xAttribute: 'Age',
+    yAttribute: 'Height'
+  }
 }
 ```
+ * **action**: one of 'create', 'update', 'get', or 'delete'
+ * **what**: selects an object
+ * **what.resource**: names a resource or collection of resources
+ * **values**: An object or an array. For the 'create' action, passes one or 
+ more instances of the named object. For update, passes an object fragment 
+with changed values.
 
 Response objects look like this:
 
 ```javascript
 {
-  success: [true/false indicating success/failure]
-  ... optional additional properties ...
+  success: true,
+  values: 
 }
 ```
 
-### create | update | get | delete
+  * **success**: a boolean indicating whether the action completed successfully.
+  * **values**: Optional. For get requests, will return the requested object(s).
 
-Causes CODAP to create, update, get, or delete one of several kinds of objects.
-
-#### interactiveFrame
+### interactiveFrame
 
 Used to pass information relevant to the embedding of the interactive's iFrame in CODAP.
 The 'create' action is not supported, because, the frame will have already been created
 for the Data Interactive to exist. If the action is 'delete', CODAP will delete the
 Data Interactive's component, causing the Data Interactive to be deleted.
+
+**Supported Operations**: update, get, delete
+
+**Resource Name**: 'doc.interactiveFrame'
 
 #### The interactiveFrame object
 
@@ -180,9 +294,7 @@ Data Interactive's component, causing the Data Interactive to be deleted.
 }
 ```
 
-##### Example: interactiveFrame update
-
-Notes:
+#### Example: interactiveFrame update
 
 Send:
 ```JavaScript
@@ -201,13 +313,15 @@ Send:
   }
 }
 ```
+
 Receive:
 ```JavaScript
 {
   success: true
 }
 ```
-##### Example: interactiveFrame get
+
+#### Example: interactiveFrame get
 
 Send:
 ```JavaScript
@@ -217,6 +331,7 @@ Send:
     resource: 'interactiveFrame'
   }
 }
+
 ```
 Receive:
 ```JavaScript
@@ -233,7 +348,7 @@ Receive:
 }
 ```
 
-##### Example: interactiveFrame delete
+#### Example: interactiveFrame delete
 
 Notes:
   * Will cause the Data Interactive's component to be removed from CODAP, so the data interactive will cease to be. Use with care.
@@ -255,12 +370,16 @@ Receive:
 }
 ```
 
-#### dataContext
+### dataContext
 
 Specifies the properties of the set of collections in a hierarchy. An interactive may create more than one data context.
 A data context will be created by default for each data interactive, it will be named
 
-##### The dataContext object
+**Supported Operations**: create, update, get, delete
+
+**Resource Name**: 'doc.dataContext[name]'
+
+#### The dataContext object
 ```javascript
 {
   values: {
@@ -272,8 +391,7 @@ A data context will be created by default for each data interactive, it will be 
 }
 ```
 
-##### Example: data context create
-Effect: Creates a data context with the provided name. Will fail if a data context with that name exists.
+#### Example: data context create
 
 Notes:
   * The collections for a data context can be created with this command simply by providing the
@@ -303,8 +421,8 @@ Receive:
   }
 }
 ```
-##### Example: dataContext update
-Effect: Updates a data context.
+
+#### Example: dataContext update
 
 Notes:
   * The data context name, once created, cannot be changed.
@@ -321,18 +439,16 @@ Send:
   }
 }
 ```
+
 Receive:
 ```JavaScript
 {
-  success: true,
-  values: {
-    id: 2,
-    name: 'DataCard2',
-    title: 'A new title for the data set'
-  }
+  success: true
 }
 ```
-##### Example: dataContext get
+
+#### Example: dataContext get
+
 Send:
 ```JavaScript
 {
@@ -353,7 +469,7 @@ Receive:
   }
 }
 ```
-##### Example: dataContext get list
+#### Example: dataContext get list
 Send:
 ```JavaScript
 {
@@ -363,20 +479,30 @@ Send:
   }
 }
 ```
+
 Receive:
 ```JavaScript
 {
   success: true,
-  values: {
-    [
-      'DataCard',
-      'DataCard2'
+  values: [ {
+        id: 2,
+        name: 'DataCard2',
+        title: 'A new title for the data set'
+      },
+      values: {
+        id: 3,
+        name: 'DataCard3',
+        title: 'Another title for the data set'
+      }
     ]
-  }
 }
 ```
-##### Example: dataContext delete
-Effect: The named data context will be removed from CODAP and all its associated data.
+
+#### Example: dataContext delete
+Notes: 
+  * The named data context will be removed from CODAP and all its associated 
+data.
+
 Send:
 ```JavaScript
 {
@@ -386,20 +512,29 @@ Send:
   }
 }
 ```
+
 Receive:
 ```JavaScript
 {
-  success: true,
+  success: true
 }
 ```
 
-#### collection
+### collection
 
 A collection is a set of cases with a particular group of attributes.
-A collection is a part of a Data Context. It may have a parent collection and/or a child collection. If it has a parent collection, then each of its cases will have exactly one parent case in the parent collection.
-If it has a child collection, then each member case will have some number of child cases in the child collection.
+A collection is a part of a Data Context. It may have a parent collection 
+and/or a child collection. If it has a parent collection, then each of its 
+cases will have exactly one parent case in the parent collection.
+If it has a child collection, then each member case will have some number of 
+child cases in the child collection.
 
-##### The collection object
+**Supported Operations**: create, update, get, delete
+
+**Resource Name**: 'doc.dataContext[name].collection[name]'
+
+#### The collection object
+
 ```javascript
 {
     name: /* {String} A unique string by which the interactive will refer to this collection. Once set, is cannot be changed.*/,
@@ -416,14 +551,17 @@ If it has a child collection, then each member case will have some number of chi
 }
 ```
 
-##### Example: collection create
+#### Example: collection create
 
 Notes:
 
   * Collection name must be unique within the data context.
   * All collections are assumed to be created within the same data context.
-  * Collection attributes can be specified within this request or later in a separate request.
-  * A collection hierarchy is a strict hierarchy, so each collection can have at most one parent and child and every collection for each data context is in the hierarchy.
+  * Collection attributes can be specified within this request or later in a 
+  separate request.
+  * A collection hierarchy is a strict hierarchy, so each collection can have 
+  at most one parent and child and every collection for each data context is 
+  in the hierarchy.
 
 Send:
 ```JavaScript
@@ -448,29 +586,15 @@ Send:
   ]
 }
 ```
+
 Receive:
 ```JavaScript
 {
-  success: true,
-  values: [{
-      id: 3,
-      name: 'People',
-      title: 'Data about People',
-      labels: {
-        singleCase: 'person',
-        pluralCase: 'people'
-      }
-    },
-    {
-      id: 4,
-      name: 'Measurements',
-      title: 'Measurements',
-      parent: 'People'
-    }
-  ]
+  success: true
 }
 ```
-##### Example: collection update
+
+#### Example: collection update
 
 Notes:
   * The collection name, once created, cannot be changed.
@@ -491,22 +615,16 @@ Send:
   }
 }
 ```
+
 Receive:
 ```JavaScript
 {
-  success: true,
-  values: {
-    id: 3,
-    name: 'People'
-    title: 'Students'
-    labels: {
-      singleCase: 'student',
-      pluralCase: 'students'
-    }
-  }
+  success: true
 }
 ```
-##### Example: collection get
+
+#### Example: collection get
+
 Send:
 ```JavaScript
 {
@@ -516,6 +634,7 @@ Send:
   }
 }
 ```
+
 Receive:
 ```JavaScript
 {
@@ -531,7 +650,8 @@ Receive:
   }
 }
 ```
-##### Example: collection get list
+
+#### Example: collection get list
 
 Send:
 ```JavaScript
@@ -542,6 +662,7 @@ Send:
   }
 }
 ```
+
 Receive:
 ```JavaScript
 {
@@ -554,7 +675,8 @@ Receive:
   }
 }
 ```
-##### Example: collection delete
+
+#### Example: collection delete
 
 Send:
 ```JavaScript
@@ -565,6 +687,7 @@ Send:
   }
 }
 ```
+
 Receive:
 ```JavaScript
 {
@@ -572,12 +695,17 @@ Receive:
 }
 ```
 
-#### attribute
+### attribute
 
-Adds an attribute to a specified collection. Attributes are typed properties of cases. They may be numeric, categorical, or
-have a number of other data types.
+Adds an attribute to a specified collection. Attributes are typed properties of 
+cases. They may be numeric, categorical, or have a number of other data types.
 
-##### The attribute object
+
+**Supported Operations**: create, update, get, delete
+
+**Resource Name**: 'doc.dataContext[name].collection[name].attribute[name]'
+
+#### The attribute object
 
 ```javascript
 {
@@ -591,8 +719,7 @@ have a number of other data types.
 }
 ```
 
-##### Example: attribute create
-Effect: Creates attributes.
+#### Example: attribute create
 
 Notes:
 
@@ -629,40 +756,15 @@ Send:
   ]
 }
 ```
+
 Receive:
 ```JavaScript
 {
-  success: true,
-  values: [ {
-        id: 6,
-        name: 'sampleDate',
-        title: 'date of sample',
-        type: 'dateTime'
-      }, {
-        id: 7,
-        name: 'Age',
-        title: 'Age',
-        type: 'numeric',
-        description: 'Age of person in years',
-        precision: 0,
-      }, {
-        id: 8,
-        name: 'Height',
-        title: 'Height',
-        type: 'numeric',
-        description: 'Height of person in inches',
-        precision: 1,
-      }, {
-        id: 9,
-        name: 'Flavor',
-        title: 'Favorite ice cream flavor',
-        type: 'categorical',
-      }
-    ]
+  success: true
 }
 ```
-##### Example: attribute update
-Effect: Updates a attribute.
+
+#### Example: attribute update
 
 Notes:
   * The attribute name, once created, cannot be changed.
@@ -680,6 +782,7 @@ Send:
   }
 }
 ```
+
 Receive:
 ```JavaScript
 {
@@ -695,7 +798,8 @@ Receive:
   }
 }
 ```
-##### Example: attribute get
+
+#### Example: attribute get
 Send:
 ```JavaScript
 {
@@ -705,6 +809,7 @@ Send:
   }
 }
 ```
+
 Receive:
 ```JavaScript
 {
@@ -720,7 +825,9 @@ Receive:
   }
 }
 ```
-##### Example: attribute get list
+
+#### Example: attribute get list
+
 Send:
 ```JavaScript
 {
@@ -730,6 +837,7 @@ Send:
   }
 }
 ```
+
 Receive:
 ```JavaScript
 {
@@ -744,8 +852,9 @@ Receive:
   }
 }
 ```
-##### Example: attribute delete
-Effect: The named attribute will be removed from the collection.
+
+#### Example: attribute delete
+
 Send:
 ```JavaScript
 {
@@ -755,28 +864,38 @@ Send:
   }
 }
 ```
+
 Receive:
 ```JavaScript
 {
-  success: true,
+  success: true
 }
 ```
 
-#### Cases
+### Cases
 
-A case is an item which can be characterized by some knowable attributes. It may be a thing that can be measured and described, or it may be an event or happening. A case may describe the characteristics of an aggregate or it may be an individual member of a larger aggregate.
+A case is an item which can be characterized by some knowable attributes. 
+It may be a thing that can be measured and described, or it may be an event or 
+happening. A case may describe the characteristics of an aggregate or it may be 
+an individual member of a larger aggregate.
 
-##### The Case Object
+
+**Supported Operations**: create, update, get, delete
+
+**Resource Name**: 'doc.dataContext[name].collection[name].case[id]'
+
+
+#### The Case Object
 
 ```javascript
 {
   parent: ,/* {String} Case selector */
-  values: /* {Object} key/value pairs, one for each attribute that gets a value. Key is attribute name.*/
+  values: /* {Object} key/value pairs, one for each attribute that gets a value. 
+  Key is attribute name.*/
 }
 ```
 
-##### Example: case create
-Effect: Creates cases.
+#### Example: case create
 
 Notes:
 
@@ -815,28 +934,14 @@ Receive:
   success: true,
   values: [
     {
-      id: 15,
-      parent: 12,
-      values: {
-        SampleDate: '12/1/2015',
-        Age: 12,
-        Height: 66,
-        Favorite: 'Vanilla'
-      }
+      id: 15
     }, {
-      id: 16,
-      parent: 13,
-      values: {
-        SampleDate: '12/1/2015',
-        Age: 11,
-        Height: 63,
-        Favorite: 'Rocky Road'
-      }
+      id: 16
     }
   ]
 }
 ```
-##### Example: case update
+#### Example: case update
 Effect: Updates a case.
 
 Notes:
@@ -858,20 +963,10 @@ Send:
 Receive:
 ```JavaScript
 {
-  success: true,
-  values: {
-      id: 15,
-      parent: 12,
-      values: {
-        SampleDate: '12/1/2015',
-        Age: 12,
-        Height: 66,
-        Favorite: 'Chocolate'
-      }
-  }
+  success: true
 }
 ```
-##### Example: case get
+#### Example: case get
 Send:
 ```JavaScript
 {
@@ -886,17 +981,16 @@ Receive:
 {
   success: true,
   values: {
-      id: 8,
-      name: 'Height',
-      title: 'Height',
-      type: 'numeric',
-      description: 'Height of person in inches',
-      precision: 2,
+    id: 8,
+    values: {
+      Name: 'Jim',
+      Age: 15,
+      Height: 68
     }
   }
 }
 ```
-##### Example: case get list
+#### Example: case get list
 Send:
 ```JavaScript
 {
@@ -915,8 +1009,8 @@ Receive:
   }
 }
 ```
-##### Example: case delete
-Effect: The named case will be removed from the collection.
+#### Example: case delete
+
 Send:
 ```JavaScript
 {
@@ -926,14 +1020,15 @@ Send:
   }
 }
 ```
+
 Receive:
 ```JavaScript
 {
-  success: true,
+  success: true
 }
 ```
 
-#### colormap
+### colormap
 
 Adds a colormap to an attribute to a specified attribute. When used as part of
 create attribute action, the attribute is implied. Colors are specified as hex
@@ -942,7 +1037,13 @@ In addition to specifying the color, a colormap also specifies the order in
 which categories belonging to an attribute will be displayed on a graph axis.
 Values encountered without corresponding colormap properties are placed at the end.
 
-##### The colormap object
+
+**Supported Operations**: create, update, get, delete
+
+**Resource Name**: 'doc.dataContext[name].collection[name].attribute[name]
+.colormap'
+
+#### The colormap object
 ```javascript
 {
     attributeColor: /* {Color. For numeric legends, sets the hue displayed.*/,
@@ -956,8 +1057,7 @@ Values encountered without corresponding colormap properties are placed at the e
 }
 ```
 
-##### Example: colormap create for category attribute
-Effect: Creates colormaps.
+#### Example: colormap create for category attribute
 
 Notes:
 
@@ -978,6 +1078,7 @@ Send:
   }
 }
 ```
+
 Receive:
 ```JavaScript
 {
@@ -992,8 +1093,8 @@ Receive:
     }
 }
 ```
-##### Example: colormap create for numeric attribute
-Effect: Creates colormaps.
+
+#### Example: colormap create for numeric attribute
 
 Notes:
 
@@ -1010,17 +1111,15 @@ Send:
   }
 }
 ```
+
 Receive:
 ```JavaScript
 {
-  success: true,
-  values: {
-    attributeColor: blue,
-    blockDisplayOfEmptyCategories: false
-  }
+  success: true
 }
 ```
-##### Example: colormap update
+
+#### Example: colormap update
 Effect: Updates a colormap.
 
 Notes:
@@ -1041,14 +1140,10 @@ Send:
 Receive:
 ```JavaScript
 {
-  success: true,
-  values: {
-    attributeColor: blue,
-    blockDisplayOfEmptyCategories: true
-  }
+  success: true
 }
 ```
-##### Example: colormap get
+#### Example: colormap get
 Send:
 ```JavaScript
 {
@@ -1068,8 +1163,8 @@ Receive:
   }
 }
 ```
-##### Example: colormap delete
-Effect: The colormap will be removed from the collection.
+#### Example: colormap delete
+
 Send:
 ```JavaScript
 {
@@ -1079,47 +1174,28 @@ Send:
   }
 }
 ```
+
 Receive:
 ```JavaScript
 {
-  success: true,
+  success: true
 }
 ```
 
-#### logAction
-
-Tells CODAP to stream a given string. A logAction can only be created, not updated or gotten.
-
-##### The logAction object
-```javascript
-{
-  formatStr: /* Format string for the log statement. Use %@ for replaceable parameters. The format string follows SproutCore string format conventions, so %@1 can be used for specific identification. E.g. 'Launched rocket with %@ engine toward %@' */,
-  replaceArgs: /* [*] An array of values used to replace %@ instances in formatStr. E.g. ['red', 'satellite']*/
-}
-```
-
-##### Example: create logAction
-```javascript
-{
-  action: 'create',
-  what: {
-    type: 'logAction'
-  }
-  values: {
-    formatStr: 'Launched rocket with %@ engine toward %@',
-    replaceArgs: ['red', 'satellite']
-  }
-}
-```
-
-#### Components
+## Components
 
 Components are interactive graphical representations of data.
 For example, case tables, graphs, maps and sliders are all components.
 Indeed, data interactives are components.
 Each component type has its own object structure.
 
-##### The graph object
+
+**Supported Operations**: create, update, get, delete
+
+**Resource Name**: 'doc.component[name]'
+
+
+#### The graph object
 
 ```javascript
 {
@@ -1139,7 +1215,8 @@ Each component type has its own object structure.
 }
 ```
 
-##### The caseTable object
+#### The caseTable object
+
 ```javascript
 {
   type: 'caseTable',
@@ -1154,7 +1231,8 @@ Each component type has its own object structure.
 }
 ```
 
-##### The Map object
+#### The Map object
+
 ```javascript
 {
   type: 'map',
@@ -1170,7 +1248,8 @@ Each component type has its own object structure.
 }
 ```
 
-##### The Slider object
+#### The Slider object
+
 ```javascript
 {
   type: 'caseTable',
@@ -1185,7 +1264,8 @@ Each component type has its own object structure.
 }
 ```
 
-##### The Calculator object
+#### The Calculator object
+
 ```javascript
 {
   type: 'calculator',
@@ -1200,7 +1280,7 @@ Each component type has its own object structure.
 }
 ```
 
-##### The Text object
+#### The Text object
 
 ```javascript
 {
@@ -1218,7 +1298,7 @@ Each component type has its own object structure.
 }
 ```
 
-##### The Web object
+#### The Web object
 
 ```javascript
 {
@@ -1233,7 +1313,8 @@ Each component type has its own object structure.
   dataContext: /* {String} Name of a data context */
 }
 ```
-##### Example: create graph component
+
+#### Example: create graph component
 
 Send:
 ```javascript
@@ -1259,11 +1340,11 @@ Send:
 Receive:
 ```JavaScript
 {
-  success: true,
+  success: true
 }
 ```
 
-##### Example: update map component
+#### Example: update map component
 
 Tells CODAP to change legend on a map.
 
@@ -1287,103 +1368,93 @@ Receive:
 }
 ```
 
-##### Example: get caseTable component
+#### Example: get caseTable component
 
 Tells CODAP to create a case table.
 
+Send:
 ```javascript
 {
-  action: 'create | update | get | delete',
+  action: 'get',
   what: {
-    type: 'caseTable'
-  }
-  values: {
-    name: {Unique string. Optional. If provided, can be used to 'update' and 'get'},
-    title: {String. Optional. Displayed in case table titlebar},
-    dimensions: {
-      width: {Number in pixels},
-      height: {Number in pixels}
-    },
-    position: {String. Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.}
+    resource: 'doc.component[myTable]'
   }
 }
 ```
 
-#### slider
-
-Tells CODAP to create a slider.
-
-```javascript
+Receive:
+```JavaScript
 {
-  action: 'create | update | get | delete',
-  what: {
-    type: 'slider'
-  }
+  success: true,
   values: {
-    name: {Unique string. Optional. If provided, can be used to 'update' and 'get'.
-    			Default will be the first available string in the series V1, V2, ...},
-    title: {String. Optional. Displayed in slider titlebar},
-    dimensions: {
-      width: {Number in pixels},
-      height: {Number in pixels}
-    },
-    position: {String. Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.}
-    value: {Number. Default is 1. This is the value used in formulas that refer to the slider
-    			by name.}
+      type: 'caseTable',
+      name: 'myTable',
+      dimensions: {
+        width: 320,
+        height: 240
+      },
+      position: 'top',
+      dataContext: 'DataCard'
   }
 }
 ```
 
-#### text
+#### Example: delete slider component
 
-Tells CODAP to create a text component.
+Tells CODAP to delete a slider.
 
+Send:
 ```javascript
 {
-  action: 'create | update | get | delete',
+  action: 'delete',
   what: {
-    type: 'text'
-  }
-  values: {
-    name: {Unique string. Optional. If provided, can be used to 'update' and 'get'.},
-    title: {String. Optional. Displayed in text titlebar},
-    dimensions: {
-      width: {Number in pixels},
-      height: {Number in pixels}
-    },
-    position: {String. Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.}
-    value: {Number. Default is the empty string. This is what the user will see in the text component.}
+    resource: 'doc.component[mySlider]'
   }
 }
 ```
 
-#### webView
+Receive:
+```JavaScript
+{
+  success: true
+}
+```
 
-Tells CODAP to create a webView component.
+### logAction
+
+Tells CODAP to stream a given string. A logAction can only be created, not updated or gotten.
+
+
+**Supported Operations**: create
+
+**Resource Name**: 'logAction'
+
+#### The logAction object
 
 ```javascript
 {
-  action: 'create | update | get | delete',
+  formatStr: /* Format string for the log statement. Use %@ for replaceable 
+  parameters. The format string follows SproutCore string format conventions, 
+  so %@1 can be used for specific identification. E.g. 'Launched rocket with 
+  %@ engine toward %@' */,
+  replaceArgs: /* [*] An array of values used to replace %@ instances in 
+  formatStr. E.g. ['red', 'satellite']*/
+}
+```
+
+#### Example: create logAction
+
+```javascript
+{
+  action: 'create',
   what: {
-    type: 'webView'
+    type: 'logAction'
   }
   values: {
-    name: {Unique string. Optional. If provided, can be used to 'update' and 'get'.},
-    title: {String. Optional. Displayed in webView titlebar},
-    dimensions: {
-      width: {Number in pixels},
-      height: {Number in pixels}
-    },
-    position: {String. Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.}
-    url: {The URL of the web page to be displayed.}
+    formatStr: 'Launched rocket with %@ engine toward %@',
+    replaceArgs: ['red', 'satellite']
   }
 }
 ```
 
-## Examples
-
-#### Hello World
-
-### Guess My Number Game
-
-Here we show the use of Version 2 API for the Guess My Number game.
+#
