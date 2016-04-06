@@ -13,26 +13,26 @@
     - [Establishing a IFramePhone link to CODAP](#establishing-a-iframephone-link-to-codap)
     - [Names, IDs, and Titles](#names-ids-and-titles)
   - [Data Interactive-Initiated Commands](#data-interactive-initiated-commands)
-    - [interactiveFrame](#interactiveframe)
+    - [InteractiveFrames](#interactiveframes)
       - [The interactiveFrame object](#the-interactiveframe-object)
       - [Example: interactiveFrame update](#example-interactiveframe-update)
       - [Example: interactiveFrame get](#example-interactiveframe-get)
       - [Example: interactiveFrame delete](#example-interactiveframe-delete)
-    - [dataContext](#datacontext)
+    - [DataContexts](#datacontexts)
       - [The dataContext object](#the-datacontext-object)
       - [Example: data context create](#example-data-context-create)
       - [Example: dataContext update](#example-datacontext-update)
       - [Example: dataContext get](#example-datacontext-get)
       - [Example: dataContext get list](#example-datacontext-get-list)
       - [Example: dataContext delete](#example-datacontext-delete)
-    - [collection](#collection)
+    - [Collections](#collections)
       - [The collection object](#the-collection-object)
       - [Example: collection create](#example-collection-create)
       - [Example: collection update](#example-collection-update)
       - [Example: collection get](#example-collection-get)
       - [Example: collection get list](#example-collection-get-list)
       - [Example: collection delete](#example-collection-delete)
-    - [attribute](#attribute)
+    - [Attributes](#attributes)
       - [The attribute object](#the-attribute-object)
       - [Example: attribute create](#example-attribute-create)
       - [Example: attribute update](#example-attribute-update)
@@ -40,32 +40,32 @@
       - [Example: attribute get list](#example-attribute-get-list)
       - [Example: attribute delete](#example-attribute-delete)
     - [Cases](#cases)
-      - [The Case Object](#the-case-object)
+      - [The case object](#the-case-object)
       - [Example: case create](#example-case-create)
       - [Example: case update](#example-case-update)
       - [Example: case get](#example-case-get)
       - [Example: case get list](#example-case-get-list)
       - [Example: case delete](#example-case-delete)
-    - [colormap](#colormap)
+    - [Colormaps](#colormaps)
       - [The colormap object](#the-colormap-object)
       - [Example: colormap create for category attribute](#example-colormap-create-for-category-attribute)
       - [Example: colormap create for numeric attribute](#example-colormap-create-for-numeric-attribute)
       - [Example: colormap update](#example-colormap-update)
       - [Example: colormap get](#example-colormap-get)
       - [Example: colormap delete](#example-colormap-delete)
-  - [Components](#components)
+    - [Components](#components)
       - [The graph object](#the-graph-object)
       - [The caseTable object](#the-casetable-object)
-      - [The Map object](#the-map-object)
-      - [The Slider object](#the-slider-object)
-      - [The Calculator object](#the-calculator-object)
-      - [The Text object](#the-text-object)
-      - [The Web object](#the-web-object)
+      - [The map object](#the-map-object)
+      - [The slider object](#the-slider-object)
+      - [The calculator object](#the-calculator-object)
+      - [The text object](#the-text-object)
+      - [The webView object](#the-webview-object)
       - [Example: create graph component](#example-create-graph-component)
       - [Example: update map component](#example-update-map-component)
       - [Example: get caseTable component](#example-get-casetable-component)
       - [Example: delete slider component](#example-delete-slider-component)
-    - [logAction](#logaction)
+    - [LogActions](#logactions)
       - [The logAction object](#the-logaction-object)
       - [Example: create logAction](#example-create-logaction)
 - [](#)
@@ -269,7 +269,7 @@ Response objects look like this:
   * **success**: a boolean indicating whether the action completed successfully.
   * **values**: Optional. For get requests, will return the requested object(s).
 
-### interactiveFrame
+### InteractiveFrames
 
 Used to pass information relevant to the embedding of the interactive's iFrame in CODAP.
 The 'create' action is not supported, because, the frame will have already been created
@@ -370,7 +370,7 @@ Receive:
 }
 ```
 
-### dataContext
+### DataContexts
 
 Specifies the properties of the set of collections in a hierarchy. An interactive may create more than one data context.
 A data context will be created by default for each data interactive, it will be named
@@ -520,7 +520,7 @@ Receive:
 }
 ```
 
-### collection
+### Collections
 
 A collection is a set of cases with a particular group of attributes.
 A collection is a part of a Data Context. It may have a parent collection 
@@ -695,7 +695,7 @@ Receive:
 }
 ```
 
-### attribute
+### Attributes
 
 Adds an attribute to a specified collection. Attributes are typed properties of 
 cases. They may be numeric, categorical, or have a number of other data types.
@@ -885,7 +885,7 @@ an individual member of a larger aggregate.
 **Resource Name**: 'doc.dataContext[name].collection[name].case[id]'
 
 
-#### The Case Object
+#### The case object
 
 ```javascript
 {
@@ -1028,7 +1028,7 @@ Receive:
 }
 ```
 
-### colormap
+### Colormaps
 
 Adds a colormap to an attribute to a specified attribute. When used as part of
 create attribute action, the attribute is implied. Colors are specified as hex
@@ -1182,7 +1182,7 @@ Receive:
 }
 ```
 
-## Components
+### Components
 
 Components are interactive graphical representations of data.
 For example, case tables, graphs, maps and sliders are all components.
@@ -1231,7 +1231,7 @@ Each component type has its own object structure.
 }
 ```
 
-#### The Map object
+#### The map object
 
 ```javascript
 {
@@ -1248,7 +1248,7 @@ Each component type has its own object structure.
 }
 ```
 
-#### The Slider object
+#### The slider object
 
 ```javascript
 {
@@ -1264,7 +1264,7 @@ Each component type has its own object structure.
 }
 ```
 
-#### The Calculator object
+#### The calculator object
 
 ```javascript
 {
@@ -1280,7 +1280,7 @@ Each component type has its own object structure.
 }
 ```
 
-#### The Text object
+#### The text object
 
 ```javascript
 {
@@ -1298,7 +1298,7 @@ Each component type has its own object structure.
 }
 ```
 
-#### The Web object
+#### The webView object
 
 ```javascript
 {
@@ -1420,7 +1420,7 @@ Receive:
 }
 ```
 
-### logAction
+### LogActions
 
 Tells CODAP to stream a given string. A logAction can only be created, not updated or gotten.
 
