@@ -126,7 +126,7 @@ this.codapPhone = new iframePhone.IframePhoneRpcEndpoint(
 Arguments:
 
   * handler: a function to respond to commands initiated from CODAP, see, [CODAP-Initiated Actions](#codap-initiated-actions).
-  * name: a string identifying the Data Interactive to CODAP. The value **must** be "codap-game".
+  * name: a string identifying the Data Interactive to CODAP. The value **must** be "data-interactive".
   * target: the parent element. Generally you will pass *window.parent*.
 
 Returns: an IFramePhone instance. This object has a method, *call*,
@@ -161,28 +161,29 @@ Causes CODAP to create, update, get, or delete one of several kinds of objects.
 
 #### interactiveFrame
 
-Used to pass information relevant to the embedding of the interactive's iFrame in CODAP. The 'create' action is not supported, because, the frame will have already been created for the Data Interactive to exist. If the action is 'delete', CODAP will delete the Data Interactive's component, causing the Data Interactive to be deleted.
+Used to pass information relevant to the embedding of the interactive's iFrame in CODAP.
+The 'create' action is not supported, because, the frame will have already been created
+for the Data Interactive to exist. If the action is 'delete', CODAP will delete the
+Data Interactive's component, causing the Data Interactive to be deleted.
 
+#### The interactiveFrame object
 
 ```JavaScript
 {
-  action: 'update|delete|get',
-  what: {
-    type: 'interactiveFrame'
-  },
-  values: {
-    title: {String that will appear in the interactive's titlebar},
-    version: {String that will appear right-justified in the interactive's titlebar},
-    dimensions: {
-      width: {Number in pixels},
-      height: {Number in pixels}
-    }
+  name: /* {String} The name of the interactive frame, will be synthesized by codap from the data interactive url. */
+  title: /* {String} Settable and modifiable by the interactive, that will appear in the interactive's titlebar */
+  version: /* {String} Settable and modifiable by the interactive, that will appear right-justified in the interactive's titlebar */
+  dimensions: { /* Defines the dimensions of the interactive's screen real estate. */
+    width: {Number in pixels},
+    height: {Number in pixels}
   }
 }
 ```
 
 ##### Example: interactiveFrame update
-Effect: This data interactive resized in the CODAP workspace.
+
+Notes:
+
 Send:
 ```JavaScript
 {
@@ -202,10 +203,12 @@ Send:
 ```
 Receive:
 ```JavaScript
-{success: true}
+{
+  success: true
+}
 ```
 ##### Example: interactiveFrame get
-Effect: No change visible to the user.
+
 Send:
 ```JavaScript
 {
@@ -231,7 +234,10 @@ Receive:
 ```
 
 ##### Example: interactiveFrame delete
-Effect: This data interactive removed from CODAP. This is the way a Data Interactive can commit suicide. Use with care.
+
+Notes:
+  * Will cause the Data Interactive's component to be removed from CODAP, so the data interactive will cease to be. Use with care.
+
 Send:
 ```JavaScript
 {
@@ -241,6 +247,7 @@ Send:
   }
 }
 ```
+
 Receive:
 ```JavaScript
 {
@@ -250,28 +257,25 @@ Receive:
 
 #### dataContext
 
-Specifies the properties of the set of collections in a hierarchy. An interactive may create more than one datacontext.
-A data context will be created by default for each data interactive.
+Specifies the properties of the set of collections in a hierarchy. An interactive may create more than one data context.
+A data context will be created by default for each data interactive, it will be named
 
+##### The dataContext object
 ```javascript
 {
-  action: 'create | update | get | delete',
-  what: {
-    type: 'dataContext'
-  },
   values: {
-    name: {A unique string by which the interactive will refer to this datacontext. Once set, is cannot be changed.},
-    title: {Optional string to be used as the title of the case table for this data context. If not provided, name will be displayed.}
-    description: {String. Currently not used but may be displayed in the future.}
-    collections: {Optional specification of collections. (See below)}
+    name: /* {String} A unique string by which the interactive will refer to this datacontext. Once set, is cannot be changed.*/
+    title: /* {String} Optional string to be used as the title of the case table for this data context. If not provided, _name_ will be displayed.*/
+    description: /* {String} Currently not used but may be displayed in the future. */
+    collections: /* {Object} Optional specification of collections. (See below for object definition. ) */
   }
 }
 ```
+
 ##### Example: data context create
 Effect: Creates a data context with the provided name. Will fail if a data context with that name exists.
 
 Notes:
-
   * The collections for a data context can be created with this command simply by providing the
   collection object in the values property of the request. See below for the structure of the collection object.
 
@@ -391,33 +395,28 @@ Receive:
 
 #### collection
 
-Adds a collection to the specified data context.
+A collection is a set of cases with a particular group of attributes.
+A collection is a part of a Data Context. It may have a parent collection and/or a child collection. If it has a parent collection, then each of its cases will have exactly one parent case in the parent collection.
+If it has a child collection, then each member case will have some number of child cases in the child collection.
 
+##### The collection object
 ```javascript
 {
-  action: 'create | update | get | delete',
-  what: {
-    type: 'collection',
-    context: {Optional name of the context to which this collection belongs}
-  },
-  values: {
-    name: {A unique string by which the interactive will refer to this collection. Once set, is cannot be changed.},
-    title: {Optional string to be used as the title of this collection as reflected in the case table},
-    description: {String. Currently not used but may be displayed in the future.},
-    parent: {Name of parent collection. The parent collection should have been created before it can be referred to.}
-    attributes:{Optional specification of attributes. See below.},
-    labels: { <Each of these fields is optional.>
-    	singleCase: {String used to refer to a single case. E.g. 'observation'},
-    	pluralCase: {String used to refer to more than one case. E.g. 'observations'},
-    	singleCaseWithArticle: String showing how to prefix with an article. E.g. 'an observation'},
-    	setOfCases: {String used to refer to a group of cases. E.g. 'experiment'},
-    	setOfCasesWithArticle: {String showing how to prefix a set of cases with an article. E.g. 'an experiment'}
-  }
+    name: /* {String} A unique string by which the interactive will refer to this collection. Once set, is cannot be changed.*/,
+    title: /* {String} Optional string to be used as the title of this collection as reflected in the case table*/,
+    description: /* {String} Currently not used but may be displayed in the future.*/,
+    parent: /* {String} Name of parent collection. The parent collection should have been created before it can be referred to.*/
+    attributes:/* {[Object]} Optional array of attribute objects. The attribute object is defined below.*/,
+    labels: /* {Object} Each of these fields is optional. */
+    	singleCase: /* {String} used to refer to a single case. E.g. 'observation'*/,
+    	pluralCase: /* {String} used to refer to more than one case. E.g. 'observations'*/,
+    	singleCaseWithArticle: /* {String} showing how to prefix with an article. E.g. 'an observation'*/,
+    	setOfCases: /* {String} used to refer to a group of cases. E.g. 'experiment'*/,
+    	setOfCasesWithArticle: /* {String} showing how to prefix a set of cases with an article. E.g. 'an experiment'*/
 }
 ```
 
 ##### Example: collection create
-Effect: Creates collections.
 
 Notes:
 
@@ -472,7 +471,6 @@ Receive:
 }
 ```
 ##### Example: collection update
-Effect: Updates a collection.
 
 Notes:
   * The collection name, once created, cannot be changed.
@@ -534,6 +532,7 @@ Receive:
 }
 ```
 ##### Example: collection get list
+
 Send:
 ```JavaScript
 {
@@ -556,7 +555,7 @@ Receive:
 }
 ```
 ##### Example: collection delete
-Effect: The named collection will be removed from CODAP and all its associated data.
+
 Send:
 ```JavaScript
 {
@@ -575,25 +574,20 @@ Receive:
 
 #### attribute
 
-Adds an attribute to a specified collection.
+Adds an attribute to a specified collection. Attributes are typed properties of cases. They may be numeric, categorical, or
+have a number of other data types.
+
+##### The attribute object
 
 ```javascript
 {
-  action: 'create | update | get | delete',
-  what: {
-    type: 'attribute',
-    context: {Optional name of the context to which this attribute's collection belongs. Not needed if there is only one context.},
-    collection: {Optional name of collection to which this attribute belongs. Not needed if there is only one collection.}
-  },
-  values: {
-  	name: {Optional. String. If not specified, the name of an attribute is its name when created.}
-    name: {String. Attribute names must be unique within a collection. If attribute names are to be used in formulas, they should not have spaces in them.},
-    type: 'numeric' | 'categorical' | 'qualitative' | 'dateTime' (If not specified, CODAP will decide dynamically whether to treat the attribute as numeric or categorical based on the presence of non-null, non-numeric values.)),
-    description: {String that will appear in various situations when user hovers over attribute name.},
-    precision: {Number specifying, for numeric attributes the number of digits to the right of the decimal point that will be displayed in case table.},
-    formula: {String evaluated for each case},
-    colormap: {Object. See below.}
-  }
+  	name: /* {String} Optional. If not specified, the name of an attribute is its name when created.*/
+    name: /* {String}. Attribute names must be unique within a collection. If attribute names are to be used in formulas, they should not have spaces in them.*/,
+    type: /* {'numeric' | 'categorical' | 'qualitative' | 'dateTime'} If not specified, CODAP will decide dynamically whether to treat the attribute as numeric or categorical based on the presence of non-null, non-numeric values.*/,
+    description: /* {String} that will appear in various situations when user hovers over attribute name.*/,
+    precision: /* {Number} specifying, for numeric attributes the number of digits to the right of the decimal point that will be displayed in case table.*/,
+    formula: /* {String} evaluated for each case*/,
+    colormap: /* {Object}. See below.*/
 }
 ```
 
@@ -631,7 +625,7 @@ Send:
       name: 'Flavor',
       title: 'Favorite ice cream flavor',
       type: 'categorical',
-    } 
+    }
   ]
 }
 ```
@@ -663,7 +657,7 @@ Receive:
         name: 'Flavor',
         title: 'Favorite ice cream flavor',
         type: 'categorical',
-      } 
+      }
     ]
 }
 ```
@@ -768,27 +762,16 @@ Receive:
 }
 ```
 
-#### cases
+#### Cases
 
-Adds one or more cases to a collection.
+A case is an item which can be characterized by some knowable attributes. It may be a thing that can be measured and described, or it may be an event or happening. A case may describe the characteristics of an aggregate or it may be an individual member of a larger aggregate.
+
+##### The Case Object
 
 ```javascript
 {
-  action: 'create | update | get | delete',
-  what: {
-    type: 'cases',
-    context: {Optional name of the context to which this attribute's collection belongs. Not needed if there is only one context.},
-    collection: {Optional name of collection to which this attribute belongs. Not needed if there is only one collection.}
-  },
-  values: [
-	  	{ parent: {Case selector},
-	  	{key/value pairs, one for each attribute that gets a value. Key is attribute name.}
-	  	},
-	  	...
-	  	{ parent: {Case selector},
-	  	{key/value pairs, one for each attribute that gets a value. Key is attribute name.}
-	  	}
-	  ]
+  parent: ,/* {String} Case selector */
+  values: /* {Object} key/value pairs, one for each attribute that gets a value. Key is attribute name.*/
 }
 ```
 
@@ -806,7 +789,7 @@ Send:
     resource: 'doc.dataContext[DataCard2].collections[Measurements].cases'
   }
   values:[
-    { 
+    {
       parent: 12,
       values: [
         SampleDate: '12/1/2015',
@@ -814,7 +797,7 @@ Send:
         Height: 66,
         Favorite: 'Vanilla'
       ]
-    }, { 
+    }, {
       parent: 13,
       values: [
         SampleDate: '12/1/2015',
@@ -830,8 +813,8 @@ Receive:
 ```JavaScript
 {
   success: true,
-  values: [ 
-    { 
+  values: [
+    {
       id: 15,
       parent: 12,
       values: {
@@ -840,7 +823,7 @@ Receive:
         Height: 66,
         Favorite: 'Vanilla'
       }
-    }, { 
+    }, {
       id: 16,
       parent: 13,
       values: {
@@ -876,7 +859,7 @@ Receive:
 ```JavaScript
 {
   success: true,
-  values: { 
+  values: {
       id: 15,
       parent: 12,
       values: {
@@ -952,32 +935,27 @@ Receive:
 
 #### colormap
 
-Adds a colormap to an attribute to a specified attribute. When used as part of 
-create attribute action, the attribute is implied. Colors are specified as hex 
-RGB color values or [color names](http://www.w3.org/TR/css3-color/#svg-color). 
-In addition to specifying the color, a colormap also specifies the order in 
-which categories belonging to an attribute will be displayed on a graph axis. 
+Adds a colormap to an attribute to a specified attribute. When used as part of
+create attribute action, the attribute is implied. Colors are specified as hex
+RGB color values or [color names](http://www.w3.org/TR/css3-color/#svg-color).
+In addition to specifying the color, a colormap also specifies the order in
+which categories belonging to an attribute will be displayed on a graph axis.
 Values encountered without corresponding colormap properties are placed at the end.
 
+##### The colormap object
 ```javascript
 {
-  action: 'create | update | get | delete',
-  what: {
-    type: 'colormap',
-    attribute: {Attribute selector}
-  },
-  values: {
-    attributeColor: {Color. For numeric legends, sets the hue displayed.},
-    categoryColors: {
+    attributeColor: /* {Color. For numeric legends, sets the hue displayed.*/,
+    categoryColors: /* {Object} Hash of category names and color values. E.g.
         {Name of first category}: {Color}
         {Name of second category}: {Color}
         ...
         {Name of last category}: {Color}
-    },
-    blockDisplayOfEmptyCategories: {Boolean. Default is true. If false, categories for which there are no values will still show up on categorical axes.}
-  }
+    */
+    blockDisplayOfEmptyCategories: /* {Boolean} Default is true. If false, categories for which there are no values will still show up on categorical axes.*/
 }
 ```
+
 ##### Example: colormap create for category attribute
 Effect: Creates colormaps.
 
@@ -1112,6 +1090,15 @@ Receive:
 
 Tells CODAP to stream a given string. A logAction can only be created, not updated or gotten.
 
+##### The logAction object
+```javascript
+{
+  formatStr: /* Format string for the log statement. Use %@ for replaceable parameters. The format string follows SproutCore string format conventions, so %@1 can be used for specific identification. E.g. 'Launched rocket with %@ engine toward %@' */,
+  replaceArgs: /* [*] An array of values used to replace %@ instances in formatStr. E.g. ['red', 'satellite']*/
+}
+```
+
+##### Example: create logAction
 ```javascript
 {
   action: 'create',
@@ -1119,61 +1106,188 @@ Tells CODAP to stream a given string. A logAction can only be created, not updat
     type: 'logAction'
   }
   values: {
-    formatStr: {Format string for the log statement. Use %@ for replaceable parameters. The format string follows SproutCore string format conventions, so %@1 can be used for specific identification. E.g. 'Launched rocket with %@ engine toward %@'},
-    replaceArgs: {Array of values used to replace %@ instances in formatStr. E.g. ['red', 'satellite']}
+    formatStr: 'Launched rocket with %@ engine toward %@',
+    replaceArgs: ['red', 'satellite']
   }
 }
 ```
 
-#### graph
+#### Components
 
-Tells CODAP to create a graph.
+Components are interactive graphical representations of data.
+For example, case tables, graphs, maps and sliders are all components.
+Indeed, data interactives are components.
+Each component type has its own object structure.
+
+##### The graph object
 
 ```javascript
 {
-  action: 'create | update | get | delete',
-  what: {
-    type: 'graph'
-  }
-  values: {
-    name: {Unique string. Optional. If provided, can be used to 'update' and 'get'},
-    title: {String. Optional. Displayed in graph titlebar},
-    dimensions: {
-      width: {Number in pixels},
-      height: {Number in pixels}
-    },
-    position: {String. Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.},
-	xAttribute: {attribute. See above.},
-	yAttribute: {attribute. See above.},
-	legendAttribute: {attribute. See above.}
-  }
+  type: 'graph',
+  name: /*{String}. Must be unique. */,
+  title: /*{String} Optional. Displayed in graph titlebar. If omitted, graph name is used. */,
+  dimensions: {
+    width: /* {Number} in pixels*/,
+    height: /* {Number in pixels */
+  },
+  position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
+  dataContext: /* {String} Name of a data context */
+  xAttribute: /* {String} An attribute name within the data context */,
+  yAttribute: /* {String} An attribute name within the data context */,
+  y2Attribute: /* {String} An attribute name within the data context */,
+  legendAttribute: /* {String} An attribute name within the data context */
 }
 ```
 
-#### map
+##### The caseTable object
+```javascript
+{
+  type: 'caseTable',
+  name: /*{String}. Must be unique. */,
+  title: /*{String} Optional. Displayed in graph titlebar. If omitted, graph name is used. */,
+  dimensions: {
+    width: /* {Number} in pixels*/,
+    height: /* {Number in pixels */
+  },
+  position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
+  dataContext: /* {String} Name of a data context */
+}
+```
 
-Tells CODAP to create a map.
+##### The Map object
+```javascript
+{
+  type: 'map',
+  name: /*{String}. Must be unique. */,
+  title: /*{String} Optional. Displayed in graph titlebar. If omitted, graph name is used. */,
+  dimensions: {
+    width: /* {Number} in pixels*/,
+    height: /* {Number in pixels */
+  },
+  position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
+  dataContext: /* {String} Name of a data context */
+  legendAttribute: /* {String} Name of the attribute to be displayed in the legend. Optional. */
+}
+```
+
+##### The Slider object
+```javascript
+{
+  type: 'caseTable',
+  name: /*{String}. Must be unique. */,
+  title: /*{String} Optional. Displayed in graph titlebar. If omitted, graph name is used. */,
+  dimensions: {
+    width: /* {Number} in pixels*/,
+    height: /* {Number in pixels */
+  },
+  position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
+  dataContext: /* {String} Name of a data context */
+}
+```
+
+##### The Calculator object
+```javascript
+{
+  type: 'calculator',
+  name: /*{String}. Must be unique. */,
+  title: /*{String} Optional. Displayed in graph titlebar. If omitted, graph name is used. */,
+  dimensions: {
+    width: /* {Number} in pixels. Not settable.*/,
+    height: /* {Number in pixels. Not settable. */
+  },
+  position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
+  dataContext: /* {String} Name of a data context */
+}
+```
+
+##### The Text object
 
 ```javascript
 {
-  action: 'create | update | get | delete',
+  type: 'text',
+  name: /*{String}. Must be unique. */,
+  title: /*{String} Optional. Displayed in graph titlebar. If omitted, graph name is used. */,
+  dimensions: {
+    width: /* {Number} in pixels*/,
+    height: /* {Number in pixels */
+  },
+  position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
+  dataContext: /* {String} Name of a data context */
+  value: /*{Number}. Default is 1. This is the value used in formulas that refer to the slider
+        by name.*/
+}
+```
+
+##### The Web object
+
+```javascript
+{
+  type: 'webView',
+  name: /*{String}. Must be unique. */,
+  title: /*{String} Optional. Displayed in graph titlebar. If omitted, graph name is used. */,
+  dimensions: {
+    width: /* {Number} in pixels*/,
+    height: /* {Number in pixels */
+  },
+  position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
+  dataContext: /* {String} Name of a data context */
+}
+```
+##### Example: create graph component
+
+Send:
+```javascript
+{
+  action: 'create',
   what: {
-    type: 'map'
+    resource: 'doc.component'
   }
   values: {
-    name: {Unique string. Optional. If provided, can be used to 'update' and 'get'},
-    title: {String. Optional. Displayed in graph titlebar},
+    type: 'graph',
+    name: 'HeightAge',
     dimensions: {
-      width: {Number in pixels},
-      height: {Number in pixels}
+      width: 240,
+      height: 240
     },
-    position: {String. Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.},
-	legendAttribute: {attribute. See above.}
+    position: 'top',
+	  xAttribute: 'Age',
+  	yAttribute: 'Height'
   }
 }
 ```
 
-#### caseTable
+Receive:
+```JavaScript
+{
+  success: true,
+}
+```
+
+##### Example: update map component
+
+Tells CODAP to change legend on a map.
+
+Send:
+```javascript
+{
+  action: 'update',
+  what: {
+    resource: 'doc.component[myMap]'
+  }
+  values: {
+	  legendAttribute: 'Height'
+  }
+}
+```
+
+Receive:
+```JavaScript
+{
+  success: true,
+}
+```
+
+##### Example: get caseTable component
 
 Tells CODAP to create a case table.
 
