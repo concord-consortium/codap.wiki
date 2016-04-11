@@ -5,7 +5,7 @@
 - [The Data Interactive API](#the-data-interactive-api)
   - [Introduction](#introduction)
     - [About Data Interactives](#about-data-interactives)
-  - [About IFramePhone](#about-iframephone)
+    - [About IFramePhone](#about-iframephone)
     - [Definitions](#definitions)
   - [API Overview](#api-overview)
     - [About Data Interactive-CODAP Communication Patterns](#about-data-interactive-codap-communication-patterns)
@@ -104,7 +104,7 @@ they are run.
 They are contained in IFrames and communicate with the CODAP engine through
 PostMessage-based transport.
 
-## About IFramePhone
+### About IFramePhone
 
 The Data Interactives API uses
 [IFramePhone](https://github.com/concord-consortium/iframe-phone) as a transport
@@ -238,9 +238,7 @@ Command objects generally look like this:
 ```javascript
 {
   action: 'create',
-  what: {
-    resource: 'doc.component'
-  },
+  resource: 'doc.component',
   values: {
     type: 'graph',
     name: 'myGraph',
@@ -251,8 +249,7 @@ Command objects generally look like this:
 }
 ```
  * **action**: one of 'create', 'update', 'get', or 'delete'
- * **what**: selects an object
- * **what.resource**: names a resource or collection of resources
+ * **resource**: selects a resource or collection of resources
  * **values**: An object or an array. For the 'create' action, passes one or 
  more instances of the named object. For update, passes an object fragment 
 with changed values.
@@ -327,9 +324,7 @@ Send:
 ```JavaScript
 {
   action: 'get',
-  what: {
-    resource: 'interactiveFrame'
-  }
+  resource: interactiveFrame
 }
 
 ```
@@ -357,9 +352,7 @@ Send:
 ```JavaScript
 {
   action: 'delete',
-  what: {
-    resource: 'interactiveFrame'
-  }
+  resource: interactiveFrame
 }
 ```
 
@@ -401,9 +394,7 @@ Send:
 ```JavaScript
 {
   action: 'create',
-  what: {
-    resource: 'doc.dataContext'
-  }
+  resource: 'doc.dataContext',
   values: {
     name: 'DataCard2',
     title: 'A second data set'
@@ -431,9 +422,7 @@ Send:
 ```JavaScript
 {
   action: 'update',
-  what: {
-    resource: 'doc.dataContext[DataCard2]'
-  }
+  resource: 'doc.dataContext[DataCard2]',
   values: {
     title: 'A new title for the data set'
   }
@@ -453,9 +442,7 @@ Send:
 ```JavaScript
 {
   action: 'get',
-  what: {
-    resource: 'doc.dataContext[DataCard2]'
-  }
+  resource: 'doc.dataContext[DataCard2]'
 }
 ```
 Receive:
@@ -474,9 +461,7 @@ Send:
 ```JavaScript
 {
   action: 'get',
-  what: {
-    resource: 'doc.dataContext'
-  }
+  resource: 'doc.dataContext'
 }
 ```
 
@@ -507,9 +492,7 @@ Send:
 ```JavaScript
 {
   action: 'delete',
-  what: {
-    resource: 'doc.dataContext[DataCard]'
-  }
+  resource: 'doc.dataContext[DataCard]'
 }
 ```
 
@@ -567,9 +550,7 @@ Send:
 ```JavaScript
 {
   action: 'create',
-  what: {
-    resource: 'doc.dataContext[DataCard2].collections'
-  }
+  resource: 'doc.dataContext[DataCard2].collections',
   values: [{
       name: 'People',
       title: 'Data about People',
@@ -603,9 +584,7 @@ Send:
 ```JavaScript
 {
   action: 'update',
-  what: {
-    resource: 'doc.dataContext[DataCard2].collections[People]'
-  }
+  resource: 'doc.dataContext[DataCard2].collections[People]',
   values: {
     title: 'Students'
     labels: {
@@ -629,9 +608,7 @@ Send:
 ```JavaScript
 {
   action: 'get',
-  what: {
-    resource: 'doc.dataContext[DataCard2].collections[People]'
-  }
+  resource: 'doc.dataContext[DataCard2].collections[People]'
 }
 ```
 
@@ -657,9 +634,7 @@ Send:
 ```JavaScript
 {
   action: 'get',
-  what: {
-    resource: 'doc.dataContext[DataCard2].collections'
-  }
+  resource: 'doc.dataContext[DataCard2].collections'
 }
 ```
 
@@ -682,9 +657,7 @@ Send:
 ```JavaScript
 {
   action: 'delete',
-  what: {
-    resource: 'doc.dataContext[DataCard].collections[People]'
-  }
+  resource: 'doc.dataContext[DataCard].collections[People]'
 }
 ```
 
@@ -729,9 +702,7 @@ Send:
 ```JavaScript
 {
   action: 'create',
-  what: {
-    resource: 'doc.dataContext[DataCard2].collections[Measurements].attributes'
-  }
+  resource: 'doc.dataContext[DataCard2].collections[Measurements].attributes',
   values: [ {
       name: 'sampleDate',
       title: 'date of sample',
@@ -773,9 +744,7 @@ Send:
 ```JavaScript
 {
   action: 'update',
-  what: {
-    resource: 'doc.dataContext[DataCard2].collections[People].attributes[Height]'
-  }
+  resource: 'doc.dataContext[DataCard2].collections[People].attributes[Height]',
   values: {
       precision: 2,
     }
@@ -804,9 +773,7 @@ Send:
 ```JavaScript
 {
   action: 'get',
-  what: {
-    resource: 'doc.dataContext[DataCard2].collections[People].attributes[Height]'
-  }
+  resource: 'doc.dataContext[DataCard2].collections[People].attributes[Height]'
 }
 ```
 
@@ -832,9 +799,7 @@ Send:
 ```JavaScript
 {
   action: 'get',
-  what: {
-    resource: 'doc.dataContext[DataCard2].collections[Measurements].attributes'
-  }
+  resource: 'doc.dataContext[DataCard2].collections[Measurements].attributes'
 }
 ```
 
@@ -859,9 +824,7 @@ Send:
 ```JavaScript
 {
   action: 'delete',
-  what: {
-    resource: 'doc.dataContext[DataCard].collections[Measurements].attributes[Flavor]'
-  }
+  resource: 'doc.dataContext[DataCard].collections[Measurements].attributes[Flavor]'
 }
 ```
 
@@ -904,9 +867,7 @@ Send:
 ```JavaScript
 {
   action: 'create',
-  what: {
-    resource: 'doc.dataContext[DataCard2].collections[Measurements].cases'
-  }
+  resource: 'doc.dataContext[DataCard2].collections[Measurements].cases',
   values:[
     {
       parent: 12,
@@ -950,9 +911,7 @@ Send:
 ```JavaScript
 {
   action: 'update',
-  what: {
-    resource: 'doc.dataContext[DataCard2].collections[People].cases[15]'
-  }
+  resource: 'doc.dataContext[DataCard2].collections[People].cases[15]',
   values: {
     values: {
       Favorite: 'Chocolate',
@@ -971,9 +930,7 @@ Send:
 ```JavaScript
 {
   action: 'get',
-  what: {
-    resource: 'doc.dataContext[DataCard2].collections[People].cases[15]'
-  }
+  resource: 'doc.dataContext[DataCard2].collections[People].cases[15]'
 }
 ```
 Receive:
@@ -995,9 +952,7 @@ Send:
 ```JavaScript
 {
   action: 'get',
-  what: {
-    resource: 'doc.dataContext[DataCard2].collections[Measurements].cases'
-  }
+  resource: 'doc.dataContext[DataCard2].collections[Measurements].cases'
 }
 ```
 Receive:
@@ -1015,9 +970,7 @@ Send:
 ```JavaScript
 {
   action: 'delete',
-  what: {
-    resource: 'doc.dataContext[DataCard].collections[Measurements].cases[15]'
-  }
+  resource: 'doc.dataContext[DataCard].collections[Measurements].cases[15]'
 }
 ```
 
@@ -1065,9 +1018,7 @@ Send:
 ```JavaScript
 {
   action: 'create',
-  what: {
-    resource: 'doc.dataContext[DataCard2].collections[Measurements].attributes[Flavor].colormap'
-  }
+  resource: 'doc.dataContext[DataCard2].collections[Measurements].attributes[Flavor].colormap',
   values: {
     categoryColors: {
       Vanilla: 'white',
@@ -1102,9 +1053,7 @@ Send:
 ```JavaScript
 {
   action: 'create',
-  what: {
-    resource: 'doc.dataContext[DataCard2].collections[Measurements].attributes[Height].colormap'
-  }
+  resource: 'doc.dataContext[DataCard2].collections[Measurements].attributes[Height].colormap',
   values: {
     attributeColor: blue,
     blockDisplayOfEmptyCategories: false
@@ -1129,8 +1078,7 @@ Send:
 {
   action: 'update',
   what: {
-    resource: 'doc.dataContext[DataCard2].collections[People]
-    .attributes[Height].colormap'
+    resource: 'doc.dataContext[DataCard2].collections[People].attributes[Height].colormap'
   }
   values: {
     blockDisplayOfEmptyCategories: false
@@ -1148,9 +1096,7 @@ Send:
 ```JavaScript
 {
   action: 'get',
-  what: {
-    resource: 'doc.dataContext[DataCard2].collections[People].attributes[Height].colormap'
-  }
+  resource: 'doc.dataContext[DataCard2].collections[People].attributes[Height].colormap'
 }
 ```
 Receive:
@@ -1169,9 +1115,7 @@ Send:
 ```JavaScript
 {
   action: 'delete',
-  what: {
-    resource: 'doc.dataContext[DataCard].collections[Measurements].attributes[Flavor].colormap'
-  }
+  resource: 'doc.dataContext[DataCard].collections[Measurements].attributes[Flavor].colormap'
 }
 ```
 
@@ -1320,9 +1264,7 @@ Send:
 ```javascript
 {
   action: 'create',
-  what: {
-    resource: 'doc.component'
-  }
+  resource: 'doc.component',
   values: {
     type: 'graph',
     name: 'HeightAge',
@@ -1352,9 +1294,7 @@ Send:
 ```javascript
 {
   action: 'update',
-  what: {
-    resource: 'doc.component[myMap]'
-  }
+  resource: 'doc.component[myMap]',
   values: {
 	  legendAttribute: 'Height'
   }
@@ -1376,9 +1316,7 @@ Send:
 ```javascript
 {
   action: 'get',
-  what: {
-    resource: 'doc.component[myTable]'
-  }
+  resource: 'doc.component[myTable]',
 }
 ```
 
@@ -1407,9 +1345,7 @@ Send:
 ```javascript
 {
   action: 'delete',
-  what: {
-    resource: 'doc.component[mySlider]'
-  }
+  resource: 'doc.component[mySlider]',
 }
 ```
 
@@ -1447,9 +1383,7 @@ Tells CODAP to stream a given string. A logAction can only be created, not updat
 ```javascript
 {
   action: 'create',
-  what: {
-    type: 'logAction'
-  }
+  resource: 'logAction',
   values: {
     formatStr: 'Launched rocket with %@ engine toward %@',
     replaceArgs: ['red', 'satellite']
