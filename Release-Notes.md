@@ -1,6 +1,45 @@
+# Build 0332
+
+CODAP build 0332 was completed Friday, April 22, 2016.
+It can be found here:
+http://codap.concord.org/releases/build_0332.
+It includes the following
+additions or changes to the code line since Build 0331:
+
+features...
+
+* [115958679](http://www.pivotaltracker.com/projects/1055240/stories/115958679) When dragging an attribute and releasing it someplace outsize a drop zone, the ghost view slides back to where the drag began.
+
+bugs...
+
+* [74884726](http://www.pivotaltracker.com/projects/1055240/stories/74884726) Shift selecting rows in the table only succeeds in selecting the case corresponding to the last clicked row.
+* [98852476](http://www.pivotaltracker.com/projects/1055240/stories/98852476) Selecting multiple cases in the table with the keyboard does not highlight the points in the graph.
+* [104130604](http://www.pivotaltracker.com/projects/1055240/stories/104130604) If user has cases selected, then creates a new attribute, the corresponding values in the new attribute are not selected
+* [107429900](http://www.pivotaltracker.com/projects/1055240/stories/107429900) User can change an attribute name to non-alpha-numeric
+* [110099486](http://www.pivotaltracker.com/projects/1055240/stories/110099486) Selected legend does not stay highlighted after hiding points.
+* [112545583](http://www.pivotaltracker.com/projects/1055240/stories/112545583) Deleting a moved parent attribute causes crash if there is no other parent attribute
+* [112546595](http://www.pivotaltracker.com/projects/1055240/stories/112546595) Deleting a higher level attribute does not change how the child cases are shown.
+* [112631351](http://www.pivotaltracker.com/projects/1055240/stories/112631351) Can only export case data from the right most table groups
+* [112640461](http://www.pivotaltracker.com/projects/1055240/stories/112640461) Table gets precedence over graph drop zones even if graph is on top
+* [113323983](http://www.pivotaltracker.com/projects/1055240/stories/113323983) Need three clicks to see case table column menu or expand/collapse control
+* [114234933](http://www.pivotaltracker.com/projects/1055240/stories/114234933) Case table "expand/collapse all" active even when all items are inactive
+* [114242965](http://www.pivotaltracker.com/projects/1055240/stories/114242965) Closing a document does not reset the globals controller so that the global names become reusable.
+* [115165651](http://www.pivotaltracker.com/projects/1055240/stories/115165651) Slider performance degrades in presence of graphs
+* [115287281](http://www.pivotaltracker.com/projects/1055240/stories/115287281) Select All in table does not highlight cases in table groups beyond the 2 rightmost table groups.
+* [115786297](http://www.pivotaltracker.com/projects/1055240/stories/115786297) Adding an attribute to '+' and right y axis crashes CODAP
+* [116034521](http://www.pivotaltracker.com/projects/1055240/stories/116034521) Web view should not refresh when brought frontmost.
+* [116064089](http://www.pivotaltracker.com/projects/1055240/stories/116064089) Moving attribute to a parent group only takes the first case in the group
+* [116263911](http://www.pivotaltracker.com/projects/1055240/stories/116263911) Fix typo in Parachute Model sample 
+document: Getting STarted
+* [116470405](http://www.pivotaltracker.com/projects/1055240/stories/116470405) When importing data from a JSON 
+document, CODAP imports and shows two tables instead of one.
+* [116495191](http://www.pivotaltracker.com/projects/1055240/stories/116495191) Deleting collapsed cases corrupts document
+* [116537911](http://www.pivotaltracker.com/projects/1055240/stories/116537911) Editing the name of the data table disables additional generation of data by a data interactive.
+
+
 # Build 0331
 
-CODAP build 0330 was completed Monday, March 21, 2016.
+CODAP build 0331 was completed Monday, March 21, 2016.
 It can be found here:
 http://codap.concord.org/releases/build_0331.
 It includes the following
