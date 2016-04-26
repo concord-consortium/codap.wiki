@@ -9,6 +9,7 @@ additions or changes to the code line since Build 0331:
 features...
 
 * [115958679](http://www.pivotaltracker.com/projects/1055240/stories/115958679) When dragging an attribute and releasing it someplace outsize a drop zone, the ghost view slides back to where the drag began.
+* [115794901](https://www.pivotaltracker.com/story/show/115794901) The CFM should gracefully handle embedding imported web pages that don't want to be embedded.
 
 bugs...
 
