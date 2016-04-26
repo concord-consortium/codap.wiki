@@ -131,9 +131,9 @@ interchange are the same in either case.
   Data Interactives will define a parent and a child Collection where zero, one,
   or many child Cases are associated with each parent case and exactly one
   parent case associate with each child case.
-  * **Data Context** A set of collections. Data contexts define a chain of 
-  parent/child relationships among collections. There can be any number of 
-  collections in a data context. A typical data interactive will interact 
+  * **Data Context** A set of collections. Data contexts define a chain of
+  parent/child relationships among collections. There can be any number of
+  collections in a data context. A typical data interactive will interact
   with a single data context.
 
 ## API Overview
@@ -212,21 +212,21 @@ that is used to issue commands to CODAP.
 
 ### Names, IDs, and Titles
 
-CODAP has a two parallel schemes for referencing objects. Data Interactives may 
-refer to objects by the value of their 'name' property. Data Interactives will 
-generally specify the value of this property and are responsible for its 
-uniqueness within its scope. Internally, CODAP will also assign an 'id' 
-property and will use these values in references. The purpose of this dual 
-naming is to facilitate the writing of data interactives without having to 
+CODAP has a two parallel schemes for referencing objects. Data Interactives may
+refer to objects by the value of their 'name' property. Data Interactives will
+generally specify the value of this property and are responsible for its
+uniqueness within its scope. Internally, CODAP will also assign an 'id'
+property and will use these values in references. The purpose of this dual
+naming is to facilitate the writing of data interactives without having to
 deal with the complexities of chaining asynchronous requests.
 
-Generally, objects will be required to be created with names and these names 
-are immutable once created. Names should be composed of letters, digits, 
-or underscores, with the initial character being a letter. Often 
+Generally, objects will be required to be created with names and these names
+are immutable once created. Names should be composed of letters, digits,
+or underscores, with the initial character being a letter. Often
 objects will also define a 'title' property.
 Titles are generally mutable. Titles are arbitrary strings. The title
- is 
-employed whereever the object is referred to in the user interface, but, if 
+ is
+employed whereever the object is referred to in the user interface, but, if
 absent, the name will be used.
 
 ## Data Interactive-Initiated Commands
@@ -250,8 +250,8 @@ Command objects generally look like this:
 ```
  * **action**: one of 'create', 'update', 'get', or 'delete'
  * **resource**: selects a resource or collection of resources
- * **values**: An object or an array. For the 'create' action, passes one or 
- more instances of the named object. For update, passes an object fragment 
+ * **values**: An object or an array. For the 'create' action, passes one or
+ more instances of the named object. For update, passes an object fragment
 with changed values.
 
 Response objects look like this:
@@ -259,7 +259,7 @@ Response objects look like this:
 ```javascript
 {
   success: true,
-  values: 
+  values:
 }
 ```
 
@@ -484,8 +484,8 @@ Receive:
 ```
 
 #### Example: dataContext delete
-Notes: 
-  * The named data context will be removed from CODAP and all its associated 
+Notes:
+  * The named data context will be removed from CODAP and all its associated
 data.
 
 Send:
@@ -506,10 +506,10 @@ Receive:
 ### Collections
 
 A collection is a set of cases with a particular group of attributes.
-A collection is a part of a Data Context. It may have a parent collection 
-and/or a child collection. If it has a parent collection, then each of its 
+A collection is a part of a Data Context. It may have a parent collection
+and/or a child collection. If it has a parent collection, then each of its
 cases will have exactly one parent case in the parent collection.
-If it has a child collection, then each member case will have some number of 
+If it has a child collection, then each member case will have some number of
 child cases in the child collection.
 
 **Supported Operations**: create, update, get, delete
@@ -540,10 +540,10 @@ Notes:
 
   * Collection name must be unique within the data context.
   * All collections are assumed to be created within the same data context.
-  * Collection attributes can be specified within this request or later in a 
+  * Collection attributes can be specified within this request or later in a
   separate request.
-  * A collection hierarchy is a strict hierarchy, so each collection can have 
-  at most one parent and child and every collection for each data context is 
+  * A collection hierarchy is a strict hierarchy, so each collection can have
+  at most one parent and child and every collection for each data context is
   in the hierarchy.
 
 Send:
@@ -670,7 +670,7 @@ Receive:
 
 ### Attributes
 
-Adds an attribute to a specified collection. Attributes are typed properties of 
+Adds an attribute to a specified collection. Attributes are typed properties of
 cases. They may be numeric, categorical, or have a number of other data types.
 
 
@@ -837,9 +837,9 @@ Receive:
 
 ### Cases
 
-A case is an item which can be characterized by some knowable attributes. 
-It may be a thing that can be measured and described, or it may be an event or 
-happening. A case may describe the characteristics of an aggregate or it may be 
+A case is an item which can be characterized by some knowable attributes.
+It may be a thing that can be measured and described, or it may be an event or
+happening. A case may describe the characteristics of an aggregate or it may be
 an individual member of a larger aggregate.
 
 
@@ -853,7 +853,7 @@ an individual member of a larger aggregate.
 ```javascript
 {
   parent: ,/* {String} Case selector */
-  values: /* {Object} key/value pairs, one for each attribute that gets a value. 
+  values: /* {Object} key/value pairs, one for each attribute that gets a value.
   Key is attribute name.*/
 }
 ```
@@ -1164,7 +1164,7 @@ Each component type has its own object structure.
 ```javascript
 {
   type: 'caseTable',
-  name: /*{String}. Must be unique. */,
+  name: /*{String}. Must be unique, and is settable only at create time. */,
   title: /*{String} Optional. Displayed in graph titlebar. If omitted, graph name is used. */,
   dimensions: {
     width: /* {Number} in pixels*/,
@@ -1180,7 +1180,7 @@ Each component type has its own object structure.
 ```javascript
 {
   type: 'map',
-  name: /*{String}. Must be unique. */,
+  name: /*{String}. Must be unique, and is settable only at create time. */,
   title: /*{String} Optional. Displayed in graph titlebar. If omitted, graph name is used. */,
   dimensions: {
     width: /* {Number} in pixels*/,
@@ -1196,15 +1196,14 @@ Each component type has its own object structure.
 
 ```javascript
 {
-  type: 'caseTable',
-  name: /*{String}. Must be unique. */,
+  type: 'slider',
+  name: /*{String}. Must be unique, and is settable only at create time. */,
   title: /*{String} Optional. Displayed in graph titlebar. If omitted, graph name is used. */,
   dimensions: {
     width: /* {Number} in pixels*/,
     height: /* {Number in pixels */
   },
   position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
-  dataContext: /* {String} Name of a data context */
 }
 ```
 
@@ -1220,7 +1219,6 @@ Each component type has its own object structure.
     height: /* {Number in pixels. Not settable. */
   },
   position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
-  dataContext: /* {String} Name of a data context */
 }
 ```
 
@@ -1236,7 +1234,6 @@ Each component type has its own object structure.
     height: /* {Number in pixels */
   },
   position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
-  dataContext: /* {String} Name of a data context */
   value: /*{Number}. Default is 1. This is the value used in formulas that refer to the slider
         by name.*/
 }
@@ -1254,7 +1251,6 @@ Each component type has its own object structure.
     height: /* {Number in pixels */
   },
   position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
-  dataContext: /* {String} Name of a data context */
 }
 ```
 
@@ -1369,11 +1365,11 @@ Tells CODAP to stream a given string. A logAction can only be created, not updat
 
 ```javascript
 {
-  formatStr: /* Format string for the log statement. Use %@ for replaceable 
-  parameters. The format string follows SproutCore string format conventions, 
-  so %@1 can be used for specific identification. E.g. 'Launched rocket with 
+  formatStr: /* Format string for the log statement. Use %@ for replaceable
+  parameters. The format string follows SproutCore string format conventions,
+  so %@1 can be used for specific identification. E.g. 'Launched rocket with
   %@ engine toward %@' */,
-  replaceArgs: /* [*] An array of values used to replace %@ instances in 
+  replaceArgs: /* [*] An array of values used to replace %@ instances in
   formatStr. E.g. ['red', 'satellite']*/
 }
 ```
