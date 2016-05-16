@@ -22,9 +22,9 @@ CODAP utilizes the SproutCore framework which requires Ruby 1.9.2+ for its build
 $ rvm install 1.9.3
 ```
 
-2. Install SproutCore 1.9.2
+2. Install SproutCore 1.11
 
-    $ gem install sproutcore -v 1.9.2
+    $ gem install sproutcore -v 1.11
 
 3. Get the CODAP Source
 
