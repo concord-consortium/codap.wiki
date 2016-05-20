@@ -23,22 +23,22 @@
       - [Example: data context create](#example-data-context-create)
       - [Example: dataContext update](#example-datacontext-update)
       - [Example: dataContext get](#example-datacontext-get)
-      - [Example: dataContext get list](#example-datacontext-get-list)
       - [Example: dataContext delete](#example-datacontext-delete)
+      - [Example: get dataContext list](#example-get-datacontext-list)
     - [Collections](#collections)
       - [The collection object](#the-collection-object)
       - [Example: collection create](#example-collection-create)
       - [Example: collection update](#example-collection-update)
       - [Example: collection get](#example-collection-get)
-      - [Example: collection get list](#example-collection-get-list)
       - [Example: collection delete](#example-collection-delete)
+      - [Example: collection list get](#example-collection-list-get)
     - [Attributes](#attributes)
       - [The attribute object](#the-attribute-object)
       - [Example: attribute create](#example-attribute-create)
       - [Example: attribute update](#example-attribute-update)
       - [Example: attribute get](#example-attribute-get)
-      - [Example: attribute get list](#example-attribute-get-list)
       - [Example: attribute delete](#example-attribute-delete)
+      - [Example: attribute list get](#example-attribute-list-get)
     - [Cases](#cases)
       - [The case object](#the-case-object)
       - [Example: case create](#example-case-create)
@@ -257,17 +257,35 @@ Command objects generally look like this:
  more instances of the named object. For update, passes an object fragment
 with changed values.
 
+Generally, 'create' and 'update' requests require a 'values' property, and 
+'get' and 'delete' requests do not.
+
 Response objects look like this:
 
 ```javascript
 {
   success: true,
-  values:
+  values: {
+    
+  }
 }
 ```
 
   * **success**: a boolean indicating whether the action completed successfully.
   * **values**: Optional. For get requests, will return the requested object(s).
+
+Generally, a success value will always be provided. 'Create' requests will 
+return identifying information about the objects created. 'Get' requests will
+return a copy of the current state of the object. It will have a high degree 
+of resemblance to the corresponding section of a CODAP document.
+
+Often the API provides a list resource parallel to the principal object types.
+These are, naturally enough, named by appending 'List' to the base type. For 
+example, the list resource for the DataContext base type is DataContextList 
+and the list resource for the Attribute base type is AttributeList. List 
+resources are provided as as a basic query capability. They generally only 
+support the 'get' action, and they will return only identifying properties 
+of the objects.
 
 ### InteractiveFrames
 
@@ -278,7 +296,7 @@ Data Interactive's component, causing the Data Interactive to be deleted.
 
 **Supported Operations**: update, get, delete
 
-**Resource Name**: 'doc.interactiveFrame'
+**Resource Name**: 'interactiveFrame'
 
 #### The interactiveFrame object
 
@@ -288,8 +306,8 @@ Data Interactive's component, causing the Data Interactive to be deleted.
   title: /* {String} Settable and modifiable by the interactive, that will appear in the interactive's titlebar */
   version: /* {String} Settable and modifiable by the interactive, that will appear right-justified in the interactive's titlebar */
   dimensions: { /* Defines the dimensions of the interactive's screen real estate. */
-    width: {Number in pixels},
-    height: {Number in pixels}
+    width: {Number} in pixels,
+    height: {Number} in pixels
   }
 }
 ```
@@ -304,7 +322,7 @@ Send:
     resource: 'interactiveFrame'
   },
   values: {
-    title: DataCard,
+    title: 'DataCard',
     version: 1.0,
     dimensions: {
       width: 320,
@@ -327,7 +345,7 @@ Send:
 ```JavaScript
 {
   action: 'get',
-  resource: interactiveFrame
+  resource: 'interactiveFrame'
 }
 
 ```
@@ -336,8 +354,8 @@ Receive:
 {
   success: true,
   values: {
-    title: DataCard,
-    version: 1.0,
+    title: 'DataCard',
+    version: '1.0',
     dimensions: {
       width: 320,
       height: 240
@@ -355,7 +373,7 @@ Send:
 ```JavaScript
 {
   action: 'delete',
-  resource: interactiveFrame
+  resource: 'interactiveFrame'
 }
 ```
 
@@ -368,21 +386,27 @@ Receive:
 
 ### DataContexts
 
-Specifies the properties of the set of collections in a hierarchy. An interactive may create more than one data context.
-A data context will be created by default for each data interactive, it will be named
+Specifies the properties of the set of collections that are organized in a 
+hierarchy. An interactive may create more than one data context.
+A data context will be created by default for each data interactive. This 
+resource can be referred to by the name dataContext without brackets.
 
 **Supported Operations**: create, update, get, delete
 
-**Resource Name**: 'doc.dataContext[name]'
+**Resource Name**: 'dataContext[name]' or 'dataContext' to refer to the 
+default data context.
 
 #### The dataContext object
-```javascript
+```
 {
   values: {
-    name: /* {String} A unique string by which the interactive will refer to this datacontext. Once set, is cannot be changed.*/
-    title: /* {String} Optional string to be used as the title of the case table for this data context. If not provided, _name_ will be displayed.*/
+    name: /* {String} A unique string by which the interactive will refer to 
+            this data context. Once set, is cannot be changed.*/
+    title: /* {String} Optional string to be used as the title of the case table 
+            for this data context. If not provided, _name_ will be displayed.*/
     description: /* {String} Currently not used but may be displayed in the future. */
-    collections: /* {Object} Optional specification of collections. (See below for object definition. ) */
+    collections: /* {Object} Collections contained by the data context. (See 
+            below for object definition. ) */
   }
 }
 ```
@@ -397,9 +421,9 @@ Send:
 ```JavaScript
 {
   action: 'create',
-  resource: 'doc.dataContext',
+  resource: 'dataContext',
   values: {
-    name: 'DataCard2',
+    name: 'DataSet2',
     title: 'A second data set'
   }
 }
@@ -410,8 +434,7 @@ Receive:
   success: true,
   values: {
     id: 2,
-    name: 'DataCard2',
-    title: 'A second data set'
+    name: 'DataSet2'
   }
 }
 ```
@@ -425,7 +448,7 @@ Send:
 ```JavaScript
 {
   action: 'update',
-  resource: 'doc.dataContext[DataCard2]',
+  resource: 'dataContext[DataCard2]', /* or 'dataContext' to update default */
   values: {
     title: 'A new title for the data set'
   }
@@ -445,7 +468,7 @@ Send:
 ```JavaScript
 {
   action: 'get',
-  resource: 'doc.dataContext[DataCard2]'
+  resource: 'dataContext[DataCard2]'  /* or 'dataContext' to get default */
 }
 ```
 Receive:
@@ -459,12 +482,32 @@ Receive:
   }
 }
 ```
-#### Example: dataContext get list
+#### Example: dataContext delete
+Notes:
+  * The named data context will be removed from CODAP and all its associated
+data.
+
+Send:
+```JavaScript
+{
+  action: 'delete',
+  resource: 'dataContext[DataCard]'
+}
+```
+
+Receive:
+```JavaScript
+{
+  success: true
+}
+```
+
+#### Example: get dataContext list
 Send:
 ```JavaScript
 {
   action: 'get',
-  resource: 'doc.dataContext'
+  resource: 'dataContextList'
 }
 ```
 
@@ -486,26 +529,6 @@ Receive:
 }
 ```
 
-#### Example: dataContext delete
-Notes:
-  * The named data context will be removed from CODAP and all its associated
-data.
-
-Send:
-```JavaScript
-{
-  action: 'delete',
-  resource: 'doc.dataContext[DataCard]'
-}
-```
-
-Receive:
-```JavaScript
-{
-  success: true
-}
-```
-
 ### Collections
 
 A collection is a set of cases with a particular group of attributes.
@@ -517,7 +540,8 @@ child cases in the child collection.
 
 **Supported Operations**: create, update, get, delete
 
-**Resource Name**: 'doc.dataContext[name].collection[name]'
+**Resource Name**: 'dataContext[name].collection[name]' or 'collection[name]'
+ for the default dataContext.
 
 #### The collection object
 
@@ -542,18 +566,18 @@ child cases in the child collection.
 Notes:
 
   * Collection name must be unique within the data context.
-  * All collections are assumed to be created within the same data context.
-  * Collection attributes can be specified within this request or later in a
+  * Collection attributes can be specified within this request or, later, in a
   separate request.
   * A collection hierarchy is a strict hierarchy, so each collection can have
-  at most one parent and child and every collection for each data context is
+  at most one parent and child and every collection for a data context is
   in the hierarchy.
 
 Send:
 ```JavaScript
 {
   action: 'create',
-  resource: 'doc.dataContext[DataCard2].collections',
+  resource: 'dataContext[DataCard2].collection', /* or 'collection'
+                                            for the default dataContext */
   values: [{
       name: 'People',
       title: 'Data about People',
@@ -587,7 +611,8 @@ Send:
 ```JavaScript
 {
   action: 'update',
-  resource: 'doc.dataContext[DataCard2].collections[People]',
+  resource: 'dataContext[DataCard2].collection[People]', /* or 
+                            'collection[People]' for the default dataContext */
   values: {
     title: 'Students'
     labels: {
@@ -611,7 +636,8 @@ Send:
 ```JavaScript
 {
   action: 'get',
-  resource: 'doc.dataContext[DataCard2].collections[People]'
+  resource: 'dataContext[DataCard2].collections[People]' /* or 
+                            'collection[People]' for the default dataContext */
 }
 ```
 
@@ -631,13 +657,31 @@ Receive:
 }
 ```
 
-#### Example: collection get list
+#### Example: collection delete
+
+Send:
+```JavaScript
+{
+  action: 'delete',
+  resource: 'dataContext[DataCard].collections[People]'
+}
+```
+
+Receive:
+```JavaScript
+{
+  success: true,
+}
+```
+
+#### Example: collection list get 
 
 Send:
 ```JavaScript
 {
   action: 'get',
-  resource: 'doc.dataContext[DataCard2].collections'
+  resource: 'dataContext[DataCard2].collectionList' /* or 'collectionList' for 
+                                                    the default dataContext */
 }
 ```
 
@@ -654,42 +698,34 @@ Receive:
 }
 ```
 
-#### Example: collection delete
-
-Send:
-```JavaScript
-{
-  action: 'delete',
-  resource: 'doc.dataContext[DataCard].collections[People]'
-}
-```
-
-Receive:
-```JavaScript
-{
-  success: true,
-}
-```
-
 ### Attributes
 
-Adds an attribute to a specified collection. Attributes are typed properties of
-cases. They may be numeric, categorical, or have a number of other data types.
-
+Attributes are typed properties of cases. 
+They may be numeric or categorical (numbers or strings).
 
 **Supported Operations**: create, update, get, delete
 
-**Resource Name**: 'doc.dataContext[name].collection[name].attribute[name]'
+**Resource Name**: 'dataContext[name].collection[name].attribute[name]' or 
+            'collection[name].attribute[name]' for the default data context.
 
 #### The attribute object
 
 ```javascript
 {
-  	name: /* {String} Optional. If not specified, the name of an attribute is its name when created.*/
-    name: /* {String}. Attribute names must be unique within a collection. If attribute names are to be used in formulas, they should not have spaces in them.*/,
-    type: /* {'numeric' | 'categorical' | 'qualitative' | 'dateTime'} If not specified, CODAP will decide dynamically whether to treat the attribute as numeric or categorical based on the presence of non-null, non-numeric values.*/,
-    description: /* {String} that will appear in various situations when user hovers over attribute name.*/,
-    precision: /* {Number} specifying, for numeric attributes the number of digits to the right of the decimal point that will be displayed in case table.*/,
+  	name: /* {String} Optional. If not specified, the name of an attribute is 
+  	                its name when created.*/
+    name: /* {String}. Attribute names must be unique within a collection. 
+                    If attribute names are to be used in formulas, they should 
+                    not have spaces in them.*/,
+    type: /* {'numeric' | 'categorical'} If not 
+                    specified, CODAP will decide dynamically whether to treat 
+                    the attribute as numeric or categorical based on the 
+                    presence of non-null, non-numeric values.*/,
+    description: /* {String} that will appear in various situations when user 
+                    hovers over attribute name.*/,
+    precision: /* {Number} specifying, for numeric attributes the number of 
+                    digits to the right of the decimal point that will be 
+                    displayed in case table.*/,
     formula: /* {String} evaluated for each case*/,
     colormap: /* {Object}. See below.*/
 }
@@ -705,7 +741,8 @@ Send:
 ```JavaScript
 {
   action: 'create',
-  resource: 'doc.dataContext[DataCard2].collections[Measurements].attributes',
+  resource: 'dataContext[DataCard2].collections[Measurements].attribute', /* or 
+                  'collection[name].attribute' for the default data context */
   values: [ {
       name: 'sampleDate',
       title: 'date of sample',
@@ -747,7 +784,9 @@ Send:
 ```JavaScript
 {
   action: 'update',
-  resource: 'doc.dataContext[DataCard2].collections[People].attributes[Height]',
+  resource: 'dataContext[DataCard2].collections[People].attribute[Height]', 
+                                /* or 'collection[name].attribute[Height]' for 
+                                    the default data context */
   values: {
       precision: 2,
     }
@@ -760,7 +799,7 @@ Receive:
 {
   success: true,
   values: {
-      id: 8,
+      guid: 8,
       name: 'Height',
       title: 'Height',
       type: 'numeric',
@@ -776,7 +815,9 @@ Send:
 ```JavaScript
 {
   action: 'get',
-  resource: 'doc.dataContext[DataCard2].collections[People].attributes[Height]'
+  resource: 'dataContext[DataCard2].collections[People].attribute[Height]'
+                /* or 'collections[Measurements].attribute[Height]' for the
+                   default data context */
 }
 ```
 
@@ -785,7 +826,7 @@ Receive:
 {
   success: true,
   values: {
-      id: 8,
+      guid: 8,
       name: 'Height',
       title: 'Height',
       type: 'numeric',
@@ -796,13 +837,34 @@ Receive:
 }
 ```
 
-#### Example: attribute get list
+#### Example: attribute delete
+
+Send:
+```JavaScript
+{
+  action: 'delete',
+  resource: 'dataContext[DataCard].collections[Measurements].attribute[Flavor]'
+                /* or 'collections[Measurements].attribute[Flavor]' for the
+                 default data context */
+}
+```
+
+Receive:
+```JavaScript
+{
+  success: true
+}
+```
+
+#### Example: attribute list get
 
 Send:
 ```JavaScript
 {
   action: 'get',
-  resource: 'doc.dataContext[DataCard2].collections[Measurements].attributes'
+  resource: 'dataContext[DataCard2].collections[Measurements].attributeList' 
+                /* or 'collections[Measurements].attributeList' for the default
+                   data context */
 }
 ```
 
@@ -821,41 +883,26 @@ Receive:
 }
 ```
 
-#### Example: attribute delete
-
-Send:
-```JavaScript
-{
-  action: 'delete',
-  resource: 'doc.dataContext[DataCard].collections[Measurements].attributes[Flavor]'
-}
-```
-
-Receive:
-```JavaScript
-{
-  success: true
-}
-```
-
 ### Cases
 
 A case is an item which can be characterized by some knowable attributes.
 It may be a thing that can be measured and described, or it may be an event or
-happening. A case may describe the characteristics of an aggregate or it may be
+observation. A case may describe the characteristics of an aggregate or it 
+may be
 an individual member of a larger aggregate.
 
 
-**Supported Operations**: create, update, get, delete
+**Supported Operations**: create
 
-**Resource Name**: 'doc.dataContext[name].collection[name].case[id]'
+**Resource Name**: 'dataContext[name].collection[name].case' or 
+            'collection[name].case' for the default data context.
 
 
 #### The case object
 
 ```javascript
 {
-  parent: ,/* {String} Case selector */
+  parent: /* {String} Case selector */
   values: /* {Object} key/value pairs, one for each attribute that gets a value.
   Key is attribute name.*/
 }
@@ -870,7 +917,7 @@ Send:
 ```JavaScript
 {
   action: 'create',
-  resource: 'doc.dataContext[DataCard2].collections[Measurements].cases',
+  resource: 'dataContext[DataCard2].collections[Measurements].cases',
   values:[
     {
       parent: 12,
@@ -914,7 +961,7 @@ Send:
 ```JavaScript
 {
   action: 'update',
-  resource: 'doc.dataContext[DataCard2].collections[People].cases[15]',
+  resource: 'dataContext[DataCard2].collections[People].cases[15]',
   values: {
     values: {
       Favorite: 'Chocolate',
@@ -933,7 +980,7 @@ Send:
 ```JavaScript
 {
   action: 'get',
-  resource: 'doc.dataContext[DataCard2].collections[People].cases[15]'
+  resource: 'dataContext[DataCard2].collections[People].cases[15]'
 }
 ```
 Receive:
@@ -955,7 +1002,7 @@ Send:
 ```JavaScript
 {
   action: 'get',
-  resource: 'doc.dataContext[DataCard2].collections[Measurements].cases'
+  resource: 'dataContext[DataCard2].collections[Measurements].cases'
 }
 ```
 Receive:
@@ -973,7 +1020,7 @@ Send:
 ```JavaScript
 {
   action: 'delete',
-  resource: 'doc.dataContext[DataCard].collections[Measurements].cases[15]'
+  resource: 'dataContext[DataCard].collections[Measurements].cases[15]'
 }
 ```
 
@@ -996,7 +1043,7 @@ Values encountered without corresponding colormap properties are placed at the e
 
 **Supported Operations**: create, update, get, delete
 
-**Resource Name**: 'doc.dataContext[name].collection[name].attribute[name]
+**Resource Name**: 'dataContext[name].collection[name].attribute[name]
 .colormap'
 
 #### The colormap object
@@ -1021,7 +1068,7 @@ Send:
 ```JavaScript
 {
   action: 'create',
-  resource: 'doc.dataContext[DataCard2].collections[Measurements].attributes[Flavor].colormap',
+  resource: 'dataContext[DataCard2].collections[Measurements].attributes[Flavor].colormap',
   values: {
     categoryColors: {
       Vanilla: 'white',
@@ -1056,7 +1103,7 @@ Send:
 ```JavaScript
 {
   action: 'create',
-  resource: 'doc.dataContext[DataCard2].collections[Measurements].attributes[Height].colormap',
+  resource: 'dataContext[DataCard2].collections[Measurements].attributes[Height].colormap',
   values: {
     attributeColor: blue,
     blockDisplayOfEmptyCategories: false
@@ -1081,7 +1128,7 @@ Send:
 {
   action: 'update',
   what: {
-    resource: 'doc.dataContext[DataCard2].collections[People].attributes[Height].colormap'
+    resource: 'dataContext[DataCard2].collections[People].attributes[Height].colormap'
   }
   values: {
     blockDisplayOfEmptyCategories: false
@@ -1099,7 +1146,7 @@ Send:
 ```JavaScript
 {
   action: 'get',
-  resource: 'doc.dataContext[DataCard2].collections[People].attributes[Height].colormap'
+  resource: 'dataContext[DataCard2].collections[People].attributes[Height].colormap'
 }
 ```
 Receive:
@@ -1118,7 +1165,7 @@ Send:
 ```JavaScript
 {
   action: 'delete',
-  resource: 'doc.dataContext[DataCard].collections[Measurements].attributes[Flavor].colormap'
+  resource: 'dataContext[DataCard].collections[Measurements].attributes[Flavor].colormap'
 }
 ```
 
@@ -1139,7 +1186,7 @@ Each component type has its own object structure.
 
 **Supported Operations**: create, update, get, delete
 
-**Resource Name**: 'doc.component[name]'
+**Resource Name**: 'component[name]'
 
 
 #### The graph object
@@ -1263,7 +1310,7 @@ Send:
 ```javascript
 {
   action: 'create',
-  resource: 'doc.component',
+  resource: 'component',
   values: {
     type: 'graph',
     name: 'HeightAge',
@@ -1293,7 +1340,7 @@ Send:
 ```javascript
 {
   action: 'update',
-  resource: 'doc.component[myMap]',
+  resource: 'component[myMap]',
   values: {
 	  legendAttribute: 'Height'
   }
@@ -1315,7 +1362,7 @@ Send:
 ```javascript
 {
   action: 'get',
-  resource: 'doc.component[myTable]',
+  resource: 'component[myTable]',
 }
 ```
 
@@ -1344,7 +1391,7 @@ Send:
 ```javascript
 {
   action: 'delete',
-  resource: 'doc.component[mySlider]',
+  resource: 'component[mySlider]',
 }
 ```
 
