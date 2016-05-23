@@ -12,9 +12,8 @@
     - [Required Dependencies](#required-dependencies)
     - [Establishing a IFramePhone link to CODAP](#establishing-a-iframephone-link-to-codap)
     - [Names, IDs, and Titles](#names-ids-and-titles)
-  - [Data Interactive-Initiated Commands](#data-interactive-initiated-commands)
+  - [Data Interactive-Initiated Actions](#data-interactive-initiated-actions)
     - [InteractiveFrames](#interactiveframes)
-      - [The interactiveFrame object](#the-interactiveframe-object)
       - [Example: interactiveFrame update](#example-interactiveframe-update)
       - [Example: interactiveFrame get](#example-interactiveframe-get)
       - [Example: interactiveFrame delete](#example-interactiveframe-delete)
@@ -44,8 +43,8 @@
       - [Example: case create](#example-case-create)
       - [Example: case update](#example-case-update)
       - [Example: case get](#example-case-get)
-      - [Example: case get list](#example-case-get-list)
       - [Example: case delete](#example-case-delete)
+      - [Example: case get list](#example-case-get-list)
     - [SelectionLists](#selectionlists)
     - [Components](#components)
       - [The graph object](#the-graph-object)
@@ -64,6 +63,14 @@
       - [The logAction object](#the-logaction-object)
       - [Example: create logAction](#example-create-logaction)
     - [UndoChangeNotices](#undochangenotices)
+  - [CODAP-Initiated Actions](#codap-initiated-actions)
+    - [interactiveState](#interactivestate)
+      - [The interativeState object](#the-interativestate-object)
+      - [Example: interactiveState update](#example-interactivestate-update)
+      - [Example: interactiveState get](#example-interactivestate-get)
+    - [undoChangeNotice](#undochangenotice)
+    - [appChangeNotice](#appchangenotice)
+    - [dataContextChangeNotice](#datacontextchangenotice)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -227,7 +234,7 @@ Titles are generally mutable. Titles are arbitrary strings. The title
 employed whereever the object is referred to in the user interface, but, if
 absent, the name will be used.
 
-## Data Interactive-Initiated Commands
+## Data Interactive-Initiated Actions
 
 The command-specific arguments are documented by example in the sections
 below.
@@ -236,7 +243,7 @@ Command objects generally look like this:
 ```javascript
 {
   action: 'create',
-  resource: 'doc.component',
+  resource: 'component',
   values: {
     type: 'graph',
     name: 'myGraph',
@@ -1333,3 +1340,143 @@ Tells CODAP to stream a given string. A logAction can only be created, not updat
 ```
 
 ### UndoChangeNotices
+
+## CODAP-Initiated Actions
+
+The IFramePhone-based API is entirely symmetric.
+It is a full duplex channel.
+The mechanism for CODAP-initiated actions is the same as for
+Data Interactive-initiated actions.
+The request is encapsulated in a command object,
+and the requester receives replies asynchronously through a callback.
+
+The Data Interactive should register a dispatch function by providing it as an argument when initiating IFramePhone. Like this:
+
+```javascript
+this.codapPhone = new iframePhone.IframePhoneRpcEndpoint(requestHandler, 
+        "codap-game", window.parent);
+```
+Here, 'requestHandler' is a function that will be called to handle requests from 
+CODAP. As with the Data Interactive to CODAP request traffic, the payload 
+of the CODAP to Data Interactive requests is a serializable object of the same form. 
+The object will have an 'action' and 'resource' field, and may have a 'values' 
+field. The payload of the response from the Data Interactive should consist of a 
+serializable object with a 'success' field and possibly a 'values field.
+
+```javascript
+{
+  action: 'update',
+  resource: 'interactiveState',
+  values: {
+    // some blob
+  }
+}
+```
+
+The form of the callback function might look like this:
+
+```javascript
+function requestHandler( iCommand, callback) {
+  switch( iCommand.resource) {
+    case 'interactiveState':
+      if (iCommand.action = 'get') {
+        callback(cartGame.model.saveState());
+      } else if (iComman.action = 'update') {
+        callback(cartGame.model.restoreState( iCommand.args &&
+            iCommand.args.state));
+      }
+      break;
+    case 'undoChangeNotice':
+      // ...
+      break;
+    default:
+      callback({success: false});
+  }
+}
+```
+We see that the requestHandler function is passed a callback.
+It should be called with the results of executing the command handler.
+
+If the Data Interactive has persistent state,
+it should implement a request handler that dispatches to implementation of
+saveState and restoreState functions.
+If it does not have persistent state,
+it need not implement a request handler at this time.
+The requests from CODAP will be ignored.
+
+Likewise, if the data interactive does not support exchange of other resources, 
+it can ignore these actions as well.
+
+### interactiveState
+
+The interactiveState is an arbitrary JSON object defined by the Data 
+Interactive. It is requested by CODAP when CODAP wishes to save the state of the
+entire CODAP application and is sent back to the interactive when a document
+is activated after the Data Interactive has initiated communication with CODAP.
+
+**Supported Operations**: update, get
+
+**Resource Selector Patterns**: 
+
+  * _'interactiveState'_ (update, get)
+
+#### The interativeState object
+
+As stated above, the object exchanged as the interactiveState is an object 
+defined by the Data Interactive. It must be serializable. That is, it must be
+capable of being stringified to JSON.
+
+#### Example: interactiveState update 
+
+Notes:
+
+* Occurs immediately after an IFramePhone connection is established with CODAP.
+
+CODAP Sends:
+```javascript
+{
+  action: 'update',
+  resource: 'interactiveState',
+  values: {
+    // some blob
+  }
+}
+```
+
+Data Interactive Sends:
+```javascript
+{
+  success: true
+}
+```
+
+#### Example: interactiveState get
+
+Notes:
+
+* Occurs when CODAP is about to save its application state as a document.
+
+CODAP Sends:
+```javascript
+{
+  action: 'get',
+  resource: 'interactiveState',
+}
+```
+
+Data Interactive Sends:
+```javascript
+{
+  success: true
+  values: {
+    // an arbitrary blob
+  }
+}
+```
+
+### undoChangeNotice
+
+### appChangeNotice
+
+### dataContextChangeNotice
+
