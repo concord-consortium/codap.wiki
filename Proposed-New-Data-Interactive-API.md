@@ -46,13 +46,7 @@
       - [Example: case get](#example-case-get)
       - [Example: case get list](#example-case-get-list)
       - [Example: case delete](#example-case-delete)
-    - [Colormaps](#colormaps)
-      - [The colormap object](#the-colormap-object)
-      - [Example: colormap create for category attribute](#example-colormap-create-for-category-attribute)
-      - [Example: colormap create for numeric attribute](#example-colormap-create-for-numeric-attribute)
-      - [Example: colormap update](#example-colormap-update)
-      - [Example: colormap get](#example-colormap-get)
-      - [Example: colormap delete](#example-colormap-delete)
+    - [SelectionLists](#selectionlists)
     - [Components](#components)
       - [The graph object](#the-graph-object)
       - [The caseTable object](#the-casetable-object)
@@ -65,10 +59,11 @@
       - [Example: update map component](#example-update-map-component)
       - [Example: get caseTable component](#example-get-casetable-component)
       - [Example: delete slider component](#example-delete-slider-component)
+    - [Globals](#globals)
     - [LogActions](#logactions)
       - [The logAction object](#the-logaction-object)
       - [Example: create logAction](#example-create-logaction)
-- [](#)
+    - [UndoChangeNotices](#undochangenotices)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -296,11 +291,13 @@ Data Interactive's component, causing the Data Interactive to be deleted.
 
 **Supported Operations**: update, get, delete
 
-**Resource Name**: 'interactiveFrame'
+**Resource Selector Patterns**: 
 
+  * _'interactiveFrame'_ (update, get, delete)
+  
 #### The interactiveFrame object
 
-```JavaScript
+```javascript
 {
   name: /* {String} The name of the interactive frame, will be synthesized by codap from the data interactive url. */
   title: /* {String} Settable and modifiable by the interactive, that will appear in the interactive's titlebar */
@@ -315,12 +312,10 @@ Data Interactive's component, causing the Data Interactive to be deleted.
 #### Example: interactiveFrame update
 
 Send:
-```JavaScript
+```javascript
 {
   action: 'update',
-  what: {
-    resource: 'interactiveFrame'
-  },
+  resource: 'interactiveFrame',
   values: {
     title: 'DataCard',
     version: 1.0,
@@ -333,7 +328,7 @@ Send:
 ```
 
 Receive:
-```JavaScript
+```javascript
 {
   success: true
 }
@@ -342,7 +337,7 @@ Receive:
 #### Example: interactiveFrame get
 
 Send:
-```JavaScript
+```javascript
 {
   action: 'get',
   resource: 'interactiveFrame'
@@ -350,7 +345,7 @@ Send:
 
 ```
 Receive:
-```JavaScript
+```javascript
 {
   success: true,
   values: {
@@ -370,7 +365,7 @@ Notes:
   * Will cause the Data Interactive's component to be removed from CODAP, so the data interactive will cease to be. Use with care.
 
 Send:
-```JavaScript
+```javascript
 {
   action: 'delete',
   resource: 'interactiveFrame'
@@ -378,7 +373,7 @@ Send:
 ```
 
 Receive:
-```JavaScript
+```javascript
 {
   success: true,
 }
@@ -393,8 +388,12 @@ resource can be referred to by the name dataContext without brackets.
 
 **Supported Operations**: create, update, get, delete
 
-**Resource Name**: 'dataContext[name]' or 'dataContext' to refer to the 
-default data context.
+**Resource Selector Patterns**: 
+
+  * _dataContext_ (for create action or to refer to Data Interactive's default 
+  data context for update, get, and delete actions)
+  * _dataContext\[name]_ (update, get, delete)
+  * _dataContextList_ (get list)
 
 #### The dataContext object
 ```
@@ -418,7 +417,7 @@ Notes:
   collection object in the values property of the request. See below for the structure of the collection object.
 
 Send:
-```JavaScript
+```javascript
 {
   action: 'create',
   resource: 'dataContext',
@@ -429,7 +428,7 @@ Send:
 }
 ```
 Receive:
-```JavaScript
+```javascript
 {
   success: true,
   values: {
@@ -445,7 +444,7 @@ Notes:
   * The data context name, once created, cannot be changed.
 
 Send:
-```JavaScript
+```javascript
 {
   action: 'update',
   resource: 'dataContext[DataCard2]', /* or 'dataContext' to update default */
@@ -456,7 +455,7 @@ Send:
 ```
 
 Receive:
-```JavaScript
+```javascript
 {
   success: true
 }
@@ -465,14 +464,14 @@ Receive:
 #### Example: dataContext get
 
 Send:
-```JavaScript
+```javascript
 {
   action: 'get',
   resource: 'dataContext[DataCard2]'  /* or 'dataContext' to get default */
 }
 ```
 Receive:
-```JavaScript
+```javascript
 {
   success: true,
   values: {
@@ -488,7 +487,7 @@ Notes:
 data.
 
 Send:
-```JavaScript
+```javascript
 {
   action: 'delete',
   resource: 'dataContext[DataCard]'
@@ -496,7 +495,7 @@ Send:
 ```
 
 Receive:
-```JavaScript
+```javascript
 {
   success: true
 }
@@ -504,7 +503,7 @@ Receive:
 
 #### Example: get dataContext list
 Send:
-```JavaScript
+```javascript
 {
   action: 'get',
   resource: 'dataContextList'
@@ -512,7 +511,7 @@ Send:
 ```
 
 Receive:
-```JavaScript
+```javascript
 {
   success: true,
   values: [ {
@@ -540,8 +539,14 @@ child cases in the child collection.
 
 **Supported Operations**: create, update, get, delete
 
-**Resource Name**: 'dataContext[name].collection[name]' or 'collection[name]'
- for the default dataContext.
+**Resource Selector Patterns**: 
+  * _'collection'_ (create)
+  * _'collection\[name]'_ (update, get, delete of default data context's 
+  collections)
+  * _'collectionList'_ (get list)
+  * _'dataContext\[name].collection'_ (create)
+  * _'dataContext\[name].collection\[name]'_ (update, get, delete) 
+  * _'dataContext\[name].collectionList'_ (get list) 
 
 #### The collection object
 
@@ -571,13 +576,13 @@ Notes:
   * A collection hierarchy is a strict hierarchy, so each collection can have
   at most one parent and child and every collection for a data context is
   in the hierarchy.
+  * The example creates a collection for the default data context.
 
 Send:
-```JavaScript
+```javascript
 {
   action: 'create',
-  resource: 'dataContext[DataCard2].collection', /* or 'collection'
-                                            for the default dataContext */
+  resource: 'collection', 
   values: [{
       name: 'People',
       title: 'Data about People',
@@ -596,7 +601,7 @@ Send:
 ```
 
 Receive:
-```JavaScript
+```javascript
 {
   success: true
 }
@@ -608,7 +613,7 @@ Notes:
   * The collection name, once created, cannot be changed.
 
 Send:
-```JavaScript
+```javascript
 {
   action: 'update',
   resource: 'dataContext[DataCard2].collection[People]', /* or 
@@ -624,7 +629,7 @@ Send:
 ```
 
 Receive:
-```JavaScript
+```javascript
 {
   success: true
 }
@@ -633,7 +638,7 @@ Receive:
 #### Example: collection get
 
 Send:
-```JavaScript
+```javascript
 {
   action: 'get',
   resource: 'dataContext[DataCard2].collections[People]' /* or 
@@ -642,7 +647,7 @@ Send:
 ```
 
 Receive:
-```JavaScript
+```javascript
 {
   success: true,
   values: {
@@ -660,7 +665,7 @@ Receive:
 #### Example: collection delete
 
 Send:
-```JavaScript
+```javascript
 {
   action: 'delete',
   resource: 'dataContext[DataCard].collections[People]'
@@ -668,7 +673,7 @@ Send:
 ```
 
 Receive:
-```JavaScript
+```javascript
 {
   success: true,
 }
@@ -677,7 +682,7 @@ Receive:
 #### Example: collection list get 
 
 Send:
-```JavaScript
+```javascript
 {
   action: 'get',
   resource: 'dataContext[DataCard2].collectionList' /* or 'collectionList' for 
@@ -686,13 +691,21 @@ Send:
 ```
 
 Receive:
-```JavaScript
+```javascript
 {
   success: true,
   values: {
     [
-      'People',
-      'Measurements'
+      {
+        id: 45,
+        name: 'People',
+        title: 'People',
+      },
+      { 
+        id: 46,
+        name: 'Measurements',
+        title: 'Measurements',
+      }
     ]
   }
 }
@@ -705,8 +718,15 @@ They may be numeric or categorical (numbers or strings).
 
 **Supported Operations**: create, update, get, delete
 
-**Resource Name**: 'dataContext[name].collection[name].attribute[name]' or 
-            'collection[name].attribute[name]' for the default data context.
+**Resource Selector Patterns**: 
+  * _'collection\[name].attribute'_ (create, for the default data context)
+  * _'collection\[name].attribute\[name]'_ (update, get, delete for the default
+   data context)
+  * _'collection\[name].attributeList'_ (get list)
+  * _'dataContext\[name].collection\[name].attribute'_ (create) 
+  * _'dataContext\[name].collection\[name].attribute\[name]'_ (update, get, 
+  delete)
+  * _'dataContext\[name].collection\[name].attributeList'_ (get list)
 
 #### The attribute object
 
@@ -738,7 +758,7 @@ Notes:
   * Attribute name must be unique within the _data context_.
 
 Send:
-```JavaScript
+```javascript
 {
   action: 'create',
   resource: 'dataContext[DataCard2].collections[Measurements].attribute', /* or 
@@ -769,7 +789,7 @@ Send:
 ```
 
 Receive:
-```JavaScript
+```javascript
 {
   success: true
 }
@@ -781,7 +801,7 @@ Notes:
   * The attribute name, once created, cannot be changed.
 
 Send:
-```JavaScript
+```javascript
 {
   action: 'update',
   resource: 'dataContext[DataCard2].collections[People].attribute[Height]', 
@@ -795,7 +815,7 @@ Send:
 ```
 
 Receive:
-```JavaScript
+```javascript
 {
   success: true,
   values: {
@@ -812,7 +832,7 @@ Receive:
 
 #### Example: attribute get
 Send:
-```JavaScript
+```javascript
 {
   action: 'get',
   resource: 'dataContext[DataCard2].collections[People].attribute[Height]'
@@ -822,7 +842,7 @@ Send:
 ```
 
 Receive:
-```JavaScript
+```javascript
 {
   success: true,
   values: {
@@ -840,7 +860,7 @@ Receive:
 #### Example: attribute delete
 
 Send:
-```JavaScript
+```javascript
 {
   action: 'delete',
   resource: 'dataContext[DataCard].collections[Measurements].attribute[Flavor]'
@@ -850,7 +870,7 @@ Send:
 ```
 
 Receive:
-```JavaScript
+```javascript
 {
   success: true
 }
@@ -859,7 +879,7 @@ Receive:
 #### Example: attribute list get
 
 Send:
-```JavaScript
+```javascript
 {
   action: 'get',
   resource: 'dataContext[DataCard2].collections[Measurements].attributeList' 
@@ -869,7 +889,7 @@ Send:
 ```
 
 Receive:
-```JavaScript
+```javascript
 {
   success: true,
   values: {
@@ -892,10 +912,16 @@ may be
 an individual member of a larger aggregate.
 
 
-**Supported Operations**: create
+**Supported Operations**: create, update, get, delete
 
-**Resource Name**: 'dataContext[name].collection[name].case' or 
-            'collection[name].case' for the default data context.
+**Resource Selector Patterns**: 
+
+  * _'collection\[name].case'_ (create for the default data context).
+  * _collection\[name].caseByID\[id]'_ (get, update, delete)
+  * _collection\[name].caseByIndex\[id]'_ (get, update, delete)
+  * _'dataContext\[name].collection\[name].case'_ (create) 
+  * _'dataContext\[name].collection\[name].caseByID\[id]'_ (get, update, delete)
+  * _'dataContext\[name].collection\[name].caseByIndex\[id]'_ (get, update, delete)
 
 
 #### The case object
@@ -914,10 +940,10 @@ Notes:
 
 
 Send:
-```JavaScript
+```javascript
 {
   action: 'create',
-  resource: 'dataContext[DataCard2].collections[Measurements].cases',
+  resource: 'collection[Measurements].case',
   values:[
     {
       parent: 12,
@@ -940,7 +966,7 @@ Send:
 }
 ```
 Receive:
-```JavaScript
+```javascript
 {
   success: true,
   values: [
@@ -958,10 +984,10 @@ Effect: Updates a case.
 Notes:
 
 Send:
-```JavaScript
+```javascript
 {
   action: 'update',
-  resource: 'dataContext[DataCard2].collections[People].cases[15]',
+  resource: 'collection[People].caseByID[15]',
   values: {
     values: {
       Favorite: 'Chocolate',
@@ -970,21 +996,21 @@ Send:
 }
 ```
 Receive:
-```JavaScript
+```javascript
 {
   success: true
 }
 ```
 #### Example: case get
 Send:
-```JavaScript
+```javascript
 {
   action: 'get',
-  resource: 'dataContext[DataCard2].collections[People].cases[15]'
+  resource: 'collection[People].caseByID[15]'
 }
 ```
 Receive:
-```JavaScript
+```javascript
 {
   success: true,
   values: {
@@ -997,27 +1023,10 @@ Receive:
   }
 }
 ```
-#### Example: case get list
-Send:
-```JavaScript
-{
-  action: 'get',
-  resource: 'dataContext[DataCard2].collections[Measurements].cases'
-}
-```
-Receive:
-```JavaScript
-{
-  success: true,
-  values: {
-    [15, 16 ]
-  }
-}
-```
 #### Example: case delete
 
 Send:
-```JavaScript
+```javascript
 {
   action: 'delete',
   resource: 'dataContext[DataCard].collections[Measurements].cases[15]'
@@ -1025,156 +1034,37 @@ Send:
 ```
 
 Receive:
-```JavaScript
-{
-  success: true
-}
-```
-
-### Colormaps
-
-Adds a colormap to an attribute to a specified attribute. When used as part of
-create attribute action, the attribute is implied. Colors are specified as hex
-RGB color values or [color names](http://www.w3.org/TR/css3-color/#svg-color).
-In addition to specifying the color, a colormap also specifies the order in
-which categories belonging to an attribute will be displayed on a graph axis.
-Values encountered without corresponding colormap properties are placed at the end.
-
-
-**Supported Operations**: create, update, get, delete
-
-**Resource Name**: 'dataContext[name].collection[name].attribute[name]
-.colormap'
-
-#### The colormap object
 ```javascript
 {
-    attributeColor: /* {Color. For numeric legends, sets the hue displayed.*/,
-    categoryColors: /* {Object} Hash of category names and color values. E.g.
-        {Name of first category}: {Color}
-        {Name of second category}: {Color}
-        ...
-        {Name of last category}: {Color}
-    */
-    blockDisplayOfEmptyCategories: /* {Boolean} Default is true. If false, categories for which there are no values will still show up on categorical axes.*/
-}
-```
-
-#### Example: colormap create for category attribute
-
-Notes:
-
-Send:
-```JavaScript
-{
-  action: 'create',
-  resource: 'dataContext[DataCard2].collections[Measurements].attributes[Flavor].colormap',
-  values: {
-    categoryColors: {
-      Vanilla: 'white',
-      'Rocky Road': 'tan',
-      Chocolate: 'brown',
-    },
-    blockDisplayOfEmptyCategories: false
-  }
-}
-```
-
-Receive:
-```JavaScript
-{
-  success: true,
-  values: {
-      categoryColors: {
-        Vanilla: 'white',
-        'Rocky Road': 'tan',
-        Chocolate: 'brown',
-      },
-      blockDisplayOfEmptyCategories: false
-    }
-}
-```
-
-#### Example: colormap create for numeric attribute
-
-Notes:
-
-Send:
-```JavaScript
-{
-  action: 'create',
-  resource: 'dataContext[DataCard2].collections[Measurements].attributes[Height].colormap',
-  values: {
-    attributeColor: blue,
-    blockDisplayOfEmptyCategories: false
-  }
-}
-```
-
-Receive:
-```JavaScript
-{
   success: true
 }
 ```
-
-#### Example: colormap update
-Effect: Updates a colormap.
-
-Notes:
-
+#### Example: case get list
 Send:
-```JavaScript
-{
-  action: 'update',
-  what: {
-    resource: 'dataContext[DataCard2].collections[People].attributes[Height].colormap'
-  }
-  values: {
-    blockDisplayOfEmptyCategories: false
-  }
-}
-```
-Receive:
-```JavaScript
-{
-  success: true
-}
-```
-#### Example: colormap get
-Send:
-```JavaScript
+```javascript
 {
   action: 'get',
-  resource: 'dataContext[DataCard2].collections[People].attributes[Height].colormap'
+  resource: 'dataContext[DataCard2].collections[Measurements].caseList'
 }
 ```
 Receive:
-```JavaScript
+```javascript
 {
   success: true,
   values: {
-    attributeColor: blue,
-    blockDisplayOfEmptyCategories: true
+    [15, 16 ]
   }
 }
 ```
-#### Example: colormap delete
+### SelectionLists
 
-Send:
-```JavaScript
-{
-  action: 'delete',
-  resource: 'dataContext[DataCard].collections[Measurements].attributes[Flavor].colormap'
-}
-```
+This API is for managing selection of cases in CODAP.
 
-Receive:
-```JavaScript
-{
-  success: true
-}
-```
+**Supported Operations**: create, update, get
+
+**Resource Selection Patterns**: 
+  * _'dataContext\[name].selectionList'_ (create, update, get)
+  * _'selectionList'_ (create, update, get for default data context)
 
 ### Components
 
@@ -1186,7 +1076,9 @@ Each component type has its own object structure.
 
 **Supported Operations**: create, update, get, delete
 
-**Resource Name**: 'component[name]'
+**Resource Selection Patterns**: 
+  * _'component\[name]'_ (create, update, get, delete)
+  * _'componentList'_ (get)
 
 
 #### The graph object
@@ -1326,7 +1218,7 @@ Send:
 ```
 
 Receive:
-```JavaScript
+```javascript
 {
   success: true
 }
@@ -1348,7 +1240,7 @@ Send:
 ```
 
 Receive:
-```JavaScript
+```javascript
 {
   success: true,
 }
@@ -1367,7 +1259,7 @@ Send:
 ```
 
 Receive:
-```JavaScript
+```javascript
 {
   success: true,
   values: {
@@ -1396,11 +1288,13 @@ Send:
 ```
 
 Receive:
-```JavaScript
+```javascript
 {
   success: true
 }
 ```
+
+### Globals
 
 ### LogActions
 
@@ -1409,7 +1303,8 @@ Tells CODAP to stream a given string. A logAction can only be created, not updat
 
 **Supported Operations**: create
 
-**Resource Name**: 'logAction'
+**Resource Selector Patterns**: 
+  * _'logAction'_ (create)
 
 #### The logAction object
 
@@ -1437,4 +1332,4 @@ Tells CODAP to stream a given string. A logAction can only be created, not updat
 }
 ```
 
-#
+### UndoChangeNotices
