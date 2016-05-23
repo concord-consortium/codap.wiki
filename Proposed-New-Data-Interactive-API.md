@@ -14,6 +14,7 @@
     - [Names, IDs, and Titles](#names-ids-and-titles)
   - [Data Interactive-Initiated Actions](#data-interactive-initiated-actions)
     - [InteractiveFrames](#interactiveframes)
+      - [The interactiveFrame object](#the-interactiveframe-object)
       - [Example: interactiveFrame update](#example-interactiveframe-update)
       - [Example: interactiveFrame get](#example-interactiveframe-get)
       - [Example: interactiveFrame delete](#example-interactiveframe-delete)
@@ -46,6 +47,10 @@
       - [Example: case delete](#example-case-delete)
       - [Example: case get list](#example-case-get-list)
     - [SelectionLists](#selectionlists)
+      - [The selectionList object](#the-selectionlist-object)
+      - [Example: selectionList create](#example-selectionlist-create)
+      - [Example: selectionList update](#example-selectionlist-update)
+      - [Example: selectionList get](#example-selectionlist-get)
     - [Components](#components)
       - [The graph object](#the-graph-object)
       - [The caseTable object](#the-casetable-object)
@@ -301,7 +306,7 @@ Data Interactive's component, causing the Data Interactive to be deleted.
 **Resource Selector Patterns**: 
 
   * _'interactiveFrame'_ (update, get, delete)
-  
+
 #### The interactiveFrame object
 
 ```javascript
@@ -1072,6 +1077,89 @@ This API is for managing selection of cases in CODAP.
 **Resource Selection Patterns**: 
   * _'dataContext\[name].selectionList'_ (create, update, get)
   * _'selectionList'_ (create, update, get for default data context)
+
+#### The selectionList object
+
+The selectionList object is just an array of case ids. Cases may belong to
+different collections. Selection is inherited by the children of cases, so 
+more cases may be displayed in CODAP after the selectionList request is sent.
+
+```javascript
+[
+  25,
+  29,
+  30
+]
+```
+
+#### Example: selectionList create
+
+Send:
+```javascript
+{
+  action: 'create',
+  resource: 'dataContext\[name].selectionList',
+  values: [
+      25,
+      29,
+      30
+  ]
+}
+```
+
+Receive:
+```javascript
+{
+  success: true
+}
+```
+
+#### Example: selectionList update
+
+Notes
+  * selectionList update adds to the existing selection.
+  
+Send:
+```javascript
+{
+  action: 'update',
+  resource: 'dataContext\[name].selectionList',
+  values: [
+      25,
+      29,
+      30
+  ]
+}
+```
+
+Receive:
+```javascript
+{
+  success: true
+}
+```
+
+#### Example: selectionList get
+
+Send:
+```javascript
+{
+  action: 'get',
+  resource: 'dataContext\[name].selectionList'
+}
+```
+
+Receive:
+```javascript
+{
+  success: true,
+  values: [
+    25,
+    29,
+    30
+  ]
+}
+```
 
 ### Components
 
