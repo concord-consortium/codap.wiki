@@ -959,20 +959,20 @@ Send:
   values:[
     {
       parent: 12,
-      values: [
+      values: {
         SampleDate: '12/1/2015',
         Age: 12,
         Height: 66,
         Favorite: 'Vanilla'
-      ]
+      }
     }, {
       parent: 13,
-      values: [
+      values: {
         SampleDate: '12/1/2015',
         Age: 11,
         Height: 63,
         Favorite: 'Rocky Road'
-      ]
+      }
     }
   ]
 }
