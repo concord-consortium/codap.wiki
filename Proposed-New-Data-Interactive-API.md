@@ -68,14 +68,19 @@
       - [The logAction object](#the-logaction-object)
       - [Example: create logAction](#example-create-logaction)
     - [UndoChangeNotices](#undochangenotices)
+      - [The UndoChangeNotice object](#the-undochangenotice-object)
+      - [Example: UndoChangeNotice create](#example-undochangenotice-create)
   - [CODAP-Initiated Actions](#codap-initiated-actions)
     - [interactiveState](#interactivestate)
       - [The interativeState object](#the-interativestate-object)
-      - [Example: interactiveState update](#example-interactivestate-update)
       - [Example: interactiveState get](#example-interactivestate-get)
     - [undoChangeNotice](#undochangenotice)
-    - [appChangeNotice](#appchangenotice)
+      - [The UndoChangeNotice object](#the-undochangenotice-object-1)
+      - [Example: UndoChangeNotice create](#example-undochangenotice-create-1)
+    - [documentChangeNotice](#documentchangenotice)
     - [dataContextChangeNotice](#datacontextchangenotice)
+      - [The dataContextChangeNotice object](#the-datacontextchangenotice-object)
+      - [Example: dataContextChangeNotice create](#example-datacontextchangenotice-create)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -317,7 +322,9 @@ Data Interactive's component, causing the Data Interactive to be deleted.
   dimensions: { /* Defines the dimensions of the interactive's screen real estate. */
     width: {Number} in pixels,
     height: {Number} in pixels
-  }
+  },
+  savedState: /* {object} Content determined by data interactive, having been
+   saved in a prior response to CODAP interactiveState request */
 }
 ```
 
@@ -366,6 +373,9 @@ Receive:
     dimensions: {
       width: 320,
       height: 240
+    },
+    savedState: { 
+      currentContext: 'Mammals' 
     }
   }
 }
@@ -374,7 +384,8 @@ Receive:
 #### Example: interactiveFrame delete
 
 Notes:
-  * Will cause the Data Interactive's component to be removed from CODAP, so the data interactive will cease to be. Use with care.
+  * Will cause the Data Interactive's component to be removed from CODAP, so 
+    the data interactive will cease to be. Use with care.
 
 Send:
 ```javascript
@@ -387,7 +398,7 @@ Send:
 Receive:
 ```javascript
 {
-  success: true,
+  success: true
 }
 ```
 
@@ -395,8 +406,9 @@ Receive:
 
 Specifies the properties of the set of collections that are organized in a 
 hierarchy. An interactive may create more than one data context.
-A data context will be created by default for each data interactive. This 
-resource can be referred to by the name dataContext without brackets.
+A data context will be created by default for each data interactive at the 
+time it is first requested. The default data context can be referred to by 
+the name _dataContext_ without brackets.
 
 **Supported Operations**: create, update, get, delete
 
@@ -425,8 +437,9 @@ resource can be referred to by the name dataContext without brackets.
 #### Example: data context create
 
 Notes:
-  * The collections for a data context can be created with this command simply by providing the
-  collection object in the values property of the request. See below for the structure of the collection object.
+  * The collections for a data context can be created with this command simply 
+    by providing the collection object in the values property of the request. 
+    See below for the structure of the collection object.
 
 Send:
 ```javascript
@@ -436,6 +449,18 @@ Send:
   values: {
     name: 'DataSet2',
     title: 'A second data set'
+    collections: [ {
+      name: 'People',
+      title: 'Data about People',
+      labels: {
+        singleCase: 'person',
+        pluralCase: 'people'
+      },
+      attributes: [
+        { name: 'Name' },
+        { name: 'Age', type: 'numeric', precision: 0 }
+      ]
+    }]
   }
 }
 ```
@@ -454,6 +479,9 @@ Receive:
 
 Notes:
   * The data context name, once created, cannot be changed.
+  * Although collections can be created through the above 'create' action, they
+    cannot be updated through this dataContext 'update' action. Use the 
+    'update operation of the 'collection' object.
 
 Send:
 ```javascript
@@ -475,6 +503,12 @@ Receive:
 
 #### Example: dataContext get
 
+Notes:
+
+  * The get operation will return an object that contains any collections 
+    defined for the dataContext, and the collection attributes, but will not
+    contain any case data.
+
 Send:
 ```javascript
 {
@@ -489,14 +523,28 @@ Receive:
   values: {
     id: 2,
     name: 'DataCard2',
-    title: 'A new title for the data set'
+    title: 'A new title for the data set',
+    collections: [ {
+      name: 'People',
+      title: 'Data about People',
+      labels: {
+        singleCase: 'person',
+        pluralCase: 'people'
+      },
+      attributes: [
+        { name: 'Name' },
+        { name: 'Age', type: 'numeric', precision: 0 }
+      ]
+    }]
   }
 }
 ```
 #### Example: dataContext delete
+
 Notes:
-  * The named data context will be removed from CODAP and all its associated
-data.
+
+  * The named data context will be removed from CODAP with all its 
+    collections and thier associated attributes and case data.
 
 Send:
 ```javascript
@@ -514,6 +562,11 @@ Receive:
 ```
 
 #### Example: get dataContext list
+
+Notes: 
+
+  * Will return identifying properties for each dataContext.
+
 Send:
 ```javascript
 {
@@ -584,11 +637,16 @@ Notes:
 
   * Collection name must be unique within the data context.
   * Collection attributes can be specified within this request or, later, in a
-  separate request.
+    separate request.
   * A collection hierarchy is a strict hierarchy, so each collection can have
-  at most one parent and child and every collection for a data context is
-  in the hierarchy.
+    at most one parent and child and every collection for a data context is
+    in the hierarchy with no cycles.
   * The example creates a collection for the default data context.
+  * The values property can contain either a single collection or an array of
+   collections. If an array is specified, they should be ordered first parent
+    to last child. The example shows a hierarchy with two collections, 
+    "People" and "Measurements". "Measurements is a child collection of 
+    "People."
 
 Send:
 ```javascript
@@ -623,6 +681,10 @@ Receive:
 
 Notes:
   * The collection name, once created, cannot be changed.
+  * The 'update' action of collection should not be used to update the 
+  attribute definitions. If these are to be updated, the attribute object should
+  be used.
+  * Only one object can be updated per request.
 
 Send:
 ```javascript
@@ -676,6 +738,8 @@ Receive:
 
 #### Example: collection delete
 
+* If a collection is deleted, all its attributes will also be deleted.
+
 Send:
 ```javascript
 {
@@ -712,6 +776,10 @@ Receive:
         id: 45,
         name: 'People',
         title: 'People',
+        attributes: [
+          {name: 'Name'},
+          {name: 'Age', type: 'numeric', precision: 0}
+        ]
       },
       { 
         id: 46,
@@ -1416,6 +1484,7 @@ Tells CODAP to stream a given string. A logAction can only be created, not updat
 
 #### Example: create logAction
 
+Send:
 ```javascript
 {
   action: 'create',
@@ -1427,7 +1496,60 @@ Tells CODAP to stream a given string. A logAction can only be created, not updat
 }
 ```
 
+Receive:
+```javascript
+{
+  success: true
+}
+```
+
 ### UndoChangeNotices
+
+Notifies CODAP that the DI has performed an undoable action. 
+This is used when the DI expects CODAP to take control over undoing and 
+redoing actions.
+
+No arguments are sent, CODAP simply adds a "data interactive undoable action" 
+to its undo stack, and when a user clicks Undo and Redo at the appropriate 
+point in the stack, CODAP sends undoAction or redoAction to the DI as appropriate. 
+The Data Interactive is responsible for maintaining its own undo stack, CODAP 
+is simply responsible for initiating the undo or redo events.
+
+**Supported Operations**: create
+
+**Resource Selector Patterns**: 
+  * _'UndoChangeNotice'_ (create)
+
+#### The UndoChangeNotice object
+
+```javascript
+{
+  operation: 'undoableActionPerformed'
+  logMessage: /* {string} An optional log message. */
+}
+```
+
+#### Example: UndoChangeNotice create
+
+Send:
+```javascript
+{
+  action: 'create',
+  resource: 'UndoChangeNotice'
+  values: {
+    operation: 'undoableActionPerformed',
+    logMessage: 'Set focal length: 1m'
+  }
+}
+```
+
+Receive:
+```javascript
+{
+  success: true
+}
+```
+
 
 ## CODAP-Initiated Actions
 
@@ -1438,7 +1560,8 @@ Data Interactive-initiated actions.
 The request is encapsulated in a command object,
 and the requester receives replies asynchronously through a callback.
 
-The Data Interactive should register a dispatch function by providing it as an argument when initiating IFramePhone. Like this:
+The Data Interactive should register a dispatch function by providing it as an 
+argument when initiating IFramePhone. Like this:
 
 ```javascript
 this.codapPhone = new iframePhone.IframePhoneRpcEndpoint(requestHandler, 
@@ -1453,11 +1576,8 @@ serializable object with a 'success' field and possibly a 'values field.
 
 ```javascript
 {
-  action: 'update',
-  resource: 'interactiveState',
-  values: {
-    // some blob
-  }
+  action: 'get',
+  resource: 'interactiveState'
 }
 ```
 
@@ -1469,9 +1589,8 @@ function requestHandler( iCommand, callback) {
     case 'interactiveState':
       if (iCommand.action = 'get') {
         callback(cartGame.model.saveState());
-      } else if (iComman.action = 'update') {
-        callback(cartGame.model.restoreState( iCommand.args &&
-            iCommand.args.state));
+      } else {
+        callback({success: false});
       }
       break;
     case 'undoChangeNotice':
@@ -1487,7 +1606,9 @@ It should be called with the results of executing the command handler.
 
 If the Data Interactive has persistent state,
 it should implement a request handler that dispatches to implementation of
-saveState and restoreState functions.
+saveState function. It should implement a 'get' request to 'interactiveFrame'
+as a part of its initialization to retrieve the state it may have previously 
+saved.
 If it does not have persistent state,
 it need not implement a request handler at this time.
 The requests from CODAP will be ignored.
@@ -1495,18 +1616,24 @@ The requests from CODAP will be ignored.
 Likewise, if the data interactive does not support exchange of other resources, 
 it can ignore these actions as well.
 
+Most actions flowing from CODAP to the data interactives are notifications. The 
+intent is to alert the data interactive of some event occurring in CODAP that 
+may be of interest to the interactive. Often, no meaningful data will 
+accompany the request. The interactive is expected to query further if it 
+requires details.
+
 ### interactiveState
 
 The interactiveState is an arbitrary JSON object defined by the Data 
 Interactive. It is requested by CODAP when CODAP wishes to save the state of the
-entire CODAP application and is sent back to the interactive when a document
-is activated after the Data Interactive has initiated communication with CODAP.
+entire CODAP application. It can be retrieved by the data interactive as a 
+part of the interactiveFrame object.
 
-**Supported Operations**: update, get
+**Supported Operations**: get
 
 **Resource Selector Patterns**: 
 
-  * _'interactiveState'_ (update, get)
+  * _'interactiveState'_ (get)
 
 #### The interativeState object
 
@@ -1514,35 +1641,13 @@ As stated above, the object exchanged as the interactiveState is an object
 defined by the Data Interactive. It must be serializable. That is, it must be
 capable of being stringified to JSON.
 
-#### Example: interactiveState update 
-
-Notes:
-
-* Occurs immediately after an IFramePhone connection is established with CODAP.
-
-CODAP Sends:
-```javascript
-{
-  action: 'update',
-  resource: 'interactiveState',
-  values: {
-    // some blob
-  }
-}
-```
-
-Data Interactive Sends:
-```javascript
-{
-  success: true
-}
-```
-
 #### Example: interactiveState get
 
 Notes:
 
-* Occurs when CODAP is about to save its application state as a document.
+  * Occurs when CODAP is about to save its application state as a document.
+  * If the data interactive does not maintain state from one invocation to 
+    another it can ignore this request.
 
 CODAP Sends:
 ```javascript
@@ -1564,7 +1669,127 @@ Data Interactive Sends:
 
 ### undoChangeNotice
 
-### appChangeNotice
+This request notifies the interactive of undo request activity. These 
+notifications refer to undoableActionPerformed notices sent from the 
+interactive to CODAP. If an interactive implements undo and/or redo and 
+wishes to participate in CODAP's undo/redo stack, these actions permit this.
+
+The following notifications are possible:
+
+  * _'undoAction'_ will be sent when a user requests undo and a previously 
+  registered 'undoableActionPerformed' notice from this DI is at the top
+  of the undo stack.
+  * _'redoAction'_ will be sent when a user requests redo and a previously 
+  registered 'undoableActionPerformed' notice from this DI is at the top
+  of the redo stack.
+  * _'clearUndo'_ will be sent when a user requests an activity that would
+    break the undo stack and this DI has previously registered an 
+    'undoableActionPerformed' notice. 
+  * _'redoAction'_ will be sent when a user requests an activity that would
+    break the undo stack and this DI has previously registered an 
+    'undoableActionPerformed' notice that has been undone.
+  
+**Supported Operations**: create
+
+**Resource Selector Patterns**: 
+
+  * _'undoChangeNotice'_ (create)
+
+#### The UndoChangeNotice object
+
+```javascript
+{
+  operation: { 'undoAction' | 'redoAction' | 'clearUndo' | 'clearRedo }
+}
+```
+
+#### Example: UndoChangeNotice create
+
+Send:
+```javascript
+{
+  action: 'create',
+  resource: 'UndoChangeNotice'
+  values: {
+    operation: 'undoAction',
+  }
+}
+```
+
+Receive:
+```javascript
+{
+  success: true
+}
+```
+
+### documentChangeNotice
+
+This request notifies the interactive of document level activity. Examples of
+such activity include the creation or destruction of components, globals, or 
+data contexts.
+
+**Supported Operations**: create
+
+**Resource Selector Patterns**: 
+
+  * _'documentChangeNotice'_ (create)
 
 ### dataContextChangeNotice
 
+This request notifies the interactive of data context level activity. Examples of
+such activity include the creation, modification, or destruction of 
+collections, attributes, cases, or selection lists.
+
+Events initiated directly by the data interactive are suppressed from this 
+notification, although events that are an indirect consequence may result in 
+a notice.
+
+The following notifications are possible:
+
+  * _createCollection_
+  * _deleteCollection_
+  * _createCase_
+  * _createCases_
+  * _updateCases_
+  * _deleteCases_
+  * _selectCases_
+  * _createAttributes_
+  * _deleteAttributes_
+  * _moveAttribute_
+  * _updateAttributes_
+  
+**Supported Operations**: create
+
+**Resource Selector Patterns**: 
+
+  * _'documentChangeNotice[dataContextName]'_ (create)
+
+#### The dataContextChangeNotice object
+
+```javascript
+```
+
+#### Example: dataContextChangeNotice create
+
+Notes:
+
+Send:
+```javascript
+{
+  action: 'create'
+  resource: 'dataContextChangeNotice[Mammals]'
+  values: {
+    operation: 'createCases'
+    result: {
+    }
+  }
+}
+```
+
+Receive:
+```javascript
+{
+  success: true
+}
+```
