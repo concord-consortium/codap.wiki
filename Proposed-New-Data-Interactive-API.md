@@ -1745,20 +1745,9 @@ Events initiated directly by the data interactive are suppressed from this
 notification, although events that are an indirect consequence may result in 
 a notice.
 
-The following notifications are possible:
+Notifications may provide some information about the event that occurred, but 
+may not.
 
-  * _createCollection_
-  * _deleteCollection_
-  * _createCase_
-  * _createCases_
-  * _updateCases_
-  * _deleteCases_
-  * _selectCases_
-  * _createAttributes_
-  * _deleteAttributes_
-  * _moveAttribute_
-  * _updateAttributes_
-  
 **Supported Operations**: create
 
 **Resource Selector Patterns**: 
@@ -1768,8 +1757,29 @@ The following notifications are possible:
 #### The dataContextChangeNotice object
 
 ```javascript
+[{
+  operation: /* {string} operation name. See below */
+  result: /* */
+}, { /* ... */ }
+]
 ```
 
+The following operations are possible:
+
+| Operation        | Description                        | values         |
+| ---------------- | ---------------------------------- | -------------- |
+| createCollection | One or more collection was created |{"success":true}|
+| deleteCollection | One or more collection was deleted |{"success":true}|
+| createCase       | A case was created                 |{"success":true,"caseID":19}|
+| createCases      | One or more case was created       |{"success":true,"caseIDs":[19],"caseID":19}|
+| updateCases      | One or more case was updated       |{"success":true}|
+| deleteCases      | One or more case was deleted       |{"success":true}|
+| selectCases      | One or more case was selected      |{"success":true}|
+| createAttributes | One or more attribute was created  |{"success":true}|
+| deleteAttributes | One or more attribute was deleted  |{"success":true}|
+| moveAttribute    | An attribute was moved to a different collection |{"success":true}|
+| updateAttributes | An attribute was updated           |{"success":true}|
+  
 #### Example: dataContextChangeNotice create
 
 Notes:
