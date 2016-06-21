@@ -61,22 +61,21 @@
       - [The webView object](#the-webview-object)
       - [Example: create graph component](#example-create-graph-component)
       - [Example: update map component](#example-update-map-component)
-      - [Example: get caseTable component](#example-get-casetable-component)
       - [Example: delete slider component](#example-delete-slider-component)
     - [Globals](#globals)
     - [LogActions](#logactions)
       - [The logAction object](#the-logaction-object)
-      - [Example: create logAction](#example-create-logaction)
+      - [Example: logAction notify](#example-logaction-notify)
     - [UndoChangeNotices](#undochangenotices)
       - [The UndoChangeNotice object](#the-undochangenotice-object)
-      - [Example: UndoChangeNotice create](#example-undochangenotice-create)
+      - [Example: UndoChangeNotice notify](#example-undochangenotice-notify)
   - [CODAP-Initiated Actions](#codap-initiated-actions)
     - [interactiveState](#interactivestate)
       - [The interativeState object](#the-interativestate-object)
       - [Example: interactiveState get](#example-interactivestate-get)
     - [undoChangeNotice](#undochangenotice)
       - [The UndoChangeNotice object](#the-undochangenotice-object-1)
-      - [Example: UndoChangeNotice create](#example-undochangenotice-create-1)
+      - [Example: UndoChangeNotice create](#example-undochangenotice-create)
     - [documentChangeNotice](#documentchangenotice)
     - [dataContextChangeNotice](#datacontextchangenotice)
       - [The dataContextChangeNotice object](#the-datacontextchangenotice-object)
@@ -263,7 +262,16 @@ Command objects generally look like this:
   }
 }
 ```
- * **action**: one of 'create', 'update', 'get', or 'delete'
+ * **action**: one of 'create', 'update', 'get', 'delete', or
+ 'notify'
+
+  * *create* requests the creation of a resource in CODAP
+  * *update* requests a modification of a resource in CODAP
+  * *get* requests a facsimile of a resource from CODAP
+  * *delete* requests the removal of a resource from CODAP
+  * *notify* informs CODAP or the DI of an event, possibly providing identifying 
+  information about resources involved in the event.
+
  * **resource**: selects a resource or collection of resources
  * **values**: An object or an array. For the 'create' action, passes one or
  more instances of the named object. For update, passes an object fragment
@@ -1237,11 +1245,10 @@ Indeed, data interactives are components.
 Each component type has its own object structure.
 
 
-**Supported Operations**: create, update, get, delete
+**Supported Operations**: create, update, delete
 
 **Resource Selection Patterns**: 
-  * _'component\[name]'_ (create, update, get, delete)
-  * _'componentList'_ (get)
+  * _'component\[name]'_ (create, update, delete)
 
 
 #### The graph object
@@ -1409,6 +1416,7 @@ Receive:
 }
 ```
 
+<!---
 #### Example: get caseTable component
 
 Tells CODAP to create a case table.
@@ -1437,6 +1445,7 @@ Receive:
   }
 }
 ```
+--->
 
 #### Example: delete slider component
 
@@ -1461,13 +1470,13 @@ Receive:
 
 ### LogActions
 
-Tells CODAP to stream a given string. A logAction can only be created, not updated or gotten.
+Tells CODAP to stream a given string.
 
 
-**Supported Operations**: create
+**Supported Operations**: notify
 
 **Resource Selector Patterns**: 
-  * _'logAction'_ (create)
+  * _'logAction'_ (notify)
 
 #### The logAction object
 
@@ -1482,12 +1491,12 @@ Tells CODAP to stream a given string. A logAction can only be created, not updat
 }
 ```
 
-#### Example: create logAction
+#### Example: logAction notify
 
 Send:
 ```javascript
 {
-  action: 'create',
+  action: 'notify',
   resource: 'logAction',
   values: {
     formatStr: 'Launched rocket with %@ engine toward %@',
@@ -1515,7 +1524,7 @@ point in the stack, CODAP sends undoAction or redoAction to the DI as appropriat
 The Data Interactive is responsible for maintaining its own undo stack, CODAP 
 is simply responsible for initiating the undo or redo events.
 
-**Supported Operations**: create
+**Supported Operations**: notify
 
 **Resource Selector Patterns**: 
   * _'UndoChangeNotice'_ (create)
@@ -1529,12 +1538,12 @@ is simply responsible for initiating the undo or redo events.
 }
 ```
 
-#### Example: UndoChangeNotice create
+#### Example: UndoChangeNotice notify
 
 Send:
 ```javascript
 {
-  action: 'create',
+  action: 'notify',
   resource: 'UndoChangeNotice'
   values: {
     operation: 'undoableActionPerformed',
