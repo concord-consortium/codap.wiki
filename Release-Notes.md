@@ -1,3 +1,134 @@
+# Build 0340
+
+CODAP build 0340 was completed Thursday, June 23, 2016.
+It can be found here:
+http://codap.concord.org/releases/build_0340.
+Mainly, this build includes support for the new Data Interactive API 
+([#115345953](https://www.pivotaltracker.com/story/show/115345953)). The 
+Games API remains functional and all existing Data Interactives should be 
+unaffected. In addition, it includes the following additions or changes to 
+the code line since Build 0332:
+
+features...
+* [116480131](https://www.pivotaltracker.com/story/show/116480131) Table & graph selection colors should be consistent
+* [121340403](https://www.pivotaltracker.com/story/show/121340403) Design slider button and thumb to fit well with rest of CODAP UI design
+
+bugs...
+* [115717095](http://www.pivotaltracker.com/projects/1055240/stories/115717095) Graph attribute menu appears by document title after another attribute has been removed.
+* [121339941](http://www.pivotaltracker.com/projects/1055240/stories/121339941) Lose control of graph when in standalone mode
+* [121503157](http://www.pivotaltracker.com/projects/1055240/stories/121503157) Map crashes CODAP when an attribute is moved to a new table group
+* [121609065](http://www.pivotaltracker.com/projects/1055240/stories/121609065) CODAP Crashes in Firefox
+* [121972213](http://www.pivotaltracker.com/projects/1055240/stories/121972213) Component title editing should terminate when user clicks outside the editing area.
+* [122009713](http://www.pivotaltracker.com/projects/1055240/stories/122009713) Should not show data tip during marquee select
+
+
+# Build 0338
+
+CODAP build 0338 was completed Friday, June 10, 2016.
+It can be found here:
+http://codap.concord.org/releases/build_0338.
+It includes the following additions or changes to the code line since Build 
+0336:
+
+features...
+* [116548221](http://www.pivotaltracker.com/projects/1055240/stories/116548221) Disable file-related functionality when CODAP is launched from LARA.
+* [118576451](http://www.pivotaltracker.com/projects/1055240/stories/118576451) Results of aggregate and semi-aggregate functions are cached until such time as something changes that indicates they should be re-evaluated.
+* [119824141](http://www.pivotaltracker.com/projects/1055240/stories/119824141) Allow saving as a student from LARA (by using runKey)
+
+bugs...
+* [87624666](http://www.pivotaltracker.com/projects/1055240/stories/87624666) Graph of calculated attribute in parent table does not update the axis range when new data is added.
+* [88830430](http://www.pivotaltracker.com/projects/1055240/stories/88830430) Dragging a calculated attribute to a map takes overly long to come up
+* [104327210](http://www.pivotaltracker.com/projects/1055240/stories/104327210) Resizing window changes the last random number
+* [119311491](http://www.pivotaltracker.com/projects/1055240/stories/119311491) Four Elephants Seals Example Document does not display guide on Concord Project Page.
+* [119374779](http://www.pivotaltracker.com/projects/1055240/stories/119374779) 'componentMode' parameter is not working. Contents of document doesn't display.
+* [120028403](http://www.pivotaltracker.com/projects/1055240/stories/120028403) Mean and Median lines do not get recalculated and redrawn when cat axis columns are moved.
+* [120149187](http://www.pivotaltracker.com/projects/1055240/stories/120149187) Addition sometimes treats numerical values as strings
+* [120868671](http://www.pivotaltracker.com/projects/1055240/stories/120868671) Aggregate function not updating with slider value changes
+
+# Build 0336
+
+CODAP build 0336 was completed Friday, June 3, 2016.
+It can be found here:
+http://codap.concord.org/releases/build_0336.
+It includes the following additions or changes to the code line since Build 
+0335:
+
+features...
+* [100746820](http://www.pivotaltracker.com/projects/1055240/stories/100746820) Should be a way to recover from a deleted shared document
+
+bugs...
+* [91558574](http://www.pivotaltracker.com/projects/1055240/stories/91558574) Document Browser in User Entry Panel goes blank with scroll
+* [92175404](http://www.pivotaltracker.com/projects/1055240/stories/92175404) Can't drag a file into CODAP when user entry dialog box is open
+* [99453932](http://www.pivotaltracker.com/projects/1055240/stories/99453932) Doc Server session time out does not allow new documents to be saved.
+* [99482002](http://www.pivotaltracker.com/projects/1055240/stories/99482002) CODAP/doc-server user may not properly reflect the currently logged in LARA/Portal user.
+* [102376976](http://www.pivotaltracker.com/projects/1055240/stories/102376976) Using Enter key to start new document after Browse the cloud crashes CODAP
+* [107353158](http://www.pivotaltracker.com/projects/1055240/stories/107353158) Data interactives and guides not in https will not load.
+* [107428202](http://www.pivotaltracker.com/projects/1055240/stories/107428202) Turning on Shared in the save dialog box doesn't actually share the document.  
+* [116342137](http://www.pivotaltracker.com/projects/1055240/stories/116342137) Save asks if ok to overwrite a file but there are no other files by the same title
+* [116386817](http://www.pivotaltracker.com/projects/1055240/stories/116386817) Document titles do not stick on saved files
+* [117374301](http://www.pivotaltracker.com/projects/1055240/stories/117374301) CFM version of CODAP launched from Lara doesn't autosave
+* [119086839](http://www.pivotaltracker.com/projects/1055240/stories/119086839) Patch saving gets error in a number of instances
+
+
+# Build 0335
+
+CODAP build 0335 was completed Wednesday, May 25, 2016.
+It can be found here:
+http://codap.concord.org/releases/build_0335.
+With this build, documents are accessed through the Cloud File Manager (CFM).
+In addition, the build includes the following additions or changes to the code 
+line since Build 
+0334:
+
+features...
+* [118577613](http://www.pivotaltracker.com/projects/1055240/stories/118577613) Formula evaluation respects the namespace hierarchy implied by the data context in which they appear, and they properly re-evaluate when the data structure is changed by the user.
+
+bugs...
+* [117946925](http://www.pivotaltracker.com/projects/1055240/stories/117946925) Formulas that involve calculations across hierarchical levels don't always update.
+* [118412007](http://www.pivotaltracker.com/projects/1055240/stories/118412007) Formulas do not calculate when attribute used in formula is not a direct child
+* [119329335](http://www.pivotaltracker.com/projects/1055240/stories/119329335) isFinite comes up as false for entered numbers
+* [119747063](http://www.pivotaltracker.com/projects/1055240/stories/119747063) Aggregate functions should handle missing values properly
+
+# Build 0334
+
+CODAP build 0334 was completed Friday, May 20, 2016.
+It can be found here:
+http://codap.concord.org/releases/build_0334.
+The sole purpose of this build was to enable logging.
+It includes the following additions or changes to the code line since Build 
+0333:
+
+bugs...
+[#120013877] Log to Log Server the Run Key in place of session ID, and omit logging of autosave events.
+
+#Build 0333
+
+CODAP build 0333 was completed Tuesday, May 17, 2016.
+It can be found here:
+http://codap.concord.org/releases/build_0333.
+It includes the following additions or changes to the code line since Build 
+0332:
+
+features...
+* [103924164](http://www.pivotaltracker.com/projects/1055240/stories/103924164) Data interactive tiles should be allowed to come to the front just like other tiles.
+* [119374779](http://www.pivotaltracker.com/projects/1055240/stories/119374779) 'componentMode' parameter is not working. Contents of document doesn't display.
+
+bugs...
+* [116359321](http://www.pivotaltracker.com/projects/1055240/stories/116359321) Case table does not preserve width on save/restore
+* [116461415](http://www.pivotaltracker.com/projects/1055240/stories/116461415) Marquee select in graph and map has offset if document is scrolled
+* [116626789](http://www.pivotaltracker.com/projects/1055240/stories/116626789) Examples and Help links should be configurable
+* [116710729](http://www.pivotaltracker.com/projects/1055240/stories/116710729) Local storage (in cfm) should only be an option for developers.
+* [116985637](http://www.pivotaltracker.com/projects/1055240/stories/116985637) Deleting collapses cases in middle groups causes case misalignment
+* [116986013](http://www.pivotaltracker.com/projects/1055240/stories/116986013) Undo of deleted collapsed cases brings them back expanded so cases no longer line up.
+* [118488539](http://www.pivotaltracker.com/projects/1055240/stories/118488539) Help Window opens behind all other components and can be hidden.
+* [118488649](http://www.pivotaltracker.com/projects/1055240/stories/118488649) Help flashes \"An error occured...\" before loading the page
+* [118488857](http://www.pivotaltracker.com/projects/1055240/stories/118488857) Help tile does not close
+* [118493511](http://www.pivotaltracker.com/projects/1055240/stories/118493511) Help Tile should be automatically titled help
+* [118958447](http://www.pivotaltracker.com/projects/1055240/stories/118958447) Tile menu icon list incomplete
+* [119296421](http://www.pivotaltracker.com/projects/1055240/stories/119296421) Next() formula does not work beyond the child cases of the first parent case
+* [119296751](http://www.pivotaltracker.com/projects/1055240/stories/119296751) Previous() formula does not work beyond the child cases of first parent case
+* [119410759](http://www.pivotaltracker.com/projects/1055240/stories/119410759) Great circle calculations are off by a factor of two.
+
 # Build 0332
 
 CODAP build 0332 was completed Friday, April 22, 2016.
@@ -9,7 +140,7 @@ additions or changes to the code line since Build 0331:
 features...
 
 * [115958679](http://www.pivotaltracker.com/projects/1055240/stories/115958679) When dragging an attribute and releasing it someplace outsize a drop zone, the ghost view slides back to where the drag began.
-* [115794901](https://www.pivotaltracker.com/story/show/115794901) CODAP should gracefully handle embedding imported web pages that don't want to be embedded.
+* [115794901](http://www.pivotaltracker.com/projects/1055240/stories/115794901) CODAP should gracefully handle embedding imported web pages that don't want to be embedded.
 
 bugs...
 
