@@ -907,7 +907,7 @@ Receive:
 {
   success: true,
   values: {
-      guid: 8,
+      id: 8,
       name: 'Height',
       title: 'Height',
       type: 'numeric',
@@ -934,7 +934,7 @@ Receive:
 {
   success: true,
   values: {
-      guid: 8,
+      id: 8,
       name: 'Height',
       title: 'Height',
       type: 'numeric',
