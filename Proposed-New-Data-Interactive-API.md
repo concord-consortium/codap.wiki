@@ -75,11 +75,13 @@
       - [Example: interactiveState get](#example-interactivestate-get)
     - [undoChangeNotice](#undochangenotice)
       - [The UndoChangeNotice object](#the-undochangenotice-object-1)
-      - [Example: UndoChangeNotice create](#example-undochangenotice-create)
+      - [Example: UndoChangeNotice notify](#example-undochangenotice-notify-1)
     - [documentChangeNotice](#documentchangenotice)
+      - [The documentChangeNotice object](#the-documentchangenotice-object)
+      - [Example: dataContextChangeNotice notify](#example-datacontextchangenotice-notify)
     - [dataContextChangeNotice](#datacontextchangenotice)
       - [The dataContextChangeNotice object](#the-datacontextchangenotice-object)
-      - [Example: dataContextChangeNotice create](#example-datacontextchangenotice-create)
+      - [Example: dataContextChangeNotice notify](#example-datacontextchangenotice-notify-1)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -162,9 +164,9 @@ experiment.
 The parent collections will describe the overall conditions and
 parameters of experiments, and the child collections,
 the samples taken during the execution of each experiment.
-Similarly, Data Games hierarchies are built on the natural repetitions built
+Similarly, game Data Interactives are built on the natural repetitions built
 into game play.
-A Game Data Interactive will have parent collections that represent the
+A game Data Interactive will have parent collections that represent the
 conditions and outcomes of the games,
 and the child collections will describe the moves or other events that occurred
 during the play of an individual game.
@@ -180,7 +182,11 @@ A Data Interactive following the above pattern would look like this:
 
   * *Set up environment*
     * Initialize IFramePhone connection
-    * Initialize the Data Interactive in CODAP by calling *initGame*
+    * Finding out if the interactive has saved prior state by getting the 
+    interactiveFrame.
+    * Setting the desired layout in CODAP by updating the interactiveFrame
+    * Establishing the structure of the data by creating a data context. This
+     call will create collections and attributes.
   * *In a loop repeat*:
     * *Begin an experiment (or game)*
       * Call *openCase* to create the parent case.
@@ -190,6 +196,8 @@ A Data Interactive following the above pattern would look like this:
     * *Conclude experiment (or game)*
       * Call *closeCase* to close the parent case.
 
+Other patterns of interaction are possible, but the above pattern occurs pretty
+regularly.
 
 ### Required Dependencies
 
@@ -331,6 +339,9 @@ Data Interactive's component, causing the Data Interactive to be deleted.
     width: {Number} in pixels,
     height: {Number} in pixels
   },
+  preventBringToFront: {Boolean} /* If true prevents the data interactive 
+    from coming to the foreground upon selection. This may be desirable to allow
+    graphs to be superimposed above the interactive. */
   savedState: /* {object} Content determined by data interactive, having been
    saved in a prior response to CODAP interactiveState request */
 }
@@ -424,7 +435,7 @@ the name _dataContext_ without brackets.
 
   * _dataContext_ (for create action or to refer to Data Interactive's default 
   data context for update, get, and delete actions)
-  * _dataContext\[name]_ (update, get, delete)
+  * _dataContext[name]_ (update, get, delete)
   * _dataContextList_ (get list)
 
 #### The dataContext object
@@ -464,7 +475,7 @@ Send:
         singleCase: 'person',
         pluralCase: 'people'
       },
-      attributes: [
+      attrs: [
         { name: 'Name' },
         { name: 'Age', type: 'numeric', precision: 0 }
       ]
@@ -539,7 +550,7 @@ Receive:
         singleCase: 'person',
         pluralCase: 'people'
       },
-      attributes: [
+      attrs: [
         { name: 'Name' },
         { name: 'Age', type: 'numeric', precision: 0 }
       ]
@@ -614,12 +625,12 @@ child cases in the child collection.
 
 **Resource Selector Patterns**: 
   * _'collection'_ (create)
-  * _'collection\[name]'_ (update, get, delete of default data context's 
+  * _'collection[name]'_ (update, get, delete of default data context's 
   collections)
   * _'collectionList'_ (get list)
-  * _'dataContext\[name].collection'_ (create)
-  * _'dataContext\[name].collection\[name]'_ (update, get, delete) 
-  * _'dataContext\[name].collectionList'_ (get list) 
+  * _'dataContext[name].collection'_ (create)
+  * _'dataContext[name].collection[name]'_ (update, get, delete) 
+  * _'dataContext[name].collectionList'_ (get list) 
 
 #### The collection object
 
@@ -629,7 +640,7 @@ child cases in the child collection.
     title: /* {String} Optional string to be used as the title of this collection as reflected in the case table*/,
     description: /* {String} Currently not used but may be displayed in the future.*/,
     parent: /* {String} Name of parent collection. The parent collection should have been created before it can be referred to.*/
-    attributes:/* {[Object]} Optional array of attribute objects. The attribute object is defined below.*/,
+    attrs:/* {[Object]} Optional array of attribute objects. The attribute object is defined below.*/,
     labels: /* {Object} Each of these fields is optional. */
     	singleCase: /* {String} used to refer to a single case. E.g. 'observation'*/,
     	pluralCase: /* {String} used to refer to more than one case. E.g. 'observations'*/,
@@ -784,7 +795,7 @@ Receive:
         id: 45,
         name: 'People',
         title: 'People',
-        attributes: [
+        attrs: [
           {name: 'Name'},
           {name: 'Age', type: 'numeric', precision: 0}
         ]
@@ -807,14 +818,14 @@ They may be numeric or categorical (numbers or strings).
 **Supported Operations**: create, update, get, delete
 
 **Resource Selector Patterns**: 
-  * _'collection\[name].attribute'_ (create, for the default data context)
-  * _'collection\[name].attribute\[name]'_ (update, get, delete for the default
+  * _'collection[name].attribute'_ (create, for the default data context)
+  * _'collection[name].attribute[name]'_ (update, get, delete for the default
    data context)
-  * _'collection\[name].attributeList'_ (get list)
-  * _'dataContext\[name].collection\[name].attribute'_ (create) 
-  * _'dataContext\[name].collection\[name].attribute\[name]'_ (update, get, 
+  * _'collection[name].attributeList'_ (get list)
+  * _'dataContext[name].collection[name].attribute'_ (create) 
+  * _'dataContext[name].collection[name].attribute[name]'_ (update, get, 
   delete)
-  * _'dataContext\[name].collection\[name].attributeList'_ (get list)
+  * _'dataContext[name].collection[name].attributeList'_ (get list)
 
 #### The attribute object
 
@@ -1004,12 +1015,12 @@ an individual member of a larger aggregate.
 
 **Resource Selector Patterns**: 
 
-  * _'collection\[name].case'_ (create for the default data context).
-  * _collection\[name].caseByID\[id]'_ (get, update, delete)
-  * _collection\[name].caseByIndex\[id]'_ (get, update, delete)
-  * _'dataContext\[name].collection\[name].case'_ (create) 
-  * _'dataContext\[name].collection\[name].caseByID\[id]'_ (get, update, delete)
-  * _'dataContext\[name].collection\[name].caseByIndex\[id]'_ (get, update, delete)
+  * _'collection[name].case'_ (create for the default data context).
+  * _'collection[name].caseByID[id]'_ (get, update, delete)
+  * _'collection[name].caseByIndex[id]'_ (get, update, delete)
+  * _'dataContext[name].collection[name].case'_ (create) 
+  * _'dataContext[name].collection[name].caseByID[id]'_ (get, update, delete)
+  * _'dataContext[name].collection[name].caseByIndex[id]'_ (get, update, delete)
 
 
 #### The case object
@@ -1151,7 +1162,7 @@ This API is for managing selection of cases in CODAP.
 **Supported Operations**: create, update, get
 
 **Resource Selection Patterns**: 
-  * _'dataContext\[name].selectionList'_ (create, update, get)
+  * _'dataContext[name].selectionList'_ (create, update, get)
   * _'selectionList'_ (create, update, get for default data context)
 
 #### The selectionList object
@@ -1174,7 +1185,7 @@ Send:
 ```javascript
 {
   action: 'create',
-  resource: 'dataContext\[name].selectionList',
+  resource: 'dataContext[name].selectionList',
   values: [
       25,
       29,
@@ -1199,7 +1210,7 @@ Send:
 ```javascript
 {
   action: 'update',
-  resource: 'dataContext\[name].selectionList',
+  resource: 'dataContext[name].selectionList',
   values: [
       25,
       29,
@@ -1221,7 +1232,7 @@ Send:
 ```javascript
 {
   action: 'get',
-  resource: 'dataContext\[name].selectionList'
+  resource: 'dataContext[name].selectionList'
 }
 ```
 
@@ -1248,7 +1259,7 @@ Each component type has its own object structure.
 **Supported Operations**: create, update, delete
 
 **Resource Selection Patterns**: 
-  * _'component\[name]'_ (create, update, delete)
+  * _'component[name]'_ (create, update, delete)
 
 
 #### The graph object
@@ -1527,7 +1538,7 @@ is simply responsible for initiating the undo or redo events.
 **Supported Operations**: notify
 
 **Resource Selector Patterns**: 
-  * _'UndoChangeNotice'_ (create)
+  * _'UndoChangeNotice'_ (notify)
 
 #### The UndoChangeNotice object
 
@@ -1698,11 +1709,11 @@ The following notifications are possible:
     break the undo stack and this DI has previously registered an 
     'undoableActionPerformed' notice that has been undone.
   
-**Supported Operations**: create
+**Supported Operations**: notify
 
 **Resource Selector Patterns**: 
 
-  * _'undoChangeNotice'_ (create)
+  * _'undoChangeNotice'_ (notify)
 
 #### The UndoChangeNotice object
 
@@ -1712,12 +1723,12 @@ The following notifications are possible:
 }
 ```
 
-#### Example: UndoChangeNotice create
+#### Example: UndoChangeNotice notify
 
 Send:
 ```javascript
 {
-  action: 'create',
+  action: 'notify',
   resource: 'UndoChangeNotice'
   values: {
     operation: 'undoAction',
@@ -1738,11 +1749,47 @@ This request notifies the interactive of document level activity. Examples of
 such activity include the creation or destruction of components, globals, or 
 data contexts.
 
-**Supported Operations**: create
+**Supported Operations**: notify
 
 **Resource Selector Patterns**: 
 
-  * _'documentChangeNotice'_ (create)
+  * _'documentChangeNotice'_ (notify)
+
+#### The documentChangeNotice object
+
+```javascript
+{
+  operation: /* {string} operation name. See below */
+}
+```
+
+The following operations are possible:
+
+| Operation               | Description                                       |
+| ----------------------- | ------------------------------------------------- | 
+| dataContextCountChanged | This count of dataContexts change, indicating addition or removal of one or more data contexts |
+
+#### Example: dataContextChangeNotice notify
+
+Notes:
+
+Send:
+```javascript
+{
+  action: 'notify'
+  resource: 'documentChangeNotice'
+  values: {
+    operation: 'dataContextCountChanged'
+  }
+}
+```
+
+Receive:
+```javascript
+{
+  success: true
+}
+```
 
 ### dataContextChangeNotice
 
@@ -1757,11 +1804,11 @@ a notice.
 Notifications may provide some information about the event that occurred, but 
 may not.
 
-**Supported Operations**: create
+**Supported Operations**: notify
 
 **Resource Selector Patterns**: 
 
-  * _'documentChangeNotice[dataContextName]'_ (create)
+  * _'documentChangeNotice[dataContextName]'_ (notify)
 
 #### The dataContextChangeNotice object
 
@@ -1789,14 +1836,14 @@ The following operations are possible:
 | moveAttribute    | An attribute was moved to a different collection |{"success":true}|
 | updateAttributes | An attribute was updated           |{"success":true}|
   
-#### Example: dataContextChangeNotice create
+#### Example: dataContextChangeNotice notify
 
 Notes:
 
 Send:
 ```javascript
 {
-  action: 'create'
+  action: 'notify'
   resource: 'dataContextChangeNotice[Mammals]'
   values: {
     operation: 'createCases'
