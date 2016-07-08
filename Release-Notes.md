@@ -1,3 +1,45 @@
+# Build 0342
+
+CODAP build 0342 was completed Thursday, June 23, 2016.
+It can be found here:
+http://codap.concord.org/releases/build_0342.
+It includes the following additions or changes to 
+the code line since Build 0340:
+
+features...
+* [89121934](http://www.pivotaltracker.com/projects/1055240/stories/89121934) Session time out from document server should automatically come up with a screen that says you have been signed out.
+* [89467486](http://www.pivotaltracker.com/projects/1055240/stories/89467486) The default file name in the copy dialog box should add \"copy of\" to the file name. Currently making a Copy  overwrites document original. 
+* [107409224](http://www.pivotaltracker.com/projects/1055240/stories/107409224) When an iframe fails to load, inform the user about why it failed.
+* [112604283](http://www.pivotaltracker.com/projects/1055240/stories/112604283) Provide a way to fix bad data (Make CSV-originated data sets editable by default.)
+* [115345953](http://www.pivotaltracker.com/projects/1055240/stories/115345953) Create a new data interactive API for Data Science Games
+* [118567825](http://www.pivotaltracker.com/projects/1055240/stories/118567825) Plotted values should be able to make use of aggregate functions
+* [123955841](http://www.pivotaltracker.com/projects/1055240/stories/123955841) Value bars should be fixed length, not proportional width
+
+bugs...
+* [86644922](http://www.pivotaltracker.com/projects/1055240/stories/86644922) Document titles with special characters do not save and export properly.
+* [90135238](http://www.pivotaltracker.com/projects/1055240/stories/90135238) Session IDs for logged in users should be something other than 'abc123'
+* [90298296](http://www.pivotaltracker.com/projects/1055240/stories/90298296) If you open a json document, the URL is changed to refer to that document. Refresh then produces an error.
+* [100344872](http://www.pivotaltracker.com/projects/1055240/stories/100344872) Graph inspector rescale button should be enabled or disabled according to whether the graph can be rescaled or not.
+* [100453740](http://www.pivotaltracker.com/projects/1055240/stories/100453740) On touch device with reskinned CODAP, a touch in the middle of the graph does not bring that graph to the front (as it does with mouse on desktop).
+* [105275674](http://www.pivotaltracker.com/projects/1055240/stories/105275674) Logging in fails, CODAP rendered in login popup
+* [110008810](http://www.pivotaltracker.com/projects/1055240/stories/110008810) InquirySpace Lab interactives do not open in CODAP mode in firefox
+* [114989465](http://www.pivotaltracker.com/projects/1055240/stories/114989465) Tool palette menu does not update when the plot type changes
+* [115450809](http://www.pivotaltracker.com/projects/1055240/stories/115450809) Graph component does not become transparent
+* [116342015](http://www.pivotaltracker.com/projects/1055240/stories/116342015) CODAP loads in login dialog box instead of redirecting back to original window.
+* [116484877](http://www.pivotaltracker.com/projects/1055240/stories/116484877) CFM: Cannot save after a session time out
+* [117100401](http://www.pivotaltracker.com/projects/1055240/stories/117100401) Streamed data that shows a count at a parent level doesn't necessarily show the correct count.
+* [117561145](http://www.pivotaltracker.com/projects/1055240/stories/117561145) The \"all changes saved\" message no longer shows up. 
+* [120013877](http://www.pivotaltracker.com/projects/1055240/stories/120013877) Log runkey as session id and omit autosave logging
+* [120148541](http://www.pivotaltracker.com/projects/1055240/stories/120148541) Can't edit or delete an entered value
+* [121339457](http://www.pivotaltracker.com/projects/1055240/stories/121339457) Saved Sage model in standalone mode does not open in standalone even with query parameter in URL
+* [121510723](http://www.pivotaltracker.com/projects/1055240/stories/121510723) Map does not update attribute order when an attribute is moved to create new table group.
+* [122170513](http://www.pivotaltracker.com/projects/1055240/stories/122170513) Opening an existent document, clicking on component may not bring it all the way to front.
+* [122236205](http://www.pivotaltracker.com/projects/1055240/stories/122236205) User should receive feedback that a CODAP document is saved after hitting the File->\"Save\" button
+* [123140101](http://www.pivotaltracker.com/projects/1055240/stories/123140101) Strange z-axis layering problem doesn't bring components to the front until you touch all of them.
+* [123628751](http://www.pivotaltracker.com/projects/1055240/stories/123628751) Case table title goes blank at beginning of edit
+* [123672841](http://www.pivotaltracker.com/projects/1055240/stories/123672841) Entering a plotted value formula can crash
+* [123822421](http://www.pivotaltracker.com/projects/1055240/stories/123822421) Plotted value text that shows value is not visible
+
 # Build 0340
 
 CODAP build 0340 was completed Thursday, June 23, 2016.
@@ -76,6 +118,8 @@ CODAP build 0335 was completed Wednesday, May 25, 2016.
 It can be found here:
 http://codap.concord.org/releases/build_0335.
 With this build, documents are accessed through the Cloud File Manager (CFM).
+The CFM lets users open and save documents to the Concord Cloud Service or 
+Google Drive.
 In addition, the build includes the following additions or changes to the code 
 line since Build 
 0334:
