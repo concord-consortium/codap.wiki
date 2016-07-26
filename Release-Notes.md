@@ -1,6 +1,35 @@
+CODAP build 0344 was completed Thursday, July 21, 2016.
+It can be found here:
+http://codap.concord.org/releases/build_0344.
+It includes the following additions or changes to 
+the code line since Build 0342:
+
+features...
+* [116480131](http://www.pivotaltracker.com/projects/1055240/stories/116480131) Table & graph selection colors should be consistent
+* [118568387](http://www.pivotaltracker.com/projects/1055240/stories/118568387) Univariate stats functions can take a filter argument that qualifies the cases over which the evaluation takes place. E.g. mean(income,sex=\"male\")
+
+bugs...
+* [107419882](http://www.pivotaltracker.com/projects/1055240/stories/107419882) Changing attribute name in the table does not change in the graph
+* [114358025](http://www.pivotaltracker.com/projects/1055240/stories/114358025) Legend is not removed when attribute is deleted
+* [114729239](http://www.pivotaltracker.com/projects/1055240/stories/114729239) Plot doesn't update when graph has the same attribute in x and y-axis
+* [115343743](http://www.pivotaltracker.com/projects/1055240/stories/115343743) Table attribute menu does not get dismissed when focus is on another tile.
+* [116482101](http://www.pivotaltracker.com/projects/1055240/stories/116482101) Legend category icon isn't highlighting in map
+* [121523735](http://www.pivotaltracker.com/projects/1055240/stories/121523735) Can't download documents with large number of cases
+* [121640541](http://www.pivotaltracker.com/projects/1055240/stories/121640541) Table scrolling frequently stops working
+* [123591641](http://www.pivotaltracker.com/projects/1055240/stories/123591641) Windows: Import file crashes CODAP
+* [123675791](http://www.pivotaltracker.com/projects/1055240/stories/123675791) Saved slider with lower bound of zero does not restore its axis bounds when document is opened.
+* [125205171](http://www.pivotaltracker.com/projects/1055240/stories/125205171) Import of CSV doesn't occur properly on Win 10 in Chrome (possibly only if Excel is installed)
+* [125567991](http://www.pivotaltracker.com/projects/1055240/stories/125567991) Plotted Value and Median lines in a graph should be different colors
+* [125572871](http://www.pivotaltracker.com/projects/1055240/stories/125572871) Turning on Movable Value in a dot plot crashes CODAP
+* [125769111](http://www.pivotaltracker.com/projects/1055240/stories/125769111) When plotted values should come and go as a slider is dragged, they don't behave properly.
+* [126067325](http://www.pivotaltracker.com/projects/1055240/stories/126067325) Moving an attribute column in the table with a data interactive causes caseID error 
+* [126145293](http://www.pivotaltracker.com/projects/1055240/stories/126145293) Data Interactive version and title not updated
+* [126271561](http://www.pivotaltracker.com/projects/1055240/stories/126271561) Data interactive's load error message not removed after connection
+
+
 # Build 0342
 
-CODAP build 0342 was completed Thursday, June 23, 2016.
+CODAP build 0342 was completed Thursday, July 7, 2016.
 It can be found here:
 http://codap.concord.org/releases/build_0342.
 It includes the following additions or changes to 
