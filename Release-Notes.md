@@ -1,3 +1,10 @@
+CODAP build 0344a was completed Monday, July 25, 2016.
+It can be found here:
+http://codap.concord.org/releases/build_0344a.
+It was built on the branch, "build_0344a", to quickly address a single issue:
+
+ * [127041149](https://www.pivotaltracker.com/story/show/127041149) Changing formula from DI fails when no formula in document.
+
 CODAP build 0344 was completed Thursday, July 21, 2016.
 It can be found here:
 http://codap.concord.org/releases/build_0344.
