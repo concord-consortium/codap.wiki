@@ -1,3 +1,24 @@
+# Build 0347
+
+CODAP build 0347 was completed Thursday, July 28, 2016.
+It can be found here:
+http://codap.concord.org/releases/build_0347.
+It includes the following additions or changes to 
+the code line since Build 0344:
+
+features...
+* [123463341](http://www.pivotaltracker.com/projects/1055240/stories/123463341) Default a numeric legend to five colors, each of which covers a quintile of the distribution.
+* [123661181](http://www.pivotaltracker.com/projects/1055240/stories/123661181) A percentile function takes an attribute an a percentile value between 0 and 1. It returns the value that falls at that percentile in the distribution of aggregate values.
+* [126247549](http://www.pivotaltracker.com/projects/1055240/stories/126247549) Support cross-context lookup functions as in Fathom
+* [126265779](http://www.pivotaltracker.com/projects/1055240/stories/126265779) Provide user control over colors of continuous attribute used as a legend.
+* [126397977](http://www.pivotaltracker.com/projects/1055240/stories/126397977) Improve performance of grouping by attribute
+* [126453723](http://www.pivotaltracker.com/projects/1055240/stories/126453723) An attribute whose values specify colors, when used as a legend should simply color the points according to their value.
+
+bugs...
+* [126541327](http://www.pivotaltracker.com/projects/1055240/stories/126541327) Windows: Toolbar icons are cutoff at the top
+* [127041149](https://www.pivotaltracker.com/story/show/127041149) Changing formula from DI fails when no formula in document.
+
+
 # Build 0344a
 
 CODAP build 0344a was completed Monday, July 25, 2016.
