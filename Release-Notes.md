@@ -1,3 +1,58 @@
+# Build 0348
+
+CODAP build 0348 was completed Friday, August 12, 2016.
+It can be found here:
+http://codap.concord.org/releases/build_0348.
+It includes the following additions or changes to 
+the code line since Build 0347:
+
+features...
+* [80423052](http://www.pivotaltracker.com/projects/1055240/stories/80423052) When you refresh the browser page, the currently opened document should reappear. (Current behavior is to go back to the state when CODAP was first opened.)
+* [104015596](https://www.pivotaltracker.com/story/show/104015596) CODAP has a full set of string functions
+* [111552234](https://www.pivotaltracker.com/story/show/111552234) CODAP has full set of date/time functions
+* [124912661](http://www.pivotaltracker .com/projects/1055240/stories/124912661) Rerandomization capability for the "random" functions.
+* [126931271](http://www.pivotaltracker.com/projects/1055240/stories/126931271) User can change the URL of a displayed web view through inspector button.
+* [126943907](http://www.pivotaltracker.com/projects/1055240/stories/126943907) The Trash icon on a case table's inspector has a command to delete all data
+* [126945647](http://www.pivotaltracker.com/projects/1055240/stories/126945647) The Trash icon on a case table's inspector has a command to delete unselected cases
+* [127417061](http://www.pivotaltracker.com/projects/1055240/stories/127417061) Reinstate the 'Transparent' checkbox in the graph's brush inspector.
+* [127923839](http://www.pivotaltracker.com/projects/1055240/stories/127923839) Hierarchical function browser data set reorganization
+* [126810931](https://www.pivotaltracker.com/story/show/126810931) Autocomplete or type ahead for formula editor
+
+bugs...
+* [97659800](http://www.pivotaltracker.com/projects/1055240/stories/97659800) Color map assigns very similar colors which are confusing to the user appearing to be the same.
+* [100454774](http://www.pivotaltracker.com/projects/1055240/stories/100454774) Opening an document should show splash screen as busy indicator.
+* [104119986](http://www.pivotaltracker.com/projects/1055240/stories/104119986) Logging in after a document has been loaded causes guide to go blank
+* [113176215](http://www.pivotaltracker.com/projects/1055240/stories/113176215) CFM: When saving to Google Drive, CODAP under CFM says \"Building Models would like to …\" Should refer to CODAP.
+* [113929697](http://www.pivotaltracker.com/projects/1055240/stories/113929697) The \"Send Feedback...\" page fails to load when the page is using https
+* [116648701](http://www.pivotaltracker.com/projects/1055240/stories/116648701) Graph data points does not have parent data when there is a parent legend
+* [118952483](https://www.pivotaltracker.com/story/show/118952483) Case Table title should reflect data context name
+* [121357223](http://www.pivotaltracker.com/projects/1055240/stories/121357223) Dragging attribute in case table to create new level can take a very long time
+* [121420841](http://www.pivotaltracker.com/projects/1055240/stories/121420841) Data flow between Sage Modeler and CODAP is slow, as evidenced when dragging sliders during running of simulation
+* [121514509](http://www.pivotaltracker.com/projects/1055240/stories/121514509) Import  of exported cases crashes CODAP
+* [122820621](http://www.pivotaltracker.com/projects/1055240/stories/122820621) Right vertical axis drop zone does not come up until an attribute is dropped into the '+
+* [123940551](http://www.pivotaltracker.com/projects/1055240/stories/123940551) Close without saving box contains white streaks.
+* [126159775](http://www.pivotaltracker.com/projects/1055240/stories/126159775) Incomprehensible error message when importing improper tsv file.
+* [126258305](http://www.pivotaltracker.com/projects/1055240/stories/126258305) Plotted value editor covers the count and other things
+* [126282083](http://www.pivotaltracker.com/projects/1055240/stories/126282083) Graph doesn't update when cases on graph have values that are calculated using a formula that includes a variable from a slider and the slider is adjusted.
+* [126694919](http://www.pivotaltracker.com/projects/1055240/stories/126694919) Inspector picker pane (e.g. graph ruler) should close if you click on the icon again
+* [126716477](http://www.pivotaltracker.com/projects/1055240/stories/126716477) Documents with data interactives - Categorical attributes gets plotted as numerical
+* [126727961](http://www.pivotaltracker.com/projects/1055240/stories/126727961) Choropleth legend does not update when data points deleted.
+* [126809545](http://www.pivotaltracker.com/projects/1055240/stories/126809545) CODAP is ignoring initialized attributes with certain type (numerical vs categorical) when there are multiple data interactives
+* [126825749](http://www.pivotaltracker.com/projects/1055240/stories/126825749) Case index is confused after cases are deleted
+* [126901791](http://www.pivotaltracker.com/projects/1055240/stories/126901791) Attempting to save Stebbins fails because CODAP chooses the context instead of the model as the place to store the data.
+* [126913099](http://www.pivotaltracker.com/projects/1055240/stories/126913099) Can't change slider variable when slider value is negative
+* [127238937](http://www.pivotaltracker.com/projects/1055240/stories/127238937) Crash with Ship Odyssey with case table open
+* [127241181](http://www.pivotaltracker.com/projects/1055240/stories/127241181) Autocomplete doesn't save the completed formula after apply so come up with syntax error
+* [127400821](http://www.pivotaltracker.com/projects/1055240/stories/127400821) Autofill in formula engine goes too fast for user to write ()
+* [127405475](http://www.pivotaltracker.com/projects/1055240/stories/127405475) Blue stroke to indicate selection of colored points is insufficient.
+* [127415405](http://www.pivotaltracker.com/projects/1055240/stories/127415405) Area map scrolls annoyingly when area data tip appears if the tip is close to the edge.
+* [127505463](http://www.pivotaltracker.com/projects/1055240/stories/127505463) Formula editor: the Insert Function button is off centered and so comes up with ellipses.
+* [127580111](https://www.pivotaltracker.com/story/show/127580111) Formula editor typeahead menu doesn't work on touch devices
+* [127760267](http://www.pivotaltracker.com/projects/1055240/stories/127760267) Help page fails when CODAP opened with HTTP
+* [128078749](http://www.pivotaltracker.com/projects/1055240/stories/128078749) Graph of lookup attribute fails on document open
+* [128184351](http://www.pivotaltracker.com/projects/1055240/stories/128184351) Opening CODAP can lose hash properties on redirect
+
+
 # Build 0347
 
 CODAP build 0347 was completed Thursday, July 28, 2016.
