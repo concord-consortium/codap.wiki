@@ -45,7 +45,7 @@
       - [Example: case update](#example-case-update)
       - [Example: case get](#example-case-get)
       - [Example: case delete](#example-case-delete)
-      - [Example: case get list](#example-case-get-list)
+      - [Example: case count] (#example-case-count)
     - [SelectionLists](#selectionlists)
       - [The selectionList object](#the-selectionlist-object)
       - [Example: selectionList create](#example-selectionlist-create)
@@ -1020,7 +1020,8 @@ an individual member of a larger aggregate.
   * _'collection[name].caseByIndex[id]'_ (get, update, delete)
   * _'dataContext[name].collection[name].case'_ (create) 
   * _'dataContext[name].collection[name].caseByID[id]'_ (get, update, delete)
-  * _'dataContext[name].collection[name].caseByIndex[id]'_ (get, update, delete)
+  * _'dataContext[name].collection[name].caseByIndex[index]'_ (get, update, delete)
+  * _'dataContext[name].collection[name].caseCount_ (get)
 
 
 #### The case object
@@ -1136,6 +1137,23 @@ Receive:
 ```javascript
 {
   success: true
+}
+```
+#### Example: case count
+
+Send:
+```javascript
+{
+  action: 'get',
+  resource: 'dataContext[DataCard].collection[Measurements].caseCount'
+}
+```
+
+Receive:
+```javascript
+{
+  success: true
+  values: 43
 }
 ```
 ### SelectionLists
