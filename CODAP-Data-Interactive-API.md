@@ -981,8 +981,8 @@ Send:
 ```javascript
 {
   action: 'get',
-  resource: 'dataContext[DataCard2].collections[Measurements].attributeList' 
-                /* or 'collections[Measurements].attributeList' for the default
+  resource: 'dataContext[DataCard2].collection[Measurements].attributeList' 
+                /* or 'collection[Measurements].attributeList' for the default
                    data context */
 }
 ```
