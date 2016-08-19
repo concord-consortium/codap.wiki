@@ -1138,23 +1138,6 @@ Receive:
   success: true
 }
 ```
-#### Example: case get list
-Send:
-```javascript
-{
-  action: 'get',
-  resource: 'dataContext[DataCard2].collections[Measurements].caseList'
-}
-```
-Receive:
-```javascript
-{
-  success: true,
-  values: {
-    [15, 16 ]
-  }
-}
-```
 ### SelectionLists
 
 This API is for managing selection of cases in CODAP.
