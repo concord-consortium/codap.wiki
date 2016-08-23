@@ -43,7 +43,8 @@
       - [The case object](#the-case-object)
       - [Example: case create](#example-case-create)
       - [Example: case update](#example-case-update)
-      - [Example: case get](#example-case-get)
+      - [Example: case get by ID](#example-case-get-by-id)
+      - [Example: case get by Index](#example-case-get-by-index)
       - [Example: case delete](#example-case-delete)
       - [Example: case count] (#example-case-count)
     - [SelectionLists](#selectionlists)
@@ -1101,7 +1102,7 @@ Receive:
   success: true
 }
 ```
-#### Example: case get
+#### Example: case get by ID
 Send:
 ```javascript
 {
@@ -1114,11 +1115,37 @@ Receive:
 {
   success: true,
   values: {
+    case: {
     id: 8,
-    values: {
-      Name: 'Jim',
-      Age: 15,
-      Height: 68
+      values: {
+        Name: 'Jim',
+        Age: 15,
+        Height: 68
+      }
+    }
+  }
+}
+```
+#### Example: case get by Index
+Send:
+```javascript
+{
+  action: 'get',
+  resource: 'collection[People].caseByIndex[0]'
+}
+```
+Receive:
+```javascript
+{
+  success: true,
+  values: {
+    case: {
+    id: 8,
+      values: {
+        Name: 'Ann',
+        Age: 14,
+        Height: 61
+      }
     }
   }
 }
