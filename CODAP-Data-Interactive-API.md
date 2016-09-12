@@ -71,18 +71,27 @@
       - [The UndoChangeNotice object](#the-undochangenotice-object)
       - [Example: UndoChangeNotice notify](#example-undochangenotice-notify)
   - [CODAP-Initiated Actions](#codap-initiated-actions)
-    - [interactiveState](#interactivestate)
+    - [interactiveFrame](#interactiveframe)
       - [The interativeState object](#the-interativestate-object)
-      - [Example: interactiveState get](#example-interactivestate-get)
+      - [Example: interactiveFrame get](#example-interactiveframe-get-1)
     - [undoChangeNotice](#undochangenotice)
       - [The UndoChangeNotice object](#the-undochangenotice-object-1)
       - [Example: UndoChangeNotice notify](#example-undochangenotice-notify-1)
     - [documentChangeNotice](#documentchangenotice)
       - [The documentChangeNotice object](#the-documentchangenotice-object)
       - [Example: dataContextChangeNotice notify](#example-datacontextchangenotice-notify)
-    - [dataContextChangeNotice](#datacontextchangenotice)
-      - [The dataContextChangeNotice object](#the-datacontextchangenotice-object)
-      - [Example: dataContextChangeNotice notify](#example-datacontextchangenotice-notify-1)
+    - [Collection change notifications](#collection-change-notifications)
+      - [The collection change notification object](#the-collection-change-notification-object)
+      - [Example: Collection change  notification](#example-collection-change--notification)
+    - [Attribute change notifications](#attribute-change-notifications)
+      - [The Attribute change notification object](#the-attribute-change-notification-object)
+      - [Example: Attribute change  notification](#example-attribute-change--notification)
+    - [Case change notifications](#case-change-notifications)
+      - [The case change notification object](#the-case-change-notification-object)
+      - [Example: Case change  notification](#example-case-change--notification)
+    - [Selection list change notifications](#selection-list-change-notifications)
+      - [The Selection list change notification object](#the-selection-list-change-notification-object)
+      - [Example: Selection list change notification](#example-selection-list-change-notification)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -344,7 +353,7 @@ Data Interactive's component, causing the Data Interactive to be deleted.
     from coming to the foreground upon selection. This may be desirable to allow
     graphs to be superimposed above the interactive. */
   savedState: /* {object} Content determined by data interactive, having been
-   saved in a prior response to CODAP interactiveState request */
+   saved in a prior response to CODAP interactiveFrame request */
 }
 ```
 
@@ -1102,7 +1111,38 @@ Receive:
   success: true
 }
 ```
+#### Example: case get by index
+
+  * Index values are numeric and range from *0* to *n-1* where *n* is the number
+   of cases in the collection.
+  * Cases are ordered as in the case tables: grouped so that the children of 
+  each parent are together. Within this group they are ordered by arrival: 
+  oldest cases first.
+   
+Send:
+```javascript
+{
+  action: 'get',
+  resource: 'collection[People].caseByIndex[0]'
+}
+```
+Receive:
+```javascript
+{
+  success: true,
+  values: {
+    id: 8,
+    values: {
+      Name: 'Jim',
+      Age: 15,
+      Height: 68
+    }
+  }
+}
+```
+
 #### Example: case get by ID
+
 Send:
 ```javascript
 {
@@ -1625,7 +1665,7 @@ serializable object with a 'success' field and possibly a 'values field.
 ```javascript
 {
   action: 'get',
-  resource: 'interactiveState'
+  resource: 'interactiveFrame'
 }
 ```
 
@@ -1634,7 +1674,7 @@ The form of the callback function might look like this:
 ```javascript
 function requestHandler( iCommand, callback) {
   switch( iCommand.resource) {
-    case 'interactiveState':
+    case 'interactiveFrame':
       if (iCommand.action = 'get') {
         callback(cartGame.model.saveState());
       } else {
@@ -1670,9 +1710,9 @@ may be of interest to the interactive. Often, no meaningful data will
 accompany the request. The interactive is expected to query further if it 
 requires details.
 
-### interactiveState
+### interactiveFrame
 
-The interactiveState is an arbitrary JSON object defined by the Data 
+The interactiveFrame is an arbitrary JSON object defined by the Data 
 Interactive. It is requested by CODAP when CODAP wishes to save the state of the
 entire CODAP application. It can be retrieved by the data interactive as a 
 part of the interactiveFrame object.
@@ -1681,15 +1721,15 @@ part of the interactiveFrame object.
 
 **Resource Selector Patterns**: 
 
-  * _'interactiveState'_ (get)
+  * _'interactiveFrame'_ (get)
 
 #### The interativeState object
 
-As stated above, the object exchanged as the interactiveState is an object 
+As stated above, the object exchanged as the interactiveFrame is an object 
 defined by the Data Interactive. It must be serializable. That is, it must be
 capable of being stringified to JSON.
 
-#### Example: interactiveState get
+#### Example: interactiveFrame get
 
 Notes:
 
@@ -1701,7 +1741,7 @@ CODAP Sends:
 ```javascript
 {
   action: 'get',
-  resource: 'interactiveState',
+  resource: 'interactiveFrame',
 }
 ```
 
@@ -1747,7 +1787,7 @@ The following notifications are possible:
 
 ```javascript
 {
-  operation: { 'undoAction' | 'redoAction' | 'clearUndo' | 'clearRedo }
+  operation: { 'undoAction' | 'redoAction' | 'clearUndo' | 'clearRedo' }
 }
 ```
 
@@ -1819,52 +1859,34 @@ Receive:
 }
 ```
 
-### dataContextChangeNotice
+### Collection change notifications
 
-This request notifies the interactive of data context level activity. Examples of
-such activity include the creation, modification, or destruction of 
-collections, attributes, cases, or selection lists.
-
+This message notifies the interactive of change to a 
+collection.
+Examples of such activity include the creation, modification, or destruction 
+of collection instances.
 Events initiated directly by the data interactive are suppressed from this 
 notification, although events that are an indirect consequence may result in 
 a notice.
-
-Notifications may provide some information about the event that occurred, but 
-may not.
+Notifications may or may not provide some information about the event.
 
 **Supported Operations**: notify
 
 **Resource Selector Patterns**: 
 
-  * _'documentChangeNotice[dataContextName]'_ (notify)
+  * _'dataContext[dataContextName].collection'_ (notify)
 
-#### The dataContextChangeNotice object
+#### The collection change notification object
 
 ```javascript
 [{
-  operation: /* {string} operation name. See below */
+  operation: /* {string} operation name: createCollection or deleteCollection */
   result: /* */
 }, { /* ... */ }
 ]
 ```
 
-The following operations are possible:
-
-| Operation        | Description                        | values         |
-| ---------------- | ---------------------------------- | -------------- |
-| createCollection | One or more collection was created |{"success":true}|
-| deleteCollection | One or more collection was deleted |{"success":true}|
-| createCase       | A case was created                 |{"success":true,"caseID":19}|
-| createCases      | One or more case was created       |{"success":true,"caseIDs":[19],"caseID":19}|
-| updateCases      | One or more case was updated       |{"success":true}|
-| deleteCases      | One or more case was deleted       |{"success":true}|
-| selectCases      | One or more case was selected      |{"success":true}|
-| createAttributes | One or more attribute was created  |{"success":true}|
-| deleteAttributes | One or more attribute was deleted  |{"success":true}|
-| moveAttribute    | An attribute was moved to a different collection |{"success":true}|
-| updateAttributes | An attribute was updated           |{"success":true}|
-  
-#### Example: dataContextChangeNotice notify
+#### Example: Collection change  notification
 
 Notes:
 
@@ -1872,11 +1894,167 @@ Send:
 ```javascript
 {
   action: 'notify'
-  resource: 'dataContextChangeNotice[Mammals]'
+  resource: 'dataContext[Mammals].collection'
   values: {
-    operation: 'createCases'
+    operation: 'createCollection'
     result: {
     }
+  }
+}
+```
+
+Receive:
+```javascript
+{
+  success: true
+}
+```
+
+### Attribute change notifications
+This message notifies the interactive of change to an 
+attribute.
+Examples of such activity include the creation, modification, repositioning, or 
+destruction of attribute instances.
+Events initiated directly by the data interactive are suppressed from this 
+notification, although events that are an indirect consequence may result in 
+a notice.
+Notifications may or may not provide some information about the event.
+
+**Supported Operations**: notify
+
+**Resource Selector Patterns**: 
+
+  * _'dataContext[dataContextName].attribute'_ (notify)
+
+#### The Attribute change notification object
+
+```javascript
+[{
+  operation: /* {string} operation name: createAttribute, updateAttribute, deleteAttribute, moveAttribute */
+  result: /* */
+}, { /* ... */ }
+]
+```
+
+#### Example: Attribute change  notification
+
+Notes:
+
+Send:
+```javascript
+{
+  action: 'notify'
+  resource: 'dataContext[Mammals].attribute'
+  values: {
+    operation: 'createAttribute'
+    result: {
+    }
+  }
+}
+```
+
+Receive:
+```javascript
+{
+  success: true
+}
+```
+
+### Case change notifications
+
+This message notifies the interactive of change to one or more cases.
+Examples of such activity include the creation, modification, or 
+destruction of cases.
+Events initiated directly by the data interactive are suppressed from this 
+notification, although events that are an indirect consequence may result in 
+a notice.
+Notifications may or may not provide some information about the event.
+
+**Supported Operations**: notify
+
+**Resource Selector Patterns**: 
+
+  * _'dataContext[dataContextName].case'_ (notify)
+
+#### The case change notification object
+
+```javascript
+[{
+  operation: /* {string} operation name: createCase, createCases, updateCases, deleteCases */
+  result: /* */
+}, { /* ... */ }
+]
+```
+
+#### Example: Case change  notification
+
+Notes:
+
+Send:
+```javascript
+{
+  action: 'notify'
+  resource: 'dataContext[Mammals].case'
+  values: {
+    operation: 'updateCases'
+    result: {[
+      34, 35, 69
+    ]}
+  }
+}
+```
+
+Receive:
+```javascript
+{
+  success: true
+}
+
+```
+
+### Selection list change notifications
+
+This message notifies the interactive of change to the selection list for a 
+data context.
+Each data context has exactly one selection list, though the list may be empty
+at any given moment.
+Selection lists are lists of case ids.
+Examples of such activity include the changes in the membership of a 
+selection list.
+Events initiated directly by the data interactive are suppressed from this 
+notification, although events that are an indirect consequence may result in 
+a notice.
+
+**Supported Operations**: notify
+
+**Resource Selector Patterns**: 
+
+  * _'dataContext[dataContextName].selectionList'_ (notify)
+
+#### The Selection list change notification object
+
+```javascript
+[{
+  operation: /* {string} operation name: selectCases */
+  result: /* */
+}, { /* ... */ }
+]
+```
+
+#### Example: Selection list change notification
+
+Notes:
+
+Send:
+```javascript
+{
+  action: 'notify'
+  resource: 'dataContext[Mammals].selectionList'
+  values: {
+    operation: 'selectCases'
+    result: {[
+      34, 35, 69
+    ]}
   }
 }
 ```
