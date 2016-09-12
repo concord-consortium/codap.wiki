@@ -1,3 +1,35 @@
+# Build 0352
+
+CODAP build 0352 was completed Wednesday, September 7, 2016. 
+It can be found here:
+http://codap.concord.org/releases/build_0352.
+It includes the following additions or changes to 
+the code line since Build 0348:
+
+features...
+* [118405203](http://www.pivotaltracker.com/projects/1055240/stories/118405203) Have a way where numbers with commas are translated to correct numerical values (in both  table and graph.)
+* [126810931](http://www.pivotaltracker.com/projects/1055240/stories/126810931) Autocomplete or type ahead for formula editor
+* [126931797](http://www.pivotaltracker.com/projects/1055240/stories/126931797) User has access to a standardDeviation function.
+* [126931805](http://www.pivotaltracker.com/projects/1055240/stories/126931805) User has access to a standardError function.
+* [127580111](http://www.pivotaltracker.com/projects/1055240/stories/127580111) Formula editor typeahead menu doesn't work on touch devices
+* [128470511](http://www.pivotaltracker.com/projects/1055240/stories/128470511) Read-only example docs should be loadable by url
+
+bugs...
+* [101304924](http://www.pivotaltracker.com/projects/1055240/stories/101304924) Editing cell values should let you insert characters without replacing the entire cell value
+* [121524671](http://www.pivotaltracker.com/projects/1055240/stories/121524671) Single click in a case table cell causes it to go to edit mode
+* [121532705](http://www.pivotaltracker.com/projects/1055240/stories/121532705) Post-CFM does not recognize url query paramenter
+* [123848751](http://www.pivotaltracker.com/projects/1055240/stories/123848751) Plotted values whose formulas include aggregate functions don't update when attribute on axis changes.
+* [127044657](http://www.pivotaltracker.com/projects/1055240/stories/127044657) Importing single column csv file makes first cell the table name instead of an attribute name for a column.
+* [127416313](http://www.pivotaltracker.com/projects/1055240/stories/127416313) Moving an attribute within a collection in the case table scrolls the table to the bottom. It shouldn't scroll at all.
+* [127835941](http://www.pivotaltracker.com/projects/1055240/stories/127835941) DataInteractives need to open all tables whenever.
+* [128266859](http://www.pivotaltracker.com/projects/1055240/stories/128266859) Formula editor autocomplete sometimes replaces more than it should
+* [128454587](http://www.pivotaltracker.com/projects/1055240/stories/128454587) Formula editor autotype replaces entire formula content whenever an autocomplete choice is selected.
+* [128621181](http://www.pivotaltracker.com/projects/1055240/stories/128621181) dayofWeekName formula returns Tuesday wrong
+* [128622833](http://www.pivotaltracker.com/projects/1055240/stories/128622833) Math formulas with 0 come up with a date result
+* [128682337](http://www.pivotaltracker.com/projects/1055240/stories/128682337) Moving an attribute with date/time formula to another table group makes that attribute show TypeError
+* [128698547](http://www.pivotaltracker.com/projects/1055240/stories/128698547) Deleting an attribute that is used in a formula does not cause a reevaluation of calculations
+* [128896427](http://www.pivotaltracker.com/projects/1055240/stories/128896427) Moving an attribute to with a formula to a new table group causes formula result to become a TypeError
+
 # Build 0348
 
 CODAP build 0348 was completed Friday, August 12, 2016.
