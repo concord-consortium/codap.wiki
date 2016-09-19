@@ -1,3 +1,31 @@
+# Build 0354
+
+CODAP build 0354 was completed Friday, September 16, 2016.
+It can be found here:
+http://codap.concord.org/releases/build_0354.
+It includes the following additions or changes to
+the code line since Build 0352:
+
+features...
+* [112536807](http://www.pivotaltracker.com/projects/1055240/stories/112536807) Each application should use a custom extension for its files rather than .json
+* [115353319](http://www.pivotaltracker.com/projects/1055240/stories/115353319) In the File Open text box, the user should only see documents of that application's type.
+* [123899721](http://www.pivotaltracker.com/projects/1055240/stories/123899721) Ability to prevent data set reorganization
+* [128108157](http://www.pivotaltracker.com/projects/1055240/stories/128108157) Improve and merge in work to support 2 document servers in CFM
+* [128989993](http://www.pivotaltracker.com/projects/1055240/stories/128989993) CODAP documents can be opened and saved with a CODAP app for Google Drive
+* [128991945](http://www.pivotaltracker.com/projects/1055240/stories/128991945) Users can open documents of all readable mime types in CODAP (the default mime type is JSON).
+* [129377111](http://www.pivotaltracker.com/projects/1055240/stories/129377111) CODAP documents can be created from Google Drive and placed in the correct folder. 
+
+bugs...
+* [108348452](http://www.pivotaltracker.com/projects/1055240/stories/108348452) Catch bad data and don't plot them in maps
+* [114615637](http://www.pivotaltracker.com/projects/1055240/stories/114615637) Multi-row selection using click and then shift-click selects rows in the case table but doesn't select all of the corresponding data in graphs.
+* [116258177](http://www.pivotaltracker .com/projects/1055240/stories/116258177) Shift select in case table acts more like a command select.
+* [116342103](http://www.pivotaltracker.com/projects/1055240/stories/116342103) Old files without extension not listed in Open dialog box?
+* [120377399](http://www.pivotaltracker.com/projects/1055240/stories/120377399) Google save always saves at top level
+* [126809899](http://www.pivotaltracker.com/projects/1055240/stories/126809899) Guides persists after document is closed
+* [127512431](http://www.pivotaltracker.com/projects/1055240/stories/127512431) File extension should be honored when saving to file system or Google Drive
+* [128912703](http://www.pivotaltracker.com/projects/1055240/stories/128912703) Fix calculator margins
+* [129907199](http://www.pivotaltracker.com/projects/1055240/stories/129907199) DI Notification of Selection broken
+
 # Build 0352
 
 CODAP build 0352 was completed Wednesday, September 7, 2016. 
