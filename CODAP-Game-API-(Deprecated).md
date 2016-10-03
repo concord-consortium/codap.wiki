@@ -1,4 +1,4 @@
-# The Data Interactive API
+# The CODAP Game API
 
 <!-- toc -->
 
