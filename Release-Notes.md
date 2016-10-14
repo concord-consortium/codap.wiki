@@ -1,3 +1,68 @@
+# Build 0357
+
+CODAP build 0357 was completed Thursday, October 6, 2016.
+It can be found here:
+http://codap.concord.org/releases/build_0357.
+The main work included in this build supports Version 2 of the Document Server API.
+It includes the following additions or changes to
+the code line since Build 0354:
+
+features...
+* [128108423](http://www.pivotaltracker.com/projects/1055240/stories/128108423) (DocStore V2) Make new CFM provider for version 2 document store API.
+* [128108595](http://www.pivotaltracker.com/projects/1055240/stories/128108595) (DocStore V2) A version 2 document store API that's given an accessKey in the URL can open that document.
+* [128109015](http://www.pivotaltracker.com/projects/1055240/stories/128109015) (DocStore V2) A version 2 document store API can save a document with its readWriteAccessKey.
+* [128109077](http://www.pivotaltracker.com/projects/1055240/stories/128109077) (DocStore V2) A version 2 document store API can patch a document with its readWriteAccessKey
+* [128168463](http://www.pivotaltracker.com/projects/1055240/stories/128168463) (DocStore V2) The version 2 document store API has an action for copying a shared document and returning the new copy's readWriteAccessKey and readOnlyAccessKey.
+* [128435143](http://www.pivotaltracker.com/projects/1055240/stories/128435143) (DocStore V2) Store a log of document access times.
+* [128441585](http://www.pivotaltracker.com/projects/1055240/stories/128441585) (DocStore V2) Create lara interactive page for the version 2 api.
+* [128444429](http://www.pivotaltracker.com/projects/1055240/stories/128444429) (DocStore V2) The version 2 document API should support the creation of shared copy documents.
+* [128580507](http://www.pivotaltracker.com/projects/1055240/stories/128580507) (DocStore V2) Add API to LARA which provides read/write access to a interactive run state. The actual story for this is in the LARA Portal project.
+* [129633917](http://www.pivotaltracker.com/projects/1055240/stories/129633917) (DocStore V2) The document store should support copying a non-shared document given a source-id and and source-accesskey
+* [129634099](http://www.pivotaltracker.com/projects/1055240/stories/129634099) (DocStore V2) The CFM should support a launchFromLara param that includes both a source-id and a source-accesskey
+* [129634223](http://www.pivotaltracker.com/projects/1055240/stories/129634223) (DocStore V2) lara launch page should handle linked interactive state
+* [130319855](http://www.pivotaltracker.com/projects/1055240/stories/130319855) Make collections headers somewhat distinct from attribute headers.
+* [130320041](http://www.pivotaltracker.com/projects/1055240/stories/130320041) Make it easier to differentiate between attribute names that share text.
+* [130376427](http://www.pivotaltracker.com/projects/1055240/stories/130376427) Text area should be selected after creation of a text box.
+* [130777233](http://www.pivotaltracker.com/projects/1055240/stories/130777233) When there is no empty space, new components are added in the middle of the screen.
+* [130920767](http://www.pivotaltracker.com/projects/1055240/stories/130920767) Date time axis should display data in chronological order
+
+bugs...
+* [114444943](http://www.pivotaltracker.com/projects/1055240/stories/114444943) Cat v Cat graphs first shows up as Num v Cat
+* [116259539](http://www.pivotaltracker.com/projects/1055240/stories/116259539) Table lines not drawn correctly
+* [118406947](http://www.pivotaltracker.com/projects/1055240/stories/118406947) Multiple table attribute menu appear when users click on attributes in different table groups
+* [122085051](http://www.pivotaltracker.com/projects/1055240/stories/122085051) Shift + up or down arrow key selects the cases up or down the currently highlighted case
+* [125620691](http://www.pivotaltracker.com/projects/1055240/stories/125620691) When opening a json file and downloading it, the suggested extension is *.json.json.
+* [127437513](http://www.pivotaltracker.com/projects/1055240/stories/127437513) GraphView::drawPlots is being called many times unnecessarily. Figure out how to call it less often.
+* [127762907](http://www.pivotaltracker.com/projects/1055240/stories/127762907) Example document list shows Google Drive folder if a user opens a document from a Google Drive folder
+* [128330107](http://www.pivotaltracker.com/projects/1055240/stories/128330107) When opening a new CODAP document with a guide, the guide does not come up.
+* [128376485](http://www.pivotaltracker.com/projects/1055240/stories/128376485) Area Map selection outline is blue
+* [129178817](http://www.pivotaltracker.com/projects/1055240/stories/129178817) Deleted CODAP files in Google Drive still appear in the list of documents that can be opened in CODAP.
+* [129628775](http://www.pivotaltracker.com/projects/1055240/stories/129628775) If filename ends with \"codap\", we interpret that as the extension
+* [129942741](http://www.pivotaltracker.com/projects/1055240/stories/129942741) CODAP crashes in Firefox after several mouse movements
+* [129971059](http://www.pivotaltracker.com/projects/1055240/stories/129971059) Reset to original link incorrectly thinks there is no document in the interactive run state when really there is a document in the interactive run state.
+* [129974335](http://www.pivotaltracker.com/projects/1055240/stories/129974335) A new copy of the authored document is created each time a student clicks on the launch button inside of LARA and logged in LARA users cannot access their documents.
+* [130252595](http://www.pivotaltracker.com/projects/1055240/stories/130252595) Map Data: Selection in a univariate plot is slow
+* [130253627](http://www.pivotaltracker.com/projects/1055240/stories/130253627) CFM not showing files in doc store
+* [130682993](http://www.pivotaltracker.com/projects/1055240/stories/130682993) Documents are always saving at the top level in Google Drive again.
+* [130868899](http://www.pivotaltracker.com/projects/1055240/stories/130868899) Parachute Model crashes after dragging attribute
+* [130870729](http://www.pivotaltracker.com/projects/1055240/stories/130870729) Importing CSV by URL tries to create a web view.
+* [130925073](http://www.pivotaltracker.com/projects/1055240/stories/130925073) (DocStore V2) Concord Cloud Alert text has HTML code
+* [130937493](http://www.pivotaltracker.com/projects/1055240/stories/130937493) (DocStore V2) Save to another location button does not save.
+* [131020259](http://www.pivotaltracker.com/projects/1055240/stories/131020259) (DocStore V2) CFM should not put up Save elsewhere alert when in LARA
+* [131020889](http://www.pivotaltracker.com/projects/1055240/stories/131020889) Context does not allow edit of blank attribute name
+* [131203467](http://www.pivotaltracker.com/projects/1055240/stories/131203467) Overlap of dot plot points incorrect when categorical is converted to numeric
+* [131230545](http://www.pivotaltracker.com/projects/1055240/stories/131230545) (DocStore V2) Save takes overly long to come up with dialog box and alert
+* [131232411](http://www.pivotaltracker.com/projects/1055240/stories/131232411) Documents that don't have a table already open do not populate the table unless table is redrawn.
+* [131280879](http://www.pivotaltracker.com/projects/1055240/stories/131280879) (DocStore V2) Once a user clicks on Save Elsewhere, all save dialog boxes thereafter only has the Google Drive option.
+* [131303023](http://www.pivotaltracker.com/projects/1055240/stories/131303023) When CODAP document has two valid extensions, CODAP will not open document.
+* [131313927](http://www.pivotaltracker.com/projects/1055240/stories/131313927) (DocStore V2) Patch saving not working in LARA
+* [131441319](http://www.pivotaltracker.com/projects/1055240/stories/131441319) (DocStore V2) The reporting_url sent by the CFM to LARA does not include the full path to the CODAP app.
+* [131482779](http://www.pivotaltracker.com/projects/1055240/stories/131482779) Opening a 5k cases document through the local file tab system finder causes CODAP to crash on save
+* [131496627](http://www.pivotaltracker.com/projects/1055240/stories/131496627) On open, document selects all text in text component (0356)
+* [131496653](http://www.pivotaltracker.com/projects/1055240/stories/131496653) Data tip in graph gets in the way of point selection
+* [131647773](http://www.pivotaltracker.com/projects/1055240/stories/131647773) Creating a new graph causes error to appear in console about svg element not being able to have negative width.
+
+
 # Build 0354
 
 CODAP build 0354 was completed Friday, September 16, 2016.
