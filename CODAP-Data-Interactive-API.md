@@ -99,9 +99,6 @@
 
 ## Introduction
 
-___Caution: This is a proposed new API. It is not supported by production CODAP
-software and is subject to change without notice.___
-
 This document is intended to aid developers of CODAP Data Interactives.
 It describes the API by which Data Interactives interact with their CODAP
 host environment and send data for presentation by other CODAP components.

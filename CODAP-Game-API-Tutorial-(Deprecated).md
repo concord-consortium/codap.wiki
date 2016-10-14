@@ -1,5 +1,7 @@
 # Tutorial—A CODAP Data Interactive for Generating Random Numbers
 
+**Caution: This tutorial uses the CODAP Game API, which is deprecated. Developers of new Data Interactives should consider employing the [CODAP Data Interactive API](https://github.com/concord-consortium/codap/wiki/CODAP-Data-Interactive-API).**
+
 In this tutorial we create an extremely simple data interactive that generates random numbers that appear as samples of numbers in CODAP. Simple as it is, playing with the result can be remarkably informative about sampling. And it's a good starter for more complex simulations.
 
 We'll put everything in a single HTML file, but you may want to break out the Javascript into its own file. The finished file is [here](http://concord-consortium.github.io/codap-data-interactives/RandomNumbers/RandomNumbers.html "RandomNumbers"). If you follow the link, you'll see that the interactive refuses to do anything until you embed it in CODAP.
