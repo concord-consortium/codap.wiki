@@ -1662,7 +1662,7 @@ serializable object with a 'success' field and possibly a 'values field.
 ```javascript
 {
   action: 'get',
-  resource: 'interactiveFrame'
+  resource: 'interactiveState'
 }
 ```
 
@@ -1671,7 +1671,7 @@ The form of the callback function might look like this:
 ```javascript
 function requestHandler( iCommand, callback) {
   switch( iCommand.resource) {
-    case 'interactiveFrame':
+    case 'interactiveState':
       if (iCommand.action = 'get') {
         callback(cartGame.model.saveState());
       } else {
@@ -1691,7 +1691,7 @@ It should be called with the results of executing the command handler.
 
 If the Data Interactive has persistent state,
 it should implement a request handler that dispatches to implementation of
-saveState function. It should implement a 'get' request to 'interactiveFrame'
+saveState function. It should implement a 'get' request to 'interactiveState'
 as a part of its initialization to retrieve the state it may have previously 
 saved.
 If it does not have persistent state,
@@ -1707,26 +1707,20 @@ may be of interest to the interactive. Often, no meaningful data will
 accompany the request. The interactive is expected to query further if it 
 requires details.
 
-### interactiveFrame
+### interactiveState
 
-The interactiveFrame is an arbitrary JSON object defined by the Data 
+The interactiveState is an arbitrary JSON object defined by the Data 
 Interactive. It is requested by CODAP when CODAP wishes to save the state of the
 entire CODAP application. It can be retrieved by the data interactive as a 
-part of the interactiveFrame object.
+part of the interactiveState object.
 
 **Supported Operations**: get
 
 **Resource Selector Patterns**: 
 
-  * _'interactiveFrame'_ (get)
+  * _'interactiveState'_ (get)
 
-#### The interativeState object
-
-As stated above, the object exchanged as the interactiveFrame is an object 
-defined by the Data Interactive. It must be serializable. That is, it must be
-capable of being stringified to JSON.
-
-#### Example: interactiveFrame get
+#### Example: interactiveState get
 
 Notes:
 
@@ -1738,7 +1732,7 @@ CODAP Sends:
 ```javascript
 {
   action: 'get',
-  resource: 'interactiveFrame',
+  resource: 'interactiveState',
 }
 ```
 
