@@ -12,6 +12,8 @@
     - [Required Dependencies](#required-dependencies)
     - [Establishing a IFramePhone link to CODAP](#establishing-a-iframephone-link-to-codap)
     - [Names, IDs, and Titles](#names-ids-and-titles)
+    - [The Structure of Messages](#the-structure-of-messages)
+      - [Compound requests](#compound-requests)
   - [Data Interactive-Initiated Actions](#data-interactive-initiated-actions)
     - [InteractiveFrames](#interactiveframes)
       - [The interactiveFrame object](#the-interactiveframe-object)
@@ -43,10 +45,11 @@
       - [The case object](#the-case-object)
       - [Example: case create](#example-case-create)
       - [Example: case update](#example-case-update)
+      - [Example: case get by index](#example-case-get-by-index)
       - [Example: case get by ID](#example-case-get-by-id)
       - [Example: case get by Index](#example-case-get-by-index)
       - [Example: case delete](#example-case-delete)
-      - [Example: case count] (#example-case-count)
+      - [Example: case count](#example-case-count)
     - [SelectionLists](#selectionlists)
       - [The selectionList object](#the-selectionlist-object)
       - [Example: selectionList create](#example-selectionlist-create)
@@ -253,16 +256,15 @@ Generally, objects will be required to be created with names and these names
 are immutable once created. Names should be composed of letters, digits,
 or underscores, with the initial character being a letter. Often
 objects will also define a 'title' property.
-Titles are generally mutable. Titles are arbitrary strings. The title
- is
+Titles are generally mutable. Titles are arbitrary strings. The title is
 employed whereever the object is referred to in the user interface, but, if
 absent, the name will be used.
 
-## Data Interactive-Initiated Actions
+### The Structure of Messages
 
-The command-specific arguments are documented by example in the sections
-below.
-Command objects generally look like this:
+Request objects, generally, are JSON objects with 'action', 'resource', 
+and 'values' properties. This is true whether the request was initiated by the 
+Data Interactive or by CODAP. They look like this:
 
 ```javascript
 {
@@ -287,12 +289,14 @@ Command objects generally look like this:
   * *notify* informs CODAP or the DI of an event, possibly providing identifying 
   information about resources involved in the event.
 
- * **resource**: selects a resource or collection of resources
+ * **resource**: selects a resource or collection of resources. Resource selectors
+ are strings.
+ 
  * **values**: An object or an array. For the 'create' action, passes one or
  more instances of the named object. For update, passes an object fragment
 with changed values.
 
-Generally, 'create' and 'update' requests require a 'values' property, and 
+Generally, 'create', 'update', and 'notify' requests require a 'values' property, and 
 'get' and 'delete' requests do not.
 
 Response objects look like this:
@@ -307,7 +311,7 @@ Response objects look like this:
 ```
 
   * **success**: a boolean indicating whether the action completed successfully.
-  * **values**: Optional. For get requests, will return the requested object(s).
+  * **values**: Optional.
 
 Generally, a success value will always be provided. 'Create' requests will 
 return identifying information about the objects created. 'Get' requests will
@@ -321,6 +325,54 @@ and the list resource for the Attribute base type is AttributeList. List
 resources are provided as as a basic query capability. They generally only 
 support the 'get' action, and they will return only identifying properties 
 of the objects.
+
+#### Compound requests
+
+Requests from data interactives to CODAP may be combined into an array. They
+will be processed in the order they appear in the array. CODAP will return an
+array of return objects one for each request object and in order. For example,
+
+Send:
+```javascript
+  [{
+    "action": "update",
+    "resource": "interactiveFrame",
+    "values": {
+      "title": "DI-API Test",
+      "version": "0.1",
+      "preventBringToFront": false,
+      "dimensions": {
+        "width": 600,
+        "height": 500
+      }
+    }
+  },{
+    "action": "get",
+    "resource": "interactiveFrame"
+  }]
+```          
+   
+Receive:
+```javascript
+  [{
+    "success": true
+  },{
+    "success": true,
+    "values": {
+      "title": "DI-API Test",
+      "version": "0.1",
+      "dimensions": {
+        "width": 600,
+        "height": 500
+      }
+    }
+  }]
+```
+
+## Data Interactive-Initiated Actions
+
+The command-specific arguments are documented by example in the sections
+below.
 
 ### InteractiveFrames
 
