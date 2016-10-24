@@ -1,3 +1,21 @@
+# Build 0358
+
+CODAP build 0358 was completed Tuesday, October 18, 2016 and released Thursday,
+October 20, 2016.
+It can be found here:
+http://codap.concord.org/releases/build_0358.
+It includes the following additions or changes to
+the code line since Build 0357:
+
+features...
+* [131474457](http://www.pivotaltracker.com/projects/1055240/stories/131474457) CODAP should display a least squares regression
+* [131474981](http://www.pivotaltracker.com/projects/1055240/stories/131474981) CODAP should \"unlock\" data
+
+bugs...
+* [130300901](http://www.pivotaltracker.com/projects/1055240/stories/130300901) User gets stuck at load spinner if document fails to load
+* [130921081](http://www.pivotaltracker.com/projects/1055240/stories/130921081) Dismiss attribute column menu when clicking in the table
+* [132329809](http://www.pivotaltracker.com/projects/1055240/stories/132329809) CODAP crashes with Stella when graph is populated after open
+
 # Build 0357
 
 CODAP build 0357 was completed Thursday, October 6, 2016.
@@ -31,7 +49,7 @@ bugs...
 * [116259539](http://www.pivotaltracker.com/projects/1055240/stories/116259539) Table lines not drawn correctly
 * [118406947](http://www.pivotaltracker.com/projects/1055240/stories/118406947) Multiple table attribute menu appear when users click on attributes in different table groups
 * [122085051](http://www.pivotaltracker.com/projects/1055240/stories/122085051) Shift + up or down arrow key selects the cases up or down the currently highlighted case
-* [125620691](http://www.pivotaltracker.com/projects/1055240/stories/125620691) When opening a json file and downloading it, the suggested extension is *.json.json.
+* [125620691](http://www.pivotaltracker.com/projects/1055240/stories/125620691) When opening a json file and downloading it, the suggested extension is \*.json.json.
 * [127437513](http://www.pivotaltracker.com/projects/1055240/stories/127437513) GraphView::drawPlots is being called many times unnecessarily. Figure out how to call it less often.
 * [127762907](http://www.pivotaltracker.com/projects/1055240/stories/127762907) Example document list shows Google Drive folder if a user opens a document from a Google Drive folder
 * [128330107](http://www.pivotaltracker.com/projects/1055240/stories/128330107) When opening a new CODAP document with a guide, the guide does not come up.
