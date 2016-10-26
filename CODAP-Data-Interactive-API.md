@@ -71,15 +71,15 @@
       - [The logAction object](#the-logaction-object)
       - [Example: logAction notify](#example-logaction-notify)
     - [UndoChangeNotices](#undochangenotices)
-      - [The UndoChangeNotice object](#the-undochangenotice-object)
-      - [Example: UndoChangeNotice notify](#example-undochangenotice-notify)
+      - [The undoChangeNotice object](#the-undochangenotice-object)
+      - [Example: undoChangeNotice notify](#example-undochangenotice-notify)
   - [CODAP-Initiated Actions](#codap-initiated-actions)
     - [interactiveFrame](#interactiveframe)
       - [The interativeState object](#the-interativestate-object)
       - [Example: interactiveFrame get](#example-interactiveframe-get-1)
     - [undoChangeNotice](#undochangenotice)
-      - [The UndoChangeNotice object](#the-undochangenotice-object-1)
-      - [Example: UndoChangeNotice notify](#example-undochangenotice-notify-1)
+      - [The undoChangeNotice object](#the-undochangenotice-object-1)
+      - [Example: undoChangeNotice notify](#example-undochangenotice-notify-1)
     - [documentChangeNotice](#documentchangenotice)
       - [The documentChangeNotice object](#the-documentchangenotice-object)
       - [Example: dataContextChangeNotice notify](#example-datacontextchangenotice-notify)
@@ -1655,9 +1655,9 @@ is simply responsible for initiating the undo or redo events.
 **Supported Operations**: notify
 
 **Resource Selector Patterns**: 
-  * _'UndoChangeNotice'_ (notify)
+  * _'undoChangeNotice'_ (notify)
 
-#### The UndoChangeNotice object
+#### The undoChangeNotice object
 
 ```javascript
 {
@@ -1666,13 +1666,13 @@ is simply responsible for initiating the undo or redo events.
 }
 ```
 
-#### Example: UndoChangeNotice notify
+#### Example: undoChangeNotice notify
 
 Send:
 ```javascript
 {
   action: 'notify',
-  resource: 'UndoChangeNotice'
+  resource: 'undoChangeNotice'
   values: {
     operation: 'undoableActionPerformed',
     logMessage: 'Set focal length: 1m'
@@ -1826,7 +1826,7 @@ The following notifications are possible:
 
   * _'undoChangeNotice'_ (notify)
 
-#### The UndoChangeNotice object
+#### The undoChangeNotice object
 
 ```javascript
 {
@@ -1834,13 +1834,13 @@ The following notifications are possible:
 }
 ```
 
-#### Example: UndoChangeNotice notify
+#### Example: undoChangeNotice notify
 
 Send:
 ```javascript
 {
   action: 'notify',
-  resource: 'UndoChangeNotice'
+  resource: 'undoChangeNotice'
   values: {
     operation: 'undoAction',
   }
