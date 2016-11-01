@@ -1,3 +1,44 @@
+# Build 0360
+
+CODAP build 0360 was completed Thursday, October 27, 2016 and released Thursday,
+November 1, 2016.
+It can be found here:
+http://codap.concord.org/releases/build_0360.
+It includes the following additions or changes to
+the code line since Build 0358:
+
+features...
+* [121002277](http://www.pivotaltracker.com/projects/1055240/stories/121002277) CODAP/CFM should support anonymous saving with 'runAsGuest' parameter
+* [121857455](http://www.pivotaltracker.com/projects/1055240/stories/121857455) Create all new components on screen.
+* [127653557](http://www.pivotaltracker.com/projects/1055240/stories/127653557) Wrap text in column headers.
+* [128507893](http://www.pivotaltracker.com/projects/1055240/stories/128507893) Document the new V2 API
+* [129634575](http://www.pivotaltracker.com/projects/1055240/stories/129634575) Add phase 1 doc-store deprecation warnings.
+* [129634587](http://www.pivotaltracker.com/projects/1055240/stories/129634587) add phase 2 doc-store deprecation warnings.
+* [129951047](http://www.pivotaltracker.com/projects/1055240/stories/129951047) Share for LARA link needs to be updated to use the V2 Doc Store API
+* [130292635](http://www.pivotaltracker.com/projects/1055240/stories/130292635) When the CFM is launched with a document, (for example from LARA) it should tell CODAP that the CFM is in the middle of loading something.  CODAP should use this information so it doesn't show the open dialog while waiting for the document to load.
+* [130836331](http://www.pivotaltracker.com/projects/1055240/stories/130836331) Make Run with Collaborators in LARA work with CODAP documents
+* [131390457](http://www.pivotaltracker.com/projects/1055240/stories/131390457) Add ability to edit attribute characteristics
+* [131815401](http://www.pivotaltracker.com/projects/1055240/stories/131815401) Change date for Concord Cloud deprecation. The Nov. 1st date should be moved back to Nov. 15th. 
+* [131823775](http://www.pivotaltracker.com/projects/1055240/stories/131823775) A teacher and student can both view the 'view work' link from a CODAP V2 interactive in the portal and lara reports.
+* [131824823](http://www.pivotaltracker.com/projects/1055240/stories/131824823) A student running a CODAP V2 interactive saves and loads changes made by the student.
+* [132705287](http://www.pivotaltracker.com/projects/1055240/stories/132705287) Add multipart requests to new DI API
+* [133046269](http://www.pivotaltracker.com/projects/1055240/stories/133046269) Open the CODAP Help Page in a new browser tab instead of embedded inside CODAP.
+* [133151055](http://www.pivotaltracker.com/projects/1055240/stories/133151055) Set minimum point size radius to 2 pixels, down from 5
+
+bugs...
+* [127417175](http://www.pivotaltracker.com/projects/1055240/stories/127417175) Change background color of plot should be undoable.
+* [131195499](http://www.pivotaltracker.com/projects/1055240/stories/131195499) When the user is logged into Google with multiple accounts, Google Drive does not allow the user to select a Google account for saving CODAP files on Google Drive.
+* [132120889](http://www.pivotaltracker.com/projects/1055240/stories/132120889) standalone=true parameter does not load interactive
+* [132132511](http://www.pivotaltracker.com/projects/1055240/stories/132132511) Failure to plot points in scatterplot when one axis attribute belongs to parent and values are dates
+* [132132663](http://www.pivotaltracker.com/projects/1055240/stories/132132663) Occurrence of \"Parent/Child case mismatch\" error when creating a scatterplot when there are missing values for the child attribute.
+* [132328825](http://www.pivotaltracker.com/projects/1055240/stories/132328825) Stella: Multiple tables overlap when first opened
+* [132330521](http://www.pivotaltracker.com/projects/1055240/stories/132330521) In Windows machines with Excel installed, can't drag .csv to CODAP in any browser
+* [132374669](http://www.pivotaltracker.com/projects/1055240/stories/132374669) Duplicated attribute names in text files cause problems on import
+* [132616347](http://www.pivotaltracker.com/projects/1055240/stories/132616347) Component creation is always at the center top of the document
+* [132773067](http://www.pivotaltracker.com/projects/1055240/stories/132773067) Data Interactive Title not displayed.
+
+
+
 # Build 0358
 
 CODAP build 0358 was completed Tuesday, October 18, 2016 and released Thursday,
