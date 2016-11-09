@@ -12,6 +12,7 @@
     - [Required Dependencies](#required-dependencies)
     - [Establishing a IFramePhone link to CODAP](#establishing-a-iframephone-link-to-codap)
     - [Names, IDs, and Titles](#names-ids-and-titles)
+    - [Collections and Cases versus Items](#collections-and-cases-versus-items)
     - [The Structure of Messages](#the-structure-of-messages)
       - [Compound requests](#compound-requests)
   - [Data Interactive-Initiated Actions](#data-interactive-initiated-actions)
@@ -55,6 +56,10 @@
       - [Example: selectionList create](#example-selectionlist-create)
       - [Example: selectionList update](#example-selectionlist-update)
       - [Example: selectionList get](#example-selectionlist-get)
+    - [Items](#items)
+      - [The item object](#the-item-object)
+      - [Example: item create one item](#example-item-create-one-item)
+      - [Example: item create multiple items](#example-item-create-multiple-items)
     - [Components](#components)
       - [The graph object](#the-graph-object)
       - [The caseTable object](#the-casetable-object)
@@ -74,9 +79,8 @@
       - [The undoChangeNotice object](#the-undochangenotice-object)
       - [Example: undoChangeNotice notify](#example-undochangenotice-notify)
   - [CODAP-Initiated Actions](#codap-initiated-actions)
-    - [interactiveFrame](#interactiveframe)
-      - [The interativeState object](#the-interativestate-object)
-      - [Example: interactiveFrame get](#example-interactiveframe-get-1)
+    - [interactiveState](#interactivestate)
+      - [Example: interactiveState get](#example-interactivestate-get)
     - [undoChangeNotice](#undochangenotice)
       - [The undoChangeNotice object](#the-undochangenotice-object-1)
       - [Example: undoChangeNotice notify](#example-undochangenotice-notify-1)
@@ -160,7 +164,8 @@ interchange are the same in either case.
   * **Data Context** A set of collections. Data contexts define a chain of
   parent/child relationships among collections. There can be any number of
   collections in a data context. A typical data interactive will interact
-  with a single data context.
+  with a single data context. In CODAP a Data Context is synonymous with a
+  data set.
 
 ## API Overview
 
@@ -259,6 +264,45 @@ objects will also define a 'title' property.
 Titles are generally mutable. Titles are arbitrary strings. The title is
 employed whereever the object is referred to in the user interface, but, if
 absent, the name will be used.
+
+### Collections and Cases versus Items
+
+CODAP presents a hierarchical view of a data set. A data set may have multiple
+collections organized in series. Each collection has a set of cases and cases 
+in a superordinate collection are related to one or more cases (called child 
+cases) in the immediate subordinate collection. Every case in a subordinate 
+collection is related to exactly one parent case in the collection's immediately 
+superordinate collection. 
+
+This collections and cases view of a data set is engrained deeply in CODAP and
+is the Data Interactive API primarily supports this view. However, there is 
+another view of data that has limited support through this API, that of Data Items.
+You can think of a Data Item as the union of attributes of a case in the 
+most subordinate collection with the attributes of each of its ancestor cases.
+For example, using JSON object syntax to describe cases, if you have two 
+collections, and a case in the parent collection has attributes:
+```javascript
+{ 'Mfr': 'Chevrolet`, 'Model': 'Equinox' } 
+```
+and a child case has:
+```javascript
+{ 'Year': 20016, 'MSRP': 23100 }
+```
+Then the corresponding item has the attributes of the parent case and the child
+case, as follows:
+```javascript
+{ 'Mfr': 'Chevrolet`, 'Model': 'Equinox', 'Year': 20016, 'MSRP': 23100 }
+```
+
+From the perspective of the Data Interactive, there can be several benefits to this
+view of data. If the data interactive is creating data and
+adding it to a data set in CODAP, it can be simpler to create items than it is to
+manage cases in a collection hierarchy. A CODAP user can reorganize the collection
+hierarchy, unless specifically prevented by the Data Interactive owning the 
+data set. If the Data Interactive is only adding items, it permit this sort of
+reorganization.
+
+Note: At this moment, creation is the only operation supported for data items.
 
 ### The Structure of Messages
 
@@ -368,6 +412,7 @@ Receive:
     }
   }]
 ```
+
 
 ## Data Interactive-Initiated Actions
 
@@ -1363,6 +1408,123 @@ Receive:
     30
   ]
 }
+```
+
+### Items
+
+Data Items are an alternate view of a data set. A data item can be thought of as a 
+"complete" case: the union of a leaf (rightmost) case with its ancestor cases.
+That is, if you have a data set with three hierarchical collections, "A", "B", and
+"C", and suppose you have a case in collection "C", then its associated Data Item 
+is the tuple consisting of the values of attributes this case, the values 
+the attributes of its parent case in collection "B" and the values of the 
+attributes of its grandparent case in collection "A".
+
+At this time the only supported action on this object type is "create". One can create
+an individual item or a set of items. The 
+create operation returns a list of cases that compose the new item. That is
+one case for each collection for each item creation.
+
+**Supported Operations**: create
+
+**Resource Selection Patterns**:
+  * _'dataContext[name]._item'_ (create)
+  * _'item'_ (create)
+
+#### The item object
+
+The item object is a map of non-formula attribute names to values. For example:
+
+```javascript
+{
+    "Mammal": "Lion",
+    "Order": "Carnivora",
+    "LifeSpan": 15,
+    "Height": 2.5,
+    "Mass": 250,
+    "Sleep": 20,
+    "Speed": 80,
+    "Habitat": "land",
+    "Diet": "meat"
+}
+```
+
+#### Example: item create one item
+
+Send: 
+```javascript
+{
+  action: 'create',
+  resource: 'item'
+  values: {
+      "Mammal": "Lion",
+      "Order": "Carnivora",
+      "LifeSpan": 15,
+      "Height": 2.5,
+      "Mass": 250,
+      "Sleep": 20,
+      "Speed": 80,
+      "Habitat": "land",
+      "Diet": "meat"
+  }
+}
+```
+
+Receive:
+```javascript
+{
+  success: true;
+  values: {
+    caseIDs: [
+      6, 7, 8, 9
+    ]
+  }
+```
+
+#### Example: item create multiple items
+
+Send: 
+```javascript
+{
+  action: 'create',
+  resource: 'item'
+  values: [{
+        "Mammal": "Jaguar",
+        "Order": "Carnivora",
+        "LifeSpan": 20,
+        "Height": 1.8,
+        "Mass": 115,
+        "Sleep": 11,
+        "Speed": 60,
+        "Habitat": "land",
+        "Diet": "meat"
+      },{
+        "guid": 29,
+        "values": {
+          "Mammal": "Killer Whale",
+          "Order": "Cetacea",
+          "LifeSpan": 50,
+          "Height": 6.5,
+          "Mass": 4000,
+          "Sleep": "",
+          "Speed": 48,
+          "Habitat": "water",
+          "Diet": "meat"
+        }
+      }
+  ]
+}
+```
+
+Receive:
+```javascript
+{
+  success: true;
+  values: {
+    caseIDs: [
+      4, 5
+    ]
+  }
 ```
 
 ### Components
