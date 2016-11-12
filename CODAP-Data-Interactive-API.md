@@ -1428,7 +1428,7 @@ one case for each collection for each item creation.
 **Supported Operations**: create
 
 **Resource Selection Patterns**:
-  * _'dataContext[name]._item'_ (create)
+  * _'dataContext[name].item'_ (create)
   * _'item'_ (create)
 
 #### The item object
