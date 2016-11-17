@@ -1,3 +1,41 @@
+# Build 0361
+
+CODAP build 0361 was completed Wednesday, November 9, 2016 and released Thursday,
+November 10, 2016.
+It can be found here:
+http://codap.concord.org/releases/build_0361.
+It includes the following additions or changes to
+the code line since Build 0360:
+
+features...
+* [119751565](http://www.pivotaltracker.com/projects/1055240/stories/119751565) Reconsider icon for Help window in Tile list.  Currently showing the webview icon.
+* [123900351](http://www.pivotaltracker.com/projects/1055240/stories/123900351) Implement Undo/Redo Notifications in New DI API.
+* [127513087](http://www.pivotaltracker.com/projects/1055240/stories/127513087) Export graph snapshot through CFM
+* [127512941](http://www.pivotaltracker.com/projects/1055240/stories/127512941) Export Data Sets as CSV files through CFM
+* [129631131](http://www.pivotaltracker.com/projects/1055240/stories/129631131) The launch page documentServer parameter should support passing parameters through to codap.
+* [131474253](http://www.pivotaltracker.com/projects/1055240/stories/131474253) CODAP should display boxplots
+* [132118833](http://www.pivotaltracker.com/projects/1055240/stories/132118833) The bars in the CODAP table should match the slider bars in SageModeler
+* [132781159](http://www.pivotaltracker.com/projects/1055240/stories/132781159) Function count() with no arguments should count children.
+* [132982021](http://www.pivotaltracker.com/projects/1055240/stories/132982021) Least Squares Regression Line intercept can be locked
+* [133046339](http://www.pivotaltracker.com/projects/1055240/stories/133046339) Move the Help Link from its current position to the tool shelf.
+* [133108353](http://www.pivotaltracker.com/projects/1055240/stories/133108353) Convert \"Download\" to \"Save\" to local file system
+* [133360667](http://www.pivotaltracker.com/projects/1055240/stories/133360667) Support creation of Data Items through DI API
+
+bugs...
+* [102495424](http://www.pivotaltracker.com/projects/1055240/stories/102495424) CODAP thinks there is still a document open even though last document was closed
+* [112609697](http://www.pivotaltracker.com/projects/1055240/stories/112609697) CSVs with non-unique column names cause case table to behave strangely
+* [115447555](http://www.pivotaltracker.com/projects/1055240/stories/115447555) Cat v Num does not plot when there are three table groups
+* [117465287](http://www.pivotaltracker.com/projects/1055240/stories/117465287) Parent/Child mismatch error in graph when first value of an attribute is blank
+* [119305121](http://www.pivotaltracker.com/projects/1055240/stories/119305121) Attribute name should not have spaces
+* [121531265](http://www.pivotaltracker.com/projects/1055240/stories/121531265) Plotted function in a scatter plot does not update when slider is involved
+* [122236837](http://www.pivotaltracker.com/projects/1055240/stories/122236837) Dragging a URL for a CODAP JSON file into CODAP doesn't change the document title to the currently open document
+* [131020987](http://www.pivotaltracker.com/projects/1055240/stories/131020987) CSV attribute names not validated or normalized
+* [132283491](http://www.pivotaltracker.com/projects/1055240/stories/132283491) Shift selecting in case table with mouse shifts selection highlighted
+* [132794421](http://www.pivotaltracker.com/projects/1055240/stories/132794421) When selecting a single row from a hierarchical table, CODAP does not deselect rows.
+* [132839099](http://www.pivotaltracker.com/projects/1055240/stories/132839099) When using Firefox, if a user is trying to open a shared view of a CODAP file, a Google Drive error occurs.
+* [133138785](http://www.pivotaltracker.com/projects/1055240/stories/133138785) Regression: Data Interactives can't set their dimensions
+* [133226849](http://www.pivotaltracker.com/projects/1055240/stories/133226849) New DI API cannot create multiple graphs
+
 # Build 0360
 
 CODAP build 0360 was completed Thursday, October 27, 2016 and released Thursday,
