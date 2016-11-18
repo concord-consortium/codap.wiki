@@ -360,7 +360,9 @@ Response objects look like this:
 Generally, a success value will always be provided. 'Create' requests will 
 return identifying information about the objects created. 'Get' requests will
 return a copy of the current state of the object. It will have a high degree 
-of resemblance to the corresponding section of a CODAP document.
+of resemblance to the corresponding section of a CODAP document. Responses to 
+'update', 'delete', or 'notify' requests will generally not contain a 'values'
+property.
 
 Often the API provides a list resource parallel to the principal object types.
 These are, naturally enough, named by appending 'List' to the base type. For 
@@ -765,8 +767,10 @@ Notes:
     at most one parent and child and every collection for a data context is
     in the hierarchy with no cycles.
   * The example creates a collection for the default data context.
+  * If no parent is specified and the Data Context already has collections, then
+    the new collection's parent will be the last collection in the collection list.
   * The values property can contain either a single collection or an array of
-   collections. If an array is specified, they should be ordered first parent
+    collections. If an array is specified, they should be ordered first parent
     to last child. The example shows a hierarchy with two collections, 
     "People" and "Measurements". "Measurements is a child collection of 
     "People."
@@ -797,6 +801,16 @@ Receive:
 ```javascript
 {
   success: true
+  values: [ 
+    {
+      id: 35,
+      name: 'People'
+    }, 
+    {
+      id: 36,
+      name: 'Measurements'
+    }
+  ]
 }
 ```
 
