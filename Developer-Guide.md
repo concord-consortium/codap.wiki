@@ -8,29 +8,16 @@ CODAP utilizes the SproutCore framework which requires Ruby 1.9.2+ for its build
 
 ####Instructions for Macs:####
 
-1. Install Ruby 1.9.3+
-
-    Mac OS X versions up to 10.8 shipped with Ruby 1.8.7. Mac OS X version 10.9 shipped with Ruby 2.0. The easiest way to install newer Ruby versions is to use rvm, the Ruby Version Manager. Using rvm to install Ruby, in turn, requires the presence of Xcode and its command line tools on Mac OS X. Thus, upgrading to Ruby 1.9.2+ may require the following:
-
-  * [Mac OS X] Make sure that Xcode and its command line tools are installed
-    * Xcode 3 installs command line tools by default
-    * Xcode 4+ require a separate install of the command line tools
-  * [Install rvm](https://rvm.io/rvm/install)
-  * Use rvm to install Ruby 1.9.3
-
-```
-$ rvm install 1.9.3
-```
-
-2. Install SproutCore 1.11
+1. Install SproutCore 1.11
+    Follow the instructions for installing SproutCore from [SproutCore](http://sproutcore.com/install_mac/) website. CODAP uses SproutCore version 1.11 which needs to be specified during installation.
 
     $ gem install sproutcore -v 1.11
 
-3. Get the CODAP Source
+2. Get the CODAP Source
 
     To clone the CODAP repository itself:
     ```
-    $ git clone https://github.com/kcpt/codap.git
+    $ https://github.com/concord-consortium/codap.git
     $ cd codap
     $ git submodule update --init --recursive
     ```
@@ -39,7 +26,7 @@ To work with the CODAP repository it is often useful to fork it on Github and th
 
 
 
-####Instructions for Windows:####
+####Instructions for Windows 8.1:####
 1. Install Ruby 1.9.3 with DevKit
    + [Download RubyInstaller for Windows and DevKit](http://rubyinstaller.org/downloads)
    + Run installer to install Ruby
