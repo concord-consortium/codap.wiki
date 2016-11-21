@@ -318,8 +318,8 @@ Data Interactive or by CODAP. They look like this:
     type: 'graph',
     name: 'myGraph',
     dimensions: {width: 320, height: 240},
-    xAttribute: 'Age',
-    yAttribute: 'Height'
+    xAttributeName: 'Age',
+    yAttributeName: 'Height'
   }
 }
 ```
@@ -1568,8 +1568,8 @@ Each component type has its own object structure.
   },
   position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
   dataContext: /* {String} Name of a data context */
-  xAttribute: /* {String} An attribute name within the data context */,
-  yAttribute: /* {String} An attribute name within the data context */,
+  xAttributeName: /* {String} An attribute name within the data context */,
+  yAttributeName: /* {String} An attribute name within the data context */,
   y2Attribute: /* {String} An attribute name within the data context */,
   legendAttribute: /* {String} An attribute name within the data context */
 }
@@ -1685,8 +1685,8 @@ Send:
       height: 240
     },
     position: 'top',
-	  xAttribute: 'Age',
-  	yAttribute: 'Height'
+	  xAttributeName: 'Age',
+  	yAttributeName: 'Height'
   }
 }
 ```
