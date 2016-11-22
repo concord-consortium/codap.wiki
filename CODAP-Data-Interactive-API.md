@@ -72,9 +72,9 @@
       - [Example: update map component](#example-update-map-component)
       - [Example: delete slider component](#example-delete-slider-component)
     - [Globals](#globals)
-    - [LogActions](#logactions)
-      - [The logAction object](#the-logaction-object)
-      - [Example: logAction notify](#example-logaction-notify)
+    - [LogMessages](#logmessages)
+      - [The logMessage object](#the-logmessage-object)
+      - [Example: logMessage notify](#example-logmessage-notify)
     - [UndoChangeNotices](#undochangenotices)
       - [The undoChangeNotice object](#the-undochangenotice-object)
       - [Example: undoChangeNotice notify](#example-undochangenotice-notify)
@@ -1772,7 +1772,7 @@ Receive:
 
 ### Globals
 
-### LogActions
+### LogMessages
 
 Tells CODAP to stream a given string.
 
@@ -1780,9 +1780,9 @@ Tells CODAP to stream a given string.
 **Supported Operations**: notify
 
 **Resource Selector Patterns**: 
-  * _'logAction'_ (notify)
+  * _'logMessage'_ (notify)
 
-#### The logAction object
+#### The logMessage object
 
 ```javascript
 {
@@ -1795,13 +1795,13 @@ Tells CODAP to stream a given string.
 }
 ```
 
-#### Example: logAction notify
+#### Example: logMessage notify
 
 Send:
 ```javascript
 {
   action: 'notify',
-  resource: 'logAction',
+  resource: 'logMessage',
   values: {
     formatStr: 'Launched rocket with %@ engine toward %@',
     replaceArgs: ['red', 'satellite']
