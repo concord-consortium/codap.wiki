@@ -1,3 +1,46 @@
+# Build 0364
+
+CODAP build 0364 was completed Wednesday, November 23, 2016 and released the
+same day.
+It can be found here:
+http://codap.concord.org/releases/build_0364.
+It includes the following additions or changes to
+the code line since Build 0361:
+
+features...
+* [113933515](http://www.pivotaltracker.com/projects/1055240/stories/113933515) Remove Submit Feedback from Help menu
+* [114585391](http://www.pivotaltracker.com/projects/1055240/stories/114585391) If a user chooses New, it should open in a new tab if the user has another project open instead of replacing the current page.
+* [125362211](http://www.pivotaltracker.com/projects/1055240/stories/125362211) Aggregate lookup functions can take a filter argument that qualifies the cases over which the evaluation takes place, e.g. first(income,sex=\"male\")
+* [131650273](http://www.pivotaltracker.com/projects/1055240/stories/131650273) CODAP should show percentages (not just counts)
+* [131817281](http://www.pivotaltracker.com/projects/1055240/stories/131817281) When an author has linked two CODAP interactives, the student should see the state of the first interactive when they first launch the second.
+* [132691081](http://www.pivotaltracker.com/projects/1055240/stories/132691081) Show squares should work with lsrl.
+* [133543893](http://www.pivotaltracker.com/projects/1055240/stories/133543893) The collaborative data game is a standalone data interactives, that can be present in a CODAP document.
+* [133544015](http://www.pivotaltracker.com/projects/1055240/stories/133544015) Students collaborating on a dataset can see the other students' names.
+* [133898679](http://www.pivotaltracker.com/projects/1055240/stories/133898679) Show Percent, when both axes have more than one cell, allows user to specify row, column, or cell.
+* [133936115](http://www.pivotaltracker.com/projects/1055240/stories/133936115) The function \"if\" takes three arguments: condition, true-result, and false-result.
+* [134200065](http://www.pivotaltracker.com/projects/1055240/stories/134200065) Flip \"Create new document\" and \"Open document or browse examples\"
+
+bugs...
+* [121007735](http://www.pivotaltracker.com/projects/1055240/stories/121007735) Authorize Start-up Document Does Not Open Shared CODAP Documents.
+* [122005839](http://www.pivotaltracker.com/projects/1055240/stories/122005839) Download in Safari simply loads JSON into browser window instead of actually downloading a file, or, at least, giving a link that can be clicked to produce download.
+* [130483901](http://www.pivotaltracker.com/projects/1055240/stories/130483901) Dragging in a new CSV doesn't dirty document
+* [130925693](http://www.pivotaltracker.com/projects/1055240/stories/130925693) Rename in hamburger menu does nothing
+* [131230747](http://www.pivotaltracker.com/projects/1055240/stories/131230747) Google could not authenticate to save
+* [131386385](http://www.pivotaltracker.com/projects/1055240/stories/131386385) Undo action with collapsed nodes corrupts CODAP doc
+* [131462435](http://www.pivotaltracker.com/projects/1055240/stories/131462435) Formula does not recalculate when attributes are regrouped
+* [132620983](http://www.pivotaltracker.com/projects/1055240/stories/132620983) Firefox crashes when user moves out of document area
+* [133192167](http://www.pivotaltracker.com/projects/1055240/stories/133192167) Hamburger menu \"Update Shared View\" is always disabled.
+* [133306427](http://www.pivotaltracker.com/projects/1055240/stories/133306427) Data tip gets stuck on screen when user drags on a point
+* [133351711](http://www.pivotaltracker.com/projects/1055240/stories/133351711) replaceString formula returns blank if data does not have matching string
+* [133489467](http://www.pivotaltracker.com/projects/1055240/stories/133489467) When a DI updates a value that is a date, the actual value gets turned into a string and won't plot on a date-time axis.
+* [133597957](http://www.pivotaltracker.com/projects/1055240/stories/133597957) Box plot remains after switching to scatterplot
+* [134090113](http://www.pivotaltracker.com/projects/1055240/stories/134090113) Files opened from Local cannot be saved to Google Drive
+* [134378671](http://www.pivotaltracker.com/projects/1055240/stories/134378671) Movable Line does not dissappear when plotting from scatterplot to univariate graph
+* [134462911](http://www.pivotaltracker.com/projects/1055240/stories/134462911) Right side toolbar has disappeared
+* [134568775](http://www.pivotaltracker.com/projects/1055240/stories/134568775) Files opened from Google Drive can't be saved to local file
+* [134815037](http://www.pivotaltracker.com/projects/1055240/stories/134815037) Map connecting lines crashes CODAP
+
+
 # Build 0361
 
 CODAP build 0361 was completed Wednesday, November 9, 2016 and released Thursday,
