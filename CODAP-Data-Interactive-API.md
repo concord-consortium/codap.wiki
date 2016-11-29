@@ -78,6 +78,7 @@
     - [UndoChangeNotices](#undochangenotices)
       - [The undoChangeNotice object](#the-undochangenotice-object)
       - [Example: undoChangeNotice notify](#example-undochangenotice-notify)
+      - [Example: undoButtonPress notify](#example-undobuttonpress-notify)
   - [CODAP-Initiated Actions](#codap-initiated-actions)
     - [interactiveState](#interactivestate)
       - [Example: interactiveState get](#example-interactivestate-get)
@@ -1818,15 +1819,23 @@ Receive:
 
 ### UndoChangeNotices
 
-Notifies CODAP that the DI has performed an undoable action. 
+Notifies CODAP of a Data Interactive Change relating to Undo/Redo according to the
+'operation' property.
+
+If the operation is 'undoableActionPerformed', notifies CODAP that the DI has 
+performed an undoable action. 
 This is used when the DI expects CODAP to take control over undoing and 
 redoing actions.
-
 No arguments are sent, CODAP simply adds a "data interactive undoable action" 
 to its undo stack, and when a user clicks Undo and Redo at the appropriate 
 point in the stack, CODAP sends undoAction or redoAction to the DI as appropriate. 
 The Data Interactive is responsible for maintaining its own undo stack, CODAP 
 is simply responsible for initiating the undo or redo events.
+
+If the operation is 'UndoButtonPressed', or 'RedoButtonPressed', then we assume the
+data interactive has an undo or redo button and this is a notice of a user event
+on this control. CODAP will respond to this event by performing the action as if
+its own undo or redo button had been pressed.
 
 **Supported Operations**: notify
 
@@ -1837,7 +1846,7 @@ is simply responsible for initiating the undo or redo events.
 
 ```javascript
 {
-  operation: 'undoableActionPerformed'
+  operation: /* {'undoableActionPerformed'|'undoButtonPress'|'redoButtonPress'} */,
   logMessage: /* {string} An optional log message. */
 }
 ```
@@ -1863,6 +1872,25 @@ Receive:
 }
 ```
 
+#### Example: undoButtonPress notify
+
+Send:
+```javascript
+{
+  action: 'notify',
+  resource: 'undoChangeNotice'
+  values: {
+    operation: 'undoButtonPress'
+  }
+}
+```
+
+Receive:
+```javascript
+{
+  success: true
+}
+```
 
 ## CODAP-Initiated Actions
 
