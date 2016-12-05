@@ -365,6 +365,18 @@ of resemblance to the corresponding section of a CODAP document. Responses to
 'update', 'delete', or 'notify' requests will generally not contain a 'values'
 property.
 
+If an action fails, the "success" property will be set to false. An error message 
+may be present, as follows:
+
+```javascript
+{
+  "success": false,
+  "values": {
+    "error": "Unknown message type: xxx"
+  }
+}
+```
+
 Often the API provides a list resource parallel to the principal object types.
 These are, naturally enough, named by appending 'List' to the base type. For 
 example, the list resource for the DataContext base type is DataContextList 
