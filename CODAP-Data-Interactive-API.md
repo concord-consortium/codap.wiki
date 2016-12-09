@@ -1526,18 +1526,15 @@ Send:
         "Habitat": "land",
         "Diet": "meat"
       },{
-        "guid": 29,
-        "values": {
-          "Mammal": "Killer Whale",
-          "Order": "Cetacea",
-          "LifeSpan": 50,
-          "Height": 6.5,
-          "Mass": 4000,
-          "Sleep": "",
-          "Speed": 48,
-          "Habitat": "water",
-          "Diet": "meat"
-        }
+        "Mammal": "Killer Whale",
+        "Order": "Cetacea",
+        "LifeSpan": 50,
+        "Height": 6.5,
+        "Mass": 4000,
+        "Sleep": "",
+        "Speed": 48,
+        "Habitat": "water",
+        "Diet": "meat"
       }
   ]
 }
