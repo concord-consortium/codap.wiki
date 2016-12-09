@@ -7,28 +7,26 @@ It includes the following additions or changes to
 the code line since Build 0366:
 
 features...
-* [132683263](http://www.pivotaltracker.com/projects/1055240/stories/132683263) bug DI API: create and update collection should conform to API document"
-* [135442523](http://www.pivotaltracker.com/projects/1055240/stories/135442523) bug Multiple y-axis does not get removed when x-axis is removed "
-* [135542469](http://www.pivotaltracker.com/projects/1055240/stories/135542469) bug Document with box plot outliers crashes on open."
 
-* [131474799](http://www.pivotaltracker.com/projects/1055240/stories/131474799) feature Option to plot value in scatterplot"
-* [132374697](http://www.pivotaltracker.com/projects/1055240/stories/132374697) feature Prevent slider axis from changing when user drags the slider thumb"
-* [132836311](http://www.pivotaltracker.com/projects/1055240/stories/132836311) feature Slider should ignore commas when interpreting number typed as value. (Or it should not display commas in values.)"
-* [133356561](http://www.pivotaltracker.com/projects/1055240/stories/133356561) feature DI API should support delete all cases"
-* [133536553](http://www.pivotaltracker.com/projects/1055240/stories/133536553) feature User can click on portions of box plot causing selection of corresponding points in the plot"
-* [133536593](http://www.pivotaltracker.com/projects/1055240/stories/133536593) feature Box plot shows outliers as (something like) asterisks"
-* [133544117](http://www.pivotaltracker.com/projects/1055240/stories/133544117) feature Stella and Chem101 can save and restore their state."
-* [134079961](http://www.pivotaltracker.com/projects/1055240/stories/134079961) feature Show Squares reports sum of squares"
-* [134460145](http://www.pivotaltracker.com/projects/1055240/stories/134460145) feature When a user enables sharing, inform user about the longevity policy of how long to keep a document in the document server"
-* [135152297](http://www.pivotaltracker.com/projects/1055240/stories/135152297) feature Equations of movable line and lsrl should be offset from each other"
-* [135469503](http://www.pivotaltracker.com/projects/1055240/stories/135469503) feature A plotted value and a function can both be shown at the same time"
+* [131474799](http://www.pivotaltracker.com/projects/1055240/stories/131474799) Option to plot value in scatterplot"
+* [132374697](http://www.pivotaltracker.com/projects/1055240/stories/132374697) Prevent slider axis from changing when user drags the slider thumb"
+* [132836311](http://www.pivotaltracker.com/projects/1055240/stories/132836311) Slider should ignore commas when interpreting number typed as value. (Or it should not display commas in values.)"
+* [133356561](http://www.pivotaltracker.com/projects/1055240/stories/133356561) DI API should support delete all cases"
+* [133536553](http://www.pivotaltracker.com/projects/1055240/stories/133536553) User can click on portions of box plot causing selection of corresponding points in the plot"
+* [133536593](http://www.pivotaltracker.com/projects/1055240/stories/133536593) Box plot shows outliers as (something like) asterisks"
+* [133544117](http://www.pivotaltracker.com/projects/1055240/stories/133544117) Stella and Chem101 can save and restore their state."
+* [134079961](http://www.pivotaltracker.com/projects/1055240/stories/134079961) Show Squares reports sum of squares"
+* [134460145](http://www.pivotaltracker.com/projects/1055240/stories/134460145) When a user enables sharing, inform user about the longevity policy of how long to keep a document in the document server"
+* [135152297](http://www.pivotaltracker.com/projects/1055240/stories/135152297) Equations of movable line and lsrl should be offset from each other"
+* [135469503](http://www.pivotaltracker.com/projects/1055240/stories/135469503) A plotted value and a function can both be shown at the same time"
 
 bugs...
 * [125932741](http://www.pivotaltracker.com/projects/1055240/stories/125932741) Grid data tips disappear when points are turned back on
-* [126756029](http://www.pivotaltracker.com/projects/1055240/stories/126756029) bug CODAP crashes at closing when a data point is hidden by using the slider"
+* [126756029](http://www.pivotaltracker.com/projects/1055240/stories/126756029) CODAP crashes at closing when a data point is hidden by using the slider"
 * [127301439](http://www.pivotaltracker.com/projects/1055240/stories/127301439) Text edit focus should be given up by document title edit field when user clicks in document.
 * [129096609](http://www.pivotaltracker.com/projects/1055240/stories/129096609) User entry gray screen does not redraw or recenter when window size is changed
-* [130691121](http://www.pivotaltracker.com/projects/1055240/stories/130691121) bug Better error message when a shared document is no longer shared."
+* [130691121](http://www.pivotaltracker.com/projects/1055240/stories/130691121) Better error message when a shared document is no longer shared."
+* [132683263](http://www.pivotaltracker.com/projects/1055240/stories/132683263) DI API: create and update collection should conform to API document"
 * [132715321](http://www.pivotaltracker.com/projects/1055240/stories/132715321) Doc title changes to the filename even though CODAP could not open the file.
 * [132794457](http://www.pivotaltracker.com/projects/1055240/stories/132794457) When selecting a single row from a hierarchical table, CODAP does not deselect graph points.
 * [133142491](http://www.pivotaltracker.com/projects/1055240/stories/133142491) Graph with a date on one of the axis does not show the correct formula for the movable line
@@ -42,7 +40,9 @@ bugs...
 * [135237559](http://www.pivotaltracker.com/projects/1055240/stories/135237559) Formula values not updating in 0364, but do update in 0361
 * [135372145](http://www.pivotaltracker.com/projects/1055240/stories/135372145) CODAP crashes with drag-and-drop HTML Tables DI
 * [135372347](http://www.pivotaltracker.com/projects/1055240/stories/135372347) CODAP crashes with CSV URL import
+* [135442523](http://www.pivotaltracker.com/projects/1055240/stories/135442523) Multiple y-axis does not get removed when x-axis is removed "
 * [135481939](http://www.pivotaltracker.com/projects/1055240/stories/135481939) Removing scatterplot attribute leaves behind squares
+* [135542469](http://www.pivotaltracker.com/projects/1055240/stories/135542469) Document with box plot outliers crashes on open."
 
 # Build 0366
 
