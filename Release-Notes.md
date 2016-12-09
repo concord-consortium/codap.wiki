@@ -1,3 +1,89 @@
+# Build 0368
+
+CODAP build 0368 was completed Wednesday, December 7, 2016 and released on December 9.
+It can be found here:
+http://codap.concord.org/releases/build_0368.
+It includes the following additions or changes to
+the code line since Build 0366:
+
+features...
+* [132683263](http://www.pivotaltracker.com/projects/1055240/stories/132683263) bug DI API: create and update collection should conform to API document"
+* [135442523](http://www.pivotaltracker.com/projects/1055240/stories/135442523) bug Multiple y-axis does not get removed when x-axis is removed "
+* [135542469](http://www.pivotaltracker.com/projects/1055240/stories/135542469) bug Document with box plot outliers crashes on open."
+
+* [131474799](http://www.pivotaltracker.com/projects/1055240/stories/131474799) feature Option to plot value in scatterplot"
+* [132374697](http://www.pivotaltracker.com/projects/1055240/stories/132374697) feature Prevent slider axis from changing when user drags the slider thumb"
+* [132836311](http://www.pivotaltracker.com/projects/1055240/stories/132836311) feature Slider should ignore commas when interpreting number typed as value. (Or it should not display commas in values.)"
+* [133356561](http://www.pivotaltracker.com/projects/1055240/stories/133356561) feature DI API should support delete all cases"
+* [133536553](http://www.pivotaltracker.com/projects/1055240/stories/133536553) feature User can click on portions of box plot causing selection of corresponding points in the plot"
+* [133536593](http://www.pivotaltracker.com/projects/1055240/stories/133536593) feature Box plot shows outliers as (something like) asterisks"
+* [133544117](http://www.pivotaltracker.com/projects/1055240/stories/133544117) feature Stella and Chem101 can save and restore their state."
+* [134079961](http://www.pivotaltracker.com/projects/1055240/stories/134079961) feature Show Squares reports sum of squares"
+* [134460145](http://www.pivotaltracker.com/projects/1055240/stories/134460145) feature When a user enables sharing, inform user about the longevity policy of how long to keep a document in the document server"
+* [135152297](http://www.pivotaltracker.com/projects/1055240/stories/135152297) feature Equations of movable line and lsrl should be offset from each other"
+* [135469503](http://www.pivotaltracker.com/projects/1055240/stories/135469503) feature A plotted value and a function can both be shown at the same time"
+
+bugs...
+* [125932741](http://www.pivotaltracker.com/projects/1055240/stories/125932741) Grid data tips disappear when points are turned back on
+* [126756029](http://www.pivotaltracker.com/projects/1055240/stories/126756029) bug CODAP crashes at closing when a data point is hidden by using the slider"
+* [127301439](http://www.pivotaltracker.com/projects/1055240/stories/127301439) Text edit focus should be given up by document title edit field when user clicks in document.
+* [129096609](http://www.pivotaltracker.com/projects/1055240/stories/129096609) User entry gray screen does not redraw or recenter when window size is changed
+* [130691121](http://www.pivotaltracker.com/projects/1055240/stories/130691121) bug Better error message when a shared document is no longer shared."
+* [132715321](http://www.pivotaltracker.com/projects/1055240/stories/132715321) Doc title changes to the filename even though CODAP could not open the file.
+* [132794457](http://www.pivotaltracker.com/projects/1055240/stories/132794457) When selecting a single row from a hierarchical table, CODAP does not deselect graph points.
+* [133142491](http://www.pivotaltracker.com/projects/1055240/stories/133142491) Graph with a date on one of the axis does not show the correct formula for the movable line
+* [134091043](http://www.pivotaltracker.com/projects/1055240/stories/134091043) Alert user when json is non-CODAP
+* [134274201](http://www.pivotaltracker.com/projects/1055240/stories/134274201) Equation of line is missing parts
+* [134745731](http://www.pivotaltracker.com/projects/1055240/stories/134745731) Old style share links cannot be opened.
+* [134879405](http://www.pivotaltracker.com/projects/1055240/stories/134879405) CFM text alignments in Firefox are off
+* [135065769](http://www.pivotaltracker.com/projects/1055240/stories/135065769) count does not update when attributes are moved
+* [135072681](http://www.pivotaltracker.com/projects/1055240/stories/135072681) Squares of residuals do not turn off when movable line or least squares line is turned off 
+* [135154489](http://www.pivotaltracker.com/projects/1055240/stories/135154489) Safari local file save downloads index.html file instead of json blob.
+* [135237559](http://www.pivotaltracker.com/projects/1055240/stories/135237559) Formula values not updating in 0364, but do update in 0361
+* [135372145](http://www.pivotaltracker.com/projects/1055240/stories/135372145) CODAP crashes with drag-and-drop HTML Tables DI
+* [135372347](http://www.pivotaltracker.com/projects/1055240/stories/135372347) CODAP crashes with CSV URL import
+* [135481939](http://www.pivotaltracker.com/projects/1055240/stories/135481939) Removing scatterplot attribute leaves behind squares
+
+# Build 0366
+
+CODAP build 0366 was completed Friday, December 2, 2016 and released December 6.
+It can be found here:
+http://codap.concord.org/releases/build_0366.
+It includes the following additions or changes to
+the code line since Build 0364:
+
+features...
+* [104015478](http://www.pivotaltracker.com/projects/1055240/stories/104015478) Date time axis should display data in chronological order
+* [126812387](http://www.pivotaltracker.com/projects/1055240/stories/126812387) Syntax coloring in formula editor
+* [133311421](http://www.pivotaltracker.com/projects/1055240/stories/133311421) Grow points when selected from a different component
+* [133348547](http://www.pivotaltracker.com/projects/1055240/stories/133348547) Connecting lines for data with legend should use legend colors.
+* [133897043](http://www.pivotaltracker.com/projects/1055240/stories/133897043) Support a query parameter to permit loading CFM from an alternate URL 
+* [134078089](http://www.pivotaltracker.com/projects/1055240/stories/134078089) CODAP can exist as an iFrame and communicate through IFramePhone with the web application that owns the page
+* [134079005](http://www.pivotaltracker.com/projects/1055240/stories/134079005) Demonstration of CODAP living as an iFrame in a simple web app.
+* [134079851](http://www.pivotaltracker.com/projects/1055240/stories/134079851) LSRL reports r-squared
+* [134662359](http://www.pivotaltracker.com/projects/1055240/stories/134662359) The width of a box plot is no more than 20px.
+
+bugs...
+* [90706028](http://www.pivotaltracker.com/projects/1055240/stories/90706028) \"+\" axis label option not available when there are multiple data context.
+* [121455949](http://www.pivotaltracker.com/projects/1055240/stories/121455949) Plotted values with aggregate functions disappears when axis is changed.
+* [130218151](http://www.pivotaltracker.com/projects/1055240/stories/130218151) Second graph does not redraw if plot function uses the same slider variable.
+* [131740097](http://www.pivotaltracker.com/projects/1055240/stories/131740097) Formulas not computing correctly when there are missing child cases.
+* [132712765](http://www.pivotaltracker.com/projects/1055240/stories/132712765) Graph legend becomes the same color when cases are deleted
+* [133056095](http://www.pivotaltracker.com/projects/1055240/stories/133056095) Update shared view creates a new shared document instead of updating the current shared document
+* [133073343](http://www.pivotaltracker.com/projects/1055240/stories/133073343) Sage using new DI API  does not dirty the document
+* [133491429](http://www.pivotaltracker.com/projects/1055240/stories/133491429) Certain string values are interpreted as dates when they should not be
+* [133497085](http://www.pivotaltracker.com/projects/1055240/stories/133497085) Component mode opens documents using obsolete document accessors
+* [133623757](http://www.pivotaltracker.com/projects/1055240/stories/133623757) If Patch update to the document server fails, send full update 
+* [134021911](http://www.pivotaltracker.com/projects/1055240/stories/134021911) LSRL shows when it shouldn't
+* [134074689](http://www.pivotaltracker.com/projects/1055240/stories/134074689) Options tool tip should be updated
+* [134326849](http://www.pivotaltracker.com/projects/1055240/stories/134326849) Whitespaces are evaluated to zero and should evaluate to NaN.
+* [134409687](http://www.pivotaltracker.com/projects/1055240/stories/134409687) Downloaded CODAP documents with dates do not restore the dates correctly
+* [134603619](http://www.pivotaltracker.com/projects/1055240/stories/134603619) Cannot open data interactives with # in the url using di= query parameter
+* [134816411](http://www.pivotaltracker.com/projects/1055240/stories/134816411) Changing the color of a legend category causes the connected line for that category to disappear.
+* [134879527](http://www.pivotaltracker.com/projects/1055240/stories/134879527) Build 363 not autosaving in LARA
+* [135451163](http://www.pivotaltracker.com/projects/1055240/stories/135451163) Sage does not send node info to CODAP
+* [135543893](http://www.pivotaltracker.com/projects/1055240/stories/135543893) Query parameters passed through LARA don't reach CODAP
+
 # Build 0364
 
 CODAP build 0364 was completed Wednesday, November 23, 2016 and released the
