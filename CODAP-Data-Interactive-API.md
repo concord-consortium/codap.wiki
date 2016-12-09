@@ -461,6 +461,16 @@ Data Interactive's component, causing the Data Interactive to be deleted.
   preventBringToFront: {Boolean} /* If true prevents the data interactive 
     from coming to the foreground upon selection. This may be desirable to allow
     graphs to be superimposed above the interactive. */
+  preventDataContextReorg: {Boolean} /* If true prevents the default data set for the data interactive
+    from being reorganized in ways that the data interactive is unprepared to handle. For example, prevents
+    operations that would create new collections or remove collections in the data set. */
+  externalUndoAvailable: {Boolean} /* Indicates to the interactive that the current CODAP mode supports 
+    undo and can manage
+    undo for the Data Interactive. See Undo topics elsewhere in this document. READONLY for the interactive. */
+  standaloneUndoModeAvailable: {Boolean} /* Indicates to the interactive that CODAP is running in a mode that
+    hides CODAP Undo and Redo buttons. If the interactive needs coordinated undo services and can provide 
+    controls, it should manage the initiation of Undo and Redo through the UndoButtonPress and RedoButtonPress 
+    notifications to CODAP. */
   savedState: /* {object} Content determined by data interactive, having been
    saved in a prior response to CODAP interactiveFrame request */
 }
