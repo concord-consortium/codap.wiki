@@ -875,7 +875,7 @@ Send:
 ```javascript
 {
   action: 'get',
-  resource: 'dataContext[DataCard2].collections[People]' /* or 
+  resource: 'dataContext[DataCard2].collection[People]' /* or 
                             'collection[People]' for the default dataContext */
 }
 ```
@@ -904,7 +904,7 @@ Send:
 ```javascript
 {
   action: 'delete',
-  resource: 'dataContext[DataCard].collections[People]'
+  resource: 'dataContext[DataCard].collection[People]'
 }
 ```
 
@@ -1001,7 +1001,7 @@ Send:
 ```javascript
 {
   action: 'create',
-  resource: 'dataContext[DataCard2].collections[Measurements].attribute', /* or 
+  resource: 'dataContext[DataCard2].collection[Measurements].attribute', /* or 
                   'collection[name].attribute' for the default data context */
   values: [ {
       name: 'sampleDate',
@@ -1044,7 +1044,7 @@ Send:
 ```javascript
 {
   action: 'update',
-  resource: 'dataContext[DataCard2].collections[People].attribute[Height]', 
+  resource: 'dataContext[DataCard2].collection[People].attribute[Height]', 
                                 /* or 'collection[name].attribute[Height]' for 
                                     the default data context */
   values: {
@@ -1075,8 +1075,8 @@ Send:
 ```javascript
 {
   action: 'get',
-  resource: 'dataContext[DataCard2].collections[People].attribute[Height]'
-                /* or 'collections[Measurements].attribute[Height]' for the
+  resource: 'dataContext[DataCard2].collection[People].attribute[Height]'
+                /* or 'collection[Measurements].attribute[Height]' for the
                    default data context */
 }
 ```
@@ -1103,8 +1103,8 @@ Send:
 ```javascript
 {
   action: 'delete',
-  resource: 'dataContext[DataCard].collections[Measurements].attribute[Flavor]'
-                /* or 'collections[Measurements].attribute[Flavor]' for the
+  resource: 'dataContext[DataCard].collection[Measurements].attribute[Flavor]'
+                /* or 'collection[Measurements].attribute[Flavor]' for the
                  default data context */
 }
 ```
@@ -1327,7 +1327,7 @@ Send:
 ```javascript
 {
   action: 'delete',
-  resource: 'dataContext[DataCard].collections[Measurements].cases[15]'
+  resource: 'dataContext[DataCard].collection[Measurements].cases[15]'
 }
 ```
 
