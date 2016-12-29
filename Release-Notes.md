@@ -1,3 +1,40 @@
+# Build 0369
+
+CODAP build 0369 was completed Thursday, December 15, 2016 and released on 
+December 20.
+It can be found here:
+http://codap.concord.org/releases/build_0369.
+It includes the following additions or changes to
+the code line since Build 0368:
+
+features...
+* [129723837](http://www.pivotaltracker.com/projects/1055240/stories/129723837) The formula editor type ahead is positioned so that the first suggestion appears in the typing stream and alternate suggestions appear immediately below.
+* [133932137](http://www.pivotaltracker.com/projects/1055240/stories/133932137) Functions popup brings up scrollable list of function categories
+* [133932719](http://www.pivotaltracker.com/projects/1055240/stories/133932719) List of functions has an info icon
+* [135902201](http://www.pivotaltracker.com/projects/1055240/stories/135902201) The graph and map inspector panes no longer have a trash icon
+* [135919757](http://www.pivotaltracker.com/projects/1055240/stories/135919757) The look of a movable value is looks like the TinkerPlots version of a reference line.
+* [136000725](http://www.pivotaltracker.com/projects/1055240/stories/136000725) Values in a case table that parse as colors show as colors
+
+bugs...
+* [95288630](http://www.pivotaltracker.com/projects/1055240/stories/95288630) On iPad cannot bring up attribute column menu
+* [126736853](http://www.pivotaltracker.com/projects/1055240/stories/126736853) Export a collection from Fathom is imported incorrectly into CODAP
+* [132950285](http://www.pivotaltracker.com/projects/1055240/stories/132950285) Dragging Link for a document .codap extension from sample documents page does not open document.
+* [134091363](http://www.pivotaltracker.com/projects/1055240/stories/134091363) CODAP should not automatically append .codap to json files on save
+* [134873071](http://www.pivotaltracker.com/projects/1055240/stories/134873071) Turning on Least Squares Line turns on Intercept Locked which crashes CODAP
+* [135093763](http://www.pivotaltracker.com/projects/1055240/stories/135093763) CODAP crashes because of lost context?
+* [135258175](http://www.pivotaltracker.com/projects/1055240/stories/135258175) CODAP should respect DI attribute name over API
+* [135372351](http://www.pivotaltracker.com/projects/1055240/stories/135372351) DI API compound command can produce a singular fail result
+* [135788011](http://www.pivotaltracker.com/projects/1055240/stories/135788011) Map grid data tips have html code
+* [135789805](http://www.pivotaltracker.com/projects/1055240/stories/135789805) Intercept Lock state is not updated when LSRL and Movable lines are turned on and off
+* [135790535](http://www.pivotaltracker.com/projects/1055240/stories/135790535) Intercept Lock ownership
+* [135790747](http://www.pivotaltracker.com/projects/1055240/stories/135790747) Intercept Lock does not get disabled when there are no lines present
+* [135822161](http://www.pivotaltracker.com/projects/1055240/stories/135822161) Changing axis attribute while movable line is horizontal and the other axis is a date crashes CODAP
+* [135902111](http://www.pivotaltracker.com/projects/1055240/stories/135902111) Dates in the form \"dd-mmm-yyyy\" are properly recognized
+* [135919397](http://www.pivotaltracker.com/projects/1055240/stories/135919397) Equation of least squares line left over after removing y-attribute.
+* [136226381](http://www.pivotaltracker.com/projects/1055240/stories/136226381) CODAP crashes when box plot is displayed and user selects 'Hide selected cases'
+* [136226439](http://www.pivotaltracker.com/projects/1055240/stories/136226439) CODAP crashes when box plot is displayed and user selects 'Hide unselected cases'
+
+
 # Build 0368
 
 CODAP build 0368 was completed Wednesday, December 7, 2016 and released on December 9.
@@ -8,25 +45,25 @@ the code line since Build 0366:
 
 features...
 
-* [131474799](http://www.pivotaltracker.com/projects/1055240/stories/131474799) Option to plot value in scatterplot"
-* [132374697](http://www.pivotaltracker.com/projects/1055240/stories/132374697) Prevent slider axis from changing when user drags the slider thumb"
-* [132836311](http://www.pivotaltracker.com/projects/1055240/stories/132836311) Slider should ignore commas when interpreting number typed as value. (Or it should not display commas in values.)"
-* [133356561](http://www.pivotaltracker.com/projects/1055240/stories/133356561) DI API should support delete all cases"
-* [133536553](http://www.pivotaltracker.com/projects/1055240/stories/133536553) User can click on portions of box plot causing selection of corresponding points in the plot"
-* [133536593](http://www.pivotaltracker.com/projects/1055240/stories/133536593) Box plot shows outliers as (something like) asterisks"
-* [133544117](http://www.pivotaltracker.com/projects/1055240/stories/133544117) Stella and Chem101 can save and restore their state."
-* [134079961](http://www.pivotaltracker.com/projects/1055240/stories/134079961) Show Squares reports sum of squares"
-* [134460145](http://www.pivotaltracker.com/projects/1055240/stories/134460145) When a user enables sharing, inform user about the longevity policy of how long to keep a document in the document server"
-* [135152297](http://www.pivotaltracker.com/projects/1055240/stories/135152297) Equations of movable line and lsrl should be offset from each other"
-* [135469503](http://www.pivotaltracker.com/projects/1055240/stories/135469503) A plotted value and a function can both be shown at the same time"
+* [131474799](http://www.pivotaltracker.com/projects/1055240/stories/131474799) Option to plot value in scatterplot
+* [132374697](http://www.pivotaltracker.com/projects/1055240/stories/132374697) Prevent slider axis from changing when user drags the slider thumb
+* [132836311](http://www.pivotaltracker.com/projects/1055240/stories/132836311) Slider should ignore commas when interpreting number typed as value. (Or it should not display commas in values.)
+* [133356561](http://www.pivotaltracker.com/projects/1055240/stories/133356561) DI API should support delete all cases
+* [133536553](http://www.pivotaltracker.com/projects/1055240/stories/133536553) User can click on portions of box plot causing selection of corresponding points in the plot
+* [133536593](http://www.pivotaltracker.com/projects/1055240/stories/133536593) Box plot shows outliers as (something like) asterisks
+* [133544117](http://www.pivotaltracker.com/projects/1055240/stories/133544117) Stella and Chem101 can save and restore their state.
+* [134079961](http://www.pivotaltracker.com/projects/1055240/stories/134079961) Show Squares reports sum of squares
+* [134460145](http://www.pivotaltracker.com/projects/1055240/stories/134460145) When a user enables sharing, inform user about the longevity policy of how long to keep a document in the document server
+* [135152297](http://www.pivotaltracker.com/projects/1055240/stories/135152297) Equations of movable line and lsrl should be offset from each other
+* [135469503](http://www.pivotaltracker.com/projects/1055240/stories/135469503) A plotted value and a function can both be shown at the same time
 
 bugs...
 * [125932741](http://www.pivotaltracker.com/projects/1055240/stories/125932741) Grid data tips disappear when points are turned back on
-* [126756029](http://www.pivotaltracker.com/projects/1055240/stories/126756029) CODAP crashes at closing when a data point is hidden by using the slider"
+* [126756029](http://www.pivotaltracker.com/projects/1055240/stories/126756029) CODAP crashes at closing when a data point is hidden by using the slider
 * [127301439](http://www.pivotaltracker.com/projects/1055240/stories/127301439) Text edit focus should be given up by document title edit field when user clicks in document.
 * [129096609](http://www.pivotaltracker.com/projects/1055240/stories/129096609) User entry gray screen does not redraw or recenter when window size is changed
-* [130691121](http://www.pivotaltracker.com/projects/1055240/stories/130691121) Better error message when a shared document is no longer shared."
-* [132683263](http://www.pivotaltracker.com/projects/1055240/stories/132683263) DI API: create and update collection should conform to API document"
+* [130691121](http://www.pivotaltracker.com/projects/1055240/stories/130691121) Better error message when a shared document is no longer shared.
+* [132683263](http://www.pivotaltracker.com/projects/1055240/stories/132683263) DI API: create and update collection should conform to API document
 * [132715321](http://www.pivotaltracker.com/projects/1055240/stories/132715321) Doc title changes to the filename even though CODAP could not open the file.
 * [132794457](http://www.pivotaltracker.com/projects/1055240/stories/132794457) When selecting a single row from a hierarchical table, CODAP does not deselect graph points.
 * [133142491](http://www.pivotaltracker.com/projects/1055240/stories/133142491) Graph with a date on one of the axis does not show the correct formula for the movable line
@@ -40,9 +77,9 @@ bugs...
 * [135237559](http://www.pivotaltracker.com/projects/1055240/stories/135237559) Formula values not updating in 0364, but do update in 0361
 * [135372145](http://www.pivotaltracker.com/projects/1055240/stories/135372145) CODAP crashes with drag-and-drop HTML Tables DI
 * [135372347](http://www.pivotaltracker.com/projects/1055240/stories/135372347) CODAP crashes with CSV URL import
-* [135442523](http://www.pivotaltracker.com/projects/1055240/stories/135442523) Multiple y-axis does not get removed when x-axis is removed "
+* [135442523](http://www.pivotaltracker.com/projects/1055240/stories/135442523) Multiple y-axis does not get removed when x-axis is removed 
 * [135481939](http://www.pivotaltracker.com/projects/1055240/stories/135481939) Removing scatterplot attribute leaves behind squares
-* [135542469](http://www.pivotaltracker.com/projects/1055240/stories/135542469) Document with box plot outliers crashes on open."
+* [135542469](http://www.pivotaltracker.com/projects/1055240/stories/135542469) Document with box plot outliers crashes on open.
 
 # Build 0366
 
