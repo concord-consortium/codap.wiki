@@ -1,5 +1,9 @@
 # Developing with the CODAP Open Source Repository #
 
+These are instructions for setting up a full CODAP developer environment. This is useful
+for running CODAP locally with the purpose of modifying CODAP software. It is not necessary if all
+you want to do is create a plugin (Data Interactive) that will run in CODAP. If that is your goal, please see https://github.com/concord-consortium/codap/wiki/CODAP-Data-Interactive-API.
+
 ## Setting Up the Development Environment ##
 
 ### Development Pre-requisites ###
@@ -50,6 +54,13 @@ To work with the CODAP repository it is often useful to fork it on Github and th
     + Click on **Clone in Desktop** button
 
 To work with the CODAP repository it is often useful to fork it on Github and then clone the fork.
+
+### Install NPM Packages ###
+
+Assuming you have the NodeJS and the Node Package Manager (npm) installed on your system, change to your CODAP directory in a terminal window and run the following commands:
+
+    + npm install
+    + npm run build:bundle-dev
 
 ### Run the CODAP Application Locally ###
 On the command line, change your working directory to the project directory.
