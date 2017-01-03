@@ -59,8 +59,8 @@ To work with the CODAP repository it is often useful to fork it on Github and th
 
 Assuming you have the NodeJS and the Node Package Manager (npm) installed on your system, change to your CODAP directory in a terminal window and run the following commands:
 
-    + npm install
-    + npm run build:bundle-dev
+    % npm install
+    % npm run build:bundle-dev
 
 ### Run the CODAP Application Locally ###
 On the command line, change your working directory to the project directory.
