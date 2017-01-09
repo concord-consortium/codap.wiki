@@ -1,3 +1,26 @@
+# Build 0370
+
+CODAP build 0370 was completed Friday, January 6, 2016 and released on 
+January 9.
+It can be found here:
+http://codap.concord.org/releases/build_0370.
+It includes the following additions or changes to
+the code line since Build 0369:
+
+features...
+* [135858605](http://www.pivotaltracker.com/projects/1055240/stories/135858605) Flat case table has a blank bottom row with which the user can enter new data
+* [135859021](http://www.pivotaltracker.com/projects/1055240/stories/135859021) Each function listed in the function browser has formatted information displayed in the browser when the info icon is pressed.
+* [135861765](http://www.pivotaltracker.com/projects/1055240/stories/135861765) The case table affords a way for the user to create a new attribute directly in the rightmost column without having to bring up the ruler menu
+* [136227975](http://www.pivotaltracker.com/projects/1055240/stories/136227975) There is a function that concatenates values of an attribute
+* [136279857](http://www.pivotaltracker.com/projects/1055240/stories/136279857) Function sortItems takes a string and sorts the separate items or characters.
+* [136737253](http://www.pivotaltracker.com/projects/1055240/stories/136737253) Read \"2016-12-25 20:44:15 +0000\" as a valid date/time
+
+bugs...
+* [126756029](http://www.pivotaltracker.com/projects/1055240/stories/126756029) CODAP crashes at closing when a data point is hidden by using the slider
+* [135442523](http://www.pivotaltracker.com/projects/1055240/stories/135442523) Multiple y-axis does not get removed when x-axis is removed 
+
+
+
 # Build 0369
 
 CODAP build 0369 was completed Thursday, December 15, 2016 and released on 
