@@ -15,6 +15,7 @@ features...
 * [136227975](http://www.pivotaltracker.com/projects/1055240/stories/136227975) There is a function that concatenates values of an attribute
 * [136279857](http://www.pivotaltracker.com/projects/1055240/stories/136279857) Function sortItems takes a string and sorts the separate items or characters.
 * [136737253](http://www.pivotaltracker.com/projects/1055240/stories/136737253) Read \"2016-12-25 20:44:15 +0000\" as a valid date/time
+* [136803201](http://www.pivotaltracker.com/projects/1055240/stories/136803201) Movable line and lsrl equations show units for the slope and intercept when appropriate
 
 bugs...
 * [126756029](http://www.pivotaltracker.com/projects/1055240/stories/126756029) CODAP crashes at closing when a data point is hidden by using the slider
