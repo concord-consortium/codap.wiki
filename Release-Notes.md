@@ -8,6 +8,7 @@ It includes the following additions or changes to
 the code line since Build 0369:
 
 features...
+* [131474881](http://www.pivotaltracker.com/projects/1055240/stories/131474881) CODAP should show a moveable shaded region with counts and percentages
 * [135858605](http://www.pivotaltracker.com/projects/1055240/stories/135858605) Flat case table has a blank bottom row with which the user can enter new data
 * [135859021](http://www.pivotaltracker.com/projects/1055240/stories/135859021) Each function listed in the function browser has formatted information displayed in the browser when the info icon is pressed.
 * [135861765](http://www.pivotaltracker.com/projects/1055240/stories/135861765) The case table affords a way for the user to create a new attribute directly in the rightmost column without having to bring up the ruler menu
@@ -37,6 +38,7 @@ features...
 * [135902201](http://www.pivotaltracker.com/projects/1055240/stories/135902201) The graph and map inspector panes no longer have a trash icon
 * [135919757](http://www.pivotaltracker.com/projects/1055240/stories/135919757) The look of a movable value is looks like the TinkerPlots version of a reference line.
 * [136000725](http://www.pivotaltracker.com/projects/1055240/stories/136000725) Values in a case table that parse as colors show as colors
+* [136054871](http://www.pivotaltracker.com/projects/1055240/stories/136054871) Box plot outliers should be selectable and have a data tip.
 
 bugs...
 * [95288630](http://www.pivotaltracker.com/projects/1055240/stories/95288630) On iPad cannot bring up attribute column menu
