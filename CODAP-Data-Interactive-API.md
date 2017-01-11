@@ -842,8 +842,8 @@ Receive:
 Notes:
   * The collection name, once created, cannot be changed.
   * The 'update' action of collection should not be used to update the 
-  attribute definitions. If these are to be updated, the attribute object should
-  be used.
+  attribute definitions. If, for example, you need to add an additional attribute you should perform a [create
+  action on the collection's attribute resource](#Example: attribute create).
   * Only one object can be updated per request.
 
 Send:
