@@ -973,24 +973,29 @@ They may be numeric or categorical (numbers or strings).
 
 #### The attribute object
 
-```javascript
+```json
 {
-  	name: /* {String} Optional. If not specified, the name of an attribute is 
-  	                its name when created.*/
-    name: /* {String}. Attribute names must be unique within a collection. 
-                    If attribute names are to be used in formulas, they should 
-                    not have spaces in them.*/,
-    type: /* {'numeric' | 'categorical'} If not 
+    "name": /* {String}  Names must (a) be unique within the attributes of the
+                    data context, and (b) be made up of letters, numbers and underscores.
+                    Names which do not meet these criteria will be modified on creation to fit these 
+                    rules. */,
+    "title": /* {String}. If not specified, the title of an attribute defaults to 
+  	                its name. */,
+    "type": /* {'numeric' | 'categorical'} Optional. If not 
                     specified, CODAP will decide dynamically whether to treat 
                     the attribute as numeric or categorical based on the 
                     presence of non-null, non-numeric values.*/,
-    description: /* {String} that will appear in various situations when user 
-                    hovers over attribute name.*/,
-    precision: /* {Number} specifying, for numeric attributes the number of 
+    "description": /* {String} Optional. A descriptive string that will appear in various situations 
+                    when user hovers over attribute name. */,
+    "editable": /* {Boolean} Whether the values of the attribute can be edited by the user. Defaults to 
+                    true. */,
+    "precision": /* {Number} For numeric attributes, the number of 
                     digits to the right of the decimal point that will be 
-                    displayed in case table.*/,
-    formula: /* {String} evaluated for each case*/,
-    colormap: /* {Object}. See below.*/
+                    displayed in case table. Defaults to two. */,
+    "formula": /* {String} Optional. An expression. If present, the value of this attribute will be the 
+                    result of evaluation of the expression. */,
+    "unit": /* {String} Optional. The units of a numeric attribute. Displayed with the title in the case 
+                    table and in other places. */
 }
 ```
 
