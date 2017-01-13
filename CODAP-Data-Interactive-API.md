@@ -978,24 +978,25 @@ They may be numeric or categorical (numbers or strings).
     "name": /* {String}  Names must (a) be unique within the attributes of the
                     data context, and (b) be made up of letters, numbers and underscores.
                     Names which do not meet these criteria will be modified on creation to fit these 
-                    rules. */,
+                    rules. Spaces and punctuation will be converted to underscores. */,
     "title": /* {String}. If not specified, the title of an attribute defaults to 
   	                its name. */,
     "type": /* {'numeric' | 'categorical'} Optional. If not 
                     specified, CODAP will decide dynamically whether to treat 
                     the attribute as numeric or categorical based on the 
                     presence of non-null, non-numeric values.*/,
-    "description": /* {String} Optional. A descriptive string that will appear in various situations 
+    "description": /* {String} Optional. A descriptive string that will appear 
+                    in the form of a tooltip in various situations 
                     when user hovers over attribute name. */,
-    "editable": /* {Boolean} Whether the values of the attribute can be edited by the user. Defaults to 
-                    true. */,
+    "editable": /* {Boolean} Whether the values of the attribute can be edited by the user. 
+                    Defaults to true. */,
     "precision": /* {Number} For numeric attributes, the number of 
                     digits to the right of the decimal point that will be 
                     displayed in case table. Defaults to two. */,
     "formula": /* {String} Optional. An expression. If present, the value of this attribute will be the 
-                    result of evaluation of the expression. */,
-    "unit": /* {String} Optional. The units of a numeric attribute. Displayed with the title in the case 
-                    table and in other places. */
+                    result of evaluation of the expression. ToDo URL to help page */,
+    "unit": /* {String} Optional. The units of a numeric attribute. Displayed 
+                    in various places in the user interface. */
 }
 ```
 
