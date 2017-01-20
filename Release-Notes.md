@@ -1,6 +1,57 @@
+# Build 0371
+
+CODAP build 0371 was completed Wednesday, January 18, 2017 and released on 
+January 20.
+It can be found here:
+http://codap.concord.org/releases/build_0371.
+It includes the following additions or changes to
+the code line since Build 0370:
+
+features...
+* [114266699](http://www.pivotaltracker.com/projects/1055240/stories/114266699) Detect whether a csv file is actually comma delimited, or semi-colon delimited with commas for decimal points as is the case for files created according to European conventions.
+* [134821613](http://www.pivotaltracker.com/projects/1055240/stories/134821613) Support Undo Buttons through DI API
+* [136054871](http://www.pivotaltracker.com/projects/1055240/stories/136054871) Box plot outliers should be selectable and have a data tip
+* [137825517](http://www.pivotaltracker.com/projects/1055240/stories/137825517) Movable value should be brought into axis bounds when attribute changes
+
+bugs...
+* [118420851](http://www.pivotaltracker.com/projects/1055240/stories/118420851) Dragging attributes on iPad leaves label behind
+* [122612301](http://www.pivotaltracker.com/projects/1055240/stories/122612301) Text component behaves erratically on mobile
+* [127495621](http://www.pivotaltracker.com/projects/1055240/stories/127495621) Choropleth legend does not respond to touches
+* [127497057](http://www.pivotaltracker.com/projects/1055240/stories/127497057) Calculator on iPad, keyboard comes up but can't type in the numbers
+* [132615513](http://www.pivotaltracker.com/projects/1055240/stories/132615513) Date time axis does not go back to date time when graph is reverted to treat as numeric.
+* [135098329](http://www.pivotaltracker.com/projects/1055240/stories/135098329) Attributes with units cannot be dragged from graph axis
+* [135394919](http://www.pivotaltracker.com/projects/1055240/stories/135394919) Browser tab includes 'Untitled Document' even when document has a name.
+* [136032001](http://www.pivotaltracker.com/projects/1055240/stories/136032001) When viewing read-only report link autosave is not disabled.
+* [136117963](http://www.pivotaltracker.com/projects/1055240/stories/136117963) Week 7 gets translated as a date on the axis
+* [136227063](http://www.pivotaltracker.com/projects/1055240/stories/136227063) 'count(value=\"H\")' yields blank instead of 0
+* [136266867](http://www.pivotaltracker.com/projects/1055240/stories/136266867) Functions are not listed in autotype dropdown when formula is first entered.
+* [136276119](http://www.pivotaltracker.com/projects/1055240/stories/136276119) Graphs do not open in this document
+* [136278673](http://www.pivotaltracker.com/projects/1055240/stories/136278673) Squares stay on after one of the lines is turned off
+* [136280933](http://www.pivotaltracker.com/projects/1055240/stories/136280933) Formula editor button behaviors are different
+* [136287689](http://www.pivotaltracker.com/projects/1055240/stories/136287689) Save to local and graph snapshot downloads file twice.
+* [136384949](http://www.pivotaltracker.com/projects/1055240/stories/136384949) Cannot highlight text in editable cells
+* [136645861](http://www.pivotaltracker.com/projects/1055240/stories/136645861) 'count' does not correctly evaluate when children are added.
+* [137027593](http://www.pivotaltracker.com/projects/1055240/stories/137027593) iPad: Sage bar graph - does not select multiple cases in table when parent case has been selected
+* [137050469](http://www.pivotaltracker.com/projects/1055240/stories/137050469) Adding cases or editing a date makes the case disappear in the graph with a time axis
+* [137053235](http://www.pivotaltracker.com/projects/1055240/stories/137053235) Rerandomize does not do anything
+* [137142953](http://www.pivotaltracker.com/projects/1055240/stories/137142953) Data tips should not format numbers with commas
+* [137279649](http://www.pivotaltracker.com/projects/1055240/stories/137279649) Change the ruler menu title to \"Measure\" and the brush menu title to \"Format\"
+* [137311945](http://www.pivotaltracker.com/projects/1055240/stories/137311945) Static build includes only the 'en' language path.
+* [137391617](http://www.pivotaltracker.com/projects/1055240/stories/137391617) Cannot add, remove, and add Moveable Value when Percent and Count is selected
+* [137392107](http://www.pivotaltracker.com/projects/1055240/stories/137392107) Drag the Moveable Value to its maximum or minimum point on a graph. The moveable line snaps back to its original position when it shouldn't be.
+* [137392451](http://www.pivotaltracker.com/projects/1055240/stories/137392451) sortItems() sorts the error message \"undefined\"
+* [137571073](http://www.pivotaltracker.com/projects/1055240/stories/137571073) Collaborative Service not collaborating with Stella data set
+* [137658207](http://www.pivotaltracker.com/projects/1055240/stories/137658207) Touch affordance is not adequate
+* [137658223](http://www.pivotaltracker.com/projects/1055240/stories/137658223) Hamburger menu too close to doc name for touch
+* [137749857](http://www.pivotaltracker.com/projects/1055240/stories/137749857) Adding a plotted value to dot plot or scatter plot causes some of the points to shift below x-axis.
+* [137823049](http://www.pivotaltracker.com/projects/1055240/stories/137823049) Adding a movable value should always choose a value that shows within the current axis bounds. This currently is not true when, for example, a single value already present is way off scale.
+* [137825191](http://www.pivotaltracker.com/projects/1055240/stories/137825191) Count with movable value gets confused
+* [137830313](http://www.pivotaltracker.com/projects/1055240/stories/137830313) Shaded regions and counts get screwed up under repeated add and remove of movable value
+* [137839075](http://www.pivotaltracker.com/projects/1055240/stories/137839075) Graph axis does not redraw when attribute formula is changed 
+
 # Build 0370
 
-CODAP build 0370 was completed Friday, January 6, 2016 and released on 
+CODAP build 0370 was completed Friday, January 6, 2017 and released on 
 January 9.
 It can be found here:
 http://codap.concord.org/releases/build_0370.
