@@ -105,7 +105,7 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# The Data Interactive API
+# The Data Interactive Plugin API
 
 ## Introduction
 
@@ -113,9 +113,9 @@ This document is intended to aid developers of CODAP Data Interactives.
 It describes the API by which Data Interactives interact with their CODAP
 host environment and send data for presentation by other CODAP components.
 
-### About Data Interactives
+### About Data Interactive Plugins
 
-Data Interactives are a class of components that may be employed
+Data Interactive Plugins are a class of components that may be employed
 in a CODAP workspace.
 Their role is to provide to CODAP data for analysis.
 For example, [Data Games](http://app.codap.concord.org/interactives/)
