@@ -88,8 +88,10 @@
     - [documentChangeNotice](#documentchangenotice)
       - [The documentChangeNotice object](#the-documentchangenotice-object)
       - [Example: dataContextChangeNotice notify](#example-datacontextchangenotice-notify)
+    - [Component change notifications](#component-change-notifications)
+      - [The component change object](#the-component-change-object)
     - [Collection change notifications](#collection-change-notifications)
-      - [The collection change notification object](#the-collection-change-notification-object)
+      - [The collection change object](#the-collection-change-object)
       - [Example: Collection change  notification](#example-collection-change--notification)
     - [Attribute change notifications](#attribute-change-notifications)
       - [The Attribute change notification object](#the-attribute-change-notification-object)
@@ -1686,6 +1688,8 @@ Each component type has its own object structure.
 
 #### The webView object
 
+Note that setting the dimensions is required for a webView component.
+
 ```javascript
 {
   type: 'webView',
@@ -2089,7 +2093,7 @@ Receive:
 ### documentChangeNotice
 
 This request notifies the interactive of document level activity. Examples of
-such activity include the creation or destruction of components, globals, or 
+such activity include the creation or destruction of globals, or 
 data contexts.
 
 **Supported Operations**: notify
@@ -2134,6 +2138,29 @@ Receive:
 }
 ```
 
+### Component change notifications
+
+This message notifies the interactive of component changes. Examples of such activity
+include component create, delete, move, or resize or significant events specific
+to specific component types.
+
+**Supported Operations**: notify
+
+**Resource Selector Patterns**: 
+
+  * _'component'_  (notify)
+
+#### The component change object
+
+```javascript
+{
+  operation: ,/* create, delete, update */
+  id: ,/* number */
+  type: , /* string component type */
+  ...
+}
+```
+
 ### Collection change notifications
 
 This message notifies the interactive of change to a 
@@ -2151,11 +2178,11 @@ Notifications may or may not provide some information about the event.
 
   * _'dataContext[dataContextName].collection'_ (notify)
 
-#### The collection change notification object
+#### The collection change object
 
 ```javascript
 [{
-  operation: /* {string} operation name: createCollection or deleteCollection */
+  operation: ,/* {string} operation name: createCollection or deleteCollection */
   result: /* */
 }, { /* ... */ }
 ]
