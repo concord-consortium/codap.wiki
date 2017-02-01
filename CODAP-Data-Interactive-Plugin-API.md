@@ -600,7 +600,7 @@ Send:
   resource: 'dataContext',
   values: {
     name: 'DataSet2',
-    title: 'A second data set'
+    title: 'A second data set',
     collections: [ {
       name: 'People',
       title: 'Data about People',
