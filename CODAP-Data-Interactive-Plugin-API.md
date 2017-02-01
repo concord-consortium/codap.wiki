@@ -103,6 +103,7 @@
       - [The Selection list change notification object](#the-selection-list-change-notification-object)
       - [Example: Selection list change notification](#example-selection-list-change-notification)
 
+
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # The Data Interactive Plugin API
@@ -2367,3 +2368,7 @@ Receive:
   success: true
 }
 ```
+
+## Simple Plugin Example
+A simple plugin example generates random numbers. The code can be found [here](https://github.com/concord-consortium/codap-data-interactives/tree/master/NewRandomNumbers).
+To see other plugins in action, visit the [CODAP Data Interactive Plugins](http://concord-consortium.github.io/codap-data-interactives/) site.
