@@ -102,6 +102,7 @@
     - [Selection list change notifications](#selection-list-change-notifications)
       - [The Selection list change notification object](#the-selection-list-change-notification-object)
       - [Example: Selection list change notification](#example-selection-list-change-notification)
+  - [Simple Plugin Example](#simple-plugin-example)    
 
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
