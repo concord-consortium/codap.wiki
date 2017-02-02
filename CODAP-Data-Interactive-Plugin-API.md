@@ -1068,7 +1068,6 @@ Send:
   values: {
       precision: 2
     }
-  }
 }
 ```
 
@@ -1083,7 +1082,6 @@ Receive:
       type: 'numeric',
       description: 'Height of person in inches',
       precision: 2
-    }
   }
 }
 ```
@@ -1110,8 +1108,7 @@ Receive:
       type: 'numeric',
       description: 'Height of person in inches',
       precision: 2
-    }
-  }
+   }
 }
 ```
 
@@ -1534,6 +1531,7 @@ Receive:
       6, 7, 8, 9
     ]
   }
+}  
 ```
 
 #### Example: item create multiple items
@@ -1577,6 +1575,7 @@ Receive:
       4, 5
     ]
   }
+}  
 ```
 
 ### Components
@@ -2027,7 +2026,7 @@ CODAP Sends:
 ```javascript
 {
   action: 'get',
-  resource: 'interactiveState',
+  resource: 'interactiveState'
 }
 ```
 
