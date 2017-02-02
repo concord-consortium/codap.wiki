@@ -2360,9 +2360,9 @@ Send:
   resource: 'dataContext[Mammals].selectionList',
   values: {
     operation: 'selectCases',
-    result: {[
+    result: [
       34, 35, 69
-    ]}
+    ]
   }
 }
 ```
