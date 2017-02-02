@@ -2305,9 +2305,9 @@ Send:
   resource: 'dataContext[Mammals].case',
   values: {
     operation: 'updateCases',
-    result: [
+    result: {
       34, 35, 69
-    ]
+    }
   }
 }
 ```
