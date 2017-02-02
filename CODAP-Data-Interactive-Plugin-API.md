@@ -616,8 +616,12 @@ Send:
   }
 }
 ```
+
+
 Receive:
+
 ```javascript
+
 {
   success: true,
   values: {
@@ -626,6 +630,7 @@ Receive:
   }
 }
 ```
+
 
 #### Example: dataContext update
 
@@ -827,7 +832,7 @@ Send:
 Receive:
 ```javascript
 {
-  success: true
+  success: true,
   values: [ 
     {
       id: 35,
@@ -860,7 +865,7 @@ Send:
   resource: 'dataContext[DataCard2].collection[People]', /* or 
                             'collection[People]' for the default dataContext */
   values: {
-    title: 'Students'
+    title: 'Students',
     labels: {
       singleCase: 'student',
       pluralCase: 'students'
@@ -893,8 +898,8 @@ Receive:
   success: true,
   values: {
     id: 3,
-    name: 'People'
-    title: 'Students'
+    name: 'People',
+    title: 'Students',
     labels: {
       singleCase: 'student',
       pluralCase: 'students'
@@ -951,7 +956,7 @@ Receive:
       { 
         id: 46,
         name: 'Measurements',
-        title: 'Measurements',
+        title: 'Measurements'
       }
     ]
   }
@@ -1025,17 +1030,17 @@ Send:
       title: 'Age',
       type: 'numeric',
       description: 'Age of person in years',
-      precision: 0,
+      precision: 0
     }, {
       name: 'Height',
       title: 'Height',
       type: 'numeric',
       description: 'Height of person in inches',
-      precision: 1,
+      precision: 1
     }, {
       name: 'Flavor',
       title: 'Favorite ice cream flavor',
-      type: 'categorical',
+      type: 'categorical'
     }
   ]
 }
@@ -1061,7 +1066,7 @@ Send:
                                 /* or 'collection[name].attribute[Height]' for 
                                     the default data context */
   values: {
-      precision: 2,
+      precision: 2
     }
   }
 }
@@ -1077,7 +1082,7 @@ Receive:
       title: 'Height',
       type: 'numeric',
       description: 'Height of person in inches',
-      precision: 2,
+      precision: 2
     }
   }
 }
@@ -1104,7 +1109,7 @@ Receive:
       title: 'Height',
       type: 'numeric',
       description: 'Height of person in inches',
-      precision: 2,
+      precision: 2
     }
   }
 }
@@ -1363,7 +1368,7 @@ Send:
 Receive:
 ```javascript
 {
-  success: true
+  success: true,
   values: 43
 }
 ```
@@ -1505,7 +1510,7 @@ Send:
 ```javascript
 {
   action: 'create',
-  resource: 'item'
+  resource: 'item',
   values: {
       "Mammal": "Lion",
       "Order": "Carnivora",
@@ -1523,7 +1528,7 @@ Send:
 Receive:
 ```javascript
 {
-  success: true;
+  success: true,
   values: {
     caseIDs: [
       6, 7, 8, 9
@@ -1537,7 +1542,7 @@ Send:
 ```javascript
 {
   action: 'create',
-  resource: 'item'
+  resource: 'item',
   values: [{
         "Mammal": "Jaguar",
         "Order": "Carnivora",
@@ -1566,7 +1571,7 @@ Send:
 Receive:
 ```javascript
 {
-  success: true;
+  success: true,
   values: {
     caseIDs: [
       4, 5
@@ -1751,7 +1756,7 @@ Send:
 Receive:
 ```javascript
 {
-  success: true,
+  success: true
 }
 ```
 
@@ -1764,7 +1769,7 @@ Send:
 ```javascript
 {
   action: 'get',
-  resource: 'component[myTable]',
+  resource: 'component[myTable]'
 }
 ```
 
@@ -1794,7 +1799,7 @@ Send:
 ```javascript
 {
   action: 'delete',
-  resource: 'component[mySlider]',
+  resource: 'component[mySlider]'
 }
 ```
 
@@ -1891,7 +1896,7 @@ Send:
 ```javascript
 {
   action: 'notify',
-  resource: 'undoChangeNotice'
+  resource: 'undoChangeNotice',
   values: {
     operation: 'undoableActionPerformed',
     logMessage: 'Set focal length: 1m'
@@ -1912,7 +1917,7 @@ Send:
 ```javascript
 {
   action: 'notify',
-  resource: 'undoChangeNotice'
+  resource: 'undoChangeNotice',
   values: {
     operation: 'undoButtonPress'
   }
@@ -2078,7 +2083,7 @@ Send:
 ```javascript
 {
   action: 'notify',
-  resource: 'undoChangeNotice'
+  resource: 'undoChangeNotice',
   values: {
     operation: 'undoAction',
   }
@@ -2125,8 +2130,8 @@ Notes:
 Send:
 ```javascript
 {
-  action: 'notify'
-  resource: 'documentChangeNotice'
+  action: 'notify',
+  resource: 'documentChangeNotice',
   values: {
     operation: 'dataContextCountChanged'
   }
@@ -2197,10 +2202,10 @@ Notes:
 Send:
 ```javascript
 {
-  action: 'notify'
-  resource: 'dataContext[Mammals].collection'
+  action: 'notify',
+  resource: 'dataContext[Mammals].collection',
   values: {
-    operation: 'createCollection'
+    operation: 'createCollection',
     result: {
     }
   }
@@ -2247,10 +2252,10 @@ Notes:
 Send:
 ```javascript
 {
-  action: 'notify'
-  resource: 'dataContext[Mammals].attribute'
+  action: 'notify',
+  resource: 'dataContext[Mammals].attribute',
   values: {
-    operation: 'createAttribute'
+    operation: 'createAttribute',
     result: {
     }
   }
@@ -2297,10 +2302,10 @@ Notes:
 Send:
 ```javascript
 {
-  action: 'notify'
-  resource: 'dataContext[Mammals].case'
+  action: 'notify',
+  resource: 'dataContext[Mammals].case',
   values: {
-    operation: 'updateCases'
+    operation: 'updateCases',
     result: {[
       34, 35, 69
     ]}
@@ -2352,10 +2357,10 @@ Notes:
 Send:
 ```javascript
 {
-  action: 'notify'
-  resource: 'dataContext[Mammals].selectionList'
+  action: 'notify',
+  resource: 'dataContext[Mammals].selectionList',
   values: {
-    operation: 'selectCases'
+    operation: 'selectCases',
     result: {[
       34, 35, 69
     ]}
