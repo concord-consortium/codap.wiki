@@ -2,7 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [The Data Interactive API](#the-data-interactive-api)
+- [The Data Interactive Plugin API](#the-data-interactive-plugin-api)
   - [Introduction](#introduction)
     - [About Data Interactives](#about-data-interactives)
     - [About IFramePhone](#about-iframephone)
