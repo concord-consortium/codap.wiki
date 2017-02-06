@@ -1,3 +1,23 @@
+# Build 0372
+
+CODAP build 0372 was completed Friday, February 3, 2017 and released on 
+February 6.
+It can be found here:
+http://codap.concord.org/releases/build_0372.
+It includes the following additions or changes to
+the code line since Build 0371:
+
+features...
+* [89316620](http://www.pivotaltracker.com/projects/1055240/stories/89316620) Add ability to delete data-set
+* [138560471](http://www.pivotaltracker.com/projects/1055240/stories/138560471) randomNormal function generates random numbers drawn from a normal distribution with a given mean and standard deviation
+* [138642479](http://www.pivotaltracker.com/projects/1055240/stories/138642479) Provide notification of document level events to Data Interactive Plugins.
+
+bugs...
+* [137894189](http://www.pivotaltracker.com/projects/1055240/stories/137894189) Second add of movable value does not create a shaded region
+* [138275859](http://www.pivotaltracker.com/projects/1055240/stories/138275859) Saving an image of a graph with a legend outputs the legend above the graph, not below.
+* [139045091](http://www.pivotaltracker.com/projects/1055240/stories/139045091) Undo of move component causes the component to shrink to nothing.
+
+
 # Build 0371
 
 CODAP build 0371 was completed Wednesday, January 18, 2017 and released on 
