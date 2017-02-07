@@ -741,7 +741,7 @@ Receive:
         name: 'DataCard2',
         title: 'A new title for the data set'
       },
-      values: {
+      {
         id: 3,
         name: 'DataCard3',
         title: 'Another title for the data set'
