@@ -1,3 +1,25 @@
+# Build 0375
+
+CODAP build 0375 was completed on Tuesday, February 14, 2017 and released
+on February 15.
+It can be found here:
+http://codap.concord.org/releases/build_0375.
+It includes the following additions or changes to
+the code line since Build 0372.
+
+features...
+* [123902951](http://www.pivotaltracker.com/projects/1055240/stories/123902951) Provide full component creation support in New DI API
+* [135860823](http://www.pivotaltracker.com/projects/1055240/stories/135860823) User can bring up an empty case table
+
+bugs...
+* [137407239](http://www.pivotaltracker.com/projects/1055240/stories/137407239) Count and Percentage do not update when Movable Value is removed
+* [137999053](http://www.pivotaltracker.com/projects/1055240/stories/137999053) If you right-click drag while dragging a graph by the title bar CODAP breaks until you make a new graph.
+* [138010025](http://www.pivotaltracker.com/projects/1055240/stories/138010025) Can't drag attribute from legend area
+* [138077425](http://www.pivotaltracker.com/projects/1055240/stories/138077425) Least squares line does not show a multiplication sign when displaying the equation of the line.
+* [138524481](http://www.pivotaltracker.com/projects/1055240/stories/138524481) Questionnaire plugin: Links opens in the plugin window
+* [139420673](http://www.pivotaltracker.com/projects/1055240/stories/139420673) greatCircleDistance function treats missing values for lat and long as zeroes.
+* [139601679](http://www.pivotaltracker.com/projects/1055240/stories/139601679) Boolean values resulting from formula evaluation should be treated categorically in graphs and maps.
+
 # Build 0372
 
 CODAP build 0372 was completed Friday, February 3, 2017 and released on 
