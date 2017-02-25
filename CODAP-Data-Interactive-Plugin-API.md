@@ -1580,17 +1580,27 @@ Receive:
 
 ### Components
 
-Components are interactive graphical representations of data.
-For example, case tables, graphs, maps and sliders are all components.
-Indeed, data interactives are components.
-Each component type has its own object structure.
+Components are independently manipulated graphical elements in the CODAP UI. 
+They can be positioned and sized.
+Often they present a visualization of an underlying data set.
+For example, graphs, case tables, maps, and sliders are all components.
 
+Component objects share a base set of properties that identify them and 
+position and size them in the UI. 
+They may add additional configuration properties according to their type.
 
-**Supported Operations**: create, update, delete
+The position property can specify a positioning rule ('top' or 'bottom') or 
+specify an explicit location. 
+If the former, the layout manager will place the 
+component so to avoid overlap with existing components.
+
+**Supported Operations**: create, update, delete, get
 
 **Resource Selection Patterns**: 
-  * _'component[name]'_ (create, update, delete)
-
+  * _'component'_ (create)
+  * _'component[name]'_ (get, update, delete)
+  * _'component[id]'_ (get, update, delete)
+  * _'componentList'_ (get)
 
 #### The graph object
 
@@ -1649,14 +1659,22 @@ Each component type has its own object structure.
 
 ```javascript
 {
-  type: 'slider',
-  name: /*{String}. Must be unique, and is settable only at create time. */,
-  title: /*{String} Optional. Displayed in graph titlebar. If omitted, graph name is used. */,
-  dimensions: {
-    width: /* {Number} in pixels*/,
-    height: /* {Number in pixels */
+  "type": "slider",
+  "name": /* {String} The component name. This can be used to refer to the 
+            component in subsequent calls. Must be unique, and is settable 
+            only at create time.*/,
+  "title": /* {String} A title to be displayed in the components top bar. */,
+  "dimensions": {
+    "width": /* {number} pixels */,
+    "height": /* {number} pixels */
   },
-  position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
+  "position": /* {"top"||"bottom"||{"left": {number}, "top": {number} } See above discussion */,
+  "globalValueName": {string},
+  "animationDirection": {number},
+  "animationMode": {number},
+  "lowerBound": {number},
+  "upperBound": {number}
+  "value": {number}
 }
 ```
 
@@ -1687,8 +1705,7 @@ Each component type has its own object structure.
     height: /* {Number in pixels */
   },
   position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
-  value: /*{Number}. Default is 1. This is the value used in formulas that refer to the slider
-        by name.*/
+  text: /*{String} The text displayed in the component .*/
 }
 ```
 
@@ -1706,6 +1723,7 @@ Note that setting the dimensions is required for a webView component.
     height: /* {Number in pixels */
   },
   position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
+  URL: /* {String} */
 }
 ```
 
@@ -1724,7 +1742,7 @@ Send:
       height: 240
     },
     position: 'top',
-	  xAttributeName: 'Age',
+	xAttributeName: 'Age',
   	yAttributeName: 'Height'
   }
 }
