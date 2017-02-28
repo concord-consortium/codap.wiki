@@ -1,3 +1,18 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [CODAP Developer Guide](#codap-developer-guide)
+  - [Installing the CODAP development environment](#installing-the-codap-development-environment)
+    - [Development Dependencies](#development-dependencies)
+      - [Notes for installing ruby](#notes-for-installing-ruby)
+      - [Get the CODAP Source](#get-the-codap-source)
+      - [Install NPM Packages](#install-npm-packages)
+  - [Working with the CODAP development environment](#working-with-the-codap-development-environment)
+  - [Updating the Cloud File Manager](#updating-the-cloud-file-manager)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # CODAP Developer Guide
 
 These are instructions for setting up a full CODAP development environment. 
@@ -8,10 +23,10 @@ You do not need to do this if you wish to deploy an instance of CODAP to
 a web server or if you wish to create a plugin (Data Interactive) 
 that will run in CODAP.
 If you wish to deploy an instance of CODAP, you can download a zip file from
-http://codap.concord.org/releases/zips/ and then unzip it in the file space of 
+<a href="http://codap.concord.org/releases/zips/" target="_blank">http://codap.concord.org/releases/zips/</a> and then unzip it in the file space of 
 your web server.
 If you wish to develop a CODAP plugin please see:
-https://github.com/concord-consortium/codap/wiki/CODAP-Data-Interactive-API.
+<a href="https://github.com/concord-consortium/codap/wiki/CODAP-Data-Interactive-API" target="_blank">https://github.com/concord-consortium/codap/wiki/CODAP-Data-Interactive-API</a>.
 
 ## Installing the CODAP development environment
 
@@ -23,46 +38,64 @@ any developer is set up for most dependencies.
 
 The development environment for CODAP requires the following software:
 
-  * [Git](https://git-scm.com) source code management
-  * [Node.js](https://nodejs.org/en/) and [npm](https://www.npmjs.com/) the current version
-  * [Ruby](https://www.ruby-lang.org/en/) version 1.9.3 or later
-  * [Sproutcore](http://sproutcore.com) version 1.11 or later
+  * <a href="https://git-scm.com" target="_blank">Git</a> source code management
+  * <a href="https://nodejs.org/en/" target="_blank">Node.js</a> the current version
+  * <a href="https://en.wikipedia.org/wiki/Ruby_(programming_language)" target="_blank">Ruby</a> version 1.9.3 or later
+  * <a href="http://sproutcore.com" target="_blank">Sproutcore</a> version 1.11 or later
+  
+The following notes may assist you in getting these packages installed and 
+configured. If you already have these packages installed, whether by the means
+identified below or by other means, these notes can safely be ignored.
   
 #### Notes for installing Git
 
-  * If you do not have git installed already, go [here](https://git-scm.com/downloads).
+  * If you do not have git installed already, go <a href="https://git-scm.com/downloads" target="_blank">here</a>.
   * Mac OS does not have git installed natively, but it comes with the 
-    [Mac Developer Tools](https://itunes.apple.com/us/genre/mac-developer-tools/id12002?mt=12).
+    <a href="https://itunes.apple.com/us/genre/mac-developer-tools/id12002?mt=12" target="_blank">Mac Developer Tools</a>.
     Mac Developers may wish to also 
-    [install command line tools](http://osxdaily.com/2014/02/12/install-command-line-tools-mac-os-x/).
+    <a href="http://osxdaily.com/2014/02/12/install-command-line-tools-mac-os-x/" target="_blank">install command line tools</a>.
+  * Windows: 
+    * When prompted check the option for "use git from Windows Command Prompt", 
+    pick "Git in Windows Console".
+    * Accept defaults for all other options
     
 #### Notes for installing node.js and npm
 
-  * Mac OS: [Here](http://blog.teamtreehouse.com/install-node-js-npm-mac) are 
+  * Mac OS: <a href="http://blog.teamtreehouse.com/install-node-js-npm-mac" target="_blank">Here</a> are 
     useful instructions.
-  * Windows: [Here](http://blog.teamtreehouse.com/install-node-js-npm-windows) are
+  * Windows: <a href="http://blog.teamtreehouse.com/install-node-js-npm-windows" target="_blank">Here</a> are
     useful instructions.
-  * Windows users may wish to install [cygwin](https://cygwin.com/install.html).
+  * Windows users may wish to install <a href="https://cygwin.com/install.html" target="_blank">cygwin</a>.
 
 #### Notes for installing ruby
 
   * Mac OS: Ruby is not installed natively on Mac OS, but, as with git, can be
-    found in the Mac Developer Tools.
-  * In addition, you may find it convenient to install the Ruby Version Manager 
-    [RVM](https://rvm.io/). 
-    It is helpful for managing multiple Ruby versions.
+    found in the Mac Developer Tools (XCode).
+  * An alternate technique for Mac OS, for users who have <a href="https://brew.sh" target="_blank">Homebrew</a>
+    installed:
+    
+    ```bash
+    $ brew install ruby
+    ```
   * For Windows:
     Install Ruby 1.9.3 or later with DevKit
-      + [Download RubyInstaller for Windows and DevKit](http://rubyinstaller.org/downloads)
+      + Go to <a href="http://rubyinstaller.org/downloads" target="_blank">RubyInstaller</a>
+      + Download latest stable version for your windows instance 
+      (e.g. <a href="﻿https://dl.bintray.com/oneclick/rubyinstaller/ruby-2.2.6-i386-mingw32.7z" target="_blank">ruby-2.2.6</a>)
+      + Download DevKit from the same page. 
       + Run installer to install Ruby
-      + Unzip and install DevKit
-      + Run Command Prompt as Ruby
+      + Unzip DevKit
+      + Run "Command Prompt as Ruby" (Goto windows start icon. Search for "Command Prompt with Ruby".)
       
       ```
-      c:\Ruby193\DevKit>ruby dk.rb init
-      c:\Ruby193\DevKit>ruby dk.rb review
-      c:\Ruby193\DevKit>ruby dk.rb install
+      c:\Users\username\Downloads>ruby dk.rb init
+      c:\Users\username\Downloads>ruby dk.rb review
+      c:\Users\username\Downloads>ruby dk.rb install
       ```
+      
+  * In addition, you may find it convenient to install the Ruby Version Manager 
+    <a href="https://rvm.io/" target="_blank">RVM</a>. 
+    It is helpful if you need to swap between multiple Ruby versions.
     
 #### Notes for installing Sproutcore
 
@@ -72,8 +105,8 @@ The development environment for CODAP requires the following software:
     $ gem install sproutcore -v 1.11
   ```
 
-  * Mac OS: See [Sproutcore On Mac OS X](http://sproutcore.com/install_mac/)
-  * Windows: See [Sproutcore On Windows](http://sproutcore.com/install_win/)
+  * Mac OS: See <a href="http://sproutcore.com/install_mac/" target="_blank">Sproutcore On Mac OS X</a>
+  * Windows: See <a href="http://sproutcore.com/install_win/" target="_blank">Sproutcore On Windows</a>
   * CODAP runs on Sproutcore version 1.11.*.
   
   
@@ -109,14 +142,14 @@ The development environment for CODAP requires the following software:
     and run:
 
      ```bash
-     $ sc-server
+     $ sc-server --alow-from-ips='*.*.*.*'
      ```
 
   * This runs the 
-    [SproutCore server](http://guides.sproutcore.com/build_tools.html#developing-with-sproutcore-sproutcore-server), 
+    <a href="http://guides.sproutcore.com/build_tools.html#developing-with-sproutcore-sproutcore-server" target="_blank">SproutCore server</a>, 
     which serves the application code locally.
     To run the application, enter the following URL into your web browser of 
-    choice: [http://localhost:4020/dg](http://localhost:4020/dg).
+    choice: <a href="http://localhost:4020/dg" target="_blank">http://localhost:4020/dg</a>.
     CODAP should run well on the latest release of modern mainstream browsers, 
     including Chrome, Firefox, Safari, Edge, and IE 11.
     
@@ -125,22 +158,11 @@ The development environment for CODAP requires the following software:
   * If your local version of CODAP fails to load, check the output in the 
     terminal window where you ran 'sc-server' and check your browser's console.
 
-<!--
-## Introducing Data into CODAP ##
-
-Data can be introduced into CODAP in a variety of ways. 
-For example, in modular browsers a CSV or tab-delimited .txt (simple text) file 
-can be dragged and dropped into the CODAP workspace. 
-Third party data sets/activities can also be dropped into the workspace. 
-These are called [data interactives](http://concord-consortium.github.io/codap-data-interactives/). 
-There are [examples](http://concord.org/projects/codap#cc2) of data games on the project page.
--->
-
 ## Working with the CODAP development environment
 
 Most changes to the CODAP application source are automatically reflected by 
 simply reloading the browser page at 
-[http://localhost:4020/dg](http://localhost:4020/dg). 
+<a href="http://localhost:4020/dg" target="_blank">http://localhost:4020/dg</a>. 
 More extensive changes (e.g. adding/removing source files) may require stopping 
 and restarting `sc-server` and/or removing the generated `tmp` folder. 
 For npm users, a set of scripts are defined in the `package.json` file to 
@@ -157,13 +179,15 @@ run before running CODAP locally for the first time.
 - `npm run test` - runs CODAP's unit tests
 
 Note that some of these commands require unix or unix-like command line programs,
-and may not work in pure Windows environments.  Windows users may wish to install [cygwin](https://cygwin.com/install.html).
+and may not work in pure Windows environments.  
+Windows users may wish to install <a href="https://cygwin.com/install.html" target="_blank">cygwin</a> or 
+enable <a href="https://msdn.microsoft.com/en-us/commandline/wsl/about" target="_blank">bash in windows</a>.
 
 
 ## Updating the Cloud File Manager ##
 
 CODAP uses the 
-[Cloud File Manager](https://github.com/concord-consortium/cloud-file-manager) 
+<a href="https://github.com/concord-consortium/cloud-file-manager" target="_blank">Cloud File Manager</a> 
 library (CFM) to handle most of its document storage/retrieval. Currently, the 
 built CFM files are simply included in the CODAP git repository. 
 To update the version of CFM included in CODAP, it is necessary to build the 
