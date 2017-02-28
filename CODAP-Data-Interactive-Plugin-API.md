@@ -4,7 +4,7 @@
 
 - [The Data Interactive Plugin API](#the-data-interactive-plugin-api)
   - [Introduction](#introduction)
-    - [About Data Interactives](#about-data-interactives)
+    - [About Data Interactive Plugins](#about-data-interactive-plugins)
     - [About IFramePhone](#about-iframephone)
     - [Definitions](#definitions)
   - [API Overview](#api-overview)
@@ -44,13 +44,14 @@
       - [Example: attribute list get](#example-attribute-list-get)
     - [Cases](#cases)
       - [The case object](#the-case-object)
-      - [Example: case create](#example-case-create)
-      - [Example: case update](#example-case-update)
-      - [Example: case get by index](#example-case-get-by-index)
-      - [Example: case get by ID](#example-case-get-by-id)
-      - [Example: case get by Index](#example-case-get-by-index)
-      - [Example: case delete](#example-case-delete)
-      - [Example: case count](#example-case-count)
+      - [Example: create case](#example-create-case)
+      - [Example: update case by ID](#example-update-case-by-id)
+      - [Example: get case by index](#example-get-case-by-index)
+      - [Example: get case by ID](#example-get-case-by-id)
+      - [Example: get case by search](#example-get-case-by-search)
+      - [Example: delete case by Index](#example-delete-case-by-index)
+      - [Example: delete all cases](#example-delete-all-cases)
+      - [Example: count cases](#example-count-cases)
     - [SelectionLists](#selectionlists)
       - [The selectionList object](#the-selectionlist-object)
       - [Example: selectionList create](#example-selectionlist-create)
@@ -70,7 +71,9 @@
       - [The webView object](#the-webview-object)
       - [Example: create graph component](#example-create-graph-component)
       - [Example: update map component](#example-update-map-component)
+      - [Example: get caseTable component](#example-get-casetable-component)
       - [Example: delete slider component](#example-delete-slider-component)
+      - [Example: get component list](#example-get-component-list)
     - [Globals](#globals)
     - [LogMessages](#logmessages)
       - [The logMessage object](#the-logmessage-object)
@@ -102,8 +105,7 @@
     - [Selection list change notifications](#selection-list-change-notifications)
       - [The Selection list change notification object](#the-selection-list-change-notification-object)
       - [Example: Selection list change notification](#example-selection-list-change-notification)
-  - [Simple Plugin Example](#simple-plugin-example)    
-
+  - [Simple Plugin Example](#simple-plugin-example)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -267,7 +269,7 @@ are immutable once created. Names should be composed of letters, digits,
 or underscores, with the initial character being a letter. Often
 objects will also define a 'title' property.
 Titles are generally mutable. Titles are arbitrary strings. The title is
-employed whereever the object is referred to in the user interface, but, if
+employed where ever the object is referred to in the user interface, but, if
 absent, the name will be used.
 
 ### Collections and Cases versus Items
@@ -286,17 +288,17 @@ You can think of a Data Item as the union of attributes of a case in the
 most subordinate collection with the attributes of each of its ancestor cases.
 For example, using JSON object syntax to describe cases, if you have two 
 collections, and a case in the parent collection has attributes:
-```javascript
-{ 'Mfr': 'Chevrolet`, 'Model': 'Equinox' } 
+```json
+{ "Mfr": "Chevrolet", "Model": "Equinox" } 
 ```
 and a child case has:
-```javascript
-{ 'Year': 20016, 'MSRP': 23100 }
+```json
+{ "Year": 20016, "MSRP": 23100 }
 ```
 Then the corresponding item has the attributes of the parent case and the child
 case, as follows:
-```javascript
-{ 'Mfr': 'Chevrolet`, 'Model': 'Equinox', 'Year': 20016, 'MSRP': 23100 }
+```json
+{ "Mfr": "Chevrolet", "Model": "Equinox", "Year": 20016, "MSRP": 23100 }
 ```
 
 From the perspective of the Data Interactive, there can be several benefits to this
@@ -315,16 +317,16 @@ Request objects, generally, are JSON objects with 'action', 'resource',
 and 'values' properties. This is true whether the request was initiated by the 
 Data Interactive or by CODAP. They look like this:
 
-```javascript
+```json
 {
-  action: 'create',
-  resource: 'component',
-  values: {
-    type: 'graph',
-    name: 'myGraph',
-    dimensions: {width: 320, height: 240},
-    xAttributeName: 'Age',
-    yAttributeName: 'Height'
+  "action": "create",
+  "resource": "component",
+  "values": {
+    "type": "graph",
+    "name": "myGraph",
+    "dimensions": {"width": 320, "height": 240},
+    "xAttributeName": "Age",
+    "yAttributeName": "Height"
   }
 }
 ```
@@ -350,10 +352,10 @@ Generally, 'create', 'update', and 'notify' requests require a 'values' property
 
 Response objects look like this:
 
-```javascript
+```json
 {
-  success: true,
-  values: {
+  "success": true,
+  "values": {
     
   }
 }
@@ -372,7 +374,7 @@ property.
 If an action fails, the "success" property will be set to false. An error message 
 may be present, as follows:
 
-```javascript
+```json
 {
   "success": false,
   "values": {
@@ -396,7 +398,7 @@ will be processed in the order they appear in the array. CODAP will return an
 array of return objects one for each request object and in order. For example,
 
 Send:
-```javascript
+```json
   [{
     "action": "update",
     "resource": "interactiveFrame",
@@ -416,7 +418,7 @@ Send:
 ```          
    
 Receive:
-```javascript
+```json
   [{
     "success": true
   },{
@@ -453,7 +455,7 @@ Data Interactive's component, causing the Data Interactive to be deleted.
 
 #### The interactiveFrame object
 
-```javascript
+```
 {
   name: /* {String} The name of the interactive frame, will be synthesized by codap from the data interactive url. */
   title: /* {String} Settable and modifiable by the interactive, that will appear in the interactive's titlebar */
@@ -462,10 +464,10 @@ Data Interactive's component, causing the Data Interactive to be deleted.
     width: {Number} in pixels,
     height: {Number} in pixels
   },
-  preventBringToFront: {Boolean} /* If true prevents the data interactive 
+  preventBringToFront: {Boolean} /* If true, prevents the data interactive 
     from coming to the foreground upon selection. This may be desirable to allow
     graphs to be superimposed above the interactive. */
-  preventDataContextReorg: {Boolean} /* If true prevents the default data set for the data interactive
+  preventDataContextReorg: {Boolean} /* If true, prevents the default data set for the data interactive
     from being reorganized in ways that the data interactive is unprepared to handle. For example, prevents
     operations that would create new collections or remove collections in the data set. */
   externalUndoAvailable: {Boolean} /* Indicates to the interactive that the current CODAP mode supports 
@@ -474,60 +476,64 @@ Data Interactive's component, causing the Data Interactive to be deleted.
   standaloneUndoModeAvailable: {Boolean} /* Indicates to the interactive that CODAP is running in a mode that
     hides CODAP Undo and Redo buttons. If the interactive needs coordinated undo services and can provide 
     controls, it should manage the initiation of Undo and Redo through the UndoButtonPress and RedoButtonPress 
-    notifications to CODAP. */
+    notifications to CODAP. READONLY for the interactive. */
   savedState: /* {object} Content determined by data interactive, having been
-   saved in a prior response to CODAP interactiveFrame request */
+   saved in a prior response to CODAP interactiveFrame request. READONLY for the interactive. */
 }
 ```
 
 #### Example: interactiveFrame update
 
 Send:
-```javascript
+```json
 {
-  action: 'update',
-  resource: 'interactiveFrame',
-  values: {
-    title: 'DataCard',
-    version: 1.0,
-    dimensions: {
-      width: 320,
-      height: 240
-    }
+  "action": "update",
+  "resource": "interactiveFrame",
+  "values": {
+    "title": "DataCard",
+    "version": "1.0",
+    "dimensions": {
+      "width": 320,
+      "height": 240
+    },
+    "preventBringToFront": false,
+    "preventDataContextReorg": false
   }
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true
+  "success": true
 }
 ```
 
 #### Example: interactiveFrame get
 
 Send:
-```javascript
+```json
 {
-  action: 'get',
-  resource: 'interactiveFrame'
+  "action": "get",
+  "resource": "interactiveFrame"
 }
 
 ```
 Receive:
-```javascript
+```json
 {
-  success: true,
-  values: {
-    title: 'DataCard',
-    version: '1.0',
-    dimensions: {
-      width: 320,
-      height: 240
+  "success": true,
+  "values": {
+    "title": "DataCard",
+    "version": "1.0",
+    "dimensions": {
+      "width": 320,
+      "height": 240
     },
-    savedState: { 
-      currentContext: 'Mammals' 
+    "externalUndoAvailable": true,
+    "standaloneUndoModeAvailable": false,
+    "savedState": { 
+      "currentContext": "Mammals" 
     }
   }
 }
@@ -540,17 +546,17 @@ Notes:
     the data interactive will cease to be. Use with care.
 
 Send:
-```javascript
+```json
 {
-  action: 'delete',
-  resource: 'interactiveFrame'
+  "action": "delete",
+  "resource": "interactiveFrame"
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true
+  "success": true
 }
 ```
 
@@ -594,23 +600,23 @@ Notes:
     See below for the structure of the collection object.
 
 Send:
-```javascript
+```json
 {
-  action: 'create',
-  resource: 'dataContext',
-  values: {
-    name: 'DataSet2',
-    title: 'A second data set',
-    collections: [ {
-      name: 'People',
-      title: 'Data about People',
-      labels: {
-        singleCase: 'person',
-        pluralCase: 'people'
+  "action": "create",
+  "resource": "dataContext",
+  "values": {
+    "name": "DataSet2",
+    "title": "A second data set",
+    "collections": [ {
+      "name": "People",
+      "title": "Data about People",
+      "labels": {
+        "singleCase": "person",
+        "pluralCase": "people"
       },
-      attrs: [
-        { name: 'Name' },
-        { name: 'Age', type: 'numeric', precision: 0 }
+      "attrs": [
+        { "name": "Name" },
+        { "name": "Age", "type": "numeric", "precision": 0 }
       ]
     }]
   }
@@ -620,13 +626,13 @@ Send:
 
 Receive:
 
-```javascript
+```json
 
 {
-  success: true,
-  values: {
-    id: 2,
-    name: 'DataSet2'
+  "success": true,
+  "values": {
+    "id": 2,
+    "name": "DataSet2"
   }
 }
 ```
@@ -641,20 +647,20 @@ Notes:
     'update operation of the 'collection' object.
 
 Send:
-```javascript
+```json
 {
-  action: 'update',
-  resource: 'dataContext[DataCard2]', /* or 'dataContext' to update default */
-  values: {
-    title: 'A new title for the data set'
+  "action": "update",
+  "resource": "dataContext[DataCard2]",
+  "values": {
+    "title": "A new title for the data set"
   }
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true
+  "success": true
 }
 ```
 
@@ -667,30 +673,30 @@ Notes:
     contain any case data.
 
 Send:
-```javascript
+```json
 {
-  action: 'get',
-  resource: 'dataContext[DataCard2]'  /* or 'dataContext' to get default */
+  "action": "get",
+  "resource": "dataContext[DataCard2]"
 }
 ```
 Receive:
-```javascript
+```json
 {
-  success: true,
-  values: {
-    id: 2,
-    name: 'DataCard2',
-    title: 'A new title for the data set',
-    collections: [ {
-      name: 'People',
-      title: 'Data about People',
-      labels: {
-        singleCase: 'person',
-        pluralCase: 'people'
+  "success": true,
+  "values": {
+    "id": 2,
+    "name": "DataCard2",
+    "title": "A new title for the data set",
+    "collections": [ {
+      "name": "People",
+      "title": "Data about People",
+      "labels": {
+        "singleCase": "person",
+        "pluralCase": "people"
       },
-      attrs: [
-        { name: 'Name' },
-        { name: 'Age', type: 'numeric', precision: 0 }
+      "attrs": [
+        { "name": "Name" },
+        { "name": "Age", "type": "numeric", "precision": 0 }
       ]
     }]
   }
@@ -701,20 +707,20 @@ Receive:
 Notes:
 
   * The named data context will be removed from CODAP with all its 
-    collections and thier associated attributes and case data.
+    collections and their associated attributes and case data.
 
 Send:
-```javascript
+```json
 {
-  action: 'delete',
-  resource: 'dataContext[DataCard]'
+  "action": "delete",
+  "resource": "dataContext[DataCard]"
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true
+  "success": true
 }
 ```
 
@@ -725,26 +731,26 @@ Notes:
   * Will return identifying properties for each dataContext.
 
 Send:
-```javascript
+```json
 {
-  action: 'get',
-  resource: 'dataContextList'
+  "action": "get",
+  "resource": "dataContextList"
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true,
-  values: [ {
-        id: 2,
-        name: 'DataCard2',
-        title: 'A new title for the data set'
+  "success": true,
+  "values": [ {
+        "id": 2,
+        "name": "DataCard2",
+        "title": "A new title for the data set"
       },
       {
-        id: 3,
-        name: 'DataCard3',
-        title: 'Another title for the data set'
+        "id": 3,
+        "name": "DataCard3",
+        "title": "Another title for the data set"
       }
     ]
 }
@@ -762,19 +768,20 @@ child cases in the child collection.
 **Supported Operations**: create, update, get, delete
 
 **Resource Selector Patterns**: 
-  * _'collection'_ (create)
-  * _'collection[name]'_ (update, get, delete of default data context's 
-  collections)
-  * _'collectionList'_ (get list)
+  * _'collection'_ (create)<sup>1</sup>
+  * _'collection[name]'_ (update, get, delete)<sup>1</sup>
+  * _'collectionList'_ (get list)<sup>1</sup>
   * _'dataContext[name].collection'_ (create)
   * _'dataContext[name].collection[name]'_ (update, get, delete) 
   * _'dataContext[name].collectionList'_ (get list) 
 
+<sup>1</sup> Pattern applies to default data context
+
 #### The collection object
 
-```javascript
+```
 {
-    name: /* {String} A unique string by which the interactive will refer to this collection. Once set, is cannot be changed.*/,
+    "name": /* {String} A unique string by which the interactive will refer to this collection. Once set, is cannot be changed.*/,
     title: /* {String} Optional string to be used as the title of this collection as reflected in the case table*/,
     description: /* {String} Currently not used but may be displayed in the future.*/,
     parent: /* {String} Name of parent collection. The parent collection should have been created before it can be referred to.*/
@@ -808,39 +815,39 @@ Notes:
     "People."
 
 Send:
-```javascript
+```json
 {
-  action: 'create',
-  resource: 'collection', 
-  values: [{
-      name: 'People',
-      title: 'Data about People',
-      labels: {
-        singleCase: 'person',
-        pluralCase: 'people'
+  "action": "create",
+  "resource": "collection", 
+  "values": [{
+      "name": "People",
+      "title": "Data about People",
+      "labels": {
+        "singleCase": "person",
+        "pluralCase": "people"
       }
     },
     {
-      name: 'Measurements',
-      title: 'Measurements',
-      parent: 'People'
+      "name": "Measurements",
+      "title": "Measurements",
+      "parent": "People"
     }
   ]
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true,
-  values: [ 
+  "success": true,
+  "values": [ 
     {
-      id: 35,
-      name: 'People'
+      "id": 35,
+      "name": "People"
     }, 
     {
-      id: 36,
-      name: 'Measurements'
+      "id": 36,
+      "name": "Measurements"
     }
   ]
 }
@@ -859,50 +866,48 @@ Notes:
   * Only one object can be updated per request.
 
 Send:
-```javascript
+```json
 {
-  action: 'update',
-  resource: 'dataContext[DataCard2].collection[People]', /* or 
-                            'collection[People]' for the default dataContext */
-  values: {
-    title: 'Students',
-    labels: {
-      singleCase: 'student',
-      pluralCase: 'students'
+  "action": "update",
+  "resource": "dataContext[DataCard2].collection[People]", 
+  "values": {
+    "title": "Students",
+    "labels": {
+      "singleCase": "student",
+      "pluralCase": "students"
     }
   }
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true
+  "success": true
 }
 ```
 
 #### Example: collection get
 
 Send:
-```javascript
+```json
 {
-  action: 'get',
-  resource: 'dataContext[DataCard2].collection[People]' /* or 
-                            'collection[People]' for the default dataContext */
+  "action": "get",
+  "resource": "dataContext[DataCard2].collection[People]" 
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true,
-  values: {
-    id: 3,
-    name: 'People',
-    title: 'Students',
-    labels: {
-      singleCase: 'student',
-      pluralCase: 'students'
+  "success": true,
+  "values": {
+    "id": 3,
+    "name": "People",
+    "title": "Students",
+    "labels": {
+      "singleCase": "student",
+      "pluralCase": "students"
     }
   }
 }
@@ -913,53 +918,50 @@ Receive:
 * If a collection is deleted, all its attributes will also be deleted.
 
 Send:
-```javascript
+```json
 {
-  action: 'delete',
-  resource: 'dataContext[DataCard].collection[People]'
+  "action": "delete",
+  "resource": "dataContext[DataCard].collection[People]"
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true,
+  "success": true
 }
 ```
 
 #### Example: collection list get 
 
 Send:
-```javascript
+```json
 {
-  action: 'get',
-  resource: 'dataContext[DataCard2].collectionList' /* or 'collectionList' for 
-                                                    the default dataContext */
+  "action": "get",
+  "resource": "dataContext[DataCard2].collectionList" 
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true,
-  values: {
-    [
+  "success": true,
+  "values": [
       {
-        id: 45,
-        name: 'People',
-        title: 'People',
-        attrs: [
-          {name: 'Name'},
-          {name: 'Age', type: 'numeric', precision: 0}
+        "id": 45,
+        "name": "People",
+        "title": "People",
+        "attrs": [
+          {"name": "Name"},
+          {"name": "Age", "type": "numeric", "precision": 0}
         ]
       },
       { 
-        id: 46,
-        name: 'Measurements',
-        title: 'Measurements'
+        "id": 46,
+        "name": "Measurements",
+        "title": "Measurements"
       }
-    ]
-  }
+  ]
 }
 ```
 
@@ -971,18 +973,19 @@ They may be numeric or categorical (numbers or strings).
 **Supported Operations**: create, update, get, delete
 
 **Resource Selector Patterns**: 
-  * _'collection[name].attribute'_ (create, for the default data context)
-  * _'collection[name].attribute[name]'_ (update, get, delete for the default
-   data context)
-  * _'collection[name].attributeList'_ (get list)
+  * _'collection[name].attribute'_ (create)<sup>1</sup>
+  * _'collection[name].attribute[name]'_ (update, get, delete)<sup>1</sup>
+  * _'collection[name].attributeList'_ (get list)<sup>1</sup>
   * _'dataContext[name].collection[name].attribute'_ (create) 
   * _'dataContext[name].collection[name].attribute[name]'_ (update, get, 
   delete)
   * _'dataContext[name].collection[name].attributeList'_ (get list)
 
+<sup>1</sup> Pattern applies to default data context
+
 #### The attribute object
 
-```json
+```
 {
     "name": /* {String}  Names must (a) be unique within the attributes of the
                     data context, and (b) be made up of letters, numbers and underscores.
@@ -1016,40 +1019,43 @@ Notes:
   * Attribute name must be unique within the _data context_.
 
 Send:
-```javascript
+```json
 {
-  action: 'create',
-  resource: 'dataContext[DataCard2].collection[Measurements].attribute', /* or 
-                  'collection[name].attribute' for the default data context */
-  values: [ {
-      name: 'sampleDate',
-      title: 'date of sample',
-      type: 'dateTime'
-    }, {
-      name: 'Age',
-      title: 'Age',
-      type: 'numeric',
-      description: 'Age of person in years',
-      precision: 0
-    }, {
-      name: 'Height',
-      title: 'Height',
-      type: 'numeric',
-      description: 'Height of person in inches',
-      precision: 1
-    }, {
-      name: 'Flavor',
-      title: 'Favorite ice cream flavor',
-      type: 'categorical'
+  "action": "create",
+  "resource": "dataContext[DataCard2].collection[Measurements].attribute",
+  "values": [ 
+    {
+      "name": "sampleDate",
+      "title": "date of sample",
+      "type": "dateTime"
+    }, 
+    {
+      "name": "Age",
+      "title": "Age",
+      "type": "numeric",
+      "description": "Age of person in years",
+      "precision": 0
+    }, 
+    {
+      "name": "Height",
+      "title": "Height",
+      "type": "numeric",
+      "description": "Height of person in inches",
+      "precision": 1
+    }, 
+    {
+      "name": "Flavor",
+      "title": "Favorite ice cream flavor",
+      "type": "categorical"
     }
   ]
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true
+  "success": true
 }
 ```
 
@@ -1059,55 +1065,51 @@ Notes:
   * The attribute name, once created, cannot be changed.
 
 Send:
-```javascript
+```json
 {
-  action: 'update',
-  resource: 'dataContext[DataCard2].collection[People].attribute[Height]', 
-                                /* or 'collection[name].attribute[Height]' for 
-                                    the default data context */
-  values: {
-      precision: 2
+  "action": "update",
+  "resource": "dataContext[DataCard2].collection[People].attribute[Height]", 
+  "values": {
+      "precision": 2
     }
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true,
-  values: {
-      id: 8,
-      name: 'Height',
-      title: 'Height',
-      type: 'numeric',
-      description: 'Height of person in inches',
-      precision: 2
+  "success": true,
+  "values": {
+      "id": 8,
+      "name": "Height",
+      "title": "Height",
+      "type": "numeric",
+      "description": "Height of person in inches",
+      "precision": 2
   }
 }
 ```
 
 #### Example: attribute get
 Send:
-```javascript
+```json
 {
-  action: 'get',
-  resource: 'dataContext[DataCard2].collection[People].attribute[Height]'
-                /* or 'collection[Measurements].attribute[Height]' for the
-                   default data context */
+  "action": "get",
+  "resource": "dataContext[DataCard2].collection[People].attribute[Height]"
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true,
-  values: {
-      id: 8,
-      name: 'Height',
-      title: 'Height',
-      type: 'numeric',
-      description: 'Height of person in inches',
-      precision: 2
+  "success": true,
+  "values": {
+      "id": 8,
+      "name": "Height",
+      "title": "Height",
+      "type": "numeric",
+      "description": "Height of person in inches",
+      "precision": 2
    }
 }
 ```
@@ -1115,46 +1117,40 @@ Receive:
 #### Example: attribute delete
 
 Send:
-```javascript
+```json
 {
-  action: 'delete',
-  resource: 'dataContext[DataCard].collection[Measurements].attribute[Flavor]'
-                /* or 'collection[Measurements].attribute[Flavor]' for the
-                 default data context */
+  "action": "delete",
+  "resource": "dataContext[DataCard].collection[Measurements].attribute[Flavor]"
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true
+  "success": true
 }
 ```
 
 #### Example: attribute list get
 
 Send:
-```javascript
+```json
 {
-  action: 'get',
-  resource: 'dataContext[DataCard2].collection[Measurements].attributeList' 
-                /* or 'collection[Measurements].attributeList' for the default
-                   data context */
+  "action": "get",
+  "resource": "dataContext[DataCard2].collection[Measurements].attributeList" 
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true,
-  values: {
-    [
-      'SampleDate',
-      'Height',
-      'Age',
-      'Flavor'
-    ]
-  }
+  "success": true,
+  "values": [
+      "SampleDate",
+      "Height",
+      "Age",
+      "Flavor"
+  ]
 }
 ```
 
@@ -1171,93 +1167,102 @@ an individual member of a larger aggregate.
 
 **Resource Selector Patterns**: 
 
-  * _'collection[name].case'_ (create for the default data context).
-  * _'collection[name].caseByID[id]'_ (get, update, delete)
-  * _'collection[name].caseByIndex[id]'_ (get, update, delete)
+  * _'collection[name].allCases'_ (delete)<sup>1</sup>
+  * _'collection[name].case'_ (create)<sup>1</sup>
+  * _'collection[name].caseByID[id]'_ (get, update, delete)<sup>1</sup>
+  * _'collection[name].caseByIndex[id]'_ (get, update, delete)<sup>1</sup>
+  * _'collection[name].caseCount'_ (get)<sup>1</sup>
+  * _'collection[name].caseSearch[search-expression]'_ (get)<sup>1</sup>
+  * _'dataContext[name].collection[name].allCases'_ (delete)
   * _'dataContext[name].collection[name].case'_ (create) 
   * _'dataContext[name].collection[name].caseByID[id]'_ (get, update, delete)
   * _'dataContext[name].collection[name].caseByIndex[index]'_ (get, update, delete)
   * _'dataContext[name].collection[name].caseCount_ (get)
+  * _'dataContext[name].collection[name].caseSearch[search-expression]'_ (get)
 
+<sup>1</sup> Pattern applies to default data context
 
 #### The case object
 
-```javascript
+```
 {
-  parent: /* {String} Case selector */
+  id: /* {number} case id */
+  parent: /* {String} Case selector */,
   values: /* {Object} key/value pairs, one for each attribute that gets a value.
   Key is attribute name.*/
 }
 ```
 
-#### Example: case create
+#### Example: create case
 
 Notes:
 
 
 Send:
-```javascript
+```json
 {
-  action: 'create',
-  resource: 'collection[Measurements].case',
-  values:[
+  "action": "create",
+  "resource": "collection[Measurements].case",
+  "values":[
     {
-      parent: 12,
-      values: {
-        SampleDate: '12/1/2015',
-        Age: 12,
-        Height: 66,
-        Favorite: 'Vanilla'
+      "parent": 12,
+      "values": {
+        "SampleDate": "12/1/2015",
+        "Age": 12,
+        "Height": 66,
+        "Favorite": "Vanilla"
       }
     }, {
-      parent: 13,
-      values: {
-        SampleDate: '12/1/2015',
-        Age: 11,
-        Height: 63,
-        Favorite: 'Rocky Road'
+      "parent": 13,
+      "values": {
+        "SampleDate": "12/1/2015",
+        "Age": 11,
+        "Height": 63,
+        "Favorite": "Rocky Road"
       }
     }
   ]
 }
 ```
+
 Receive:
-```javascript
+```json
 {
-  success: true,
-  values: [
+  "success": true,
+  "values": [
     {
-      id: 15
+      "id": 15
     }, {
-      id: 16
+      "id": 16
     }
   ]
 }
 ```
-#### Example: case update
+#### Example: update case by ID
 Effect: Updates a case.
 
 Notes:
 
 Send:
-```javascript
+```json
 {
-  action: 'update',
-  resource: 'collection[People].caseByID[15]',
-  values: {
-    values: {
-      Favorite: 'Chocolate',
+  "action": "update",
+  "resource": "collection[People].caseByID[15]",
+  "values": {
+    "values": {
+      "Favorite": "Chocolate"
     }
   }
 }
 ```
+
 Receive:
-```javascript
+```json
 {
-  success: true
+  "success": true
 }
 ```
-#### Example: case get by index
+#### Example: get case by index
 
   * Index values are numeric and range from *0* to *n-1* where *n* is the number
    of cases in the collection.
@@ -1266,109 +1271,135 @@ Receive:
   oldest cases first.
    
 Send:
-```javascript
+```json
 {
-  action: 'get',
-  resource: 'collection[People].caseByIndex[0]'
+  "action": "get",
+  "resource": "collection[People].caseByIndex[0]"
 }
 ```
+
 Receive:
-```javascript
+```json
 {
-  success: true,
-  values: {
-    id: 8,
-    values: {
-      Name: 'Jim',
-      Age: 15,
-      Height: 68
+  "success": true,
+  "values": {
+    "id": 8,
+    "values": {
+      "Name": "Jim",
+      "Age": 15,
+      "Height": 68
     }
   }
 }
 ```
 
-#### Example: case get by ID
+#### Example: get case by ID
 
 Send:
-```javascript
+```json
 {
-  action: 'get',
-  resource: 'collection[People].caseByID[15]'
+  "action": "get",
+  "resource": "collection[People].caseByID[15]"
 }
 ```
 Receive:
-```javascript
+```json
 {
-  success: true,
-  values: {
-    case: {
-    id: 8,
-      values: {
-        Name: 'Jim',
-        Age: 15,
-        Height: 68
+  "success": true,
+  "values": {
+    "case": {
+    "id": 8,
+      "values": {
+        "Name": "Jim",
+        "Age": 15,
+        "Height": 68
       }
     }
   }
 }
 ```
-#### Example: case get by Index
+
+#### Example: get case by search
+
+Notes:
+  * Only simple expressions are supported of the form: `attr oper value` where 
+    'attr' is an attribute name, 'oper' is one of '==', '!=', '<', '>', '<=', 
+    or '>=', and 'value' is a numeric or string value.
+  
 Send:
-```javascript
+```json
 {
-  action: 'get',
-  resource: 'collection[People].caseByIndex[0]'
+  "action": "get",
+  "resource": "collection[People].caseBySearch[Name==Jim]"
 }
 ```
 Receive:
-```javascript
+```json
 {
-  success: true,
-  values: {
-    case: {
-    id: 8,
-      values: {
-        Name: 'Ann',
-        Age: 14,
-        Height: 61
+  "success": true,
+  "values": {
+    "case": {
+    "id": 8,
+      "values": {
+        "Name": "Jim",
+        "Age": 15,
+        "Height": 68
       }
     }
   }
 }
 ```
-#### Example: case delete
+
+#### Example: delete case by Index
 
 Send:
-```javascript
+```json
 {
-  action: 'delete',
-  resource: 'dataContext[DataCard].collection[Measurements].cases[15]'
+  "action": "delete",
+  "resource": "dataContext[DataCard].collection[Measurements].caseByIndex[15]"
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true
+  "success": true
 }
 ```
-#### Example: case count
+#### Example: delete all cases
 
 Send:
-```javascript
+```json
 {
-  action: 'get',
-  resource: 'dataContext[DataCard].collection[Measurements].caseCount'
+  "action": "delete",
+  "resource": "dataContext[DataCard].collection[Measurements].allCases"
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true,
-  values: 43
+  "success": true
 }
 ```
+#### Example: count cases
+
+Send:
+```json
+{
+  "action": "get",
+  "resource": "dataContext[DataCard].collection[Measurements].caseCount"
+}
+```
+
+Receive:
+```json
+{
+  "success": true,
+  "values": 43
+}
+```
+
 ### SelectionLists
 
 This API is for managing selection of cases in CODAP.
@@ -1385,7 +1416,7 @@ The selectionList object is just an array of case ids. Cases may belong to
 different collections. Selection is inherited by the children of cases, so 
 more cases may be displayed in CODAP after the selectionList request is sent.
 
-```javascript
+```json
 [
   25,
   29,
@@ -1396,11 +1427,11 @@ more cases may be displayed in CODAP after the selectionList request is sent.
 #### Example: selectionList create
 
 Send:
-```javascript
+```json
 {
-  action: 'create',
-  resource: 'dataContext[name].selectionList',
-  values: [
+  "action": "create",
+  "resource": "dataContext[name].selectionList",
+  "values": [
       25,
       29,
       30
@@ -1409,9 +1440,9 @@ Send:
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true
+  "success": true
 }
 ```
 
@@ -1421,11 +1452,11 @@ Notes
   * selectionList update adds to the existing selection.
   
 Send:
-```javascript
+```json
 {
-  action: 'update',
-  resource: 'dataContext[name].selectionList',
-  values: [
+  "action": "update",
+  "resource": "dataContext[name].selectionList",
+  "values": [
       25,
       29,
       30
@@ -1434,27 +1465,27 @@ Send:
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true
+  "success": true
 }
 ```
 
 #### Example: selectionList get
 
 Send:
-```javascript
+```json
 {
-  action: 'get',
-  resource: 'dataContext[name].selectionList'
+  "action": "get",
+  "resource": "dataContext[name].selectionList"
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true,
-  values: [
+  "success": true,
+  "values": [
     25,
     29,
     30
@@ -1487,7 +1518,7 @@ one case for each collection for each item creation.
 
 The item object is a map of non-formula attribute names to values. For example:
 
-```javascript
+```json
 {
     "Mammal": "Lion",
     "Order": "Carnivora",
@@ -1504,11 +1535,11 @@ The item object is a map of non-formula attribute names to values. For example:
 #### Example: item create one item
 
 Send: 
-```javascript
+```json
 {
-  action: 'create',
-  resource: 'item',
-  values: {
+  "action": "create",
+  "resource": "item",
+  "values": {
       "Mammal": "Lion",
       "Order": "Carnivora",
       "LifeSpan": 15,
@@ -1523,11 +1554,11 @@ Send:
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true,
-  values: {
-    caseIDs: [
+  "success": true,
+  "values": {
+    "caseIDs": [
       6, 7, 8, 9
     ]
   }
@@ -1537,11 +1568,11 @@ Receive:
 #### Example: item create multiple items
 
 Send: 
-```javascript
+```json
 {
-  action: 'create',
-  resource: 'item',
-  values: [{
+  "action": "create",
+  "resource": "item",
+  "values": [{
         "Mammal": "Jaguar",
         "Order": "Carnivora",
         "LifeSpan": 20,
@@ -1567,11 +1598,11 @@ Send:
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true,
-  values: {
-    caseIDs: [
+  "success": true,
+  "values": {
+    "caseIDs": [
       4, 5
     ]
   }
@@ -1604,7 +1635,7 @@ component so to avoid overlap with existing components.
 
 #### The graph object
 
-```javascript
+```
 {
   type: 'graph',
   name: /*{String}. Must be unique. */,
@@ -1624,7 +1655,7 @@ component so to avoid overlap with existing components.
 
 #### The caseTable object
 
-```javascript
+```
 {
   type: 'caseTable',
   name: /*{String}. Must be unique, and is settable only at create time. */,
@@ -1640,7 +1671,7 @@ component so to avoid overlap with existing components.
 
 #### The map object
 
-```javascript
+```
 {
   type: 'map',
   name: /*{String}. Must be unique, and is settable only at create time. */,
@@ -1657,7 +1688,7 @@ component so to avoid overlap with existing components.
 
 #### The slider object
 
-```javascript
+```
 {
   "type": "slider",
   "name": /* {String} The component name. This can be used to refer to the 
@@ -1680,7 +1711,7 @@ component so to avoid overlap with existing components.
 
 #### The calculator object
 
-```javascript
+```
 {
   type: 'calculator',
   name: /*{String}. Must be unique. */,
@@ -1695,7 +1726,7 @@ component so to avoid overlap with existing components.
 
 #### The text object
 
-```javascript
+```
 {
   type: 'text',
   name: /*{String}. Must be unique. */,
@@ -1713,7 +1744,7 @@ component so to avoid overlap with existing components.
 
 Note that setting the dimensions is required for a webView component.
 
-```javascript
+```
 {
   type: 'webView',
   name: /*{String}. Must be unique. */,
@@ -1730,28 +1761,28 @@ Note that setting the dimensions is required for a webView component.
 #### Example: create graph component
 
 Send:
-```javascript
+```json
 {
-  action: 'create',
-  resource: 'component',
-  values: {
-    type: 'graph',
-    name: 'HeightAge',
-    dimensions: {
-      width: 240,
-      height: 240
+  "action": "create",
+  "resource": "component",
+  "values": {
+    "type": "graph",
+    "name": "HeightAge",
+    "dimensions": {
+      "width": 240,
+      "height": 240
     },
-    position: 'top',
-	xAttributeName: 'Age',
-  	yAttributeName: 'Height'
+    "position": "top",
+	"xAttributeName": "Age",
+  	"yAttributeName": "Height"
   }
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true
+  "success": true
 }
 ```
 
@@ -1760,70 +1791,98 @@ Receive:
 Tells CODAP to change legend on a map.
 
 Send:
-```javascript
+```json
 {
-  action: 'update',
-  resource: 'component[myMap]',
-  values: {
-	  legendAttribute: 'Height'
+  "action": "update",
+  "resource": "component[myMap]",
+  "values": {
+	  "legendAttribute": "Height"
   }
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true
+  "success": true
 }
 ```
 
-<!---
 #### Example: get caseTable component
 
 Tells CODAP to create a case table.
 
 Send:
-```javascript
+```json
 {
-  action: 'get',
-  resource: 'component[myTable]'
+  "action": "get",
+  "resource": "component[myTable]"
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true,
-  values: {
-      type: 'caseTable',
-      name: 'myTable',
-      dimensions: {
-        width: 320,
-        height: 240
+  "success": true,
+  "values": {
+      "type": "caseTable",
+      "name": "myTable",
+      "dimensions": {
+        "width": 320,
+        "height": 240
       },
-      position: 'top',
-      dataContext: 'DataCard'
+      "position": "top",
+      "dataContext": "DataCard"
   }
 }
 ```
---->
 
 #### Example: delete slider component
 
 Tells CODAP to delete a slider.
 
 Send:
-```javascript
+```json
 {
-  action: 'delete',
-  resource: 'component[mySlider]'
+  "action": "delete",
+  "resource": "component[mySlider]"
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true
+  "success": true
+}
+```
+
+#### Example: get component list
+
+Returns an array of identifying information for existent components.
+
+Send:
+```json
+{
+  "action": "get",
+  "resource": "componentList"
+}
+```
+
+Receive:
+```json
+{
+  "success": true,
+  "values": [
+    {
+      "id": 2,
+      "type": "game"
+    },
+    {
+      "id": 8,
+      "title": "My Data Context",
+      "type": "caseTable"
+    }
+  ]
 }
 ```
 
@@ -1841,7 +1900,7 @@ Tells CODAP to stream a given string.
 
 #### The logMessage object
 
-```javascript
+```
 {
   formatStr: /* Format string for the log statement. Use %@ for replaceable
   parameters. The format string follows SproutCore string format conventions,
@@ -1855,21 +1914,21 @@ Tells CODAP to stream a given string.
 #### Example: logMessage notify
 
 Send:
-```javascript
+```json
 {
-  action: 'notify',
-  resource: 'logMessage',
-  values: {
-    formatStr: 'Launched rocket with %@ engine toward %@',
-    replaceArgs: ['red', 'satellite']
+  "action": "notify",
+  "resource": "logMessage",
+  "values": {
+    "formatStr": "Launched rocket with %@ engine toward %@",
+    "replaceArgs": ["red", "satellite"]
   }
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true
+  "success": true
 }
 ```
 
@@ -1900,7 +1959,7 @@ its own undo or redo button had been pressed.
 
 #### The undoChangeNotice object
 
-```javascript
+```
 {
   operation: /* {'undoableActionPerformed'|'undoButtonPress'|'redoButtonPress'} */,
   logMessage: /* {string} An optional log message. */
@@ -1910,41 +1969,41 @@ its own undo or redo button had been pressed.
 #### Example: undoChangeNotice notify
 
 Send:
-```javascript
+```json
 {
-  action: 'notify',
-  resource: 'undoChangeNotice',
-  values: {
-    operation: 'undoableActionPerformed',
-    logMessage: 'Set focal length: 1m'
+  "action": "notify",
+  "resource": "undoChangeNotice",
+  "values": {
+    "operation": "undoableActionPerformed",
+    "logMessage": "Set focal length: 1m"
   }
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true
+  "success": true
 }
 ```
 
 #### Example: undoButtonPress notify
 
 Send:
-```javascript
+```json
 {
-  action: 'notify',
-  resource: 'undoChangeNotice',
-  values: {
-    operation: 'undoButtonPress'
+  "action": "notify",
+  "resource": "undoChangeNotice",
+  "values": {
+    "operation": "undoButtonPress"
   }
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true
+  "success": true
 }
 ```
 
@@ -1969,12 +2028,12 @@ CODAP. As with the Data Interactive to CODAP request traffic, the payload
 of the CODAP to Data Interactive requests is a serializable object of the same form. 
 The object will have an 'action' and 'resource' field, and may have a 'values' 
 field. The payload of the response from the Data Interactive should consist of a 
-serializable object with a 'success' field and possibly a 'values field.
+serializable object with a 'success' field and possibly a 'values' field.
 
-```javascript
+```json
 {
-  action: 'get',
-  resource: 'interactiveState'
+  "action": "get",
+  "resource": "interactiveState"
 }
 ```
 
@@ -1987,14 +2046,14 @@ function requestHandler( iCommand, callback) {
       if (iCommand.action = 'get') {
         callback(cartGame.model.saveState());
       } else {
-        callback({success: false});
+        callback({"success": false});
       }
       break;
     case 'undoChangeNotice':
       // ...
       break;
     default:
-      callback({success: false});
+      callback({"success": false});
   }
 }
 ```
@@ -2041,19 +2100,18 @@ Notes:
     another it can ignore this request.
 
 CODAP Sends:
-```javascript
+```json
 {
-  action: 'get',
-  resource: 'interactiveState'
+  "action": "get",
+  "resource": "interactiveState"
 }
 ```
 
 Data Interactive Sends:
-```javascript
+```json
 {
-  success: true
-  values: {
-    // an arbitrary blob
+  "success": true,
+  "values": {
   }
 }
 ```
@@ -2088,29 +2146,29 @@ The following notifications are possible:
 
 #### The undoChangeNotice object
 
-```javascript
+```
 {
-  operation: { 'undoAction' | 'redoAction' | 'clearUndo' | 'clearRedo' }
+  "operation": { "undoAction" | "redoAction" | "clearUndo" | "clearRedo" }
 }
 ```
 
 #### Example: undoChangeNotice notify
 
 Send:
-```javascript
+```json
 {
-  action: 'notify',
-  resource: 'undoChangeNotice',
-  values: {
-    operation: 'undoAction',
+  "action": "notify",
+  "resource": "undoChangeNotice",
+  "values": {
+    "operation": "undoAction"
   }
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true
+  "success": true
 }
 ```
 
@@ -2128,9 +2186,9 @@ data contexts.
 
 #### The documentChangeNotice object
 
-```javascript
+```
 {
-  operation: /* {string} operation name. See below */
+  "operation": /* {string} operation name. See below */
 }
 ```
 
@@ -2145,20 +2203,20 @@ The following operations are possible:
 Notes:
 
 Send:
-```javascript
+```json
 {
-  action: 'notify',
-  resource: 'documentChangeNotice',
-  values: {
-    operation: 'dataContextCountChanged'
+  "action": "notify",
+  "resource": "documentChangeNotice",
+  "values": {
+    "operation": "dataContextCountChanged"
   }
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true
+  "success": true
 }
 ```
 
@@ -2176,7 +2234,7 @@ to specific component types.
 
 #### The component change object
 
-```javascript
+```
 {
   operation: ,/* create, delete, update */
   id: ,/* number */
@@ -2204,7 +2262,7 @@ Notifications may or may not provide some information about the event.
 
 #### The collection change object
 
-```javascript
+```
 [{
   operation: ,/* {string} operation name: createCollection or deleteCollection */
   result: /* */
@@ -2217,22 +2275,22 @@ Notifications may or may not provide some information about the event.
 Notes:
 
 Send:
-```javascript
+```json
 {
-  action: 'notify',
-  resource: 'dataContext[Mammals].collection',
-  values: {
-    operation: 'createCollection',
-    result: {
+  "action": "notify",
+  "resource": "dataContext[Mammals].collection",
+  "values": {
+    "operation": "createCollection",
+    "result": {
     }
   }
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true
+  "success": true
 }
 ```
 
@@ -2254,7 +2312,7 @@ Notifications may or may not provide some information about the event.
 
 #### The Attribute change notification object
 
-```javascript
+```
 [{
   operation: /* {string} operation name: createAttribute, updateAttribute, deleteAttribute, moveAttribute */
   result: /* */
@@ -2267,22 +2325,22 @@ Notifications may or may not provide some information about the event.
 Notes:
 
 Send:
-```javascript
+```json
 {
-  action: 'notify',
-  resource: 'dataContext[Mammals].attribute',
-  values: {
-    operation: 'createAttribute',
-    result: {
+  "action": "notify",
+  "resource": "dataContext[Mammals].attribute",
+  "values": {
+    "operation": "createAttribute",
+    "result": {
     }
   }
 }
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true
+  "success": true
 }
 ```
 
@@ -2304,7 +2362,7 @@ Notifications may or may not provide some information about the event.
 
 #### The case change notification object
 
-```javascript
+```
 [{
   operation: /* {string} operation name: createCase, createCases, updateCases, deleteCases */
   result: /* */
@@ -2317,13 +2375,13 @@ Notifications may or may not provide some information about the event.
 Notes:
 
 Send:
-```javascript
+```json
 {
-  action: 'notify',
-  resource: 'dataContext[Mammals].case',
-  values: {
-    operation: 'updateCases',
-    result: [
+  "action": "notify",
+  "resource": "dataContext[Mammals].case",
+  "values": {
+    "operation": "updateCases",
+    "result": [
       34, 35, 69
     ]
   }
@@ -2331,9 +2389,9 @@ Send:
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true
+  "success": true
 }
 
 ```
@@ -2359,7 +2417,7 @@ a notice.
 
 #### The Selection list change notification object
 
-```javascript
+```
 [{
   operation: /* {string} operation name: selectCases */
   result: /* */
@@ -2372,13 +2430,13 @@ a notice.
 Notes:
 
 Send:
-```javascript
+```json
 {
-  action: 'notify',
-  resource: 'dataContext[Mammals].selectionList',
-  values: {
-    operation: 'selectCases',
-    result: [
+  "action": "notify",
+  "resource": "dataContext[Mammals].selectionList",
+  "values": {
+    "operation": "selectCases",
+    "result": [
       34, 35, 69
     ]
   }
@@ -2386,9 +2444,9 @@ Send:
 ```
 
 Receive:
-```javascript
+```json
 {
-  success: true
+  "success": true
 }
 ```
 
