@@ -126,7 +126,7 @@ identified below or by other means, these notes can safely be ignored.
     and then clone the fork.
 
 #### Install NPM Packages
-     
+
   * Assuming you have the NodeJS and the Node Package Manager (npm) installed 
     on your system, change to your CODAP directory in a terminal window and 
     run the following commands:
@@ -135,6 +135,12 @@ identified below or by other means, these notes can safely be ignored.
      % npm install           # or 'yarn'
      % npm run build:bundle
      ```
+
+_At present, Windows users will need to run the above command from an environment 
+that supports standard Unix command line programs, such as Git Bash, installed above,
+<a href="https://cygwin.com/install.html" target="_blank">cygwin</a>, or 
+<a href="https://msdn.microsoft.com/en-us/commandline/wsl/about" target="_blank">bash in windows</a>. 
+The terminal window mentioned above should be one of these._
      
 #### Run the CODAP Application Locally
 
@@ -178,10 +184,10 @@ run before running CODAP locally for the first time.
 - `npm run lint` - runs ESLint/JSHint over the sources
 - `npm run test` - runs CODAP's unit tests
 
-Note that some of these commands require unix or unix-like command line programs,
-and may not work in pure Windows environments.  
-Windows users may wish to install <a href="https://cygwin.com/install.html" target="_blank">cygwin</a> or 
-enable <a href="https://msdn.microsoft.com/en-us/commandline/wsl/about" target="_blank">bash in windows</a>.
+_Note that some of these commands require unix or unix-like command line programs,
+and may not work in pure Windows environments.  Windows users may wish to install 
+<a href="https://cygwin.com/install.html" target="_blank">cygwin</a> or 
+enable <a href="https://msdn.microsoft.com/en-us/commandline/wsl/about" target="_blank">bash in windows</a>._
 
 
 ## Updating the Cloud File Manager ##
