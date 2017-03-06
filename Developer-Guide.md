@@ -148,7 +148,7 @@ The terminal window mentioned above should be one of these._
     and run:
 
      ```bash
-     $ sc-server --alow-from-ips='*.*.*.*'
+     $ sc-server --allow-from-ips='*.*.*.*'
      ```
 
   * This runs the 
