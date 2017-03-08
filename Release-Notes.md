@@ -1,3 +1,50 @@
+# Build 0377
+
+CODAP build 0377 was completed on Tuesday, March 2, 2017 and released
+on March 7.
+It can be found here:
+http://codap.concord.org/releases/build_0377.
+Notably, this interval includes many additions to the Sampler plugin, the 
+development cycle for which is not directly tied to the CODAP release cycle.
+It includes the following additions or changes to
+the code line since Build 0375.
+
+features...
+* Sampler Features
+  * [138756229](http://www.pivotaltracker.com/projects/1055240/stories/138756229) Results are streamed to CODAP from the Mixer in the Sampler plug-in.
+  * [138756611](http://www.pivotaltracker.com/projects/1055240/stories/138756611) The user can Run, pause, and stop the simulation for the Sampler. 
+  * [138756889](http://www.pivotaltracker.com/projects/1055240/stories/138756889) Save state for Sampler plugin
+  * [138757367](http://www.pivotaltracker.com/projects/1055240/stories/138757367) The user can replace the default mixer with a spinner modeled on the TinkerPlots Sampler
+  * [138859323](http://www.pivotaltracker.com/projects/1055240/stories/138859323) A user can add and subtract balls in the Mixer in the Sampler plug-in.
+  * [138859933](http://www.pivotaltracker.com/projects/1055240/stories/138859933) A user can edit ball labels in the Mixer in the Sampler plug-in
+  * [138859985](http://www.pivotaltracker.com/projects/1055240/stories/138859985) The user sees a convincingly randomized animation of the balls in the Mixer of the Sampler plug-in.
+  * [138860077](http://www.pivotaltracker.com/projects/1055240/stories/138860077) The user can specify how many balls to draw in the Mixer in the Sampler plug-in.
+  * [138860135](http://www.pivotaltracker.com/projects/1055240/stories/138860135) The user can specify the number of times to repeat mixing in the Mixer in the Sampler plug-in.
+  * [139833307](http://www.pivotaltracker.com/projects/1055240/stories/139833307) Add stop/reset button to halt an experiment
+  * [139838905](http://www.pivotaltracker.com/projects/1055240/stories/139838905) The user can add and delete wedges from the spinner.
+  * [139839019](http://www.pivotaltracker.com/projects/1055240/stories/139839019) The user can edit labels in the spinner.
+  * [139839275](http://www.pivotaltracker.com/projects/1055240/stories/139839275) The user can adjust the speed of the Sampler simulation.
+  * [140188809](http://www.pivotaltracker.com/projects/1055240/stories/140188809) The labels shown in the collection area take advantage of whatever space there is
+  * [140187729](http://www.pivotaltracker.com/projects/1055240/stories/140187729) Spinner is grayscale, not color
+  * [140190187](http://www.pivotaltracker.com/projects/1055240/stories/140190187) When sampling begins the case table is forced to appear
+  * [140345487](http://www.pivotaltracker.com/projects/1055240/stories/140345487) Indication on hover over balls that editing is possible
+  * [140520605](http://www.pivotaltracker.com/projects/1055240/stories/140520605) Mixer balls are all blue
+* [139984977](http://www.pivotaltracker.com/projects/1055240/stories/139984977) In component mode, graph shows undo/redo icons
+* [139985395](http://www.pivotaltracker.com/projects/1055240/stories/139985395) In embedded mode components can be made to _always_ show their menu palette; i.e. without the user having to click on them.
+* [139985563](http://www.pivotaltracker.com/projects/1055240/stories/139985563) In embedded mode, leaving the page happens without the warning dialog box that asks whether it's OK to lose your changes.
+
+bugs...
+* Sampler
+  * [140188795](http://www.pivotaltracker.com/projects/1055240/stories/140188795) Sampler breaks with 100 Draws
+  * [140188819](http://www.pivotaltracker.com/projects/1055240/stories/140188819) With 50 balls everything breaks down
+  * [140188837](http://www.pivotaltracker.com/projects/1055240/stories/140188837) Spinner shows only the number of wedges for distinct labels.
+  * [140519981](http://www.pivotaltracker.com/projects/1055240/stories/140519981) In the spinner, if you have 2 a's and a b, if you click on the label for the a segment, half the a segment disappears.
+* [100740428](http://www.pivotaltracker.com/projects/1055240/stories/100740428) Can't add multiple y-axis when there is more than one data context
+* [139645251](http://www.pivotaltracker.com/projects/1055240/stories/139645251) Garbled scatterplot when lots of cases
+* [139842463](http://www.pivotaltracker.com/projects/1055240/stories/139842463) Stella runs very slowly in Build 373
+* [140190065](http://www.pivotaltracker.com/projects/1055240/stories/140190065) On Windows 10, Chrome, Thinkpad, layout of +/- overlaps mixer
+
+
 # Build 0375
 
 CODAP build 0375 was completed on Tuesday, February 14, 2017 and released
