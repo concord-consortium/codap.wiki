@@ -28,6 +28,7 @@
       - [Example: dataContext get](#example-datacontext-get)
       - [Example: dataContext delete](#example-datacontext-delete)
       - [Example: get dataContext list](#example-get-datacontext-list)
+      - [Example: create dataContext from URL](#example-create-datacontext-from-url)
     - [Collections](#collections)
       - [The collection object](#the-collection-object)
       - [Example: collection create](#example-collection-create)
@@ -568,6 +569,13 @@ A data context will be created by default for each data interactive at the
 time it is first requested. The default data context can be referred to by 
 the name _dataContext_ without brackets.
 
+The API permits a plugin to create a Data Context from a URL referencing a 
+data set that CODAP can interpret. Most often, this data set is a CSV formatted
+or tab-delimited text file. CODAP will infer the structure of the data set from 
+the data it reads in. In the case of a CSV or tab-delimited text file, CODAP 
+assumes that file is structured as a flat, non-hierarchical, data set and that 
+the first line contains the names of the attributes.
+
 **Supported Operations**: create, update, get, delete
 
 **Resource Selector Patterns**: 
@@ -576,6 +584,7 @@ the name _dataContext_ without brackets.
   data context for update, get, and delete actions)
   * _dataContext[name]_ (update, get, delete)
   * _dataContextList_ (get list)
+  * _dataContextByURL_ (create)
 
 #### The dataContext object
 ```
@@ -753,6 +762,29 @@ Receive:
         "title": "Another title for the data set"
       }
     ]
+}
+```
+#### Example: create dataContext from URL
+
+Notes: 
+* To succeed the URL must be configured to allow foreign origin requests.
+* As noted above, the URL would usually point to a CSV or tab-delimited file.
+
+Send:
+```json
+{
+  "action": "create",
+  "resource": "dataContextByURL",
+  "values": {
+    "url": "https://ed-public-download.apps.cloud.gov/downloads/Most-Recent-Cohorts-Scorecard-Elements.csv"
+  }
+}
+```
+
+Receive:
+```json
+{
+  "success": true
 }
 ```
 
@@ -1179,6 +1211,8 @@ an individual member of a larger aggregate.
   * _'dataContext[name].collection[name].caseByIndex[index]'_ (get, update, delete)
   * _'dataContext[name].collection[name].caseCount_ (get)
   * _'dataContext[name].collection[name].caseSearch[search-expression]'_ (get)
+  * _'caseByID[id]'_ (get)<sup>1</sup>
+  * _'dataContext[name].caseByID[id]'_ (get, update, delete)
 
 <sup>1</sup> Pattern applies to default data context
 
@@ -1242,6 +1276,8 @@ Receive:
 Effect: Updates a case.
 
 Notes:
+  * Case ID is unique and sufficient within a DataContext, so 'collection[...]' 
+    phrase in the resource name is not required.
 
 Send:
 ```json
