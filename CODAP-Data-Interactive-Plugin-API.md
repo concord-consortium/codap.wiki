@@ -435,6 +435,34 @@ Receive:
   }]
 ```
 
+### Data Types and Typeless Data
+
+CODAP makes an effort to be flexible about data types. 
+It will attempt to determine the most appropriate interpretation of the data-type
+for the context in which it is presented regardless of how it was introduced
+to CODAP. Here are the data types CODAP currently understands:
+
+  * Numeric: Basically, integers or positive or negative decimal numbers. Numeric data 
+    may be sent to CODAP as Javascript numbers or as numeric strings. General the 
+    English/US interpretation of numeric strings is applied. Periods are interpreted as
+    decimal points. Commas as grouping separators are not recognized, nor, are commas 
+    as decimal points, as is the interpretation in continental Europe.
+  * Date: Dates or date/times. Generally, these are received by CODAP as strings. 
+    ISO dates or typical US date formats are generally recognized. Recognized US
+    date formats include ```dd-mmm-yyyy```, ```dd-mmm-yy```, ```mm/dd/yy```, 
+    ```mm/dd/yyyy``` (where ‘mmm' is three letter month *string* and ‘mm’ is 
+    one or two digit month *number*. For example 22-may-2016 or 05/22/16.) 
+    US time formats recognise ```hh:mm```, ```hh:mm:ss```, ```hh:mm:ss.ddd```. 
+    ```AM``` or ```PM``` may be applied. If omitted, times will be interpretted 
+    as 24hour times. Times are recognised as a part of a date/time string, but 
+    not recognized independently. ISO date 
+    formats include: ```yyyy-mm-dd```, ```yyyy-mm-dd hh:mm:ss```, 
+    ```yyyy-mm-ddThh:mm:ss```, but not ```yyyy-mm-dd hh:mm```. Time zones are not
+    understood.
+  * Nominal: Strings that don't look like numbers or dates are interpreted to 
+    have this data type. Boolean values are also classified as Nominal.
+  * Color: CODAP recognizes strings as colors if they conform to CSS synta for 
+    rgb, rgba, or hex colors.
 
 ## Data Interactive-Initiated Actions
 
