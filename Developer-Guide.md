@@ -123,7 +123,9 @@ identified below or by other means, these notes can safely be ignored.
     ```
 
   * To work with the CODAP repository it is often useful to fork it on Github 
-    and then clone the fork.
+    and then clone the fork. To fork CODAP, go to the 
+    [Github Repository](https://github.com/concord-consortium/codap) and click on 
+    "Fork".
 
 #### Install NPM Packages
 
@@ -158,6 +160,15 @@ The terminal window mentioned above should be one of these._
     choice: <a href="http://localhost:4020/dg" target="_blank">http://localhost:4020/dg</a>.
     CODAP should run well on the latest release of modern mainstream browsers, 
     including Chrome, Firefox, Safari, Edge, and IE 11.
+    
+  * To verify your build there are two easy things to do:
+  
+    * Open your local CODAP instance in a browser. Open each the example documents.
+      They should appear and behave exactly as they would in the [official CODAP 
+      release](https://codap.concord.org/releases/latest).
+    * In the terminal window change to the CODAP directory and execute:
+     
+     ```$ npm run test```. 
     
 #### Troubleshooting
 
