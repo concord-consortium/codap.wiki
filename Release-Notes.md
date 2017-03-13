@@ -1,3 +1,39 @@
+# Build 0378
+
+CODAP build 0378 was completed on Tuesday, March 10, 2017 and released
+on March 13.
+It can be found here:
+http://codap.concord.org/releases/build_0378.
+Notably, this interval includes many additions to the Sampler plugin, the 
+development cycle for which is not directly tied to the CODAP release cycle.
+It includes the following additions or changes to
+the code line since Build 0377.
+
+features...
+* [138757847](http://www.pivotaltracker.com/projects/1055240/stories/138757847) With Sampler plugin user can choose to sample cases from a collection
+* [140188849](http://www.pivotaltracker.com/projects/1055240/stories/140188849) Labels for number of times to draw and repeat are more explanatory.
+* [140444549](http://www.pivotaltracker.com/projects/1055240/stories/140444549) In componentMode, components should not be movable or resizable.
+* [140804963](http://www.pivotaltracker.com/projects/1055240/stories/140804963) Add dataContextFromURL to data interactive plugin API
+
+bugs...
+* [134817799](http://www.pivotaltracker.com/projects/1055240/stories/134817799) Log manager logs need a unique session
+* [135819617](http://www.pivotaltracker.com/projects/1055240/stories/135819617) Squares of Residuals checkbox does not reflect status accurately.
+* [138834661](http://www.pivotaltracker.com/projects/1055240/stories/138834661) Movable value number has a comma, but it shouldn't when it could be representing a date
+* [139842729](http://www.pivotaltracker.com/projects/1055240/stories/139842729) Unable to make a graph through plugin API that plots an attribute that is not at the child level.
+* [140529467](http://www.pivotaltracker.com/projects/1055240/stories/140529467) Attribute Stacker doesn't work in safari
+* [140685779](http://www.pivotaltracker.com/projects/1055240/stories/140685779) TP-Sampler default component size causes various layout size in different browsers and OS
+* [140703013](http://www.pivotaltracker.com/projects/1055240/stories/140703013) Tick marks for speed slider not coming up in FF and Safari
+* [140706687](http://www.pivotaltracker.com/projects/1055240/stories/140706687) New data does not get added to graph
+* [140722819](http://www.pivotaltracker.com/projects/1055240/stories/140722819) Changing the draw number while paused causes error that makes sampler to act incorrectly.
+* [140775373](http://www.pivotaltracker.com/projects/1055240/stories/140775373) Formula evaluation for plotted functions and plotted values is taking place in the context of _all_ values for a given attribute regardless of whether their cases are displayed or not.
+* [140810939](http://www.pivotaltracker.com/projects/1055240/stories/140810939) Plugin API: get/attribute crashes codap if names miss-spelled.
+* [140853451](http://www.pivotaltracker.com/projects/1055240/stories/140853451) Deleting an added attribute does not delete it from the graph
+* [140874713](http://www.pivotaltracker.com/projects/1055240/stories/140874713) When we change to collector, back to mixer, and back to collector, balls are doubled.
+* [140971667](http://www.pivotaltracker.com/projects/1055240/stories/140971667) Stebbers in CODAP not graphing correctly
+* [141241081](http://www.pivotaltracker.com/projects/1055240/stories/141241081) concatA should be renamed to combine and placed in the String Functions category.
+* [141317179](http://www.pivotaltracker.com/projects/1055240/stories/141317179) Choropleth legend numbers have commas, but they shouldn't if they could reasonably be representing a date.
+* [141425485](http://www.pivotaltracker.com/projects/1055240/stories/141425485) No way to clear selection through API
+
 # Build 0377
 
 CODAP build 0377 was completed on Tuesday, March 2, 2017 and released
