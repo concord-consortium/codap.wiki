@@ -1,3 +1,40 @@
+# Build 0380
+
+CODAP build 0380 was completed on Friday, March 17, 2017 and released
+on March 21.
+It can be found here:
+http://codap.concord.org/releases/build_0380.
+It includes the following additions or changes to
+the code line since Build 0378.
+
+features...
+* [116063683](http://www.pivotaltracker.com/projects/1055240/stories/116063683) Better pluralization for derived table titles
+* [131387309](http://www.pivotaltracker.com/projects/1055240/stories/131387309) Implement Ants at a Picnic reporting form as a CODAP Data Interactive
+* [137910155](http://www.pivotaltracker.com/projects/1055240/stories/137910155) CODAP documents run successfully within an interactive iframe in LARA.
+* [137910223](http://www.pivotaltracker.com/projects/1055240/stories/137910223) Students can take a snapshot of a component of a CODAP document (like a graph) embedded as an iframe in a LARA page.
+* [138517669](http://www.pivotaltracker.com/projects/1055240/stories/138517669) Increase font size for counts and percents
+* [138517727](http://www.pivotaltracker.com/projects/1055240/stories/138517727) CODAP includes a vertical line with categorical attributes
+* [138969301](http://www.pivotaltracker.com/projects/1055240/stories/138969301) Various user actions produce notifications transmitted through the plugin API.
+* [141243379](http://www.pivotaltracker.com/projects/1055240/stories/141243379) In Sampler, change 'Sample' to 'Select'
+* [141246607](http://www.pivotaltracker.com/projects/1055240/stories/141246607) Terminology change: 'runs' to 'repetitions', 'run' to 'repetition', 'draws' to 'number_selected', 'draws' to 'items'
+* [141720239](http://www.pivotaltracker.com/projects/1055240/stories/141720239) Fetched URL for plugin should match CODAP scheme
+* [141818795](http://www.pivotaltracker.com/projects/1055240/stories/141818795) Date Pattern doesn't recognize ISO 8601 times with milliseconds
+
+bugs...
+* [90955796](http://www.pivotaltracker.com/projects/1055240/stories/90955796) Right axis and \"+\" axis state don't get saved.
+* [127506437](http://www.pivotaltracker.com/projects/1055240/stories/127506437) Can't dismiss alert when no attribute name is entered on iPad
+* [137618475](http://www.pivotaltracker.com/projects/1055240/stories/137618475) Cannot show count and percents in univariate plot without showing at least one movable value.
+* [138000379](http://www.pivotaltracker.com/projects/1055240/stories/138000379) Very often the title bar of a graph says \"No Data\". 
+* [138058137](http://www.pivotaltracker.com/projects/1055240/stories/138058137) Percent with movable value has different behavior from Count
+* [138293361](http://www.pivotaltracker.com/projects/1055240/stories/138293361) Intercept Locked checkbox does not match actual state
+* [139792859](http://www.pivotaltracker.com/projects/1055240/stories/139792859) In standalone mode using SageModeler, clicking on the graph button for a variable only generates the proper graph if there are no spaces in the variable name.
+* [139880813](http://www.pivotaltracker.com/projects/1055240/stories/139880813) Intercept lock checkbox gets unchecked when tool palette is closed
+* [141345483](http://www.pivotaltracker.com/projects/1055240/stories/141345483) Unable to undo Sage actions through CODAP undo buttons
+* [141432029](http://www.pivotaltracker.com/projects/1055240/stories/141432029) Hiding points does not cause plotted functions/values to reevaluate.
+* [141563035](http://www.pivotaltracker.com/projects/1055240/stories/141563035) Graph doesn't handle being told by a plugin to create from scratch a plot with a date axis.
+* [141605545](http://www.pivotaltracker.com/projects/1055240/stories/141605545) NaN appears on scatterplot when it shouldn't.
+* [142004969](http://www.pivotaltracker.com/projects/1055240/stories/142004969) Crash with connecting lines
+
 # Build 0378
 
 CODAP build 0378 was completed on Tuesday, March 10, 2017 and released
