@@ -15,6 +15,7 @@
     - [Collections and Cases versus Items](#collections-and-cases-versus-items)
     - [The Structure of Messages](#the-structure-of-messages)
       - [Compound requests](#compound-requests)
+    - [Data Types and Typeless Data](#data-types-and-typeless-data)
   - [Data Interactive-Initiated Actions](#data-interactive-initiated-actions)
     - [InteractiveFrames](#interactiveframes)
       - [The interactiveFrame object](#the-interactiveframe-object)
@@ -24,11 +25,11 @@
     - [DataContexts](#datacontexts)
       - [The dataContext object](#the-datacontext-object)
       - [Example: data context create](#example-data-context-create)
-      - [Example: dataContext update](#example-datacontext-update)
-      - [Example: dataContext get](#example-datacontext-get)
-      - [Example: dataContext delete](#example-datacontext-delete)
-      - [Example: get dataContext list](#example-get-datacontext-list)
       - [Example: create dataContext from URL](#example-create-datacontext-from-url)
+      - [Example: dataContext update](#example-datacontext-update)
+      - [Example: dataContext delete](#example-datacontext-delete)
+      - [Example: dataContext get](#example-datacontext-get)
+      - [Example: get dataContext list](#example-get-datacontext-list)
     - [Collections](#collections)
       - [The collection object](#the-collection-object)
       - [Example: collection create](#example-collection-create)
@@ -53,15 +54,15 @@
       - [Example: delete case by Index](#example-delete-case-by-index)
       - [Example: delete all cases](#example-delete-all-cases)
       - [Example: count cases](#example-count-cases)
+    - [Items](#items)
+      - [The item object](#the-item-object)
+      - [Example: item create one item](#example-item-create-one-item)
+      - [Example: item create multiple items](#example-item-create-multiple-items)
     - [SelectionLists](#selectionlists)
       - [The selectionList object](#the-selectionlist-object)
       - [Example: selectionList create](#example-selectionlist-create)
       - [Example: selectionList update](#example-selectionlist-update)
       - [Example: selectionList get](#example-selectionlist-get)
-    - [Items](#items)
-      - [The item object](#the-item-object)
-      - [Example: item create one item](#example-item-create-one-item)
-      - [Example: item create multiple items](#example-item-create-multiple-items)
     - [Components](#components)
       - [The graph object](#the-graph-object)
       - [The caseTable object](#the-casetable-object)
@@ -73,8 +74,8 @@
       - [Example: create graph component](#example-create-graph-component)
       - [Example: update map component](#example-update-map-component)
       - [Example: get caseTable component](#example-get-casetable-component)
-      - [Example: delete slider component](#example-delete-slider-component)
       - [Example: get component list](#example-get-component-list)
+      - [Example: delete slider component](#example-delete-slider-component)
     - [Globals](#globals)
     - [LogMessages](#logmessages)
       - [The logMessage object](#the-logmessage-object)
@@ -519,14 +520,15 @@ Send:
   "action": "update",
   "resource": "interactiveFrame",
   "values": {
-    "title": "DataCard",
-    "version": "1.0",
-    "dimensions": {
-      "width": 320,
-      "height": 240
-    },
+    "name": "Tester",
+    "title": "DI-API Test",
+    "version": "0.1",
     "preventBringToFront": false,
-    "preventDataContextReorg": false
+    "preventDataContextReorg": false,
+    "dimensions": {
+      "width": 600,
+      "height": 500
+    }
   }
 }
 ```
@@ -553,17 +555,17 @@ Receive:
 {
   "success": true,
   "values": {
-    "title": "DataCard",
-    "version": "1.0",
+    "name": "Tester",
+    "title": "DI-API Test",
+    "version": "0.1",
+    "preventBringToFront": false,
+    "preventDataContextReorg": false,
     "dimensions": {
-      "width": 320,
-      "height": 240
+      "width": 600,
+      "height": 500
     },
     "externalUndoAvailable": true,
-    "standaloneUndoModeAvailable": false,
-    "savedState": { 
-      "currentContext": "Mammals" 
-    }
+    "standaloneUndoModeAvailable": false
   }
 }
 ```
@@ -673,7 +675,29 @@ Receive:
   }
 }
 ```
+#### Example: create dataContext from URL
 
+Notes: 
+* To succeed the URL must be configured to allow foreign origin requests.
+* As noted above, the URL would usually point to a CSV or tab-delimited file.
+
+Send:
+```json
+{
+  "action": "create",
+  "resource": "dataContextFromURL",
+  "values": {
+    "URL": "https://ed-public-download.apps.cloud.gov/downloads/Most-Recent-Cohorts-Scorecard-Elements.csv"
+  }
+}
+```
+
+Receive:
+```json
+{
+  "success": true
+}
+```
 
 #### Example: dataContext update
 
@@ -687,10 +711,32 @@ Send:
 ```json
 {
   "action": "update",
-  "resource": "dataContext[DataCard2]",
+  "resource": "dataContext[DataContext1]",
   "values": {
     "title": "A new title for the data set"
   }
+}
+```
+
+Receive:
+```json
+{
+  "success": true
+}
+```
+
+#### Example: dataContext delete
+
+Notes:
+
+  * The named data context will be removed from CODAP with all its 
+    collections and their associated attributes and case data.
+
+Send:
+```json
+{
+  "action": "delete",
+  "resource": "dataContext[DataContext1]"
 }
 ```
 
@@ -713,7 +759,7 @@ Send:
 ```json
 {
   "action": "get",
-  "resource": "dataContext[DataCard2]"
+  "resource": "dataContext[DataContext1]"
 }
 ```
 Receive:
@@ -739,28 +785,6 @@ Receive:
   }
 }
 ```
-#### Example: dataContext delete
-
-Notes:
-
-  * The named data context will be removed from CODAP with all its 
-    collections and their associated attributes and case data.
-
-Send:
-```json
-{
-  "action": "delete",
-  "resource": "dataContext[DataCard]"
-}
-```
-
-Receive:
-```json
-{
-  "success": true
-}
-```
-
 #### Example: get dataContext list
 
 Notes: 
@@ -792,30 +816,6 @@ Receive:
     ]
 }
 ```
-#### Example: create dataContext from URL
-
-Notes: 
-* To succeed the URL must be configured to allow foreign origin requests.
-* As noted above, the URL would usually point to a CSV or tab-delimited file.
-
-Send:
-```json
-{
-  "action": "create",
-  "resource": "dataContextByURL",
-  "values": {
-    "url": "https://ed-public-download.apps.cloud.gov/downloads/Most-Recent-Cohorts-Scorecard-Elements.csv"
-  }
-}
-```
-
-Receive:
-```json
-{
-  "success": true
-}
-```
-
 ### Collections
 
 A collection is a set of cases with a particular group of attributes.
@@ -1057,6 +1057,10 @@ They may be numeric or categorical (numbers or strings).
                     specified, CODAP will decide dynamically whether to treat 
                     the attribute as numeric or categorical based on the 
                     presence of non-null, non-numeric values.*/,
+    "colormap": /* {Object} Optional. For categorical attributes, a hashmap of values 
+                    to colors as hex strings. For numeric attributes, an object 
+                    with color assignments for the keys 'high-attribute-color', 
+                    'low-attribute-color', and 'attribute-color'. */
     "description": /* {String} Optional. A descriptive string that will appear 
                     in the form of a tooltip in various situations 
                     when user hovers over attribute name. */,
@@ -1101,12 +1105,21 @@ Send:
       "title": "Height",
       "type": "numeric",
       "description": "Height of person in inches",
-      "precision": 1
+      "precision": 1,
+      "colormap": {
+        "high-attribute-color": "#0000ff",
+        "attribute-color": "#ccccff"
+      }
     }, 
     {
       "name": "Flavor",
       "title": "Favorite ice cream flavor",
-      "type": "categorical"
+      "type": "categorical",
+      "colormap": {
+        "vanilla": "#f3e5ab",
+        "chocolate": "#d2691e",
+        "strawberry": "#fc5a8d"
+      }
     }
   ]
 }
@@ -1464,99 +1477,6 @@ Receive:
 }
 ```
 
-### SelectionLists
-
-This API is for managing selection of cases in CODAP.
-
-**Supported Operations**: create, update, get
-
-**Resource Selection Patterns**: 
-  * _'dataContext[name].selectionList'_ (create, update, get)
-  * _'selectionList'_ (create, update, get for default data context)
-
-#### The selectionList object
-
-The selectionList object is just an array of case ids. Cases may belong to
-different collections. Selection is inherited by the children of cases, so 
-more cases may be displayed in CODAP after the selectionList request is sent.
-
-```json
-[
-  25,
-  29,
-  30
-]
-```
-
-#### Example: selectionList create
-
-Send:
-```json
-{
-  "action": "create",
-  "resource": "dataContext[name].selectionList",
-  "values": [
-      25,
-      29,
-      30
-  ]
-}
-```
-
-Receive:
-```json
-{
-  "success": true
-}
-```
-
-#### Example: selectionList update
-
-Notes
-  * selectionList update adds to the existing selection.
-  
-Send:
-```json
-{
-  "action": "update",
-  "resource": "dataContext[name].selectionList",
-  "values": [
-      25,
-      29,
-      30
-  ]
-}
-```
-
-Receive:
-```json
-{
-  "success": true
-}
-```
-
-#### Example: selectionList get
-
-Send:
-```json
-{
-  "action": "get",
-  "resource": "dataContext[name].selectionList"
-}
-```
-
-Receive:
-```json
-{
-  "success": true,
-  "values": [
-    25,
-    29,
-    30
-  ]
-}
-```
-
 ### Items
 
 Data Items are an alternate view of a data set. A data item can be thought of as a 
@@ -1671,6 +1591,99 @@ Receive:
     ]
   }
 }  
+```
+
+### SelectionLists
+
+This API is for managing selection of cases in CODAP.
+
+**Supported Operations**: create, update, get
+
+**Resource Selection Patterns**: 
+  * _'dataContext[name].selectionList'_ (create, update, get)
+  * _'selectionList'_ (create, update, get for default data context)
+
+#### The selectionList object
+
+The selectionList object is just an array of case ids. Cases may belong to
+different collections. Selection is inherited by the children of cases, so 
+more cases may be displayed in CODAP after the selectionList request is sent.
+
+```json
+[
+  25,
+  29,
+  30
+]
+```
+
+#### Example: selectionList create
+
+Send:
+```json
+{
+  "action": "create",
+  "resource": "dataContext[name].selectionList",
+  "values": [
+      25,
+      29,
+      30
+  ]
+}
+```
+
+Receive:
+```json
+{
+  "success": true
+}
+```
+
+#### Example: selectionList update
+
+Notes
+  * selectionList update adds to the existing selection.
+  
+Send:
+```json
+{
+  "action": "update",
+  "resource": "dataContext[name].selectionList",
+  "values": [
+      25,
+      29,
+      30
+  ]
+}
+```
+
+Receive:
+```json
+{
+  "success": true
+}
+```
+
+#### Example: selectionList get
+
+Send:
+```json
+{
+  "action": "get",
+  "resource": "dataContext[name].selectionList"
+}
+```
+
+Receive:
+```json
+{
+  "success": true,
+  "values": [
+    25,
+    29,
+    30
+  ]
+}
 ```
 
 ### Components
@@ -1901,25 +1914,6 @@ Receive:
 }
 ```
 
-#### Example: delete slider component
-
-Tells CODAP to delete a slider.
-
-Send:
-```json
-{
-  "action": "delete",
-  "resource": "component[mySlider]"
-}
-```
-
-Receive:
-```json
-{
-  "success": true
-}
-```
-
 #### Example: get component list
 
 Returns an array of identifying information for existent components.
@@ -1949,6 +1943,26 @@ Receive:
   ]
 }
 ```
+
+#### Example: delete slider component
+
+Tells CODAP to delete a slider.
+
+Send:
+```json
+{
+  "action": "delete",
+  "resource": "component[mySlider]"
+}
+```
+
+Receive:
+```json
+{
+  "success": true
+}
+```
+
 
 ### Globals
 
