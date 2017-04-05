@@ -1,3 +1,29 @@
+# Build 0381
+
+CODAP build 0381 was completed on Monday, April 3, 2017 and released
+on April 4.
+It can be found here:
+http://codap.concord.org/releases/build_0381.
+It includes the following additions or changes to
+the code line since Build 0380.
+
+features...
+* [142723861](http://www.pivotaltracker.com/projects/1055240/stories/142723861) Changing slider name changes slider component title
+
+bugs...
+* [135372851](http://www.pivotaltracker.com/projects/1055240/stories/135372851) Shared view cannot be updated
+* [136752849](http://www.pivotaltracker.com/projects/1055240/stories/136752849) Graphs should invalidate the hidden case list when data is restructured and case ids are likely no longer valid.
+* [138287159](http://www.pivotaltracker.com/projects/1055240/stories/138287159) Collaborative Service does not register the collaborator name in the other collaborators' tables
+* [139901295](http://www.pivotaltracker.com/projects/1055240/stories/139901295) New dataset does not calculate formula automatically
+* [140810939](http://www.pivotaltracker.com/projects/1055240/stories/140810939) Plugin API: get/attribute crashes codap if names miss-spelled.
+* [141362005](http://www.pivotaltracker.com/projects/1055240/stories/141362005) Undo of a deleted case does not restore the data point in a graph
+* [142241927](http://www.pivotaltracker.com/projects/1055240/stories/142241927) Formulas do not evaluate properly when referring to an attribute that has been deleted and then recreated.
+* [142391055](http://www.pivotaltracker.com/projects/1055240/stories/142391055) Duplicate tables are generated upon opening of documents.
+* [142427171](http://www.pivotaltracker.com/projects/1055240/stories/142427171) CODAP unusable after re-opening closed component in embeddedMode
+* [142476705](http://www.pivotaltracker.com/projects/1055240/stories/142476705) An animated slider in 'once only' mode should stop at the end value instead of returning to the start value before stopping.
+* [142640453](http://www.pivotaltracker.com/projects/1055240/stories/142640453) Movable Value count and percentage do not redraw when axis max and min are changed
+* [142806773](http://www.pivotaltracker.com/projects/1055240/stories/142806773) Slider thumb jumps around
+
 # Build 0380
 
 CODAP build 0380 was completed on Friday, March 17, 2017 and released
