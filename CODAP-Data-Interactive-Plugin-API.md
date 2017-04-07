@@ -1725,8 +1725,8 @@ component so to avoid overlap with existing components.
   dataContext: /* {String} Name of a data context */
   xAttributeName: /* {String} An attribute name within the data context */,
   yAttributeName: /* {String} An attribute name within the data context */,
-  y2Attribute: /* {String} An attribute name within the data context */,
-  legendAttribute: /* {String} An attribute name within the data context */
+  y2AttributeName: /* {String} An attribute name within the data context */,
+  legendAttributeName: /* {String} An attribute name within the data context */
 }
 ```
 
@@ -1759,7 +1759,7 @@ component so to avoid overlap with existing components.
   },
   position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
   dataContext: /* {String} Name of a data context */
-  legendAttribute: /* {String} Name of the attribute to be displayed in the legend. Optional. */
+  legendAttributeName: /* {String} Name of the attribute to be displayed in the legend. Optional. */
 }
 ```
 
@@ -1851,7 +1851,8 @@ Send:
     },
     "position": "top",
 	"xAttributeName": "Age",
-  	"yAttributeName": "Height"
+  	"yAttributeName": "Height",
+  	"legendAttributeName": "Studio"
   }
 }
 ```
