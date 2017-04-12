@@ -2031,6 +2031,11 @@ data interactive has an undo or redo button and this is a notice of a user event
 on this control. CODAP will respond to this event by performing the action as if
 its own undo or redo button had been pressed.
 
+CODAP replies will include a brief summary of the state of the undo and redo stacks.
+If there is an undoable action on the undo stack, codap replies will report 
+"canUndo" as true. Likewise, if the is a redoable action on the redo stack it 
+will report "canRedo" as true.
+
 **Supported Operations**: notify
 
 **Resource Selector Patterns**: 
@@ -2062,7 +2067,11 @@ Send:
 Receive:
 ```json
 {
-  "success": true
+  "success": true,
+  "values": {
+    "canUndo": true,
+    "canRedo": false
+  }
 }
 ```
 
@@ -2082,7 +2091,11 @@ Send:
 Receive:
 ```json
 {
-  "success": true
+  "success": true,
+  "values": {
+    "canUndo": true,
+    "canRedo": false
+  }
 }
 ```
 
@@ -2216,7 +2229,12 @@ The following notifications are possible:
   * _'redoAction'_ will be sent when a user requests an activity that would
     break the undo stack and this DI has previously registered an 
     'undoableActionPerformed' notice that has been undone.
-  
+    
+CODAP will send an indication of the status of the undo stack. It will set the
+'canUndo' property to true, iff there are undoable actions on the stack whether
+they are plugin related undo actions or not. Likewise, it will set the 'canRedo',
+property iff there are redoable actions on the stack.
+
 **Supported Operations**: notify
 
 **Resource Selector Patterns**: 
@@ -2227,7 +2245,9 @@ The following notifications are possible:
 
 ```
 {
-  "operation": { "undoAction" | "redoAction" | "clearUndo" | "clearRedo" }
+  "operation": { "undoAction" | "redoAction" | "clearUndo" | "clearRedo" },
+  "canUndo": {boolean},
+  "canRedo": {boolean}
 }
 ```
 
@@ -2239,7 +2259,9 @@ Send:
   "action": "notify",
   "resource": "undoChangeNotice",
   "values": {
-    "operation": "undoAction"
+    "operation": "undoAction",
+    "canUndo": true,
+    "canRedo": false
   }
 }
 ```
