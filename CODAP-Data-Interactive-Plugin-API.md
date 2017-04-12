@@ -1727,6 +1727,8 @@ component so to avoid overlap with existing components.
   yAttributeName: /* {String} An attribute name within the data context */,
   y2AttributeName: /* {String} An attribute name within the data context */,
   legendAttributeName: /* {String} An attribute name within the data context */
+  enableNumberToggle: /* {Boolean} whether the numberToggle display should be 
+  presented in this graph */
 }
 ```
 
@@ -1852,7 +1854,8 @@ Send:
     "position": "top",
 	"xAttributeName": "Age",
   	"yAttributeName": "Height",
-  	"legendAttributeName": "Studio"
+  	"legendAttributeName": "Studio",
+  	"enableNumberToggle": false
   }
 }
 ```
@@ -1874,7 +1877,7 @@ Send:
   "action": "update",
   "resource": "component[myMap]",
   "values": {
-	  "legendAttribute": "Height"
+	  "legendAttributeName": "Height"
   }
 }
 ```
