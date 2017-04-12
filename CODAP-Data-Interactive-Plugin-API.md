@@ -1066,11 +1066,13 @@ They may be numeric or categorical (numbers or strings).
                     when user hovers over attribute name. */,
     "editable": /* {Boolean} Whether the values of the attribute can be edited by the user. 
                     Defaults to true. */,
+    "formula": /* {String} Optional. An expression. If present, the value of this attribute will be the 
+                    result of evaluation of the expression. ToDo URL to help page */,
+    "hidden": /* {Boolean} Whether the attribute is hidden. Caution: use with care as there is currently
+                    no UI support for managing hidden attributes from the CODAP side. */,
     "precision": /* {Number} For numeric attributes, the number of 
                     digits to the right of the decimal point that will be 
                     displayed in case table. Defaults to two. */,
-    "formula": /* {String} Optional. An expression. If present, the value of this attribute will be the 
-                    result of evaluation of the expression. ToDo URL to help page */,
     "unit": /* {String} Optional. The units of a numeric attribute. Displayed 
                     in various places in the user interface. */
 }
