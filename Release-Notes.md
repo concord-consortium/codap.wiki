@@ -1,3 +1,43 @@
+# Build 0383
+
+CODAP build 0383 was completed on Friday, April 14, 2017 and released
+on April 18.
+It can be found here:
+http://codap.concord.org/releases/build_0383.
+It includes the following additions or changes to
+the code line since Build 0381.
+
+features...
+* [116711239](http://www.pivotaltracker.com/projects/1055240/stories/116711239) In CFM the CODAP logo has a light background, and the entry dialog that appears immediately afterward has a solid gray background. CFM should not take control of the background but leave in place what CODAP puts there.
+* [126367399](http://www.pivotaltracker.com/projects/1055240/stories/126367399) Create keyboard shortcuts for scrolling in case tables
+* [127618495](http://www.pivotaltracker.com/projects/1055240/stories/127618495) Change cursor to pointer over rows in case table
+* [133539487](http://www.pivotaltracker.com/projects/1055240/stories/133539487) Least squares regression line splits by legend categories
+* [136058231](http://www.pivotaltracker.com/projects/1055240/stories/136058231) In the "Edit Attribute Properties" menu, change attribute type from "nominal" to "categorical"
+* [136274537](http://www.pivotaltracker.com/projects/1055240/stories/136274537) Numeric graph legend has equal size rectangle for each group
+* [140506287](http://www.pivotaltracker.com/projects/1055240/stories/140506287) In the equation of a line when x-axis is date-time, the slope should change to reflect the resolution of the x-axis.
+* [140506345](http://www.pivotaltracker.com/projects/1055240/stories/140506345) Selected points should be bigger than unselected points, especially when selection is shown through a red border.
+* [141245435](http://www.pivotaltracker.com/projects/1055240/stories/141245435) Add a 'Reset' button to the Sampler which, on being pressed, clears the output data set of 'extra' attributes and all cases.
+* [142002791](http://www.pivotaltracker.com/projects/1055240/stories/142002791) Provide linear regression functions
+* [143059911](http://www.pivotaltracker.com/projects/1055240/stories/143059911) Reset button resets experiment to 1 in the TP Sampler plugin
+* [143060241](http://www.pivotaltracker.com/projects/1055240/stories/143060241) Reset only removes attributes from items level, not repetitions and experiments levels in the TP Sampler plugin
+* [143060301](http://www.pivotaltracker.com/projects/1055240/stories/143060301) Move RESET button down to bottom of sampler and change its label to \"CLEAR ALL DATA\" in the TP Sampler plugin
+
+bugs...
+* [96699992](http://www.pivotaltracker.com/projects/1055240/stories/96699992) Data interactives positions do not save.
+* [105055418](http://www.pivotaltracker.com/projects/1055240/stories/105055418) Scrolling through the Tile list makes guide window flash
+* [106351452](http://www.pivotaltracker.com/projects/1055240/stories/106351452) Point style stroke  goes back to black when transparency is dragged all the way to the left
+* [108483092](http://www.pivotaltracker.com/projects/1055240/stories/108483092) Removing a second change in the right  y-axis crashes CODAP
+* [112860269](http://www.pivotaltracker.com/projects/1055240/stories/112860269) Squares do not come up when movable line is shown after the squares of residuals
+* [118259195](http://www.pivotaltracker.com/projects/1055240/stories/118259195) Data interactive version is not saved and restored
+* [120328701](http://www.pivotaltracker.com/projects/1055240/stories/120328701) Alert has Close icon that doesn't do anything
+* [121193583](http://www.pivotaltracker.com/projects/1055240/stories/121193583) Updating links in Guide configuration from http to https does not update the guide web view to show in https. 
+* [123581811](http://www.pivotaltracker.com/projects/1055240/stories/123581811) IE11: Logging into Concord Consortium Cloud doesn't dismiss the login dialog box after authenticating
+* [135453151](http://www.pivotaltracker.com/projects/1055240/stories/135453151) Transparent stroke outlines white on graph while adjusting the stroke settings.
+* [138457943](http://www.pivotaltracker.com/projects/1055240/stories/138457943) Number() doesn't convert string with a unicode representation of minus sign
+* [142185063](http://www.pivotaltracker.com/projects/1055240/stories/142185063) Deleted cases is restored when attribute is moved back to child table
+* [143334497](http://www.pivotaltracker.com/projects/1055240/stories/143334497) Cannot create graph with legend through Plugin API
+
+
 # Build 0381
 
 CODAP build 0381 was completed on Monday, April 3, 2017 and released
