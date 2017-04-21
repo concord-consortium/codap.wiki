@@ -1,3 +1,36 @@
+# Build 0385
+
+CODAP build 0385 was completed on Thursdy, April 20, 2017 and released
+on April 21.
+It can be found here:
+http://codap.concord.org/releases/build_0385.
+It includes the following additions or changes to
+the code line since Build 0383.
+
+features...
+* [132114817](http://www.pivotaltracker.com/projects/1055240/stories/132114817) Slider can be set to display multiples of specified value and specify a max repetitions per second
+* [138456293](http://www.pivotaltracker.com/projects/1055240/stories/138456293) User should be able to drag an image file or image file URL into CODAP
+* [142853791](http://www.pivotaltracker.com/projects/1055240/stories/142853791) Slider animation extent should be visible in slider axis
+* [143266497](https://www.pivotaltracker.com/story/show/143266497) User control for number toggles in graphs instead of "is=true" query parameter.
+* [143836115](http://www.pivotaltracker.com/projects/1055240/stories/143836115) In the case table, cells for attributes with formulas have a background that indicates they are not editable
+
+bugs...
+* [116927965](http://www.pivotaltracker.com/projects/1055240/stories/116927965) When selecting the LHS of a case table, the RHS of the case table should highlight and scroll next to the LHS.
+* [120327041](http://www.pivotaltracker.com/projects/1055240/stories/120327041) Graph connecting line not drawn correctly on re-open
+* [127496761](http://www.pivotaltracker.com/projects/1055240/stories/127496761) Slider thumbnail does not respond to drag on iPad
+* [142164115](http://www.pivotaltracker.com/projects/1055240/stories/142164115) Filtering doesn't do implicit conversion of string to numeric
+* [142642359](http://www.pivotaltracker.com/projects/1055240/stories/142642359) Movable line adjust icon does not come up
+* [142725697](http://www.pivotaltracker.com/projects/1055240/stories/142725697) CODAP graph compresses data in PNG export
+* [143000881](http://www.pivotaltracker.com/projects/1055240/stories/143000881) Graphs with dates creates a zero axis for the year 1970. It shouldn't.
+* [143292947](http://www.pivotaltracker.com/projects/1055240/stories/143292947) Sometimes when CODAP opens a document the "size" of the document is not correct making it impossible to drop attributes on the y-axis of graphs.
+* [143528823](http://www.pivotaltracker.com/projects/1055240/stories/143528823) Reproducible case for document size bug.
+* [143545231](http://www.pivotaltracker.com/projects/1055240/stories/143545231) Cannot create parent/child level tables with Mammal Order dataset
+* [143701019](http://www.pivotaltracker.com/projects/1055240/stories/143701019) "Delete Data Set" menu item should not be positioned so prominently in case table trashcan menu
+* [143744775](http://www.pivotaltracker.com/projects/1055240/stories/143744775) URL to Importer is out-of-date
+* [144043981](http://www.pivotaltracker.com/projects/1055240/stories/144043981) Show squares is broken for lsrl
+* [144044077](http://www.pivotaltracker.com/projects/1055240/stories/144044077) Show squares state not being saved and restored.
+
+
 # Build 0383
 
 CODAP build 0383 was completed on Friday, April 14, 2017 and released
