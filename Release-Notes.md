@@ -1,6 +1,25 @@
+# Build 0386
+
+CODAP build 0385 was completed on Thursday, April 27, 2017 and released
+on April 28.
+It can be found here:
+http://codap.concord.org/releases/build_0386.
+It includes the following additions or changes to
+the code line since Build 0385.
+
+bugs...
+* [104674350](http://www.pivotaltracker.com/projects/1055240/stories/104674350) Data interactive window title not correct in certain circumstances
+* [109814862](http://www.pivotaltracker.com/projects/1055240/stories/109814862) Categorical data that has no associated value should not be plotted
+* [120325807](http://www.pivotaltracker.com/projects/1055240/stories/120325807) Area maps do not update when legend is switching from numerical to categorical
+* [137409223](http://www.pivotaltracker.com/projects/1055240/stories/137409223) Add a tool tip to come up when hovering over the plus sign for creating new attributes
+* [138060363](http://www.pivotaltracker.com/projects/1055240/stories/138060363) iPad: Document title doesn't get deselected once it is tapped
+* [138060529](http://www.pivotaltracker.com/projects/1055240/stories/138060529) iPad: Dismissing hamburger menu is counterintuitive
+* [144067051](http://www.pivotaltracker.com/projects/1055240/stories/144067051) Plugin API calls that dirty documents clear the undo stack
+* [144140159](http://www.pivotaltracker.com/projects/1055240/stories/144140159) For a datetime axis that is displaying only years, choose nice tick values instead of putting a tick at every year.
+
 # Build 0385
 
-CODAP build 0385 was completed on Thursdy, April 20, 2017 and released
+CODAP build 0385 was completed on Thursday, April 20, 2017 and released
 on April 21.
 It can be found here:
 http://codap.concord.org/releases/build_0385.
