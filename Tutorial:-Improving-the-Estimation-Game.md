@@ -16,7 +16,7 @@ to see our start page. Under Session 1, for the “Vanilla” Mac setup, click t
 
 You will see something like the illustration. Bookmark the link, just in case.
 
-![Estimation Game Screenshot](https://github.com/concord-consortium/codap/blob/master/estimation-game.png)
+![Estimation Game Screenshot](https://github.com/concord-consortium/codap/blob/master/images/estimation-game.png)
 
 To play the game, press **New Game**. A black circle will appear in the blue rectangle. Now imagine that the blue rectangle represents the range [0, 1]. Where is the center of the black circle? It will be some decimal between zero and one. Make an estimate of the value, enter it in the text box, and press **Submit estimate**. Do this ten times to finish the game. You’ll get a score. 
 
