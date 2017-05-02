@@ -14,10 +14,6 @@ In your browser,  go to
 
 to see our start page. Under Session 1, for the “Vanilla” Mac setup, click the link to go to the game, which is at a much longer URL that you don’t want to type. 
 
-You will see something like the illustration. 
-
-![](http://imgur.com/Dy9xWgS)
-
 Bookmark the link, just in case.
 
 To play the game, press **New Game**. A black circle will appear in the blue rectangle. Now imagine that the blue rectangle represents the range [0, 1]. Where is the center of the black circle? It will be some decimal between zero and one. Make an estimate of the value, enter it in the text box, and press **Submit** estimate. Do this ten times to finish the game. You’ll get a score. 
