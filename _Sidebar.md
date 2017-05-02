@@ -1,5 +1,6 @@
 * [Home](https://github.com/concord-consortium/codap/wiki)
 * [CODAP Data Interactive Plugin API](https://github.com/concord-consortium/codap/wiki/CODAP-Data-Interactive-Plugin-API)
+* [Getting Started With CODAP Plugins](https://github.com/concord-consortium/codap/wiki/Getting-Started-With-CODAP-Plugins)
 * [Getting Started as an Internal CODAP Developer](https://github.com/concord-consortium/codap/wiki/Developer-Guide)
 * [Tutorial: Improving the Estimation Game](https://github.com/concord-consortium/codap/wiki/Tutorial:-Improving-the-Estimation-Game)
 * [CODAP Game API](https://github.com/concord-consortium/codap/wiki/CODAP-Game-API-(Deprecated))
