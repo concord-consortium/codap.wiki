@@ -1,4 +1,4 @@
-This guide was originally shared by Tim Erickson of EEPS Media for the [Data Science Education Technology 2017 Conference](http://codap.concord.org/dset/).
+This guide was originally shared by [Tim Erickson](https://bestcase.wordpress.com/about/) of [EEPS Media](http://www.eeps.com/projects/index.html) for the [Data Science Education Technology 2017 Conference](http://codap.concord.org/dset/).
 
 # Assumptions!
 
