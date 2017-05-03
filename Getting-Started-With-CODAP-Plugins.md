@@ -61,7 +61,7 @@ Switch to the Finder and navigate to that folder. Start way up at the top, at yo
 
 ## Downloading our starter files
 
-To make our session work, we have made a “starter” plugin for you to alter. You will need to put its code into the folder that your web server uses. We have put everything you need in a single folder called dset. It has some subfolders (one of which is called `estim8`). 
+To make our session work, we have made a “starter” plugin for you to alter. You will need to put its code into the folder that your web server uses. We have put everything you need in a single folder called `dset`. It has some subfolders (one of which is called `estim8`). 
 
 Get this folder off of GitHub. [https://github.com/concord-consortium/data-science-games/tree/master/gamePrototypes/dset](Here is the link) to that folder.  The GitHub window will show something like this:
 
