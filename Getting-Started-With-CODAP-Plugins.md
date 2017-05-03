@@ -31,7 +31,7 @@ You will very quickly be dissatisfied with the app, which is the point of this g
 
 You will be programming a CODAP plugin in JavaScript. You’ve never programmed in JavaScript? Don’t worry. We’ll help. Leave a comment or two in our [CODAP Developer Forum](https://codap.concord.org/forums/forum/developer-forum/). It would be good if you have programmed in some language in the last 10 years, but it’s not essential. 
 
-In these instructions, we assume you have a Mac with an updated operating system and that you can use Chrome as your browser. You can still do the tutorial and get a lot out of it if this is not the case, but we strongly recommend that you have accomplished the goals of these setup instructions before you come to the conference. You may need help from some local person (an immortal, perhaps) to do this.
+In these instructions, we assume you have a Mac with an updated operating system and that you can use Chrome as your browser. You can still do the tutorial and get a lot out of it if this is not the case, but we strongly recommend that you have accomplished the goals of these setup instructions before you go further. You may need help from some real person (an immortal, perhaps) to do this.
 
 Ready? Here we go. 
 
