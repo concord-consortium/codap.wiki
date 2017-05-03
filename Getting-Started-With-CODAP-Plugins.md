@@ -112,7 +112,7 @@ You can edit it as you would edit any file.
 …was to make sure that you can edit files and see the changes you make on your website. This means you will be able to change the code for the CODAP plugin.
 
 ## Onward to the Estimate Session!
-[https://github.com/concord-consortium/codap/wiki/Tutorial:-Improving-the-Estimation-Game](The next article) has instructions for the plugin itself. It assumes everything worked in this setup. 
+[The next article](https://github.com/concord-consortium/codap/wiki/Tutorial:-Improving-the-Estimation-Game) has instructions for the plugin itself. It assumes everything worked in this setup. 
 
 ### One More Thing: If You Haven’t Used WebStorm, you could give it a try
 
