@@ -81,6 +81,8 @@ We need to edit this file. There is a good chance, however, that if you double-c
 
 So if you have a favorite _text editor_ (not a word processor!) start it. If you have no idea, open `TextEdit`. You can find it by pressing that magnifying glass at the right end of the menu bar—which opens Spotlight—and starting to type `TextEdit`. When its icon appears (as in the illustration), press **return** and TextEdit will launch.
 
+![TextEdit Launch](https://github.com/concord-consortium/codap/blob/master/images/TextEdit-launch.png)
+
 In TextEdit, go to the File menu and choose Open. Navigate to the web folder (top level—Library—WebServer—Documents) and select `index.html`. 
 
 But do not click **Open** yet! Click the **Options** button and then check the box that says `Ignore` rich text commands. It will look something like this:
