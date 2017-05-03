@@ -144,3 +144,196 @@ Okay, hotshot.
 Notice that in this game, you type a value that represents your estimate for a value you see as the position of a dot. Suppose you reverse the sense of this, that is, have the plugin display a numerical value, and you show your estimate by clicking in the blue bar.
 
 To facilitate this, we have created another state variable, `estim8.state.lastClickPosition`, which is set by the view in `stripView.click()`. 
+
+In CODAP’s architecture, a plugin is not just a source of data. It can also be a source of other instructions; and even more importantly, it can receive information from CODAP. That is, communication between the plugin and the data analysis environment goes both ways.
+
+This is not just some esoteric drive by geeky software developers to be symmetrical. It’s important for a learning tool, and it’s important for how CODAP can be extensible. Here are some examples:
+
+* When the user selects a case in CODAP, the plugin can show case information. That way the user—the learner—can see more clearly where the data came from.
+
+This is just one example of communication from CODAP back to the plugin. But there are others we can demonstrate, such as
+
+* If you want to create a “dashboard” for students of pre-configured and -positioned graphs, your plugin can instruct CODAP to do it.
+* And, most amazingly: if CODAP doesn’t have the type of graph or analysis you want, you can create a plugin that makes it. You ask CODAP for the data; you receive it, make the relevant calculations, and display the result. 
+
+### Selection Detection
+
+First, let’s do selection. Here’s the goal:
+
+* When the user selects a case in CODAP—in the table or in a graph—the estim8 plugin will show where the black dot (the “pointer”) was when you made that estimate, and also show what the true value was. 
+
+You will quickly see that this ability brings up many questions about the UI, for example, how do you go back and forth between reviewing the game and playing the game? We’re not going to worry too much about that in this context, and instead will just make this decision:
+
+* We’ll show the “old,” selected true value as a gray circle, and our guess as a white line.
+
+The key learning, then, will be how to tell CODAP that we want to know about selection, and then how to receive that notification. We will also have to make the graphics change, but that will all be specific to software choices we made for this particular session. 
+
+Onward!
+
+## Registering Our Interest
+
+Be default, a CODAP plugin does not react to anything the user does with the data. To change that, we need to tell CODAP that we want to know. 
+
+We will do that (in this case) when the user starts a new game. So here is some code from the beginning of `estim8.newGame( )`. Look for |_M_|:
+
+```
+newGame: function () {
+	//  |M| in Part 2, this is where you will tell CODAP we're interested in selection
+	codapInterface.on('notify', estim8.constants.resourceString, estim8.codapSelects);
+this.state.playing = true;	//	old code
+```
+
+What’s happening? We’re using the `codapInterface` object we used last time, and calling one of its most important methods, `codapInterface.on( )`. 
+
+`on( )` takes three arguments.
+
+* The kind of event we want to respond to, in this case, '`notify`'.
+* A “resource string” that CODAP uses to determine what we want information about. In this case, it’s the data set (a.k.a. “data context”) called `estimates`. It’s the only data set we’re using, but it’s possible to have multiple data sets in your application. We define this resource string in the code. Its value is:
+
+```
+'dataContextChangeNotice[estimates]'
+```
+
+So we want information every time the data context (`estimates`) changes. 
+
+* The name of a routine (a callback) that will be called whenever one of these events takes place. That’s `estim8.codapSelects()`, as you can see. You can find it in the code at |_N_|.
+
+Type or paste the line of code where we call `codapInterface.on( )` into your own code., so it looks like the illustration up above.
+
+Run the result, make some data, and do some selection. In your console, you will see messages like these:
+
+```
+Received a createCases message
+Received a selectCases message
+```
+
+## Responding to the notification
+
+The change we made above asks CODAP to notify us. Now we have to do something when that notification arrives. Here is the current code for the function:
+
+```
+estim8.codapSelects = function(iMessage) {      //  |N| part of part 2 solution
+	 var tMessageValue = iMessage.values;
+	if (Array.isArray(tMessageValue)) {
+		tMessageValue = tMessageValue[0]; //      the first of the values in the message
+	 }
+	console.log("Received a " + tMessageValue.operation + " message");
+};
+```
+
+CODAP calls this function with one argument, which we are calling `iMessage`. This is a JSON object with lots of possible formats and information, depending on the particular type of message we’re receiving. Here is an example of a message we’re looking for:
+
+```
+{
+  "action": "notify",
+  "resource": "dataContextChangeNotice[estimates]",
+  "values": [
+    {
+      "operation": "selectCases",
+      "result": {
+        "success": true,
+        "cases": [
+          {
+            "id": 8,
+            "context": {
+              "id": 3,
+              "name": "estimates"
+            },
+            "collection": {
+              "id": 4,
+              "name": "estimates",
+              "parent": null
+            },
+            "values": {
+              "truth": 0.7526125913165849,
+              "estimate": 0.75
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
+```
+
+Yikes! You can read about all the various kinds of messages CODAP sends and receives [here](https://github.com/concord-consortium/codap/wiki/CODAP-Data-Interactive-API).
+
+The key thing to know right now, however, is that there are other `dataContextChangeNotices`, such as `createCases`, that we don’t want to react to. You can also see, in the code, how to tell what kind of message it is. It’s in a variable we made called `tMessageValue.operation` (which we print out on the console).
+
+Note to programmers: At the moment, as the CODAP system evolves, we don’t know in advance whether `iMessage.values` is an object or an array of objects. The first few lines of the function assure that we’re looking at a single object. 
+
+In any case, our values field, that is, `tMessageValue`, has two properties: the `operation` and the `result`. The result has `success` and, for our operation, it has cases. `Cases` is an array of objects, each of which has (among other things) `values`. 
+
+This is so deeply nested that the prudent coder advances a step at a time.
+
+So let’s prudently improve this `codapSelects( )` function. Let’s first determine whether we even care about the message. After
+
+```
+console.log("Received a " + tMessageValue.operation + " message");
+```
+
+insert these lines, or their equivalent:
+
+```
+if (tMessageValue.operation == "selectCases") {
+    console.log("Selection! We should address this!") 
+}
+```
+
+Run your code and see if you get the appropriate log.
+
+Once that is working properly, we need to get information about the selected case. (If there is more than one selected case, we’ll focus on whichever one is first.)
+
+So inside that `if{}` block, we now know that `tMessageValue` is for selection, so its result has cases. Try inserting this:
+
+```
+if (tMessageValue.operation == "selectCases") {
+    console.log("Selection! We should address this!");
+    var tFirstCase = tMessageValue.result.cases[0];
+    console.log(JSON.stringify(tFirstCase));
+}
+```
+
+Now when you run it, you should see the JSON corresponding to the selected case.
+ 
+The values we want are inside `tFirstCase`, so you could insert lines such as
+
+```
+var tTruth = tFirstCase.values.truth;
+var tGuess = tFirstCase.values.estimate;
+```
+
+To extract the numbers we want: the true value and the estimate for that case. 
+
+Insert those lines and print `tTruth` and `tGuess` to the console to verify that they are correct. (You will notice that they have more significant figures than the numbers in your table. See if you can figure out why!)
+
+## Changing the display
+
+Although it’s not strictly part of learning about the communication aspects of CODAP plugins, it’s rewarding to change the plugin’s display in response to the selection. 
+
+First let’s see how we move the black circle, called the “Pointer”. That’s in this line in `estim8.newTurn()`:
+
+```
+this.stripView.movePointerTo(this.state.currentTruth);
+this.stripView.setPointerVisibility(true);
+```
+
+Look in stripView (at |_P_| and |_Q_|) to see how we move the circle and make it visible. We need to do something analogous for the guess (which will be a line) and the selection’s truth (which will be a gray circle). 
+
+So go to where you defined `tTruth` and `tGuess`, and insert these lines:
+
+```
+estim8.stripView.moveSelectionValues(tTruth, tGuess);
+estim8.stripView.setSelectionVisibility(true);
+```
+
+Which calls functions (to be written) to do all of this. 
+
+Then, in `stripView`, make copies of the two “pointer” functions and edit them. We have already created the gray circle and the white line in `stripView.initialize()` — look for |_R_| — so just substitute appropriate variables. Instead of `this.pointer`, use `this.guessLine` and `this.truthCircle`. 
+
+The tricky bit is that for the line (`this.guessLine`), in Snap, the graphics library we’re using, you need to change _two_ values for _x_ (of course!) instead of just the center of the circle. These attributes are called `x1` and `x2`. Given an argument called `iGuess`, this code works:
+
+```
+tX = iGuess * estim8.constants.stripWidth;
+this.guessLine.attr({"x1" : tX, "x2" : tX});
+```
