@@ -1,3 +1,38 @@
+# Build 0387
+
+CODAP build 0386 was completed on Friday, May 12, 2017 and released
+on May 15.
+It can be found here:
+http://codap.concord.org/releases/build_0387.
+It includes the following additions or changes to
+the code line since Build 0386.
+
+features...
+
+* [143267369](http://www.pivotaltracker.com/projects/1055240/stories/143267369) Visibility toggles: Implement 'lastMode' in which only the last parent case is visible 
+* [144046029](http://www.pivotaltracker.com/projects/1055240/stories/144046029) Parent visibility toggles use leftmost attribute of "highest" parent collection 
+* [144323855](http://www.pivotaltracker.com/projects/1055240/stories/144323855) Build scripts for embeddable CODAP
+* [144429641](http://www.pivotaltracker.com/projects/1055240/stories/144429641) Table attribute names, graph axes, and graph legends should be able to handle Chinese characters.
+* [144429641](http://www.pivotaltracker.com/projects/1055240/stories/144429641) Support backtick identifiers in formulas
+* [145039989](http://www.pivotaltracker.com/projects/1055240/stories/145039989) Revert componentMode to requiring a click to activate inspector for a component.
+* [145626143](http://www.pivotaltracker.com/projects/1055240/stories/145626143) Incorporate Chinese localized strings file and localized CFM.
+
+bugs...
+* [134036411](http://www.pivotaltracker.com/projects/1055240/stories/134036411) Open CODAP Product page in a new tab
+* [134520295](http://www.pivotaltracker.com/projects/1055240/stories/134520295) Hovering over the attribute name of a legend does not display the description of that attribute.
+* [137409223](http://www.pivotaltracker.com/projects/1055240/stories/137409223) Add a tool tip to come up when hovering over the plus sign for creating new attributes
+* [139421823](http://www.pivotaltracker.com/projects/1055240/stories/139421823) Axis Menu difficult to open, especially on Windows Chrome
+* [144224433](http://www.pivotaltracker.com/projects/1055240/stories/144224433) Fix bug: attribute create or update from plugin fails
+* [144323855](http://www.pivotaltracker.com/projects/1055240/stories/144323855) Fix duplicate fetch of CFM files.
+* [144364137](http://www.pivotaltracker.com/projects/1055240/stories/144364137) Change default button to Cancel or No in the alert when closing plugin
+* [144560685](http://www.pivotaltracker.com/projects/1055240/stories/144560685) Fix bug: All web views maximized in standalone mode. 
+* [144572687](http://www.pivotaltracker.com/projects/1055240/stories/144572687) Hide selected cases in graph should not rescale axes
+* [144585321](http://www.pivotaltracker.com/projects/1055240/stories/144585321) The lsrlAdornment was attempting to update midstream while the plot was going away.
+* [144585461](http://www.pivotaltracker.com/projects/1055240/stories/144585461) When an equation for a LSRL adornment is being prepared, errors appear in the console relating to a tspan with infinite dy.
+* [144910219](http://www.pivotaltracker.com/projects/1055240/stories/144910219) When the x-axis of a scatterplot is date-time, instead of an equation, "slope = nnn" is shown.
+* [145148163](http://www.pivotaltracker.com/projects/1055240/stories/145148163) Fix bug: Sage Modeler is getting resized to zero, zero in standalone mode.
+* [145171081](http://www.pivotaltracker.com/projects/1055240/stories/145171081) Fix bug: cases go missing in the graph and the case table reports incorrect case counts.
+
 # Build 0386
 
 CODAP build 0385 was completed on Thursday, April 27, 2017 and released
