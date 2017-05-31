@@ -1,6 +1,41 @@
+# Build 0388
+
+CODAP build 0387 was completed on Friday, May 25, 2017 and released
+on May 30.
+It can be found here:
+http://codap.concord.org/releases/build_0388.
+It includes the following additions or changes to
+the code line since Build 0387.
+
+features...
+* [144323531](http://www.pivotaltracker.com/projects/1055240/stories/144323531) Can open a CODAP document in a shared page in embedded mode and execute normal component level functions
+* [144323747](http://www.pivotaltracker.com/projects/1055240/stories/144323747) CODAP and Shared Page App can communicate via Plugin API in embedded mode.
+
+bugs...
+* [74887574](http://www.pivotaltracker.com/projects/1055240/stories/74887574) Boundary table column should be hidden so user cannot drag it into the map.
+* [98034152](http://www.pivotaltracker.com/projects/1055240/stories/98034152) Focused component should stay on top to drop an attribute on.
+* [118336767](http://www.pivotaltracker.com/projects/1055240/stories/118336767) Graph points are not colored by legend when legend is a user created attribute with no formula and data is entered.
+* [119407337](http://www.pivotaltracker.com/projects/1055240/stories/119407337) Disable table button if there is no data to show.
+* [126889675](http://www.pivotaltracker.com/projects/1055240/stories/126889675) When resizing the table, the mouse cursor turns into a bottom right pointing arrow, making it difficult for the user to scroll right using the left/right pointing arrows.
+* [131326483](http://www.pivotaltracker.com/projects/1055240/stories/131326483) Dragging attributes when there are overlapping components causes focus to shift.
+* [139790849](http://www.pivotaltracker.com/projects/1055240/stories/139790849) If a document is saved while the standalone=true flag is in the URL, the \"layout\" settings have no dimensions, only \"isVisible: true\" so reopening the doc without using standalone=true results in no plugin being visible.
+* [142638599](http://www.pivotaltracker.com/projects/1055240/stories/142638599) Intercept Lock is not locked to the origin
+* [143413541](http://www.pivotaltracker.com/projects/1055240/stories/143413541) Sage node graphs do not open with axis labels when there are multiple contexts
+* [144378459](http://www.pivotaltracker.com/projects/1055240/stories/144378459) Hiding and showing does not work in 3-level hierarchy case.
+* [144755199](http://www.pivotaltracker.com/projects/1055240/stories/144755199) Plotted value does not disappear when changing a num v num to a cat v num with plotted value turned on
+* [144937097](http://www.pivotaltracker.com/projects/1055240/stories/144937097) Graphs created using Sage graph node button do not restore
+* [144967115](http://www.pivotaltracker.com/projects/1055240/stories/144967115) 'di' query parameter should be removed when document is saved.
+* [145153779](http://www.pivotaltracker.com/projects/1055240/stories/145153779) Graph axis should pay attention to \"date\" type even if there are not yet any data.
+* [145479787](http://www.pivotaltracker.com/projects/1055240/stories/145479787) Boundary attribute for Map Data example document should be hidden.
+* [145575537](http://www.pivotaltracker.com/projects/1055240/stories/145575537) Movable value for date shows up in seconds
+* [145776313](http://www.pivotaltracker.com/projects/1055240/stories/145776313) The best fit line plot migrates after closing/reopening a CODAP document.
+* [145776587](http://www.pivotaltracker.com/projects/1055240/stories/145776587) Four Seals Example Document has a broken link in the guide.
+* [145876893](http://www.pivotaltracker.com/projects/1055240/stories/145876893) Dot chart very slow (and increasingly so) as sampler adds lots of points.
+* [146115599](http://www.pivotaltracker.com/projects/1055240/stories/146115599) Plotted value in scatterplot does not reappear when saved document is reopened
+
 # Build 0387
 
-CODAP build 0386 was completed on Friday, May 12, 2017 and released
+CODAP build 0387 was completed on Friday, May 12, 2017 and released
 on May 15.
 It can be found here:
 http://codap.concord.org/releases/build_0387.
