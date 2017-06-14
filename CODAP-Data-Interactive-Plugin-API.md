@@ -92,7 +92,7 @@
       - [Example: undoChangeNotice notify](#example-undochangenotice-notify-1)
     - [documentChangeNotice](#documentchangenotice)
       - [The documentChangeNotice object](#the-documentchangenotice-object)
-      - [Example: dataContextChangeNotice notify](#example-datacontextchangenotice-notify)
+      - [Example: documentChangeNotice notify](#example-documentchangenotice-notify)
     - [Component change notifications](#component-change-notifications)
       - [The component change object](#the-component-change-object)
     - [Collection change notifications](#collection-change-notifications)
@@ -2304,7 +2304,7 @@ The following operations are possible:
 | ----------------------- | ------------------------------------------------- | 
 | dataContextCountChanged | This count of dataContexts change, indicating addition or removal of one or more data contexts |
 
-#### Example: dataContextChangeNotice notify
+#### Example: documentChangeNotice notify
 
 Notes:
 
