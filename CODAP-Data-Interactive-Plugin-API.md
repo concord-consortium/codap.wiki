@@ -843,11 +843,20 @@ child cases in the child collection.
 
 ```
 {
-    "name": /* {String} A unique string by which the interactive will refer to this collection. Once set, is cannot be changed.*/,
-    title: /* {String} Optional string to be used as the title of this collection as reflected in the case table*/,
-    description: /* {String} Currently not used but may be displayed in the future.*/,
-    parent: /* {String} Name of parent collection. The parent collection should have been created before it can be referred to.*/
-    attrs:/* {[Object]} Optional array of attribute objects. The attribute object is defined below.*/,
+    "name": /* {String} A unique string by which the interactive will refer to 
+                this collection. Once set, is cannot be changed.*/,
+    title: /* {String} Optional string to be used as the title of this 
+                collection as reflected in the case table*/,
+    description: /* {String} Currently not used but may be displayed in the 
+                future.*/,
+    parent: /* {String} Name of parent collection. The parent collection should 
+                have been created before it can be referred to. If no parent is
+                provided, the collection will be appended as the last collection
+                in the collection list. "_root_" is a reserved name. It 
+                designates that this collection should be created as the parent 
+                collection to the current parent collection. */
+    attrs:/* {[Object]} Optional array of attribute objects. The attribute 
+                object is defined below.*/,
     labels: /* {Object} Each of these fields is optional. */
     	singleCase: /* {String} used to refer to a single case. E.g. 'observation'*/,
     	pluralCase: /* {String} used to refer to more than one case. E.g. 'observations'*/,
@@ -870,6 +879,8 @@ Notes:
   * The example creates a collection for the default data context.
   * If no parent is specified and the Data Context already has collections, then
     the new collection's parent will be the last collection in the collection list.
+  * If "_root_" is specified for the parent property, the collection will be created
+    as the root collection of the hierarchy: the ancestor of all other collections.
   * The values property can contain either a single collection or an array of
     collections. If an array is specified, they should be ordered first parent
     to last child. The example shows a hierarchy with two collections, 
@@ -919,6 +930,7 @@ Receive:
 
 Notes:
   * The collection name, once created, cannot be changed.
+  * The 'update' action cannot be used to update the collection parent. 
   * The 'update' action of collection should not be used to update the 
   attribute definitions. If, for example, you need to add one or more additional 
   attributes you should perform a [create action on the collection's attribute 
