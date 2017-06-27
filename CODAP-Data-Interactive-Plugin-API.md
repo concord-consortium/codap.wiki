@@ -44,6 +44,8 @@
       - [Example: attribute get](#example-attribute-get)
       - [Example: attribute delete](#example-attribute-delete)
       - [Example: attribute list get](#example-attribute-list-get)
+    - [AttributeLocations](#attributelocations)
+      - [The attributeLocation object](#the-attributelocation-object)
     - [Cases](#cases)
       - [The case object](#the-case-object)
       - [Example: create case](#example-create-case)
@@ -1226,6 +1228,28 @@ Receive:
       "Age",
       "Flavor"
   ]
+}
+```
+
+### AttributeLocations
+
+This resource describes the location of an attribute in a data set by collection
+and position within the attribute list of the collection. It can be used to move
+an attribute from one location to another within the data set.
+
+**Supported Operation**: update
+
+**Resource Selector Patterns**:
+  * _'collection[name].attributeLocation'_ (update)
+  * _'dataContext[name].collection[name].attributeLocation'_ (update)
+  * _'dataContext[name].attributeLocation'_ (update)
+  
+#### The attributeLocation object
+
+```
+{
+  "collection": /* name of the attribute's collection */,
+  "position": /* zero indexed position of the attribute in the list of attributes
 }
 ```
 
