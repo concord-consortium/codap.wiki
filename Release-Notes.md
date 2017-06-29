@@ -1,6 +1,57 @@
+# Build 0392
+
+CODAP build 0392 was completed on Wedneday, June 28, 2017 and released
+on June 29.
+It can be found here:
+http://codap.concord.org/releases/build_0392.
+It includes the following additions or changes to
+the code line since Build 0388.
+
+features...
+* [128690431](http://www.pivotaltracker.com/projects/1055240/stories/128690431) Creating an attribute with date/Time formula with parameters shows up blank and needs to show an error.
+* [134823887](http://www.pivotaltracker.com/projects/1055240/stories/134823887) Make \"Tables\" button into menu
+* [137405759](http://www.pivotaltracker.com/projects/1055240/stories/137405759) Need a way for Data Interactive plugins to know locale.
+* [137999997](http://www.pivotaltracker.com/projects/1055240/stories/137999997) Hover over case table cell should bring up the entire contents of the cell in a hover tip
+* [146418227](http://www.pivotaltracker.com/projects/1055240/stories/146418227) Improve the defaults for a new dataset
+* [146418315](http://www.pivotaltracker.com/projects/1055240/stories/146418315) Keep collection title (and number of cases) centered in the visible area.
+* [146418665](http://www.pivotaltracker.com/projects/1055240/stories/146418665) When a case table is the currently selected component, a floating **+** appears above each collection, top-right in the viewport.
+* [146418775](http://www.pivotaltracker.com/projects/1055240/stories/146418775) Once editing in a cell has begun, arrow keys, return and tab should move the focus to the next editable cell.
+* [146419505](http://www.pivotaltracker.com/projects/1055240/stories/146419505) Each collection in a case table displays an \"Index\" column.
+* [146419533](http://www.pivotaltracker.com/projects/1055240/stories/146419533) Clicking on index of a row brings up a menu for adding and deleting cases.
+* [146421757](http://www.pivotaltracker.com/projects/1055240/stories/146421757) Editing a plotted function or plotted value brings up the formula editor
+* [147301867](http://www.pivotaltracker.com/projects/1055240/stories/147301867) lookupBoundary function gets re-evaluated when the asynchronous process of stashing remotely stored geojson in local cache has completed
+
+bugs...
+* [111543212](http://www.pivotaltracker.com/projects/1055240/stories/111543212) Only deselect data if not switching windows in graphs.
+* [112553813](http://www.pivotaltracker.com/projects/1055240/stories/112553813) Undo of edit value in case table is not enabled
+* [128473793](http://www.pivotaltracker.com/projects/1055240/stories/128473793) No way to recover when a CODAP session with Google Drive times out.
+* [136131155](http://www.pivotaltracker.com/projects/1055240/stories/136131155) Some kind error message should appear if formula is wrong
+* [142143783](http://www.pivotaltracker.com/projects/1055240/stories/142143783) Intercept lock status not consistent with checkbox.
+* [142814237](http://www.pivotaltracker.com/projects/1055240/stories/142814237) Dates before 1970 return the wrong month on date() function
+* [143058253](http://www.pivotaltracker.com/projects/1055240/stories/143058253) Count and percent get hidden when cases are hidden
+* [144131091](http://www.pivotaltracker.com/projects/1055240/stories/144131091) Tool palette stays on top even when component is under another component
+* [144132225](http://www.pivotaltracker.com/projects/1055240/stories/144132225) Setting cells to true and false by formula doesn't have consistent results
+* [145153087](http://www.pivotaltracker.com/projects/1055240/stories/145153087) The example documents should have units where appropriate, particularly in Mammals.
+* [145169203](http://www.pivotaltracker.com/projects/1055240/stories/145169203) Clicking on a case table cell whose value is calculated by formula doesn't select that case.
+* [145612721](http://www.pivotaltracker.com/projects/1055240/stories/145612721) Aggregate formulas not updating when new cases are added
+* [145691335](http://www.pivotaltracker.com/projects/1055240/stories/145691335) When a graph window is overlaying a table window, you can't drag and drop attributes to its axes.
+* [145691455](http://www.pivotaltracker.com/projects/1055240/stories/145691455) The scroll cursor in a table window is not displaying correctly. The cursor that's displayed is the one for resizing a window.
+* [146168899](http://www.pivotaltracker.com/projects/1055240/stories/146168899) Capacity of text component is too small
+* [146196153](http://www.pivotaltracker.com/projects/1055240/stories/146196153) Parachute Model is adding new attributes to the table 
+* [146333809](http://www.pivotaltracker.com/projects/1055240/stories/146333809) Slider does not update in table
+* [146335573](http://www.pivotaltracker.com/projects/1055240/stories/146335573) Newly created datasets have the same name and so hard to tell them apart
+* [146416307](http://www.pivotaltracker.com/projects/1055240/stories/146416307) Can't create new parent collection through plugin API
+* [146416499](http://www.pivotaltracker.com/projects/1055240/stories/146416499) Can't move attribute through plugin api
+* [146741589](http://www.pivotaltracker.com/projects/1055240/stories/146741589) Number toggle graph fails to load in this Sage Document
+* [146781965](http://www.pivotaltracker.com/projects/1055240/stories/146781965) Hard to dismiss table attribute menu
+* [146890771](http://www.pivotaltracker.com/projects/1055240/stories/146890771) Plotted value and Plotted function name in a graph has localization problem
+* [146957123](http://www.pivotaltracker.com/projects/1055240/stories/146957123) Floating Add Attribute icon does not float to the right when table is widen
+* [146961277](http://www.pivotaltracker.com/projects/1055240/stories/146961277) Table cells show HTML for qualitative and color values
+* [147890073](http://www.pivotaltracker.com/projects/1055240/stories/147890073) Saved document with maps showing areas caused infinite recursion (crash)
+
 # Build 0388
 
-CODAP build 0387 was completed on Friday, May 25, 2017 and released
+CODAP build 0388 was completed on Friday, May 25, 2017 and released
 on May 30.
 It can be found here:
 http://codap.concord.org/releases/build_0388.
