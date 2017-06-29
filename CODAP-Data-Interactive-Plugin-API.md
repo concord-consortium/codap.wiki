@@ -1445,7 +1445,7 @@ Send:
 ```json
 {
   "action": "get",
-  "resource": "collection[People].caseBySearch[Name==Jim]"
+  "resource": "collection[People].caseSearch[Name==Jim]"
 }
 ```
 Receive:
