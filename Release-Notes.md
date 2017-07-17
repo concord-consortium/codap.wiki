@@ -1,6 +1,51 @@
+# Build 0395
+
+CODAP build 0395 was completed on Monday, July 17, 2017 and released
+on the same day.
+It can be found here:
+http://codap.concord.org/releases/build_0395.
+It includes the following additions or changes to
+the code line since Build 0392.
+
+features...
+* [98654816](http://www.pivotaltracker.com/projects/1055240/stories/98654816) Be able to sort data in a column in the case table
+* [107438668](http://www.pivotaltracker.com/projects/1055240/stories/107438668) Case Table should autosize on command
+* [134607087](http://www.pivotaltracker.com/projects/1055240/stories/134607087) A server holds boundary information in a database
+* [142880433](http://www.pivotaltracker.com/projects/1055240/stories/142880433) All cells of last row of flat case table should be editable
+* [146418727](http://www.pivotaltracker.com/projects/1055240/stories/146418727) New attribute action of case table immediately creates a new column and positions cursor in the column header
+* [146419811](http://www.pivotaltracker.com/projects/1055240/stories/146419811) Add Cases dialog box allows user to choose how many cases to add.
+* [147526949](http://www.pivotaltracker.com/projects/1055240/stories/147526949) Remove \"low\" and \"high\" from axis for qualitative attributes.
+* [147943495](http://www.pivotaltracker.com/projects/1055240/stories/147943495) Move the registry of boundary name reserved words and URLs into a json file located in the same place the boundary documents are.
+
+bugs...
+* [126730969](http://www.pivotaltracker.com/projects/1055240/stories/126730969) Choropleth Style color - pink and purple come up twice
+* [135573993](http://www.pivotaltracker.com/projects/1055240/stories/135573993) Two pairs of color swatches in the graph brush palette are duplicates
+* [143592331](http://www.pivotaltracker.com/projects/1055240/stories/143592331) Formula descriptions should be more explicit about need for quotes for comparing strings
+* [144706917](http://www.pivotaltracker.com/projects/1055240/stories/144706917) Fix css and font issues in shared-page embedded mode
+* [147799799](http://www.pivotaltracker.com/projects/1055240/stories/147799799) Counts and percent state in graphs not restored 
+* [147926747](http://www.pivotaltracker.com/projects/1055240/stories/147926747) Document cannot be saved
+* [147939391](http://www.pivotaltracker.com/projects/1055240/stories/147939391) The last row (the input row) of a flat table displays 'a boundary' for a boundary attribute evaluated by a formula. It should be blank.
+* [147940119](http://www.pivotaltracker.com/projects/1055240/stories/147940119) When you edit the name of an attribute whose formula evaluates to a boundary, the thumbnail disappears in the case table.
+* [147959603](http://www.pivotaltracker.com/projects/1055240/stories/147959603) Percent shows NaN when all cases are hidden
+* [148011967](http://www.pivotaltracker.com/projects/1055240/stories/148011967) The result of lookupBoundary, when it doesn't find the boundary, still appears as 'a boundary' in the case table.
+* [148019223](http://www.pivotaltracker.com/projects/1055240/stories/148019223) Boundary thumbnails do not appear in table
+* [148035521](http://www.pivotaltracker.com/projects/1055240/stories/148035521) Legend colors need to be more distinguishable
+* [148080595](http://www.pivotaltracker.com/projects/1055240/stories/148080595) Move 'lookupBoundary' function to Lookup category in function browser. Also improve the help info for this function.
+* [148080855](http://www.pivotaltracker.com/projects/1055240/stories/148080855) No boundary data for Alaska thumbnail
+* [148363941](http://www.pivotaltracker.com/projects/1055240/stories/148363941) missing CFM css in Ocean Tracks Portable demo
+* [148366421](http://www.pivotaltracker.com/projects/1055240/stories/148366421) Attribute name \"Boundary\" can be used to cause areas to display in a map but not display thumbnails in the table.
+* [148551627](http://www.pivotaltracker.com/projects/1055240/stories/148551627) Legend doesn't layout properly when cases are hidden
+* [148692969](http://www.pivotaltracker.com/projects/1055240/stories/148692969) Selection Crash in Ocean Tracks Portable demo
+* [148707321](http://www.pivotaltracker.com/projects/1055240/stories/148707321) Embedded mode fails in FireFox
+* [148765465](http://www.pivotaltracker.com/projects/1055240/stories/148765465) Sorting in a hierarchical table breaks indexing in child table
+* [148766719](http://www.pivotaltracker.com/projects/1055240/stories/148766719) Strings do not get sorted when in a mixed column
+* [148784945](http://www.pivotaltracker.com/projects/1055240/stories/148784945) geojson_url attribute for TerraPop extract shows 'error' in case table.
+* [148791775](http://www.pivotaltracker.com/projects/1055240/stories/148791775) World boundaries do not come up in map
+* [148945579](http://www.pivotaltracker.com/projects/1055240/stories/148945579) SimpleMap not formatted correctly in tables
+
 # Build 0392
 
-CODAP build 0392 was completed on Wedneday, June 28, 2017 and released
+CODAP build 0392 was completed on Wednesday, June 28, 2017 and released
 on June 29.
 It can be found here:
 http://codap.concord.org/releases/build_0392.
