@@ -1,3 +1,23 @@
+# Build 0396
+
+CODAP build 0396 was completed on Friday, August 4, 2017 and released
+on August 7.
+It can be found here:
+http://codap.concord.org/releases/build_0396.
+It includes the following additions or changes to
+the code line since Build 0395.
+
+features...
+* [144734467](http://www.pivotaltracker.com/projects/1055240/stories/144734467) Embedded mode can be invoked without query parameter and hash tag.
+
+bugs...
+* [149044953](http://www.pivotaltracker.com/projects/1055240/stories/149044953) Plotted function dialog box opens when graph has a plotted function on restore
+* [149046471](http://www.pivotaltracker.com/projects/1055240/stories/149046471) Deleting an added attribute makes rescaled column widths not be resizable
+* [149812109](http://www.pivotaltracker.com/projects/1055240/stories/149812109) Create CSV should quote embedded commas
+* [149823555](http://www.pivotaltracker.com/projects/1055240/stories/149823555) Attributes disappear on move after collection emptied
+* [149889848](http://www.pivotaltracker.com/projects/1055240/stories/149889848) Can't move parent attribute back when there is no data entered
+
+
 # Build 0395
 
 CODAP build 0395 was completed on Monday, July 17, 2017 and released
