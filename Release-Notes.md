@@ -1,3 +1,36 @@
+# Build 0397
+
+CODAP build 0397 was completed on Thursday, August 17, 2017 and released
+on August 21.
+It can be found here:
+http://codap.concord.org/releases/build_0397.
+It includes the following additions or changes to
+the code line since Build 0396.
+
+features...
+* [149860615](http://www.pivotaltracker.com/projects/1055240/stories/149860615) When dragging an attribute in the case table, the restructuring affordances should only appear when the mouse is in the header row.
+
+bugs...
+* [142735317](http://www.pivotaltracker.com/projects/1055240/stories/142735317) Plotted function box does not disappear after removing attribute.
+* [145367857](http://www.pivotaltracker.com/projects/1055240/stories/145367857) Tool shelf - missed localization
+* [145368169](http://www.pivotaltracker.com/projects/1055240/stories/145368169) Table - missed localization
+* [145368555](http://www.pivotaltracker.com/projects/1055240/stories/145368555) Graph - missed localization
+* [145368657](http://www.pivotaltracker.com/projects/1055240/stories/145368657) Slider - missed localization
+* [146335655](http://www.pivotaltracker.com/projects/1055240/stories/146335655) Creating an item using the DI API tester does not dirty the document
+* [148170827](http://www.pivotaltracker.com/projects/1055240/stories/148170827) Attribute gets lost if attribute is moved to a position larger than higher than the next available position.
+* [148173467](http://www.pivotaltracker.com/projects/1055240/stories/148173467) When moving an attribute to a collection that does not exist, no error message is generated
+* [148928775](http://www.pivotaltracker.com/projects/1055240/stories/148928775) A graph's connecting lines should be connected in case order rather than x-value order.
+* [149863936](http://www.pivotaltracker.com/projects/1055240/stories/149863936) Can't open Google Drive CODAP documents in Windows Edge or IE11
+* [149889408](http://www.pivotaltracker.com/projects/1055240/stories/149889408) If creating new table adjusting the structure, makes it impossible to add rows if you haven't added any rows yet.
+* [150014257](http://www.pivotaltracker.com/projects/1055240/stories/150014257) UTC date-time pattern should recognize decimal seconds beyond 3 places
+* [150014559](http://www.pivotaltracker.com/projects/1055240/stories/150014559) Seconds do not display in case table
+* [150019492](http://www.pivotaltracker.com/projects/1055240/stories/150019492) Seconds do not display in graph of date-time when you expand to axis scale to separate the points.
+* [150051151](http://www.pivotaltracker.com/projects/1055240/stories/150051151) prev(prev(x)) does not evaluate
+* [150064495](http://www.pivotaltracker.com/projects/1055240/stories/150064495) Log Messages from Plugin API do not make it to log server properly.
+* [150229554](http://www.pivotaltracker.com/projects/1055240/stories/150229554) Plugin API: get/allCases broken
+* [150343461](http://www.pivotaltracker.com/projects/1055240/stories/150343461) Dates coming from OceanTracks are not being interpreted properly in embedded CODAP
+
+
 # Build 0396
 
 CODAP build 0396 was completed on Friday, August 4, 2017 and released
