@@ -1279,7 +1279,7 @@ an individual member of a larger aggregate.
 
 **Resource Selector Patterns**: 
 
-  * _'collection[name].allCases'_ (delete)<sup>1</sup>
+  * _'collection[name].allCases'_ (get, delete)<sup>1</sup>
   * _'collection[name].case'_ (create)<sup>1</sup>
   * _'collection[name].caseByID[id]'_ (get, update, delete)<sup>1</sup>
   * _'collection[name].caseByIndex[id]'_ (get, update, delete)<sup>1</sup>
