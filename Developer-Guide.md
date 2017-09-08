@@ -5,11 +5,20 @@
 - [CODAP Developer Guide](#codap-developer-guide)
   - [Installing the CODAP development environment](#installing-the-codap-development-environment)
     - [Development Dependencies](#development-dependencies)
+      - [Notes for installing Git](#notes-for-installing-git)
+      - [Notes for installing node.js and npm](#notes-for-installing-nodejs-and-npm)
       - [Notes for installing ruby](#notes-for-installing-ruby)
+      - [Notes for installing Sproutcore](#notes-for-installing-sproutcore)
+    - [Installing CODAP](#installing-codap)
       - [Get the CODAP Source](#get-the-codap-source)
       - [Install NPM Packages](#install-npm-packages)
+      - [Run the CODAP Application Locally](#run-the-codap-application-locally)
+      - [Troubleshooting](#troubleshooting)
   - [Working with the CODAP development environment](#working-with-the-codap-development-environment)
   - [Updating the Cloud File Manager](#updating-the-cloud-file-manager)
+  - [Translation/Localization](#translationlocalization)
+    - [Development](#development)
+    - [Adding a language](#adding-a-language)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
