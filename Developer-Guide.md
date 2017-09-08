@@ -279,5 +279,6 @@ The ZERO-WIDTH-SPACE character can be used to indicate that the empty string is 
 To add a new language:
 1. Add the language to the POEditor project
 2. Add the language code to the list of languages in `bin/strings-pull-project.sh`
-3. Create a new `.lproj` folder for the language, e.g. `es.lproj` for Spanish.
-4. There may at some point be another step for configuring which builds should contain the new language, but for now all languages are built by default.
+3. Create a new `{lang}.lproj` folder for the language, e.g. `es.lproj` for Spanish.
+4. Copy the English `function_strings.json` (at `apps/dg/english.lproj/function_strings.json`) into the new `{lang}.lproj` folder. Translation of the `function_strings.json` is not currently supported.
+5. There may at some point be another step for configuring which builds should contain the new language, but for now all languages are built by default.
