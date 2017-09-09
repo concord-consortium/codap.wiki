@@ -1,3 +1,39 @@
+# Build 0399
+
+CODAP build 0399 was completed on Friday, September 8, 2017 and released
+on that day.
+It can be found here:
+http://codap.concord.org/releases/build_0399.
+It includes localization of the CODAP user interface in 
+[Turkish](https://codap.concord.org/releases/latest/static/dg/tr/cert/index.html) and 
+[Hebrew](https://codap.concord.org/releases/latest/static/dg/he/cert/index.html) and updates of the Chinese localization.
+It also, includes the following additions or changes to
+the code line since Build 0397.
+
+features...
+* [144324015](http://www.pivotaltracker.com/projects/1055240/stories/144324015) CODAP can be instantiated in base page with minimal page modification.
+* [150501374](http://www.pivotaltracker.com/projects/1055240/stories/150501374) Ocean Tracks Portable with embedded CODAP fails when in IFrame
+* [150751950](http://www.pivotaltracker.com/projects/1055240/stories/150751950) Hit enter to go down a cell when editing
+
+bugs...
+* [112993509](http://www.pivotaltracker.com/projects/1055240/stories/112993509) In documents where users can no longer add data, a user can add a new attribute and formula, but cannot edit a cell.
+* [138834947](http://www.pivotaltracker.com/projects/1055240/stories/138834947) Data tips should not show numeric values  when attribute is qualitative
+* [148171045](http://www.pivotaltracker.com/projects/1055240/stories/148171045) CODAP crashes if data context does not exist during an attribute move
+* [148865305](http://www.pivotaltracker.com/projects/1055240/stories/148865305) CODAP should not crash when export from interactive is unsuccessful
+* [148941227](http://www.pivotaltracker.com/projects/1055240/stories/148941227) Taking a graph snapshot in embedded mode crashes the site 
+* [149026453](http://www.pivotaltracker.com/projects/1055240/stories/149026453) No way to delete polygons
+* [149673437](http://www.pivotaltracker.com/projects/1055240/stories/149673437) Data tip in map should limit precision. Right now it shows maximum precision
+* [150329041](http://www.pivotaltracker.com/projects/1055240/stories/150329041) Fast plants guide is not the right text for the fast plants data set.
+* [150333406](http://www.pivotaltracker.com/projects/1055240/stories/150333406) Date-times in a csv file with values at the second level import fine, but get saved (and exported) without the seconds.
+* [150370482](http://www.pivotaltracker.com/projects/1055240/stories/150370482) Move code sending log events out to plugins to a place where it can send all log events
+* [150373822](http://www.pivotaltracker.com/projects/1055240/stories/150373822) CODAP does not load in IE11
+* [150375096](http://www.pivotaltracker.com/projects/1055240/stories/150375096) Plotted function persists even though graph can't show a plotted function
+* [150486643](http://www.pivotaltracker.com/projects/1055240/stories/150486643) CODAP crashes in production when it doesn't in development
+* [150558269](http://www.pivotaltracker.com/projects/1055240/stories/150558269) Update Supported Browser List
+* [150574017](http://www.pivotaltracker.com/projects/1055240/stories/150574017) Webviews are not restored to the position in which they were saved.
+* [150831906](http://www.pivotaltracker.com/projects/1055240/stories/150831906) Error in Log generation in Data Flow
+
+
 # Build 0397
 
 CODAP build 0397 was completed on Thursday, August 17, 2017 and released
