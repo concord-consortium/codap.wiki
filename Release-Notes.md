@@ -1,3 +1,20 @@
+# Build 0400
+
+CODAP build 0400 was completed on Friday, September 14, 2017 and released
+on that day.
+It can be found here:
+http://codap.concord.org/releases/build_0400.
+It includes the following additions or changes to
+the code line since Build 0399.
+
+bugs...
+* [115291543](http://www.pivotaltracker.com/projects/1055240/stories/115291543) Attributes added when you click on an axis do not stick when there are two data context.
+* [150726368](http://www.pivotaltracker.com/projects/1055240/stories/150726368) Graph rescales when attribute is moved to parent collection
+* [150930373](http://www.pivotaltracker.com/projects/1055240/stories/150930373) Cannot press \"new attribute\" plus icon on iPad
+* [151133806](http://www.pivotaltracker.com/projects/1055240/stories/151133806) Ability to delete a component from a plugin
+* [151133909](http://www.pivotaltracker.com/projects/1055240/stories/151133909) Ability to update any settable component property from plugin
+
+
 # Build 0399
 
 CODAP build 0399 was completed on Friday, September 8, 2017 and released
