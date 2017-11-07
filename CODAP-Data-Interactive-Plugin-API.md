@@ -2009,6 +2009,131 @@ Receive:
 
 ### Globals
 
+Global values, in CODAP are named values that can be manipulated with a slider.
+
+**Supported Operations**: create, update, get
+
+**Resource Selector Patterns**:
+
+  * _global_ (create)
+  * _global[name]_ (update, get)
+  * _globalList_ (get)
+  
+#### The global object
+
+```
+{
+  name: /* {String} */
+  value: /* {Number} */
+}
+```
+
+#### Example: create global
+
+Send:
+```json
+{
+  "action": "create",
+  "resource": "global",
+  "values": {
+    "name": "x",
+    "value": "1"
+  }
+}
+```
+
+Receive:
+
+```json
+{
+  "success": true,
+  "values": {
+    "id": 2,
+    "name": "x"
+  }
+}
+```
+
+#### Example: update global
+
+Notes: 
+* name may not be modified through this API.
+
+Send:
+```json
+{
+  "action": "update",
+  "resource": "global[x]",
+  "values": {
+    "value": "2"
+  }
+}
+```
+
+Receive:
+
+```json
+{
+  "success": true
+}
+```
+
+
+#### Example: get global
+
+Notes: 
+* name may not be modified through this API.
+
+Send:
+```json
+{
+  "action": "get",
+  "resource": "global[x]"
+}
+```
+
+Receive:
+
+```json
+{
+  "success": true,
+  "values": {
+    "name": "x",
+    "value": 2
+  }
+}
+```
+
+#### Example: get list of globals
+
+Notes: 
+* name may not be modified through this API.
+
+Send:
+```json
+{
+  "action": "get",
+  "resource": "globalList"
+}
+```
+
+Receive:
+
+```json
+{
+  "success": true,
+  "values": [{
+      "name": "v1",
+      "value": 0
+    },
+    {
+      "name": "x",
+      "value": 2
+    }
+  ]
+}
+```
+
 ### LogMessages
 
 Tells CODAP to stream a given string.
