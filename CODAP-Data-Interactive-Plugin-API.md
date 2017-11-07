@@ -79,6 +79,11 @@
       - [Example: get component list](#example-get-component-list)
       - [Example: delete slider component](#example-delete-slider-component)
     - [Globals](#globals)
+      - [The global object](#the-global-object)
+      - [Example: create global](#example-create-global)
+      - [Example: update global](#example-update-global)
+      - [Example: get global](#example-get-global)
+      - [Example: get list of globals](#example-get-list-of-globals)
     - [LogMessages](#logmessages)
       - [The logMessage object](#the-logmessage-object)
       - [Example: logMessage notify](#example-logmessage-notify)
@@ -2082,7 +2087,6 @@ Receive:
 #### Example: get global
 
 Notes: 
-* name may not be modified through this API.
 
 Send:
 ```json
@@ -2107,7 +2111,6 @@ Receive:
 #### Example: get list of globals
 
 Notes: 
-* name may not be modified through this API.
 
 Send:
 ```json
