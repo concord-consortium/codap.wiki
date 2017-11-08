@@ -1,3 +1,144 @@
+# Build 0412
+
+CODAP build 0412 was completed on Thursday, November 2, 2017 and released November 7.
+It can be found here:
+http://codap.concord.org/releases/build_0412.
+
+features...
+* [146012979](http://www.pivotaltracker.com/projects/1055240/stories/146012979) When CODAP is embedded in LARA make it possible to get a single stream of log data related to the interactions of a particular user and LARA activity for both action taken in LARA and in CODAP.
+* [147497447](http://www.pivotaltracker.com/projects/1055240/stories/147497447) Getting Started with Dataflow
+* [150865800](http://www.pivotaltracker.com/projects/1055240/stories/150865800) Sampler has ability to RESET model
+* [151493565](http://www.pivotaltracker.com/projects/1055240/stories/151493565) The CFM should have access to the LARA remote_endpoint, and should log it.
+* [151501206](http://www.pivotaltracker.com/projects/1055240/stories/151501206) A document's JSON can be edited so that a component gets a 'cannotClose' property value of true, in which case the 'X' does not appear in the component title bar.
+* [151967155](http://www.pivotaltracker.com/projects/1055240/stories/151967155) Support custom cfm configuration in Embedded Mode
+* [152123215](http://www.pivotaltracker.com/projects/1055240/stories/152123215) User can make an image of a graph that appears in the document
+* [152123320](http://www.pivotaltracker.com/projects/1055240/stories/152123320) An image in a CODAP document has a set of drawing tools that allow annotation of the image.
+* [152123481](http://www.pivotaltracker.com/projects/1055240/stories/152123481) User can place a \"movable point\" on a scatterplot.
+* [152129132](http://www.pivotaltracker.com/projects/1055240/stories/152129132) Should be able to add provider to CFM without code modification
+* [152332814](http://www.pivotaltracker.com/projects/1055240/stories/152332814) Provide the capability for \"straight through\" CFM 
+* [152333085](http://www.pivotaltracker.com/projects/1055240/stories/152333085) CFM should log events through its host application
+* [152333125](http://www.pivotaltracker.com/projects/1055240/stories/152333125) CFM should not have any hard-coded dependencies on any providers
+* [152381461](http://www.pivotaltracker.com/projects/1055240/stories/152381461) Map \"wraps\" so that dragging horizontally in one direction eventually brings back the same \"world\" from the left.
+* [152411975](http://www.pivotaltracker.com/projects/1055240/stories/152411975) Implement Globals accessors in Plugin API
+* [152620903](http://www.pivotaltracker.com/projects/1055240/stories/152620903) Text selection disabled in apps embedding CODAP
+
+bugs...
+* [146901429](http://www.pivotaltracker.com/projects/1055240/stories/146901429) If you drag the Onboarding Plugin in the Getting Started With CODAP Example Doc, the “Move a table or graph” dialogue appears. But the Onboarding Plugin is not a table or graph.
+* [150865298](http://www.pivotaltracker.com/projects/1055240/stories/150865298) Mixer models produce corresponding spinner models and vice versa
+* [151662026](http://www.pivotaltracker.com/projects/1055240/stories/151662026) Case line separators get out of sync at the bottom of the case table
+* [151703858](http://www.pivotaltracker.com/projects/1055240/stories/151703858) Dot chart gets messed up when data deleted
+* [151829878](http://www.pivotaltracker.com/projects/1055240/stories/151829878) Graph not showing accurate number of points.
+* [151934103](http://www.pivotaltracker.com/projects/1055240/stories/151934103) Runs hidden by parent toggles don't stay hidden
+* [152020208](http://www.pivotaltracker.com/projects/1055240/stories/152020208) Selecting hidden cases from graph legend causes TypeError
+* [152046117](http://www.pivotaltracker.com/projects/1055240/stories/152046117) Category legend does not go away when cases are hidden
+* [152088101](http://www.pivotaltracker.com/projects/1055240/stories/152088101) Info icon for formulas with long names can be confusing
+* [152238220](http://www.pivotaltracker.com/projects/1055240/stories/152238220) Graph of two categorical variables does not update properly as data is added.
+* [152285409](http://www.pivotaltracker.com/projects/1055240/stories/152285409) Error when regrouping case table
+* [152300439](http://www.pivotaltracker.com/projects/1055240/stories/152300439) Graph appears with too many cases
+* [152366726](http://www.pivotaltracker.com/projects/1055240/stories/152366726) Sampler Clear Data re-imports the data into the Sampler 
+* [152368313](http://www.pivotaltracker.com/projects/1055240/stories/152368313) Parent toggles are grayed out even if data are not hidden
+* [152368622](http://www.pivotaltracker.com/projects/1055240/stories/152368622) Parent Toggles don't update when case is edited
+* [152405054](http://www.pivotaltracker.com/projects/1055240/stories/152405054) Crash in bringing up map if all points have the latitude or the same longitude.
+* [152424639](http://www.pivotaltracker.com/projects/1055240/stories/152424639) Undo of multiple \"move movable value\" actions only undoes the most recent move.
+* [152566901](http://www.pivotaltracker.com/projects/1055240/stories/152566901) Parent toggles do not check who parents are for existing graphs
+* [152567182](http://www.pivotaltracker.com/projects/1055240/stories/152567182) Sort does not update parent toggles
+
+# Build 0411
+
+CODAP build 0411 was completed on Thursday, October 26, 2017 and released October 31.
+It can be found here:
+http://codap.concord.org/releases/build_0411.
+
+features...
+* [150865833](http://www.pivotaltracker.com/projects/1055240/stories/150865833) Sampler has ability to Hide a Model
+* [150865868](http://www.pivotaltracker.com/projects/1055240/stories/150865868) Sampler has ability to quickly add range of values
+* [150865917](http://www.pivotaltracker.com/projects/1055240/stories/150865917) Sampler mixer has sampling without replacement
+* [151061023](http://www.pivotaltracker.com/projects/1055240/stories/151061023) There is no limit to the number of items in the mixer or spinner
+* [151300278](http://www.pivotaltracker.com/projects/1055240/stories/151300278) Toolbar menu for 'special' plugins
+* [151720811](http://www.pivotaltracker.com/projects/1055240/stories/151720811) Sampler has two tabs: Sampler and Options: 
+* [151721570](http://www.pivotaltracker.com/projects/1055240/stories/151721570) Sampler has an option to be password protected from modification.
+* [151927073](http://www.pivotaltracker.com/projects/1055240/stories/151927073) Accept different kinds of ranges; i.e. not just integers
+* [152081003](http://www.pivotaltracker.com/projects/1055240/stories/152081003) Hide/lock model changes
+
+bugs...
+* [140704873](http://www.pivotaltracker.com/projects/1055240/stories/140704873) 100 balls in the mixer causes balls to come out of box
+* [148079103](http://www.pivotaltracker.com/projects/1055240/stories/148079103) After CLEAR DATA, Sampler's Collector does not reinstate the collection attributes when you start collecting.
+* [151626795](http://www.pivotaltracker.com/projects/1055240/stories/151626795) Delete unselected cases in table deletes all cases.
+* [151704155](http://www.pivotaltracker.com/projects/1055240/stories/151704155) Number toggle bugs with multiple data contexts
+
+# Build 0410
+
+CODAP build 0410 was completed on Tuesday, October 17, 2017.
+It can be found here:
+http://codap.concord.org/releases/build_0410.
+It includes the following additions or changes to
+the code line since Build 0409.
+
+bugs...
+* [151687858](http://www.pivotaltracker.com/projects/1055240/stories/151687858) Sampler plugin does not come up on second open
+* [151706875](http://www.pivotaltracker.com/projects/1055240/stories/151706875) Ramp game CODAP document in LARA sequence has error coming up.
+* [151764820](http://www.pivotaltracker.com/projects/1055240/stories/151764820) If document ids are corrupt we should generate a single alert
+* [151827266](http://www.pivotaltracker.com/projects/1055240/stories/151827266) InquirySpace 2 Ramp simulation graph bug
+* [151849765](http://www.pivotaltracker.com/projects/1055240/stories/151849765) Request to CODAP failed (MCBKT)
+* [151858583](http://www.pivotaltracker.com/projects/1055240/stories/151858583) Selection by graph legend causes an exception
+* [151863088](http://www.pivotaltracker.com/projects/1055240/stories/151863088) Moving a map legend attribute to a parent collection crashes CODAP 
+* [151864373](http://www.pivotaltracker.com/projects/1055240/stories/151864373) Particular document freezes on open
+* [151901855](http://www.pivotaltracker.com/projects/1055240/stories/151901855) Document with map freezes on open
+
+# Build 0409
+
+CODAP build 0409 was completed on Monday, October 12, 2017.
+It can be found here:
+http://codap.concord.org/releases/build_0409.
+It includes the following additions or changes to
+the code line since Build 0407.
+
+features...
+* [151493445](http://www.pivotaltracker.com/projects/1055240/stories/151493445) CODAP should log any session information that it knows about.
+
+bugs...
+* [112740461](http://www.pivotaltracker.com/projects/1055240/stories/112740461) Numeric categories cannot be reordered in a graph or in specification given by data interactive.
+* [138960685](http://www.pivotaltracker.com/projects/1055240/stories/138960685) Animation from one scatterplot to another is broken in SageModeler.
+* [150864416](http://www.pivotaltracker.com/projects/1055240/stories/150864416) Change Sampler wording
+* [150865539](http://www.pivotaltracker.com/projects/1055240/stories/150865539) Change Sampler defaults
+* [151064593](http://www.pivotaltracker.com/projects/1055240/stories/151064593) Categorical attributes do not reorder
+* [151128830](http://www.pivotaltracker.com/projects/1055240/stories/151128830) On iPad the case table does not become selected unless you touch the titlebar.
+* [151456888](http://www.pivotaltracker.com/projects/1055240/stories/151456888) Version/build string for plugins should move to left of title bar
+* [151506033](http://www.pivotaltracker.com/projects/1055240/stories/151506033) Parent visibility toggles don't work consistently.
+* [151566925](http://www.pivotaltracker.com/projects/1055240/stories/151566925) Crash when opening enclosed when attempt is made to draw scatterplot.
+* [151647357](http://www.pivotaltracker.com/projects/1055240/stories/151647357) Delete unselected in a flat table crashes the table
+* [151665707](http://www.pivotaltracker.com/projects/1055240/stories/151665707) When axis with numeric values is forced to be categorical, cases do not end up in the correct bins.
+* [151828321](http://www.pivotaltracker.com/projects/1055240/stories/151828321) CODAP crashes if an area map is present when new parent collection is created and then a case is selected.
+
+# Build 0407
+
+CODAP build 0407 was completed on Tuesday, October 2, 2017 and released October 4.
+It can be found here:
+http://codap.concord.org/releases/build_0407.
+It includes the following additions or changes to
+the code line since Build 0401.
+
+bugs...
+* [149040049](http://www.pivotaltracker.com/projects/1055240/stories/149040049) Having both Parent Visibility Toggle and plot value on creates a gap between  the plot value and the plot area
+* [150623807](http://www.pivotaltracker.com/projects/1055240/stories/150623807) Area map does not update when sorted
+* [151199263](http://www.pivotaltracker.com/projects/1055240/stories/151199263) Sorting causes point selection in map to select the wrong case
+* [151272733](http://www.pivotaltracker.com/projects/1055240/stories/151272733) The parentheses in an equation with units should be clearer
+
+# Build 0401
+
+CODAP build 0401 was completed on Monday, September 25, 2017.
+It can be found here:
+http://codap.concord.org/releases/build_0401.
+It includes the following additions or changes to
+the code line since Build 0400.
+
+bugs...
+* [115291543](http://www.pivotaltracker.com/projects/1055240/stories/115291543) Attributes added when you click on an axis do not stick when there are two data context.
+* [150064495](http://www.pivotaltracker.com/projects/1055240/stories/150064495) Log Messages from Plugin API do not make it to log server properly.
+* [150726368](http://www.pivotaltracker.com/projects/1055240/stories/150726368) Graph rescales when attribute is moved to parent collection
+* [150930373](http://www.pivotaltracker.com/projects/1055240/stories/150930373) Cannot press \"new attribute\" plus icon on iPad
+
+
 # Build 0400
 
 CODAP build 0400 was completed on Friday, September 14, 2017 and released
