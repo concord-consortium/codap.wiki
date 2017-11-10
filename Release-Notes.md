@@ -1,3 +1,9 @@
+# Build 0413
+
+CODAP build 0413 was completed on Wednesday, November 8, 2017 and released November 9.
+It can be found here:
+http://codap.concord.org/releases/build_0413.
+
 # Build 0412
 
 CODAP build 0412 was completed on Thursday, November 2, 2017 and released November 7.
