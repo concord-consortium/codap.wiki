@@ -60,6 +60,12 @@
       - [The item object](#the-item-object)
       - [Example: item create one item](#example-item-create-one-item)
       - [Example: item create multiple items](#example-item-create-multiple-items)
+      - [Example: item get by item id](#example-item-get-by-item-id)
+      - [Example: item get by case id](#example-item-get-by-case-id)
+      - [Example: item get by search](#example-item-get-by-search)
+      - [Example: item update by item id](#example-item-update-by-item-id)
+      - [Example: item update by case id](#example-item-update-by-case-id)
+      - [Example: item delete by search](#example-item-delete-by-search)
     - [SelectionLists](#selectionlists)
       - [The selectionList object](#the-selectionlist-object)
       - [Example: selectionList create](#example-selectionlist-create)
@@ -1531,16 +1537,13 @@ is the tuple consisting of the values of attributes this case, the values
 the attributes of its parent case in collection "B" and the values of the 
 attributes of its grandparent case in collection "A".
 
-At this time the only supported action on this object type is "create". One can create
-an individual item or a set of items. The 
-create operation returns a list of cases that compose the new item. That is
-one case for each collection for each item creation.
-
-**Supported Operations**: create
+**Supported Operations**: create, update, delete, get
 
 **Resource Selection Patterns**:
   * _'dataContext[name].item'_ (create)
-  * _'item'_ (create)
+  * _'dataContext[name].item[id]'_ (get, update)
+  * _'dataContext[name].itemByCaseID[id]'_ (get, update, delete)
+  * _'dataContext[name].itemSearch[expr]'_ (get, delete)
 
 #### The item object
 
@@ -1587,7 +1590,7 @@ Receive:
   "success": true,
   "values": {
     "caseIDs": [
-      6, 7, 8, 9
+      6, 7
     ]
   }
 }  
@@ -1631,11 +1634,181 @@ Receive:
   "success": true,
   "values": {
     "caseIDs": [
-      4, 5
+      4, 5, 6
     ]
   }
 }  
 ```
+
+#### Example: item get by item id
+
+Send: 
+```json
+{
+  "action": "create",
+  "resource": "dataContext[Mammals].item[1]"
+}
+```
+
+Receive:
+```json
+{
+  "success": true,
+  "values": {
+    "id": 1,
+    "values": {
+      "Mammal": "Asian Elephant",
+      "Order": "Proboscidae",
+      "LifeSpan": 70,
+      "Height": 3,
+      "Mass": 5000,
+      "Sleep": 4,
+      "Speed": 40,
+      "Habitat": "land",
+      "Diet": "plants"
+    }
+  }
+}
+```
+
+#### Example: item get by case id
+
+Send: 
+```json
+{
+  "action": "get",
+  "resource": "dataContext[Mammals].itemByCaseID[20]"
+}
+```
+
+Receive:
+```json
+{
+  "success": true,
+  "values": {
+    "id": 7,
+    "values": {
+      "Mammal": "Donkey",
+      "Order": "Perissodactyla",
+      "LifeSpan": 40,
+      "Height": 1.2,
+      "Mass": 187,
+      "Sleep": 3,
+      "Speed": 50,
+      "Habitat": "land",
+      "Diet": "plants"
+    }
+  }
+}
+```
+
+#### Example: item get by search
+
+Send: 
+```json
+{
+  "action": "get",
+  "resource": "dataContext[Mammals].itemSearch[Mammal==Donkey]"
+}
+```
+
+Receive:
+```json
+{
+  "success": true,
+  "values": [
+    {
+      "id": 7,
+      "values": {
+        "Mammal": "Donkey",
+        "Order": "Perissodactyla",
+        "LifeSpan": 40,
+        "Height": 1.2,
+        "Mass": 187,
+        "Sleep": 3,
+        "Speed": 50,
+        "Habitat": "land",
+        "Diet": "plants"
+      }
+    }
+  ]
+}
+```
+
+#### Example: item update by item id
+
+Send: 
+```json
+{
+  "action": "update",
+  "resource": "dataContext[Mammals].item[1]",
+  "values": {
+    "Mass": "7777"
+  }
+}
+```
+
+Receive:
+```json
+{
+  "success": true,
+  "values": {
+    "createdCases": [],
+    "deletedCases": []
+  }
+}
+```
+
+#### Example: item update by case id
+
+Send: 
+```json
+{
+  "action": "update",
+  "resource": "dataContext[Mammals].itemByCaseID[20]",
+  "values": {
+    "Sleep": "20"
+  }
+}
+```
+
+Receive:
+```json
+{
+  "success": true,
+  "values": {
+    "createdCases": [],
+    "deletedCases": []
+  }
+}
+```
+
+#### Example: item delete by search
+
+Send: 
+```json
+{
+  "action": "delete",
+  "resource": "dataContext[Mammals].itemSearch[Diet==plants]"
+}
+```
+
+Receive:
+```json
+{
+  "success": true,
+  "values": [
+    0,
+    1,
+    7,
+    8,
+    12,
+    23,
+    24
+  ]
+}
+```
+
 
 ### SelectionLists
 
