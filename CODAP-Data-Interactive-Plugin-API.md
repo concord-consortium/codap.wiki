@@ -488,14 +488,13 @@ below.
 
 Used to pass information relevant to the embedding of the interactive's iFrame in CODAP.
 The 'create' action is not supported, because, the frame will have already been created
-for the Data Interactive to exist. If the action is 'delete', CODAP will delete the
-Data Interactive's component, causing the Data Interactive to be deleted.
+for the Data Interactive to exist. 
 
-**Supported Operations**: update, get, delete
+**Supported Operations**: update, get, notify
 
 **Resource Selector Patterns**: 
 
-  * _'interactiveFrame'_ (update, get, delete)
+  * _'interactiveFrame'_ (update, get, notify)
 
 #### The interactiveFrame object
 
@@ -562,8 +561,8 @@ Send:
   "action": "get",
   "resource": "interactiveFrame"
 }
-
 ```
+
 Receive:
 ```json
 {
@@ -584,17 +583,44 @@ Receive:
 }
 ```
 
-#### Example: interactiveFrame delete
+#### Example: interactiveFrame notify plugin is dirty
 
-Notes:
-  * Will cause the Data Interactive's component to be removed from CODAP, so 
-    the data interactive will cease to be. Use with care.
+Notifies CODAP that a change has occurred causing the plugin to be dirty. If 
+auto-save is enabled, this will trigger an autosave. As a normal part of the
+document save process, CODAP will request the plugin's state and incorporate it
+into the current CODAP document.
 
 Send:
 ```json
 {
-  "action": "delete",
-  "resource": "interactiveFrame"
+  "action": "notify",
+  "resource": "interactiveFrame",
+  "values": {
+    "dirty": true
+  }
+}
+```
+
+Receive:
+```json
+{
+  "success": true
+}
+```
+
+#### Example: interactiveFrame notify snapshot image is available
+
+Notifies CODAP that a snapshot of the plugin's state is available, and passes 
+that image. Image is expected to be a base64 data url with content type image/png or image/gif.
+
+Send:
+```json
+{
+  "action": "notify",
+  "resource": "interactiveFrame",
+  "values": {
+    "image": "data:image/png;base64,alksdfjaslkdjf=="
+  }
 }
 ```
 
@@ -2312,8 +2338,10 @@ Receive:
 
 ### LogMessages
 
-Tells CODAP to stream a given string.
-
+Tells CODAP to log a message to CODAP's Log Server.
+As a side effect, notifies CODAP that the plugin's state has changed in a 
+material way, and CODAP should consider this state to be "dirty". If autosave
+is enabled for CODAP this will trigger document save activity.
 
 **Supported Operations**: notify
 
