@@ -1,3 +1,64 @@
+# Build 0421
+
+CODAP build 0421 was completed on Monday, December 18, 2017 and released on 
+December 21.
+It can be found here:
+http://codap.concord.org/releases/build_0421.
+It includes the following additions or changes to
+the codeline since Build 0417.
+
+features...
+* [138942161](http://www.pivotaltracker.com/projects/1055240/stories/138942161) DI Plugin should be able to signal CODAP its state is changed.
+* [151932117](http://www.pivotaltracker.com/projects/1055240/stories/151932117) Y2Attribute should be assignable through the Plugin API.
+* [151932152](http://www.pivotaltracker.com/projects/1055240/stories/151932152) Ability to assign multiple attributes to a graph y-axis through Plugin API.
+* [152245941](http://www.pivotaltracker.com/projects/1055240/stories/152245941) Delete and Destroy Data set should be removed from the case table trash can, and placed next to the table name in the table menu.
+* [152494531](http://www.pivotaltracker.com/projects/1055240/stories/152494531) Ability to save draw tool image through CFM.
+* [153261169](http://www.pivotaltracker.com/projects/1055240/stories/153261169) Onboarding plugin has a step for adding a second attribute to a graph.
+* [153643270](http://www.pivotaltracker.com/projects/1055240/stories/153643270) Plugin api -- get/interactiveFrame should report run-remote-endpoint id.
+
+bugs...
+* [135450761](http://www.pivotaltracker.com/projects/1055240/stories/135450761) Undo of delete data interactive does not restore its previous state.
+* [136991167](http://www.pivotaltracker.com/projects/1055240/stories/136991167) Long function descriptions offset the information (i) icon.
+* [146901385](http://www.pivotaltracker.com/projects/1055240/stories/146901385) Unable to close dialogue window in Getting Started With CODAP Example Document.
+* [151069492](http://www.pivotaltracker.com/projects/1055240/stories/151069492) Cases do not appear in graph after \"Delete Cases\" undo.
+* [151830302](http://www.pivotaltracker.com/projects/1055240/stories/151830302) Graph snapshot shows both choropleth and categorical legends.
+* [151862648](http://www.pivotaltracker.com/projects/1055240/stories/151862648) Sometimes the animation doesn't complete when dragging categorical attributes around in the axis.
+* [152528447](http://www.pivotaltracker.com/projects/1055240/stories/152528447) It is currently not possible to create a global value with an initial value of zero.
+* [152690165](http://www.pivotaltracker.com/projects/1055240/stories/152690165) Guide Title not saving.
+* [152690456](http://www.pivotaltracker.com/projects/1055240/stories/152690456) Guide: changing the URL does not have immediate effect.
+* [152734594](http://www.pivotaltracker.com/projects/1055240/stories/152734594) Formula editor formula menu - the arrows are on the left side instead of left.
+* [152985401](http://www.pivotaltracker.com/projects/1055240/stories/152985401) Sorting cases should recompute formulas with prev()/next().
+* [153073332](http://www.pivotaltracker.com/projects/1055240/stories/153073332) Points in map disappear when map is moved and longitudes are greater than 180.
+* [153189694](http://www.pivotaltracker.com/projects/1055240/stories/153189694) Sampler plugin does not dirty the document when state has changed.
+* [153189733](http://www.pivotaltracker.com/projects/1055240/stories/153189733) Draw Tool does not dirty the document when state has changed.
+* [153224625](http://www.pivotaltracker.com/projects/1055240/stories/153224625) Minimized plugins not minimized on restore.
+* [153231516](http://www.pivotaltracker.com/projects/1055240/stories/153231516) Plugin API when getting a graph or map should return the names of the assigned attributes.
+* [153324808](http://www.pivotaltracker.com/projects/1055240/stories/153324808) Line equations are difficult to read.
+* [153325742](http://www.pivotaltracker.com/projects/1055240/stories/153325742) Plugin cannot change location of component through API.
+* [153370005](http://www.pivotaltracker.com/projects/1055240/stories/153370005) Dg-text-measurer positioning interferes with embedded CODAP.
+* [153381621](http://www.pivotaltracker.com/projects/1055240/stories/153381621) Political Regimes sample document opens with a TypeError.
+* [153410804](http://www.pivotaltracker.com/projects/1055240/stories/153410804) Draw tool size is not restored on open.
+* [153412472](http://www.pivotaltracker.com/projects/1055240/stories/153412472) Sage and RampGame state saving fails.
+* [153429300](http://www.pivotaltracker.com/projects/1055240/stories/153429300) Hurricanes sample document crashes CODAP.
+* [153686730](http://www.pivotaltracker.com/projects/1055240/stories/153686730) Clicking on legend title gets a javascript exception.
+
+
+# Build 0415
+
+CODAP build 0413 was completed on Tuesday, November 21, 2017 and released on 
+November 27.
+It can be found here:
+http://codap.concord.org/releases/build_0415.
+It includes the following additions or changes to
+the codeline since Build 0413.
+
+bugs...
+* [151888683](http://www.pivotaltracker.com/projects/1055240/stories/151888683) Attribute move drops attribute in random columns.
+* [152731856](http://www.pivotaltracker.com/projects/1055240/stories/152731856) Crash when StarLogo is streaming data to CODAP and you close the case table.
+* [152741220](http://www.pivotaltracker.com/projects/1055240/stories/152741220) CODAP embedded in ZiSci shows an offset in dragging movable point or marquee.
+* [152949179](http://www.pivotaltracker.com/projects/1055240/stories/152949179) When parent toggles are showing, they significantly slow down everything in CODAP.
+* [152731803](http://www.pivotaltracker.com/projects/1055240/stories/152731803) When an attribute is semi-quantitative, don't display the numeric value in the data tip.
+
 # Build 0413
 
 CODAP build 0413 was completed on Wednesday, November 8, 2017 and released November 9.
@@ -78,7 +139,7 @@ CODAP build 0410 was completed on Tuesday, October 17, 2017.
 It can be found here:
 http://codap.concord.org/releases/build_0410.
 It includes the following additions or changes to
-the code line since Build 0409.
+the codeline since Build 0409.
 
 bugs...
 * [151687858](http://www.pivotaltracker.com/projects/1055240/stories/151687858) Sampler plugin does not come up on second open
@@ -97,7 +158,7 @@ CODAP build 0409 was completed on Monday, October 12, 2017.
 It can be found here:
 http://codap.concord.org/releases/build_0409.
 It includes the following additions or changes to
-the code line since Build 0407.
+the codeline since Build 0407.
 
 features...
 * [151493445](http://www.pivotaltracker.com/projects/1055240/stories/151493445) CODAP should log any session information that it knows about.
@@ -122,7 +183,7 @@ CODAP build 0407 was completed on Tuesday, October 2, 2017 and released October 
 It can be found here:
 http://codap.concord.org/releases/build_0407.
 It includes the following additions or changes to
-the code line since Build 0401.
+the codeline since Build 0401.
 
 bugs...
 * [149040049](http://www.pivotaltracker.com/projects/1055240/stories/149040049) Having both Parent Visibility Toggle and plot value on creates a gap between  the plot value and the plot area
@@ -136,7 +197,7 @@ CODAP build 0401 was completed on Monday, September 25, 2017.
 It can be found here:
 http://codap.concord.org/releases/build_0401.
 It includes the following additions or changes to
-the code line since Build 0400.
+the codeline since Build 0400.
 
 bugs...
 * [115291543](http://www.pivotaltracker.com/projects/1055240/stories/115291543) Attributes added when you click on an axis do not stick when there are two data context.
@@ -152,7 +213,7 @@ on that day.
 It can be found here:
 http://codap.concord.org/releases/build_0400.
 It includes the following additions or changes to
-the code line since Build 0399.
+the codeline since Build 0399.
 
 bugs...
 * [115291543](http://www.pivotaltracker.com/projects/1055240/stories/115291543) Attributes added when you click on an axis do not stick when there are two data context.
@@ -172,7 +233,7 @@ It includes localization of the CODAP user interface in
 [Turkish](https://codap.concord.org/releases/latest/static/dg/tr/cert/index.html) and 
 [Hebrew](https://codap.concord.org/releases/latest/static/dg/he/cert/index.html) and updates of the Chinese localization.
 It also, includes the following additions or changes to
-the code line since Build 0397.
+the codeline since Build 0397.
 
 features...
 * [144324015](http://www.pivotaltracker.com/projects/1055240/stories/144324015) CODAP can be instantiated in base page with minimal page modification.
@@ -205,7 +266,7 @@ on August 21.
 It can be found here:
 http://codap.concord.org/releases/build_0397.
 It includes the following additions or changes to
-the code line since Build 0396.
+the codeline since Build 0396.
 
 features...
 * [149860615](http://www.pivotaltracker.com/projects/1055240/stories/149860615) When dragging an attribute in the case table, the restructuring affordances should only appear when the mouse is in the header row.
@@ -238,7 +299,7 @@ on August 7.
 It can be found here:
 http://codap.concord.org/releases/build_0396.
 It includes the following additions or changes to
-the code line since Build 0395.
+the codeline since Build 0395.
 
 features...
 * [144734467](http://www.pivotaltracker.com/projects/1055240/stories/144734467) Embedded mode can be invoked without query parameter and hash tag.
@@ -258,7 +319,7 @@ on the same day.
 It can be found here:
 http://codap.concord.org/releases/build_0395.
 It includes the following additions or changes to
-the code line since Build 0392.
+the codeline since Build 0392.
 
 features...
 * [98654816](http://www.pivotaltracker.com/projects/1055240/stories/98654816) Be able to sort data in a column in the case table
@@ -303,7 +364,7 @@ on June 29.
 It can be found here:
 http://codap.concord.org/releases/build_0392.
 It includes the following additions or changes to
-the code line since Build 0388.
+the codeline since Build 0388.
 
 features...
 * [128690431](http://www.pivotaltracker.com/projects/1055240/stories/128690431) Creating an attribute with date/Time formula with parameters shows up blank and needs to show an error.
@@ -354,7 +415,7 @@ on May 30.
 It can be found here:
 http://codap.concord.org/releases/build_0388.
 It includes the following additions or changes to
-the code line since Build 0387.
+the codeline since Build 0387.
 
 features...
 * [144323531](http://www.pivotaltracker.com/projects/1055240/stories/144323531) Can open a CODAP document in a shared page in embedded mode and execute normal component level functions
@@ -389,7 +450,7 @@ on May 15.
 It can be found here:
 http://codap.concord.org/releases/build_0387.
 It includes the following additions or changes to
-the code line since Build 0386.
+the codeline since Build 0386.
 
 features...
 
@@ -424,7 +485,7 @@ on April 28.
 It can be found here:
 http://codap.concord.org/releases/build_0386.
 It includes the following additions or changes to
-the code line since Build 0385.
+the codeline since Build 0385.
 
 bugs...
 * [104674350](http://www.pivotaltracker.com/projects/1055240/stories/104674350) Data interactive window title not correct in certain circumstances
@@ -443,7 +504,7 @@ on April 21.
 It can be found here:
 http://codap.concord.org/releases/build_0385.
 It includes the following additions or changes to
-the code line since Build 0383.
+the codeline since Build 0383.
 
 features...
 * [132114817](http://www.pivotaltracker.com/projects/1055240/stories/132114817) Slider can be set to display multiples of specified value and specify a max repetitions per second
@@ -476,7 +537,7 @@ on April 18.
 It can be found here:
 http://codap.concord.org/releases/build_0383.
 It includes the following additions or changes to
-the code line since Build 0381.
+the codeline since Build 0381.
 
 features...
 * [116711239](http://www.pivotaltracker.com/projects/1055240/stories/116711239) In CFM the CODAP logo has a light background, and the entry dialog that appears immediately afterward has a solid gray background. CFM should not take control of the background but leave in place what CODAP puts there.
@@ -516,7 +577,7 @@ on April 4.
 It can be found here:
 http://codap.concord.org/releases/build_0381.
 It includes the following additions or changes to
-the code line since Build 0380.
+the codeline since Build 0380.
 
 features...
 * [142723861](http://www.pivotaltracker.com/projects/1055240/stories/142723861) Changing slider name changes slider component title
@@ -542,7 +603,7 @@ on March 21.
 It can be found here:
 http://codap.concord.org/releases/build_0380.
 It includes the following additions or changes to
-the code line since Build 0378.
+the codeline since Build 0378.
 
 features...
 * [116063683](http://www.pivotaltracker.com/projects/1055240/stories/116063683) Better pluralization for derived table titles
@@ -581,7 +642,7 @@ http://codap.concord.org/releases/build_0378.
 Notably, this interval includes many additions to the Sampler plugin, the 
 development cycle for which is not directly tied to the CODAP release cycle.
 It includes the following additions or changes to
-the code line since Build 0377.
+the codeline since Build 0377.
 
 features...
 * [138757847](http://www.pivotaltracker.com/projects/1055240/stories/138757847) With Sampler plugin user can choose to sample cases from a collection
@@ -617,7 +678,7 @@ http://codap.concord.org/releases/build_0377.
 Notably, this interval includes many additions to the Sampler plugin, the 
 development cycle for which is not directly tied to the CODAP release cycle.
 It includes the following additions or changes to
-the code line since Build 0375.
+the codeline since Build 0375.
 
 features...
 * Sampler Features
@@ -662,7 +723,7 @@ on February 15.
 It can be found here:
 http://codap.concord.org/releases/build_0375.
 It includes the following additions or changes to
-the code line since Build 0372.
+the codeline since Build 0372.
 
 features...
 * [123902951](http://www.pivotaltracker.com/projects/1055240/stories/123902951) Provide full component creation support in New DI API
@@ -684,7 +745,7 @@ February 6.
 It can be found here:
 http://codap.concord.org/releases/build_0372.
 It includes the following additions or changes to
-the code line since Build 0371:
+the codeline since Build 0371:
 
 features...
 * [89316620](http://www.pivotaltracker.com/projects/1055240/stories/89316620) Add ability to delete data-set
@@ -704,7 +765,7 @@ January 20.
 It can be found here:
 http://codap.concord.org/releases/build_0371.
 It includes the following additions or changes to
-the code line since Build 0370:
+the codeline since Build 0370:
 
 features...
 * [114266699](http://www.pivotaltracker.com/projects/1055240/stories/114266699) Detect whether a csv file is actually comma delimited, or semi-colon delimited with commas for decimal points as is the case for files created according to European conventions.
@@ -755,7 +816,7 @@ January 9.
 It can be found here:
 http://codap.concord.org/releases/build_0370.
 It includes the following additions or changes to
-the code line since Build 0369:
+the codeline since Build 0369:
 
 features...
 * [131474881](http://www.pivotaltracker.com/projects/1055240/stories/131474881) CODAP should show a moveable shaded region with counts and percentages
@@ -780,7 +841,7 @@ December 20.
 It can be found here:
 http://codap.concord.org/releases/build_0369.
 It includes the following additions or changes to
-the code line since Build 0368:
+the codeline since Build 0368:
 
 features...
 * [129723837](http://www.pivotaltracker.com/projects/1055240/stories/129723837) The formula editor type ahead is positioned so that the first suggestion appears in the typing stream and alternate suggestions appear immediately below.
@@ -817,7 +878,7 @@ CODAP build 0368 was completed Wednesday, December 7, 2016 and released on Decem
 It can be found here:
 http://codap.concord.org/releases/build_0368.
 It includes the following additions or changes to
-the code line since Build 0366:
+the codeline since Build 0366:
 
 features...
 
@@ -863,7 +924,7 @@ CODAP build 0366 was completed Friday, December 2, 2016 and released December 6.
 It can be found here:
 http://codap.concord.org/releases/build_0366.
 It includes the following additions or changes to
-the code line since Build 0364:
+the codeline since Build 0364:
 
 features...
 * [104015478](http://www.pivotaltracker.com/projects/1055240/stories/104015478) Date time axis should display data in chronological order
@@ -904,7 +965,7 @@ same day.
 It can be found here:
 http://codap.concord.org/releases/build_0364.
 It includes the following additions or changes to
-the code line since Build 0361:
+the codeline since Build 0361:
 
 features...
 * [113933515](http://www.pivotaltracker.com/projects/1055240/stories/113933515) Remove Submit Feedback from Help menu
@@ -947,7 +1008,7 @@ November 10, 2016.
 It can be found here:
 http://codap.concord.org/releases/build_0361.
 It includes the following additions or changes to
-the code line since Build 0360:
+the codeline since Build 0360:
 
 features...
 * [119751565](http://www.pivotaltracker.com/projects/1055240/stories/119751565) Reconsider icon for Help window in Tile list.  Currently showing the webview icon.
@@ -985,7 +1046,7 @@ November 1, 2016.
 It can be found here:
 http://codap.concord.org/releases/build_0360.
 It includes the following additions or changes to
-the code line since Build 0358:
+the codeline since Build 0358:
 
 features...
 * [121002277](http://www.pivotaltracker.com/projects/1055240/stories/121002277) CODAP/CFM should support anonymous saving with 'runAsGuest' parameter
@@ -1026,7 +1087,7 @@ October 20, 2016.
 It can be found here:
 http://codap.concord.org/releases/build_0358.
 It includes the following additions or changes to
-the code line since Build 0357:
+the codeline since Build 0357:
 
 features...
 * [131474457](http://www.pivotaltracker.com/projects/1055240/stories/131474457) CODAP should display a least squares regression
@@ -1044,7 +1105,7 @@ It can be found here:
 http://codap.concord.org/releases/build_0357.
 The main work included in this build supports Version 2 of the Document Server API.
 It includes the following additions or changes to
-the code line since Build 0354:
+the codeline since Build 0354:
 
 features...
 * [128108423](http://www.pivotaltracker.com/projects/1055240/stories/128108423) (DocStore V2) Make new CFM provider for version 2 document store API.
@@ -1108,7 +1169,7 @@ CODAP build 0354 was completed Friday, September 16, 2016.
 It can be found here:
 http://codap.concord.org/releases/build_0354.
 It includes the following additions or changes to
-the code line since Build 0352:
+the codeline since Build 0352:
 
 features...
 * [112536807](http://www.pivotaltracker.com/projects/1055240/stories/112536807) Each application should use a custom extension for its files rather than .json
@@ -1136,7 +1197,7 @@ CODAP build 0352 was completed Wednesday, September 7, 2016.
 It can be found here:
 http://codap.concord.org/releases/build_0352.
 It includes the following additions or changes to 
-the code line since Build 0348:
+the codeline since Build 0348:
 
 features...
 * [118405203](http://www.pivotaltracker.com/projects/1055240/stories/118405203) Have a way where numbers with commas are translated to correct numerical values (in both  table and graph.)
@@ -1168,7 +1229,7 @@ CODAP build 0348 was completed Friday, August 12, 2016.
 It can be found here:
 http://codap.concord.org/releases/build_0348.
 It includes the following additions or changes to 
-the code line since Build 0347:
+the codeline since Build 0347:
 
 features...
 * [80423052](http://www.pivotaltracker.com/projects/1055240/stories/80423052) When you refresh the browser page, the currently opened document should reappear. (Current behavior is to go back to the state when CODAP was first opened.)
@@ -1223,7 +1284,7 @@ CODAP build 0347 was completed Thursday, July 28, 2016.
 It can be found here:
 http://codap.concord.org/releases/build_0347.
 It includes the following additions or changes to 
-the code line since Build 0344:
+the codeline since Build 0344:
 
 features...
 * [123463341](http://www.pivotaltracker.com/projects/1055240/stories/123463341) Default a numeric legend to five colors, each of which covers a quintile of the distribution.
@@ -1253,7 +1314,7 @@ CODAP build 0344 was completed Thursday, July 21, 2016.
 It can be found here:
 http://codap.concord.org/releases/build_0344.
 It includes the following additions or changes to 
-the code line since Build 0342:
+the codeline since Build 0342:
 
 features...
 * [116480131](http://www.pivotaltracker.com/projects/1055240/stories/116480131) Table & graph selection colors should be consistent
@@ -1284,7 +1345,7 @@ CODAP build 0342 was completed Thursday, July 7, 2016.
 It can be found here:
 http://codap.concord.org/releases/build_0342.
 It includes the following additions or changes to 
-the code line since Build 0340:
+the codeline since Build 0340:
 
 features...
 * [89121934](http://www.pivotaltracker.com/projects/1055240/stories/89121934) Session time out from document server should automatically come up with a screen that says you have been signed out.
@@ -1329,7 +1390,7 @@ Mainly, this build includes support for the new Data Interactive API
 ([#115345953](https://www.pivotaltracker.com/story/show/115345953)). The 
 Games API remains functional and all existing Data Interactives should be 
 unaffected. In addition, it includes the following additions or changes to 
-the code line since Build 0332:
+the codeline since Build 0332:
 
 features...
 * [116480131](https://www.pivotaltracker.com/story/show/116480131) Table & graph selection colors should be consistent
@@ -1349,7 +1410,7 @@ bugs...
 CODAP build 0338 was completed Friday, June 10, 2016.
 It can be found here:
 http://codap.concord.org/releases/build_0338.
-It includes the following additions or changes to the code line since Build 
+It includes the following additions or changes to the codeline since Build 
 0336:
 
 features...
@@ -1372,7 +1433,7 @@ bugs...
 CODAP build 0336 was completed Friday, June 3, 2016.
 It can be found here:
 http://codap.concord.org/releases/build_0336.
-It includes the following additions or changes to the code line since Build 
+It includes the following additions or changes to the codeline since Build 
 0335:
 
 features...
@@ -1419,7 +1480,7 @@ CODAP build 0334 was completed Friday, May 20, 2016.
 It can be found here:
 http://codap.concord.org/releases/build_0334.
 The sole purpose of this build was to enable logging.
-It includes the following additions or changes to the code line since Build 
+It includes the following additions or changes to the codeline since Build 
 0333:
 
 bugs...
@@ -1430,7 +1491,7 @@ bugs...
 CODAP build 0333 was completed Tuesday, May 17, 2016.
 It can be found here:
 http://codap.concord.org/releases/build_0333.
-It includes the following additions or changes to the code line since Build 
+It includes the following additions or changes to the codeline since Build 
 0332:
 
 features...
@@ -1459,7 +1520,7 @@ CODAP build 0332 was completed Friday, April 22, 2016.
 It can be found here:
 http://codap.concord.org/releases/build_0332.
 It includes the following
-additions or changes to the code line since Build 0331:
+additions or changes to the codeline since Build 0331:
 
 features...
 
@@ -1499,7 +1560,7 @@ CODAP build 0331 was completed Monday, March 21, 2016.
 It can be found here:
 http://codap.concord.org/releases/build_0331.
 It includes the following
-additions or changes to the code line since Build 0330:
+additions or changes to the codeline since Build 0330:
 
 features...
 * [107436996](http://www.pivotaltracker.com/projects/1055240/stories/107436996) Collapsing the children of a case should collapse all descendants as well and remove the +/- control. Opening the collapsed children should be such that you can expand those children. 
@@ -1526,7 +1587,7 @@ CODAP build 0330 was completed Tuesday, March 8, 2016.
 It can be found here:
 http://codap.concord.org/releases/build_0330.
 It includes the following
-additions or changes to the code line since Build 0329:
+additions or changes to the codeline since Build 0329:
 
 features:
 * Support for qualitative data
@@ -1564,7 +1625,7 @@ CODAP build 0329 was completed Monday, February 9, 2016.
 It can be found here:
 http://codap.concord.org/releases/build_0329.
 It includes the following
-additions or changes to the code line since Build 0326:
+additions or changes to the codeline since Build 0326:
 
 features...
 * [88629224](http://www.pivotaltracker.com/projects/1055240/stories/88629224) Graph gear menu should be disabled until points have been graphed.
@@ -1598,7 +1659,7 @@ CODAP build 0326 was completed Wednesday, January 13, 2016.
 It can be found here:
 http://codap.concord.org/releases/build_0326.
 It includes the following
-additions or changes to the code line since Build 0324:
+additions or changes to the codeline since Build 0324:
 
 Features:
 * [110594718] Ability to rename all attributes through case table column header menu
@@ -1632,7 +1693,7 @@ CODAP build 0324 was completed Friday, December 14, 2015.
 It can be found here:
 http://codap.concord.org/releases/build_0324.
 It includes the following
-additions or changes to the code line since Build 0322:
+additions or changes to the codeline since Build 0322:
 
 Features:
 * [106032276] When user selects a tile from tile list and tile is not visible in the screen, scroll to make tile visible.
@@ -1657,7 +1718,7 @@ CODAP build 0322 was completed Friday, December 4, 2015.
 It can be found here:
 http://codap.concord.org/releases/build_0322. It includes
 the following
-additions or changes to the code line since Build 0321:
+additions or changes to the codeline since Build 0321:
 
 Features:
 * [108987616] Remove right-hand drop zone from case table
@@ -1688,7 +1749,7 @@ resized
 CODAP build 0321 was completed Thursday, November 26, 2015.
 It can be found here:
 http://codap.concord.org/releases/build_0321. It includes the following
-additions or changes to the code line since Build 0316:
+additions or changes to the codeline since Build 0316:
 
 Features:
 * This build includes initial support for flexible grouping. Case tables can
@@ -1783,7 +1844,7 @@ Bugs:
 
 CODAP build 0316 was completed Friday, October 23, 2015. It can be found here:
 http://codap.concord.org/releases/build_0316. It includes the following
-additions or changes to the code line since Build 0313:
+additions or changes to the codeline since Build 0313:
 
 Features:
 * Undo/Redo is enabled by default. Most user significant actions can be
@@ -1816,7 +1877,7 @@ Bugs:
 
 CODAP build 0313 was completed Thursday, October 15, 2015. It can be found here:
 http://codap.concord.org/releases/build_0313. It includes the following
-additions or changes to the code line since Build 0312:
+additions or changes to the codeline since Build 0312:
 
 Features:
 * [104032600] Provide an option to turn off the data tips that appear when hovering over points.
@@ -1831,7 +1892,7 @@ Bugs:
 
 CODAP build 0312 was completed Tuesday, October 6, 2015. It can be found here:
 http://codap.concord.org/releases/build_0312. It includes the following
-additions or changes to the code line since Build 0309:
+additions or changes to the codeline since Build 0309:
 
 Features:
 * Principally, this release includes the new, more modern, skin. Fonts, icons, and colors have all been changed. Global-level operations have been rationalized and grouped thematically. Component-level gear menus are exposed in a new inspector panel.
@@ -1850,7 +1911,7 @@ Features:
 
 CODAP build 0309 was completed Thursday, September 25, 2015. It can be found here:
 http://codap.concord.org/releases/build_0309. It includes the following
-additions or changes to the code line since Build 0305:
+additions or changes to the codeline since Build 0305:
 
 Features:
 * [81150492] When connected to document server, as soon as you have a new document, it should be saved.
@@ -1877,7 +1938,7 @@ Bugs:
 
 CODAP build 0305 was completed Thursday, August 20, 2015. It can be found here:
 http://codap.concord.org/releases/build_0305. It includes the following
-additions or changes to the code line since Build 0304:
+additions or changes to the codeline since Build 0304:
 
 Bug Fixes
 * [87620592] Somehow recovering old document server session when trying to back out of logging in.
@@ -1896,7 +1957,7 @@ Bug Fixes
 
 CODAP build 0304 was completed Wednesday, August 5, 2015. It can be found here:
 http://codap.concord.org/releases/build_0304. It includes the following
-additions or changes to the code line since Build 0302:
+additions or changes to the codeline since Build 0302:
 
 Bug Fixes:
 * [73430686] Movable line mouse cursor does not change in IE
@@ -1912,7 +1973,7 @@ Bug Fixes:
 
 CODAP build 0302 was completed Thursday, July 23, 2015. It can be found here:
 http://codap.concord.org/releases/build_0302. It includes the following
-additions or changes to the code line since Build 0301:
+additions or changes to the codeline since Build 0301:
 
 Bug Fixes:
 * [98322092] Gradient legends do not show up in snapshots
@@ -1925,7 +1986,7 @@ Bug Fixes:
 
 CODAP build 0301 was completed Friday, July 17, 2015. It can be found here:
 http://codap.concord.org/releases/build_0301. It includes the following
-additions or changes to the code line since Build 0300:
+additions or changes to the codeline since Build 0300:
 
 Bug Fixes:
 * [96902504] When a graph is showing non-numeric data, the Hide Selected and Hide Unselected Cases options do not hide the correct data
@@ -1939,7 +2000,7 @@ Bug Fixes:
 
 CODAP build 0300 was completed Friday, July 10, 2015. It can be found here:
 http://codap.concord.org/releases/build_0300. It includes the following
-additions or changes to the code line since Build 0298:
+additions or changes to the codeline since Build 0298:
 
 This release includes a partial implementation of Undo/Redo. To avoid confusion,
 the feature is disabled by default. It can be enabled by appending the
@@ -1991,7 +2052,7 @@ Bug Fixes:
 
 CODAP build 0298 was completed Thursday, June 11, 2015. It can be found here:
 http://codap.concord.org/releases/build_0298. It includes the following
-additions or changes to the code line since Build 0296:
+additions or changes to the codeline since Build 0296:
 
 Features:
 * [96097214] CODAP should have a way to "screen capture" a component tile that can be exported as png or JPEG
@@ -2011,7 +2072,7 @@ Bug Fixes:
 
 CODAP build 0296 was completed Wednesday, June 3, 2015. It can be found here:
 http://codap.concord.org/releases/build_0296. It includes the following
-additions or changes to the code line since Build 0295:
+additions or changes to the codeline since Build 0295:
 
 Features:
 *  [89568890] When user chooses File/Close, present confirmation dialog box if there have been unsaved changes.
@@ -2045,7 +2106,7 @@ Test:
 
 CODAP build 0295 was completed Wednesday, May 20, 2015. It can be found here:
 http://codap.concord.org/releases/build_0295. It includes the following
-additions or changes to the code line since Build 0294:
+additions or changes to the codeline since Build 0294:
 
 Bug Fixes:
 * [93849168] User entry dialog box comes up even while CODAP is trying to load a saved document.
@@ -2058,7 +2119,7 @@ Optimizations:
 
 CODAP build 0294 was completed Wednesday, May 13, 2015. It can be found here:
 http://codap.concord.org/releases/build_0294. It includes the following
-additions or changes to the code line since Build 0293:
+additions or changes to the codeline since Build 0293:
 
 Features:
 * [94464126] Case Table scrolls to expose selected objects.
@@ -2085,7 +2146,7 @@ were present.
 
 CODAP build 0293 was completed Tuesday, April 21. It can be found here:
 http://codap.concord.org/releases/build_0293. It includes the following
-additions or changes to the code line since Build 0292:
+additions or changes to the codeline since Build 0292:
 
 Bug fixes:
 * [92247588]     Deleting hidden cases breaks maps and graphs.
@@ -2101,7 +2162,7 @@ Bug fixes:
 
 CODAP build 0292 was completed Thursday, April 9. It can be found here:
 http://codap.concord.org/releases/build_0292. It includes the following
-additions or changes to the code line since Build 0286:
+additions or changes to the codeline since Build 0286:
 
 * *Feature* Second vertical axis. For numeric graphs you can drag an attribute
 to create a new axis on the right side, the range of which is independent of the
@@ -2121,7 +2182,7 @@ and support storage plugins.
 
 CODAP build 0286 was completed Monday, March 2. It can be found here:
 http://codap.concord.org/releases/build_0286. It includes the following
-additions or changes to the code line since Build 0280:
+additions or changes to the codeline since Build 0280:
 
 * *Feature* Multiple Data Contexts and Data Interactives: CODAP had been
 restricted to a single one- or two-level data hierarchy and to a single Data
@@ -2175,7 +2236,7 @@ Document Server, including
 
 Build 0280 was completed Tuesday, January 27. It can be found here:
 http://codap.concord.org/releases/build_0280. It includes the following
-additions or changes to the code line since Build 0279:
+additions or changes to the codeline since Build 0279:
 
 * *Feature* Native CODAP form for users to provide feedback and report bugs.
 * *Bug Fix* Graph, Map, and Table buttons were active during document load. Deactivate to prevent broken components. [PT 83354032](https://www.pivotaltracker.com/story/show/83354032)
@@ -2186,7 +2247,7 @@ additions or changes to the code line since Build 0279:
 
 Build 0279 was completed Wednesday, January 7. It can be found here:
 http://codap.concord.org/releases/build_0279. It includes the following
-additions or changes to the code line since Build 0277:
+additions or changes to the codeline since Build 0277:
 
 * *Feature* Various enhancements to improve handling of autosave.
   * Transfers to and from the document server are compressed.
@@ -2211,7 +2272,7 @@ authorization and omit login page.[PT
 
 Build 0277 was completed Friday, December 19. It can be found here:
 http://codap.concord.org/releases/build_0277. It includes the following
-additions or changes to the code line since Build 0276:
+additions or changes to the codeline since Build 0276:
 
 * *Bug Fix* It is now possible to specify http or https links in the Guide
 authoring dialog. [PT 84773846](https://www.pivotaltracker.com/story/show/84773846)
@@ -2220,7 +2281,7 @@ authoring dialog. [PT 84773846](https://www.pivotaltracker.com/story/show/847738
 
 Build 0276 was completed Monday, December 15. It can be found here:
 http://codap.concord.org/releases/build_0276. It includes the following
-additions or changes to the code line since Build 0274:
+additions or changes to the codeline since Build 0274:
 
 * *Feature* Drag and drop to import CODAP Documents: Drag a document from the
 file system to the CODAP work area to open the document. [PT
@@ -2250,7 +2311,7 @@ column to parent table now comes before add column to child table.
 
 Build 0274 was completed Thursday, December 4. It can be found here:
 http://codap.concord.org/releases/build_0274. It includes the following
-additions or changes to the code line since Build 0271:
+additions or changes to the codeline since Build 0271:
 
 * *Performance* Reformed and simplified how CODAP manages case data collections.
 [PT 80746938](https://www.pivotaltracker.com/story/show/80746938)
@@ -2275,7 +2336,7 @@ properly. [PT 79811988](https://www.pivotaltracker.com/story/show/79811988)
 
 Build 0271 was completed Wednesday, November 5. It can be found here:
 http://codap.concord.org/releases/build_0271. It includes the following
-additions or changes to the code line since Build 0270:
+additions or changes to the codeline since Build 0270:
 
 * *Feature*: Map Grids. Defines a grid overlay on a map. The grid cells are
 colored proportionally to the population of cases within. The size of grid cells
@@ -2288,7 +2349,7 @@ representing cases can be hidden or displayed.
 
 Build 0270 was completed Tuesday, October 21. It can be found here:
 http://codap.concord.org/releases/build_0270. It includes the following
-additions or changes to the code line since Build 0269:
+additions or changes to the codeline since Build 0269:
 
 * Revert [PT 80227482](https://www.pivotaltracker.com/story/show/80227482). It
 was found that this optimization caused saved documents to omit some components.
@@ -2302,7 +2363,7 @@ DG.query. [PT 80867286](https://www.pivotaltracker.com/story/show/80867286)
 
 Build 0269 was completed Wednesday, October 9. It can be found here:
 http://codap.concord.org/releases/build_0269. It includes the following
-additions or changes to the code line since Build 0265:
+additions or changes to the codeline since Build 0265:
 
 * *Pull Request*: Merge work from wip-autosave. This is a batch of changes
 including support for auto-save and improved integration between CODAP, and
@@ -2335,7 +2396,7 @@ the auto-save changes.
 
 # Build 0265
 
-Build 0265 was completed Wednesday, September 10. It can be found here: http://codap.concord.org/releases/build_0265. It includes the following additions or changes to the code line since Build 0261:
+Build 0265 was completed Wednesday, September 10. It can be found here: http://codap.concord.org/releases/build_0265. It includes the following additions or changes to the codeline since Build 0261:
 
 * *Data Interactives API*: Add ability to reset data collections [PT 74726740](https://www.pivotaltracker.com/story/show/74726740)
 * *Usability*: Delay appearance of data tips over map areas [PT 75753028](https://www.pivotaltracker.com/story/show/75753028)
@@ -2345,7 +2406,7 @@ Build 0265 was completed Wednesday, September 10. It can be found here: http://c
 
 # Build 0261
 
-Build 0261 was completed Wednesday, August 27. It can be found here: http://codap.concord.org/releases/build_0261. It includes the following additions or changes to the code line since Build 0259:
+Build 0261 was completed Wednesday, August 27. It can be found here: http://codap.concord.org/releases/build_0261. It includes the following additions or changes to the codeline since Build 0259:
 
 * *Usability*: Enlarged the initial map size. [PT 77589472](https://www.pivotaltracker.com/story/show/77589472)
 * *Usability*: Support multiple selectable map backgrounds [PT 77589672](https://www.pivotaltracker.com/story/show/77589672)
@@ -2356,7 +2417,7 @@ Build 0261 was completed Wednesday, August 27. It can be found here: http://coda
 
 # Build 0259
 
-Build 0259 was completed Wednesday August 20. It can be found here: http://codap.concord.org/releases/build_0259. It includes the following additions or changes to the code line since Build 0258:
+Build 0259 was completed Wednesday August 20. It can be found here: http://codap.concord.org/releases/build_0259. It includes the following additions or changes to the codeline since Build 0258:
 
 * *Usability*: Improved tool tips: they now disappear when mouse is out of area.[PT 74788562](https://www.pivotaltracker.com/story/show/74788562)
 * *Bug fix*: Maps: When you'd added an attribute you couldn't remove it. [PT 74886372](https://www.pivotaltracker.com/story/show/74886372)
@@ -2367,7 +2428,7 @@ Build 0259 was completed Wednesday August 20. It can be found here: http://codap
 
 # Build 0258
 
-Build 0258 was completed Wednesday August 13. It can be found here: http://codap.concord.org/releases/build_0258. It includes the following additions or changes to the code line since Build 0256:
+Build 0258 was completed Wednesday August 13. It can be found here: http://codap.concord.org/releases/build_0258. It includes the following additions or changes to the codeline since Build 0256:
 
 * Integration of changes that permit CODAP users to save and restore CODAP documents to the new document server.
 
@@ -2379,7 +2440,7 @@ Build 0258 was completed Wednesday August 13. It can be found here: http://codap
 
 # Build 0256
 
-Build 0256 was completed Wednesday July 30. It can be found here: http://codap.concord.org/releases/build_0256. It includes the following additions or changes to the code line since build_0254:
+Build 0256 was completed Wednesday July 30. It can be found here: http://codap.concord.org/releases/build_0256. It includes the following additions or changes to the codeline since build_0254:
 
 * Fix to Raphael Extensions library, raphaelExt.js. The methods, addClass and removeClass handled string operations improperly. [PT 74247542](https://www.pivotaltracker.com/story/show/74247542)
 
@@ -2393,7 +2454,7 @@ Build 0256 was completed Wednesday July 30. It can be found here: http://codap.c
 
 # Build 254
 
-Build 0254 was completed Wednesday July 23. It can be found here: http://codap.concord.org/releases/build_0254. It includes the following additions or changes to the code line since build_0253:
+Build 0254 was completed Wednesday July 23. It can be found here: http://codap.concord.org/releases/build_0254. It includes the following additions or changes to the codeline since build_0253:
 
 * Page title is no longer "Data Games". Now it is "CODAP - " and the name of the current activity. [PT #74730648](https://www.pivotaltracker.com/story/show/74730648)
 
@@ -2403,7 +2464,7 @@ Build 0254 was completed Wednesday July 23. It can be found here: http://codap.c
 
 # Build 253
 
-Build 0253 was completed Wednesday July 16. It can be found here: http://codap.concord.org/releases/build_0253. It includes the following additions or changes to the code line since build_0252:
+Build 0253 was completed Wednesday July 16. It can be found here: http://codap.concord.org/releases/build_0253. It includes the following additions or changes to the codeline since build_0252:
 
 * Remove references to Data Games. Replace with "CODAP". [PT #74730314](https://www.pivotaltracker.com/story/show/74730314) and [PT #74730648] (https://www.pivotaltracker.com/story/show/74730648)
 * Fix bug in graphs with Legends, cases with no value should be colored gray. [PT #74260978](https://www.pivotaltracker.com/story/show/74260978)
@@ -2413,7 +2474,7 @@ Build 0253 was completed Wednesday July 16. It can be found here: http://codap.c
 
 # Build 252
 
-Build 0252 was completed Tuesday July 8. It can be found here: http://codap.concord.org/releases/build_0252. It includes the following additions or changes to the code line since build_0248:
+Build 0252 was completed Tuesday July 8. It can be found here: http://codap.concord.org/releases/build_0252. It includes the following additions or changes to the codeline since build_0248:
 
 * Dependency on Protovis library removed. Fixes: [PT #58197034](https://www.pivotaltracker.com/story/show/58197034)
 * Enable import of CODAP document from file system. This replaces import from a selection string. Completes [PT #73842232](https://www.pivotaltracker.com/story/show/73842232)
