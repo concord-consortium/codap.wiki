@@ -1,3 +1,26 @@
+# Build 0422
+
+CODAP Build 0422 was completed on Wednesday, January 10, 2018 and released
+on January 12.
+It can be found here:
+http://codap.concord.org/releases/build_0422.
+It includes the following additions or changes to
+the codeline since Build 0421.
+
+features...
+* [153195470](http://www.pivotaltracker.com/projects/1055240/stories/153195470) Add to DrawTool the capability to drop image to form background.
+* [153454895](http://www.pivotaltracker.com/projects/1055240/stories/153454895) Add roller coasters to example documents that show up in the open file dialog box.
+
+bugs...
+* [152688865](http://www.pivotaltracker.com/projects/1055240/stories/152688865) TP-Sampler Collector: slow, if formula present in \"samples\" collection.
+* [153409435](http://www.pivotaltracker.com/projects/1055240/stories/153409435) Drawing tool 'undo' can remove image in copied document.
+* [153410455](http://www.pivotaltracker.com/projects/1055240/stories/153410455) \"Copy as Image\" in graph's camera icon should read \"Open in Draw Tool\".
+* [153864692](http://www.pivotaltracker.com/projects/1055240/stories/153864692) Closing web page component brings up error dialog box.
+* [153946744](http://www.pivotaltracker.com/projects/1055240/stories/153946744) ZiSci embedded mode offset problems.
+* [154040621](http://www.pivotaltracker.com/projects/1055240/stories/154040621) TP-Sampler crashes browser with high number of samples and at fastest speed.
+* [154063087](http://www.pivotaltracker.com/projects/1055240/stories/154063087) Disable Google Drive from insecure page.
+* [154112341](http://www.pivotaltracker.com/projects/1055240/stories/154112341) Dates should handle yyyy-mm-dd hh:mm.
+
 # Build 0421
 
 CODAP build 0421 was completed on Monday, December 18, 2017 and released on 
