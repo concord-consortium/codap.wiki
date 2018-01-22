@@ -1,3 +1,17 @@
+# Build 0424
+
+CODAP Build 0424 was completed on Wednesday, January 17, 2018 and released
+on January 22.
+It can be found here:
+http://codap.concord.org/releases/build_0424.
+It includes the following additions or changes to
+the codeline since Build 0422.
+
+bugs...
+* [154257354](http://www.pivotaltracker.com/projects/1055240/stories/154257354) Illegal characters in lat/long cause crash.
+* [154374892](http://www.pivotaltracker.com/projects/1055240/stories/154374892) CODAP fails to load in latest FF, Edge, and Safari 10.
+* [154419618](http://www.pivotaltracker.com/projects/1055240/stories/154419618) Change Google Drive Scope to maintain Google Drive App status.
+
 # Build 0422
 
 CODAP Build 0422 was completed on Wednesday, January 10, 2018 and released
