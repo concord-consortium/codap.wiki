@@ -1,3 +1,35 @@
+# Build 0426
+
+CODAP Build 0426 was completed on Tuesday, January 30, 2018 and released
+on that day.
+It can be found here:
+http://codap.concord.org/releases/build_0426.
+It includes the following additions or changes to
+the codeline since Build 0424.
+
+features...
+* [131475431](http://www.pivotaltracker.com/projects/1055240/stories/131475431) CODAP should handle bar graphs.
+* [145616955](http://www.pivotaltracker.com/projects/1055240/stories/145616955) Right justify numbers in a case table.
+* [147528097](http://www.pivotaltracker.com/projects/1055240/stories/147528097) Rearchitect the on boarding plugin to make use of the stream of log events rather than notifications.
+* [151920448](http://www.pivotaltracker.com/projects/1055240/stories/151920448) Categorical attribute in dot or bar chart legend automatically sorts the cases so that points are grouped.
+* [154456146](http://www.pivotaltracker.com/projects/1055240/stories/154456146) Splash screen should show from the moment a document is requested.
+* [154571127](http://www.pivotaltracker.com/projects/1055240/stories/154571127) Restore developer access to Google Drive.
+* [154653161](http://www.pivotaltracker.com/projects/1055240/stories/154653161) embeddedMode should, like componentMode, enable undo/redo in titlebars and prevent move/resize.
+
+bugs...
+* [153077042](http://www.pivotaltracker.com/projects/1055240/stories/153077042) Plugin specifies preventDataContextReorg false, but case table prevents reorg anyway.
+* [153456568](http://www.pivotaltracker.com/projects/1055240/stories/153456568) Splash screen should be configurable.
+* [153759283](http://www.pivotaltracker.com/projects/1055240/stories/153759283) Removing legend and y-axis causes Reload dialog to come up in Mammals doc.
+* [153962177](http://www.pivotaltracker.com/projects/1055240/stories/153962177) Onboarding plugin doesn't completely cover 2nd attribute task possibilities.
+* [153983245](http://www.pivotaltracker.com/projects/1055240/stories/153983245) Case table crashes if you delete the only attribute.
+* [154099806](http://www.pivotaltracker.com/projects/1055240/stories/154099806) Can't see the end of qualitative bars in table cells.
+* [154409616](http://www.pivotaltracker.com/projects/1055240/stories/154409616) ID for Draw Tool Plugin menu item has a space.
+* [154647072](http://www.pivotaltracker.com/projects/1055240/stories/154647072) In embedded mode (e.g. ZiSci) marquee select in map is offset by the page scroll..
+* [154673676](http://www.pivotaltracker.com/projects/1055240/stories/154673676) Bar Graphs: Percent shows all categories are 100%.
+* [154677824](http://www.pivotaltracker.com/projects/1055240/stories/154677824) Bar graph icon is in the map component.
+* [154682059](http://www.pivotaltracker.com/projects/1055240/stories/154682059) TypeError when bar graph is added to a Cat v Cat.
+
+
 # Build 0424
 
 CODAP Build 0424 was completed on Wednesday, January 17, 2018 and released
