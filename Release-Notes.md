@@ -1,3 +1,42 @@
+# Build 0434
+
+CODAP Build 0434 was completed on Monday, February 26, 2018 and released
+on that day.
+It can be found here:
+http://codap.concord.org/releases/build_0434.
+It includes the following additions or changes to
+the codeline since Build 0426.
+
+features...
+* [151920769](http://www.pivotaltracker.com/projects/1055240/stories/151920769) User can drag category keys in a legend to reorder the category map for the attribute
+* [154229088](http://www.pivotaltracker.com/projects/1055240/stories/154229088) There is a flag in the CFM bar to change languages (and this language change is able to propagate to plugins).
+* [154689087](http://www.pivotaltracker.com/projects/1055240/stories/154689087) Compress the boundary data files so they don't take so long to load.
+* [155307646](http://www.pivotaltracker.com/projects/1055240/stories/155307646) Build CFM with new Spanish strings.
+
+bugs...
+* [154409191](http://www.pivotaltracker.com/projects/1055240/stories/154409191) Sampler and Draw tool default should not be prevented from coming to the front.
+* [154672367](http://www.pivotaltracker.com/projects/1055240/stories/154672367) Bar chart: Can't change y-axis when graph is a bar graph.
+* [154672801](http://www.pivotaltracker.com/projects/1055240/stories/154672801) Bar chart: Changing categorical attribute for another categorical attribute does not rescale the y-axis.
+* [154673238](http://www.pivotaltracker.com/projects/1055240/stories/154673238) Bar chart: Change the x-axis to a numerical, Count axis can't be removed .
+* [154676531](http://www.pivotaltracker.com/projects/1055240/stories/154676531) Bar chart: Removing x-axis attribute after turning off bar graph crashes CODAP.
+* [154678593](http://www.pivotaltracker.com/projects/1055240/stories/154678593) Map connecting lines do not draw correctly when legend is added.
+* [154777012](http://www.pivotaltracker.com/projects/1055240/stories/154777012) Log error should print exception stack to console.
+* [154884655](http://www.pivotaltracker.com/projects/1055240/stories/154884655) Cases in plot should retain their identities when the legend attribute is changed.
+* [154889273](http://www.pivotaltracker.com/projects/1055240/stories/154889273) Reordering categories should be immediately reflected in plots where the relevant attribute is used as a legend.
+* [154934158](http://www.pivotaltracker.com/projects/1055240/stories/154934158) Plugin icon on toolshelf does not have a label in Hebrew translation.
+* [154946500](http://www.pivotaltracker.com/projects/1055240/stories/154946500) Graph Connecting lines are not drawn correctly.
+* [154967053](http://www.pivotaltracker.com/projects/1055240/stories/154967053) Animation to and from bar and dot charts, and between bar charts is not quite correct.
+* [154969510](http://www.pivotaltracker.com/projects/1055240/stories/154969510) Change language flag to show flag and two letter representation.
+* [155015176](http://www.pivotaltracker.com/projects/1055240/stories/155015176) Categorical legend number of columns should depend on the lengths of the strings..
+* [155213644](http://www.pivotaltracker.com/projects/1055240/stories/155213644) Parent Toggles Hide All crashes CODAP.
+* [155229376](http://www.pivotaltracker.com/projects/1055240/stories/155229376) Data tip on connecting lines gets in the way of selection..
+* [155247086](http://www.pivotaltracker.com/projects/1055240/stories/155247086) Legend does not come up in maps.
+* [155270736](http://www.pivotaltracker.com/projects/1055240/stories/155270736) Points not appearing when added through API.
+* [155307662](http://www.pivotaltracker.com/projects/1055240/stories/155307662) Some Spanish strings in POEditor don't seem to have made it to CODAP..
+* [155439322](http://www.pivotaltracker.com/projects/1055240/stories/155439322) Least Squres Line doesn't show.
+* [155522696](http://www.pivotaltracker.com/projects/1055240/stories/155522696) Making a graph causes error if graph has parent toggles visible..
+* [155527398](http://www.pivotaltracker.com/projects/1055240/stories/155527398) Game interactives don't save state.
+
 # Build 0426
 
 CODAP Build 0426 was completed on Tuesday, January 30, 2018 and released
