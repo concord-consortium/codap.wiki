@@ -479,6 +479,22 @@ to CODAP. Here are the data types CODAP currently understands:
   * Color: CODAP recognizes strings as colors if they conform to CSS synta for 
     rgb, rgba, or hex colors.
 
+### Drag and Drop of Attributes
+
+You can drag attributes from a plugin to the CODAP main page under certain 
+circumstances. This is useful for plugins that wish to permit the users to 
+configure the axes of a graph, for example. To do this, the plugin must have the
+same origin as the CODAP instance (this is a browser enforced limitation.) You 
+must also specify a special data transfer mime type in the DragStart handler.
+In this case, the mime type will carry data needed for CODAP to determine the 
+attribute. It must be "application/x-codap-attr-xxx", where "xxx" is replaced 
+with the id of the attribute that you have previously retrieved from CODAP. Like:
+
+```javascript
+  dataTransfer.setData('application/x-codap-attr-' + id, id)
+```
+The value of is of this datatransfer item is not consulted, only the type.
+
 ## Data Interactive-Initiated Actions
 
 The command-specific arguments are documented by example in the sections
