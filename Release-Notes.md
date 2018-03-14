@@ -1,3 +1,31 @@
+# Build 0435
+
+CODAP Build 0435 was completed on Monday, March 7, 2018 and released
+on March 14.
+It can be found here:
+http://codap.concord.org/releases/build_0435.
+It includes the following additions or changes to
+the codeline since Build 0434.
+
+features...
+* [138961333](http://www.pivotaltracker.com/projects/1055240/stories/138961333) User can drag a  the graph icon from a Sage node into CODAP to change an attribute on a graph or set a legend.: null
+
+bugs...
+* [133639103](http://www.pivotaltracker.com/projects/1055240/stories/133639103) Error on access: \"Daily Limit for Unauthenticated Use Exceeded.\"
+* [143054471](http://www.pivotaltracker.com/projects/1055240/stories/143054471) Graphs that have not been renamed should take the name of the data context the attributes are coming from.
+* [154742708](http://www.pivotaltracker.com/projects/1055240/stories/154742708) Data Games Flash games don't communicate with CODAP
+* [154774509](http://www.pivotaltracker.com/projects/1055240/stories/154774509) Plotted Value Formula Editor Displays on Open
+* [154939338](http://www.pivotaltracker.com/projects/1055240/stories/154939338) A numeric variable with its type set to Categorical doesn't order the cases in plots. It should.
+* [154966399](http://www.pivotaltracker.com/projects/1055240/stories/154966399) Reordering categories is not undoable
+* [155201369](http://www.pivotaltracker.com/projects/1055240/stories/155201369) Legend drag becomes confused if drag exits and enters
+* [155212805](http://www.pivotaltracker.com/projects/1055240/stories/155212805) Slider ruler tool palette missing text boxes
+* [155246159](http://www.pivotaltracker.com/projects/1055240/stories/155246159) Graph is focused on open and can't get tool palette to appear
+* [155275491](http://www.pivotaltracker.com/projects/1055240/stories/155275491) Legend category key hover should not be similar to selection
+* [155744288](http://www.pivotaltracker.com/projects/1055240/stories/155744288) Unnecessary slowness when adding/deleting attributes and assigning formulas
+* [155754674](http://www.pivotaltracker.com/projects/1055240/stories/155754674) Remove changeCount from document metadata.
+* [155764013](http://www.pivotaltracker.com/projects/1055240/stories/155764013) Unable to reorder category keys that are numbers
+* [155789455](http://www.pivotaltracker.com/projects/1055240/stories/155789455) Crash dragging document over graph.
+
 # Build 0434
 
 CODAP Build 0434 was completed on Monday, February 26, 2018 and released
