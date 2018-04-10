@@ -222,10 +222,10 @@ A Data Interactive following the above pattern would look like this:
 
   * *Set up environment*
     * Initialize IFramePhone connection
-    * Finding out if the interactive has saved prior state by getting the 
+    * Find out if the interactive has saved prior state by getting the 
     interactiveFrame.
-    * Setting the desired layout in CODAP by updating the interactiveFrame
-    * Establishing the structure of the data by creating a data context. This
+    * Set the desired layout in CODAP by updating the interactiveFrame
+    * Establish the structure of the data by creating a data context. This
      call will create collections and attributes.
   * *In a loop repeat*:
     * *Begin an experiment (or game)*
@@ -272,6 +272,8 @@ Arguments:
 Returns: an IFramePhone instance. This object has a method, *call*,
 that is used to issue commands to CODAP.
 
+When CODAP activates a connection it will send this message to the Data Interactive: `{message: "codap-present"}`. This message is an historical artifact and doesn't conform to the pattern of requests and replies subsequently exchanged. It can, however, be taken as an indication that the communication is active.
+ 
 ### Names, IDs, and Titles
 
 CODAP has a two parallel schemes for referencing objects. Data Interactives may
@@ -2525,7 +2527,7 @@ argument when initiating IFramePhone. Like this:
 
 ```javascript
 this.codapPhone = new iframePhone.IframePhoneRpcEndpoint(requestHandler, 
-        "codap-game", window.parent);
+        "data-interactive", window.parent);
 ```
 Here, 'requestHandler' is a function that will be called to handle requests from 
 CODAP. As with the Data Interactive to CODAP request traffic, the payload 
