@@ -27,12 +27,11 @@
 
 These are instructions for setting up a full CODAP development environment. 
 You will need to do this if you wish to modify or debug CODAP itself.
-For example, you may wish to create an alternate version, a translation of the 
-user interface, or contribute bug fixes to the CODAP project.
+For example, you may wish to create an alternate version or contribute bug fixes to the CODAP project.
 You do not need to do this if you wish to deploy an instance of CODAP to
-a web server or if you wish to create a plugin (Data Interactive) 
+an alternate web server or if you wish to create a plugin (Data Interactive) 
 that will run in CODAP.
-If you wish to deploy an instance of CODAP, you can download a zip file from
+In these circumstances, you can download a zip file from
 <a href="http://codap.concord.org/releases/zips/" target="_blank">http://codap.concord.org/releases/zips/</a> and then unzip it in the file space of 
 your web server.
 If you wish to develop a CODAP plugin please see:
@@ -75,12 +74,13 @@ identified below or by other means, these notes can safely be ignored.
     useful instructions.
   * Windows: <a href="http://blog.teamtreehouse.com/install-node-js-npm-windows" target="_blank">Here</a> are
     useful instructions.
-  * Windows users may wish to install <a href="https://cygwin.com/install.html" target="_blank">cygwin</a>.
+  * Windows users are encouraged to install <a href="https://cygwin.com/install.html" target="_blank">cygwin</a>.
+    Cygwin emulates a Unix command line environment, including a `bash` shell.
 
 #### Notes for installing ruby
 
   * Mac OS: Ruby is not installed natively on Mac OS, but, as with git, can be
-    found in the Mac Developer Tools (XCode).
+    found in the <a href="https://itunes.apple.com/us/genre/mac-developer-tools/id12002?mt=12" target="_blank">Mac Developer Tools</a>(XCode).
   * An alternate technique for Mac OS, for users who have <a href="https://brew.sh" target="_blank">Homebrew</a>
     installed:
     
@@ -109,6 +109,8 @@ identified below or by other means, these notes can safely be ignored.
     
 #### Notes for installing Sproutcore
 
+Once you have ruby installed, you can install Sproutcore.
+
   * The basic command is:
 
   ```bash
@@ -128,20 +130,22 @@ identified below or by other means, these notes can safely be ignored.
   
     ```bash
     $ git clone https://github.com/concord-consortium/codap.git
-    $ cd codap
+    $ cd codap # we will refer to this as the "CODAP root directory"
     $ git submodule update --init --recursive
     ```
 
-  * To work with the CODAP repository it is often useful to fork it on Github 
+  * If you intend to modify the CODAP repository for your own purposes or to 
+    contribute back, it may be useful to fork it on Github 
     and then clone the fork. To fork CODAP, go to the 
     [Github Repository](https://github.com/concord-consortium/codap) and click on 
     "Fork".
 
 #### Install NPM Packages
 
-  * Assuming you have the NodeJS and the Node Package Manager (npm) installed 
-    on your system, change to your CODAP directory in a terminal window and 
-    run the following commands:
+  * We assume you have the NodeJS and the Node Package Manager (npm) installed 
+    on your system.
+  * In your terminal window, with the current working directory set to the CODAP 
+    root directory, run the following commands:
     
      ```bash
      % npm install           # or 'yarn'
@@ -156,8 +160,9 @@ The terminal window mentioned above should be one of these._
      
 #### Run the CODAP Application Locally
 
-  * On the command line, change your working directory to the project directory 
-    and run:
+  * We assume you have Sproutcore installed on your system.
+  * In your terminal window, with the current working directory set to the CODAP 
+    root directory, run the following commands:
 
      ```bash
      $ sc-server --allow-from-ips='*.*.*.*'
@@ -179,6 +184,8 @@ The terminal window mentioned above should be one of these._
     * In the terminal window change to the CODAP directory and execute:
      
      ```$ npm run test```. 
+     
+      This should execute without error.
     
 #### Troubleshooting
 
