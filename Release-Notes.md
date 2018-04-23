@@ -1,6 +1,80 @@
+
+# Build 0440
+
+CODAP Build 0440 was completed on Wednesday, April 17, 2018 and released
+on April 19.
+It can be found here:
+http://codap.concord.org/releases/build_0440.
+It includes the following additions or changes to
+the codeline since Build 0438.
+
+features...
+* [155418958](http://www.pivotaltracker.com/projects/1055240/stories/155418958) Ability to display set of examples documents for current locale.
+* [155522818](http://www.pivotaltracker.com/projects/1055240/stories/155522818) Case table allows user to choose cases to 'hide' from further analysis.
+* [156675726](http://www.pivotaltracker.com/projects/1055240/stories/156675726) Improve delete performance
+* [156699012](http://www.pivotaltracker.com/projects/1055240/stories/156699012) "Restore setAside" menu item grayed out if no setAsides
+
+bugs...
+* [151783539](http://www.pivotaltracker.com/projects/1055240/stories/151783539) Numeric on vertical, categorical on horizontal. Make box plots. Now try to reorder. Categories reorder, but box plots do not move.
+* [152731598](http://www.pivotaltracker.com/projects/1055240/stories/152731598) Data tips for multiple `y` attributes always show the value of the first attribute.
+* [156283426](http://www.pivotaltracker.com/projects/1055240/stories/156283426) Detection of "special" map names for latitude, longitude, and boundary should be case independent.
+* [156444110](http://www.pivotaltracker.com/projects/1055240/stories/156444110) Problems encountered dragging attributes from Sage Modeler.
+* [156476653](http://www.pivotaltracker.com/projects/1055240/stories/156476653) Beginning a marquee select in unselected graph isn't deselecting currently selected points.
+* [156547042](http://www.pivotaltracker.com/projects/1055240/stories/156547042) Undo of delete case causes crash.
+* [156765710](http://www.pivotaltracker.com/projects/1055240/stories/156765710) Neither boundary data nor point data  appear in maps when not in rightmost collection.
+* [156765786](http://www.pivotaltracker.com/projects/1055240/stories/156765786) Undo move attribute from parent collection to child collection causes graph to crash.
+
+
+# Build 0438
+
+CODAP Build 0438 was completed on Wednesday, March 28, 2018 and released
+that day.
+It can be found here:
+http://codap.concord.org/releases/build_0438.
+It includes the following additions or changes to
+the codeline since Build 0437.
+
+bugs...
+* [156024302](http://www.pivotaltracker.com/projects/1055240/stories/156024302) Cannot restore old Data Games when graph is open.
+
+# Build 0437
+
+CODAP Build 0437 was completed on Wednesday, March 23, 2018 and released
+on March 26.
+It can be found here:
+http://codap.concord.org/releases/build_0437.
+
+# Build 0436
+
+CODAP Build 0436 was completed on Wednesday, March 14, 2018 and released
+on March 21.
+It can be found here:
+http://codap.concord.org/releases/build_0436.
+It includes the following additions or changes to
+the codeline since Build 0435.
+
+features...
+* [134644127](http://www.pivotaltracker.com/projects/1055240/stories/134644127) A shared document gets the name of the original document: null
+* [140187623](http://www.pivotaltracker.com/projects/1055240/stories/140187623) User can specify a range of values for mixer and spinner: 2018-03-14T18:15:50Z
+* [140596529](http://www.pivotaltracker.com/projects/1055240/stories/140596529) Develop user interface for generating extracts: 2018-01-03T17:01:10Z
+* [152403716](http://www.pivotaltracker.com/projects/1055240/stories/152403716) Map points appear if possible regardless of which \"world\" is showing.: null
+* [155410370](http://www.pivotaltracker.com/projects/1055240/stories/155410370) move the scale submenu from Graph/measure menu to Graph/bar chart menu: null
+* [155800070](http://www.pivotaltracker.com/projects/1055240/stories/155800070) Log server entries for error and warning should be cleaned up: null
+
+bugs...
+* [155410129](http://www.pivotaltracker.com/projects/1055240/stories/155410129) Dragging legend attributes: problems with last one: 2018-03-20T19:24:31Z
+* [155761662](http://www.pivotaltracker.com/projects/1055240/stories/155761662) A shared document should have the same document title as its original: null
+* [155838391](http://www.pivotaltracker.com/projects/1055240/stories/155838391) Data Games plugins components are adding white space in shared CODAP documents: 2018-03-21T21:40:40Z
+* [155907293](http://www.pivotaltracker.com/projects/1055240/stories/155907293) New values are causing graph bounds to change even when those values are displayable within current bounds.: 2018-03-20T20:23:01Z
+* [155944183](http://www.pivotaltracker.com/projects/1055240/stories/155944183) Legend does not match what is showing in the graph: null
+* [156061169](http://www.pivotaltracker.com/projects/1055240/stories/156061169) CODAP crashes with new hierarchical level on Lab-based simulations: null
+* [156116063](http://www.pivotaltracker.com/projects/1055240/stories/156116063) Document with Sage re-opens with all graphs open even closed ones: null
+
+
+
 # Build 0435
 
-CODAP Build 0435 was completed on Monday, March 7, 2018 and released
+CODAP Build 0435 was completed on Wednesday, March 7, 2018 and released
 on March 14.
 It can be found here:
 http://codap.concord.org/releases/build_0435.
