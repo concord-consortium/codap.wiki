@@ -1,3 +1,23 @@
+# Build 0441
+
+CODAP Build 0441 was completed on Wednesday, April 25, 2018 and released
+on April 26.
+It can be found here:
+http://codap.concord.org/releases/build_0441.
+It includes the following additions or changes to
+the codeline since Build 0440.
+
+features...
+* [156243160](http://www.pivotaltracker.com/projects/1055240/stories/156243160) Update LARA share dialog to use autolaunch page and fullscreen scaling
+
+bugs...
+* [153983175](http://www.pivotaltracker.com/projects/1055240/stories/153983175) Title of a Draw Tool component is not saved and restored.
+* [154782940](http://www.pivotaltracker.com/projects/1055240/stories/154782940) TP-Sampler Slows with Collector mode and multiple formulae.
+* [156766962](http://www.pivotaltracker.com/projects/1055240/stories/156766962) Close and min should be in front of component title
+* [157002914](http://www.pivotaltracker.com/projects/1055240/stories/157002914) Graph snapshot tool crashes CODAP in Chrome
+
+
+
 
 # Build 0440
 
