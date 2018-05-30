@@ -1,3 +1,26 @@
+# Build 0444
+
+CODAP Build 0441 was completed on Wednesday, May 22, 2018 and released
+on May 24.
+It can be found here:
+http://codap.concord.org/releases/build_0444.
+Notably, it includes the ability to set aside cases and restore them at some later point.
+The controls for this feature can be found under the "eye" menu of the Case Table inspector panel.
+It also includes the following additions or changes to
+the codeline since Build 0441.
+
+features...
+* [146584617](http://www.pivotaltracker.com/projects/1055240/stories/146584617) User can deselect all in the case table
+* [157224082](http://www.pivotaltracker.com/projects/1055240/stories/157224082) setaside: annotate number of set-aside items
+
+bugs...
+* [155925110](http://www.pivotaltracker.com/projects/1055240/stories/155925110) Parent cases "disappear" when there are more cases than window size
+* [157442704](http://www.pivotaltracker.com/projects/1055240/stories/157442704) CODAP crashes when data is sent from interactive
+* [157607537](http://www.pivotaltracker.com/projects/1055240/stories/157607537) Case table component should become selected when row is selected
+* [157759124](http://www.pivotaltracker.com/projects/1055240/stories/157759124) Restored items remain selected even when they are not highlighted
+* [157780336](http://www.pivotaltracker.com/projects/1055240/stories/157780336) Restore of set asides with parent collection is inconsistent
+
+
 # Build 0441
 
 CODAP Build 0441 was completed on Wednesday, April 25, 2018 and released
