@@ -1,6 +1,6 @@
 # Build 0444
 
-CODAP Build 0441 was completed on Wednesday, May 22, 2018 and released
+CODAP Build 0444 was completed on Wednesday, May 22, 2018 and released
 on May 24.
 It can be found here:
 http://codap.concord.org/releases/build_0444.
