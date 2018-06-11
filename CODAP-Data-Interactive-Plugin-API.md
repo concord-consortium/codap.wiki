@@ -1985,6 +1985,7 @@ component so to avoid overlap with existing components.
     height: /* {Number in pixels */
   },
   position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
+  cannotClose: /* {Boolean} Whether close button is displayed in upper right
   dataContext: /* {String} Name of a data context */
   xAttributeName: /* {String} An attribute name within the data context */,
   yAttributeName: /* {String} An attribute name within the data context */,
@@ -2007,6 +2008,7 @@ component so to avoid overlap with existing components.
     height: /* {Number in pixels */
   },
   position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
+  cannotClose: /* {Boolean} Whether close button is displayed in upper right
   dataContext: /* {String} Name of a data context */
 }
 ```
@@ -2023,6 +2025,7 @@ component so to avoid overlap with existing components.
     height: /* {Number in pixels */
   },
   position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
+  cannotClose: /* {Boolean} Whether close button is displayed in upper right
   dataContext: /* {String} Name of a data context */
   legendAttributeName: /* {String} Name of the attribute to be displayed in the legend. Optional. */
 }
@@ -2042,6 +2045,7 @@ component so to avoid overlap with existing components.
     "height": /* {number} pixels */
   },
   "position": /* {"top"||"bottom"||{"left": {number}, "top": {number} } See above discussion */,
+  "cannotClose": /* {Boolean} Whether close button is displayed in upper right
   "globalValueName": {string},
   "animationDirection": {number},
   "animationMode": {number},
@@ -2063,6 +2067,7 @@ component so to avoid overlap with existing components.
     height: /* {Number in pixels. Not settable. */
   },
   position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
+  cannotClose: /* {Boolean} Whether close button is displayed in upper right
 }
 ```
 
@@ -2078,6 +2083,7 @@ component so to avoid overlap with existing components.
     height: /* {Number in pixels */
   },
   position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
+  cannotClose: /* {Boolean} Whether close button is displayed in upper right
   text: /*{String} The text displayed in the component .*/
 }
 ```
@@ -2096,6 +2102,7 @@ Note that setting the dimensions is required for a webView component.
     height: /* {Number in pixels */
   },
   position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
+  cannotClose: /* {Boolean} Whether close button is displayed in upper right
   URL: /* {String} */
 }
 ```
