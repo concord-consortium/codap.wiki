@@ -1,3 +1,61 @@
+# Build 0446
+
+CODAP Build 0444 was completed on Monday, June 4, 2018.
+It can be found here:
+http://codap.concord.org/releases/build_0446.
+Notably, it includes a new feature: Data Cards.
+Data Cards present an alternate tabular view of a data set.
+Case Tables have a new icon on the left side of the title bar that toggle the
+Case Table view to a Data Card View.
+
+The release includes the following additions or changes to
+the codeline since Build 0444.
+
+features...
+* [135869191](http://www.pivotaltracker.com/projects/1055240/stories/135869191) Users can reorder attribute in the attribute palette within a collection.
+* [135869249](http://www.pivotaltracker.com/projects/1055240/stories/135869249) Users can drag attributes in an attribute palette from one collection to another and also to create a new top level collection.
+* [150861351](http://www.pivotaltracker.com/projects/1055240/stories/150861351) Need API so plugins can signal change of persistent state
+* [155689693](http://www.pivotaltracker.com/projects/1055240/stories/155689693) Case card shows info about attributes that varies according to the selection.
+* [155689707](http://www.pivotaltracker.com/projects/1055240/stories/155689707) Show the name of the data context in the case card title bar
+* [156019328](http://www.pivotaltracker.com/projects/1055240/stories/156019328) Icon to toggle between case card and case table has tooltip.
+* [156060444](http://www.pivotaltracker.com/projects/1055240/stories/156060444) Case card has arrows that allow navigation from one case to the next.
+* [157138864](http://www.pivotaltracker.com/projects/1055240/stories/157138864) When there are only two categorical values, list them instead of saying \"2 values\"
+* [157138949](http://www.pivotaltracker.com/projects/1055240/stories/157138949) In the case card, indicate that an attribute has a formula display values with a gray text
+* [157178986](http://www.pivotaltracker.com/projects/1055240/stories/157178986) When switching to case table, scroll to the selected value(s)
+* [157210469](http://www.pivotaltracker.com/projects/1055240/stories/157210469) You can create a new attribute in the case card at any level
+* [157224118](http://www.pivotaltracker.com/projects/1055240/stories/157224118) setaside: improve performance further
+* [157396720](http://www.pivotaltracker.com/projects/1055240/stories/157396720) When >1 case at a child level is selected, parent levels reflect the range of values of the parents of those children.
+* [157823640](http://www.pivotaltracker.com/projects/1055240/stories/157823640) Reword collection header and make it become two lines when cases are set aside and table is too narrow to show full text
+* [157849340](http://www.pivotaltracker.com/projects/1055240/stories/157849340) Graph LSRLs can be made to respond dynamically to selection
+
+bugs...
+* [146032079](http://www.pivotaltracker.com/projects/1055240/stories/146032079) Destroying large dataset takes too long
+* [150952852](http://www.pivotaltracker.com/projects/1055240/stories/150952852) Component API: update/component dimensions doesn't work
+* [150992596](http://www.pivotaltracker.com/projects/1055240/stories/150992596) Plugin should not be able to create an attribute that has no name
+* [152219351](http://www.pivotaltracker.com/projects/1055240/stories/152219351) Check for Select 0 items in Sample plugin
+* [153065657](http://www.pivotaltracker.com/projects/1055240/stories/153065657) Undo of delete cases does not always bring back all the deleted cases
+* [155270169](http://www.pivotaltracker.com/projects/1055240/stories/155270169) Cases do not have case IDs returned when using the DI Test API plugin
+* [156213161](http://www.pivotaltracker.com/projects/1055240/stories/156213161) Plugins are not opening in specified location
+* [156283550](http://www.pivotaltracker.com/projects/1055240/stories/156283550) Sharing dialog (CFM) should be internationalized
+* [156894746](http://www.pivotaltracker.com/projects/1055240/stories/156894746) Deleting a data context does not remove the data points from the graphs
+* [157138908](http://www.pivotaltracker.com/projects/1055240/stories/157138908) Case card attribute menus are cut off by the bottom of the card instead of floating above it
+* [157178935](http://www.pivotaltracker.com/projects/1055240/stories/157178935) Case card attribute menu should match case table attribute menu in styling (but not necessarily in items)
+* [157744789](http://www.pivotaltracker.com/projects/1055240/stories/157744789) Case card: Clicking on attribute value for attribute that has a formula should not bring up the editor.
+* [157747546](http://www.pivotaltracker.com/projects/1055240/stories/157747546) Numeric values treated categorically should be ordered numerically
+* [157747831](http://www.pivotaltracker.com/projects/1055240/stories/157747831) Chrome/Windows starts attribute drag too soon
+* [157756872](http://www.pivotaltracker.com/projects/1055240/stories/157756872) Restore of set asides when bar graph is open causes CODAP to crash
+* [157791610](http://www.pivotaltracker.com/projects/1055240/stories/157791610) Restore set asides restores deleted cases also
+* [157848931](http://www.pivotaltracker.com/projects/1055240/stories/157848931) Sampler becomes disconnected from data set
+* [157855379](http://www.pivotaltracker.com/projects/1055240/stories/157855379) Restore of set asides sometimes brings back more than was set aside
+* [157856602](http://www.pivotaltracker.com/projects/1055240/stories/157856602) CODAP crashes when set aside is restored
+* [157858489](http://www.pivotaltracker.com/projects/1055240/stories/157858489) Delete unselected becomes a set aside
+* [157975831](http://www.pivotaltracker.com/projects/1055240/stories/157975831) Slider icons have gotten lost
+* [157987544](http://www.pivotaltracker.com/projects/1055240/stories/157987544) Values are not editable (0445)
+* [158017440](http://www.pivotaltracker.com/projects/1055240/stories/158017440) Empty case cells come up as Infinity-0 in case card
+* [158079451](http://www.pivotaltracker.com/projects/1055240/stories/158079451) Case table doesn't autoscroll to selected case
+* [158205511](http://www.pivotaltracker.com/projects/1055240/stories/158205511) Case card should go away when data set is deleted
+* [158236735](http://www.pivotaltracker.com/projects/1055240/stories/158236735) Univariate dot chart doesn't update when groups reorganized
+
 # Build 0444
 
 CODAP Build 0444 was completed on Wednesday, May 22, 2018 and released
@@ -97,21 +155,21 @@ It includes the following additions or changes to
 the codeline since Build 0435.
 
 features...
-* [134644127](http://www.pivotaltracker.com/projects/1055240/stories/134644127) A shared document gets the name of the original document: null
-* [140187623](http://www.pivotaltracker.com/projects/1055240/stories/140187623) User can specify a range of values for mixer and spinner: 2018-03-14T18:15:50Z
-* [140596529](http://www.pivotaltracker.com/projects/1055240/stories/140596529) Develop user interface for generating extracts: 2018-01-03T17:01:10Z
-* [152403716](http://www.pivotaltracker.com/projects/1055240/stories/152403716) Map points appear if possible regardless of which \"world\" is showing.: null
-* [155410370](http://www.pivotaltracker.com/projects/1055240/stories/155410370) move the scale submenu from Graph/measure menu to Graph/bar chart menu: null
-* [155800070](http://www.pivotaltracker.com/projects/1055240/stories/155800070) Log server entries for error and warning should be cleaned up: null
+* [134644127](http://www.pivotaltracker.com/projects/1055240/stories/134644127) A shared document gets the name of the original document
+* [140187623](http://www.pivotaltracker.com/projects/1055240/stories/140187623) User can specify a range of values for mixer and spinner
+* [140596529](http://www.pivotaltracker.com/projects/1055240/stories/140596529) Develop user interface for generating extracts
+* [152403716](http://www.pivotaltracker.com/projects/1055240/stories/152403716) Map points appear if possible regardless of which \"world\" is showing.
+* [155410370](http://www.pivotaltracker.com/projects/1055240/stories/155410370) move the scale submenu from Graph/measure menu to Graph/bar chart menu
+* [155800070](http://www.pivotaltracker.com/projects/1055240/stories/155800070) Log server entries for error and warning should be cleaned up
 
 bugs...
-* [155410129](http://www.pivotaltracker.com/projects/1055240/stories/155410129) Dragging legend attributes: problems with last one: 2018-03-20T19:24:31Z
-* [155761662](http://www.pivotaltracker.com/projects/1055240/stories/155761662) A shared document should have the same document title as its original: null
-* [155838391](http://www.pivotaltracker.com/projects/1055240/stories/155838391) Data Games plugins components are adding white space in shared CODAP documents: 2018-03-21T21:40:40Z
-* [155907293](http://www.pivotaltracker.com/projects/1055240/stories/155907293) New values are causing graph bounds to change even when those values are displayable within current bounds.: 2018-03-20T20:23:01Z
-* [155944183](http://www.pivotaltracker.com/projects/1055240/stories/155944183) Legend does not match what is showing in the graph: null
-* [156061169](http://www.pivotaltracker.com/projects/1055240/stories/156061169) CODAP crashes with new hierarchical level on Lab-based simulations: null
-* [156116063](http://www.pivotaltracker.com/projects/1055240/stories/156116063) Document with Sage re-opens with all graphs open even closed ones: null
+* [155410129](http://www.pivotaltracker.com/projects/1055240/stories/155410129) Dragging legend attributes: problems with last one
+* [155761662](http://www.pivotaltracker.com/projects/1055240/stories/155761662) A shared document should have the same document title as its original
+* [155838391](http://www.pivotaltracker.com/projects/1055240/stories/155838391) Data Games plugins components are adding white space in shared CODAP documents
+* [155907293](http://www.pivotaltracker.com/projects/1055240/stories/155907293) New values are causing graph bounds to change even when those values are displayable within current bounds.
+* [155944183](http://www.pivotaltracker.com/projects/1055240/stories/155944183) Legend does not match what is showing in the graph
+* [156061169](http://www.pivotaltracker.com/projects/1055240/stories/156061169) CODAP crashes with new hierarchical level on Lab-based simulations
+* [156116063](http://www.pivotaltracker.com/projects/1055240/stories/156116063) Document with Sage re-opens with all graphs open even closed ones
 
 
 
@@ -125,7 +183,7 @@ It includes the following additions or changes to
 the codeline since Build 0434.
 
 features...
-* [138961333](http://www.pivotaltracker.com/projects/1055240/stories/138961333) User can drag a  the graph icon from a Sage node into CODAP to change an attribute on a graph or set a legend.: null
+* [138961333](http://www.pivotaltracker.com/projects/1055240/stories/138961333) User can drag a  the graph icon from a Sage node into CODAP to change an attribute on a graph or set a legend.
 
 bugs...
 * [133639103](http://www.pivotaltracker.com/projects/1055240/stories/133639103) Error on access: \"Daily Limit for Unauthenticated Use Exceeded.\"
