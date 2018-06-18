@@ -1,6 +1,6 @@
 # Build 0446
 
-CODAP Build 0444 was completed on Monday, June 4, 2018.
+CODAP Build 0446 was completed on Monday, June 4, 2018.
 It can be found here:
 http://codap.concord.org/releases/build_0446.
 Notably, it includes a new feature: Data Cards.
