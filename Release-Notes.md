@@ -1,3 +1,26 @@
+# Build 0449
+
+CODAP Build 0449 was completed on Tuesday, June 26, 2018 and released on June 28.
+It can be found here:
+http://codap.concord.org/releases/build_0449.
+The release includes the following additions or changes to
+the codeline since Build 0446.
+
+features...
+* [146404175](http://www.pivotaltracker.com/projects/1055240/stories/146404175) Provide an API with which a plugin can specify that it should not have a close box
+* [150952864](http://www.pivotaltracker.com/projects/1055240/stories/150952864) Should be able to update webview url through plugin api
+* [157409715](http://www.pivotaltracker.com/projects/1055240/stories/157409715) User can add an image to the background of a scatterplot.
+* [157829192](http://www.pivotaltracker.com/projects/1055240/stories/157829192) Plugin API should allow direct control of data set mutability
+* [158263004](http://www.pivotaltracker.com/projects/1055240/stories/158263004) On dragging categorical attribute to axis, the points begin moving immediately
+* [158335909](http://www.pivotaltracker.com/projects/1055240/stories/158335909) add 'latest' link for zips
+
+bugs...
+* [158197516](http://www.pivotaltracker.com/projects/1055240/stories/158197516) Undo of  Delete Attribute crashes CODAP
+* [158574706](http://www.pivotaltracker.com/projects/1055240/stories/158574706) Plugin api: get item by search includes deleted items
+* [158584781](http://www.pivotaltracker.com/projects/1055240/stories/158584781) Every graph gets a '?' background in Safari
+* [158632767](http://www.pivotaltracker.com/projects/1055240/stories/158632767) Bar graphs do not get populated when created before data is generated
+* [158633007](http://www.pivotaltracker.com/projects/1055240/stories/158633007) Bar graph should rescale when more data is generated
+
 # Build 0446
 
 CODAP Build 0446 was completed on Monday, June 4, 2018.
