@@ -282,7 +282,9 @@ generally specify the value of this property and are responsible for its
 uniqueness within its scope. Internally, CODAP will also assign an 'id'
 property and will use these values in references. The purpose of this dual
 naming is to facilitate the writing of data interactives without having to
-deal with the complexities of chaining asynchronous requests.
+deal with the complexities of chaining asynchronous requests. 
+Plugins can generally use either the 'name' property or the 'id' property in
+a resource clause of a request.
 
 Generally, objects will be required to be created with names and these names
 are immutable once created. Names should be composed of letters, digits,
@@ -291,6 +293,11 @@ objects will also define a 'title' property.
 Titles are generally mutable. Titles are arbitrary strings. The title is
 employed where ever the object is referred to in the user interface, but, if
 absent, the name will be used.
+
+An important exception to this rule is the Attribute. 
+This is for historical reasons.
+Attribute names are mutable through the UI.
+Attribute names are displayed in the Case Table and graphs.
 
 ### Collections and Cases versus Items
 
