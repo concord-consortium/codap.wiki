@@ -7,10 +7,10 @@
     - [Development Dependencies](#development-dependencies)
       - [Notes for installing Git](#notes-for-installing-git)
       - [Notes for installing node.js and npm](#notes-for-installing-nodejs-and-npm)
-      - [Notes for installing ruby](#notes-for-installing-ruby)
-      - [Notes for installing Sproutcore](#notes-for-installing-sproutcore)
+      - [Notes for installing Ruby](#notes-for-installing-ruby)
     - [Installing CODAP](#installing-codap)
       - [Get the CODAP Source](#get-the-codap-source)
+      - [Install the Sproutcore Server Environment](#install-the-sproutcore-server-environment)
       - [Install NPM Packages](#install-npm-packages)
       - [Run the CODAP Application Locally](#run-the-codap-application-locally)
       - [Troubleshooting](#troubleshooting)
@@ -27,13 +27,14 @@
 
 These are instructions for setting up a full CODAP development environment. 
 You will need to do this if you wish to modify or debug CODAP itself.
-For example, you may wish to create an alternate version or contribute bug fixes to the CODAP project.
+For example, you may wish to create an alternate version or contribute bug fixes 
+to the CODAP project.
 You do not need to do this if you wish to deploy an instance of CODAP to
 an alternate web server or if you wish to create a plugin (Data Interactive) 
 that will run in CODAP.
 In these circumstances, you can download a zip file from
-<a href="http://codap.concord.org/releases/zips/" target="_blank">http://codap.concord.org/releases/zips/</a> and then unzip it in the file space of 
-your web server.
+<a href="http://codap.concord.org/releases/zips/" target="_blank">http://codap.concord.org/releases/zips/</a> 
+and then unzip it in the file space of your web server.
 If you wish to develop a CODAP plugin please see:
 <a href="https://github.com/concord-consortium/codap/wiki/CODAP-Data-Interactive-API" target="_blank">https://github.com/concord-consortium/codap/wiki/CODAP-Data-Interactive-API</a>.
 
@@ -41,16 +42,16 @@ If you wish to develop a CODAP plugin please see:
 
 The following are instructions that will install CODAP and its dependencies. 
 There are a variety of ways of installing the dependencies and it is likely that
-any developer is set up for most dependencies.
+any developer is set up for most dependencies already.
 
 ### Development Dependencies
 
 The development environment for CODAP requires the following software:
 
-  * <a href="https://git-scm.com" target="_blank">Git</a> source code management
-  * <a href="https://nodejs.org/en/" target="_blank">Node.js</a> the current version
-  * <a href="https://en.wikipedia.org/wiki/Ruby_(programming_language)" target="_blank">Ruby</a> version 1.9.3 or later
-  * <a href="http://sproutcore.com" target="_blank">Sproutcore</a> version 1.11 or later
+  * [Git](https://git-scm.com) source code management
+  * [Node.js](https://nodejs.org/en/) the current version
+  * <a href="https://en.wikipedia.org/wiki/Ruby_(programming_language)" target="_blank">Ruby</a> 
+  version 1.9.3 or later with the [Bundler](https://bundler.io) gem
   
 The following notes may assist you in getting these packages installed and 
 configured. If you already have these packages installed, whether by the means
@@ -60,11 +61,12 @@ identified below or by other means, these notes can safely be ignored.
 
   * If you do not have git installed already, go <a href="https://git-scm.com/downloads" target="_blank">here</a>.
   * Mac OS does not have git installed natively, but it comes with the 
-    <a href="https://itunes.apple.com/us/genre/mac-developer-tools/id12002?mt=12" target="_blank">Mac Developer Tools</a>.
-    Mac Developers may wish to also 
+    <a href="https://itunes.apple.com/us/genre/mac-developer-tools/id12002?mt=12" target="_blank">Mac Developer Tools</a>(XCode).
+    Mac developers may wish to also 
     <a href="http://osxdaily.com/2014/02/12/install-command-line-tools-mac-os-x/" target="_blank">install command line tools</a>.
   * Windows: 
-    * When prompted check the option for "use git from Windows Command Prompt", 
+    * Follow the instructions in the link referenced in the first bullet, above.
+    When prompted check the option for "use git from Windows Command Prompt", 
     pick "Git in Windows Console".
     * Accept defaults for all other options
     
@@ -77,16 +79,25 @@ identified below or by other means, these notes can safely be ignored.
   * Windows users are encouraged to install <a href="https://cygwin.com/install.html" target="_blank">cygwin</a>.
     Cygwin emulates a Unix command line environment, including a `bash` shell.
 
-#### Notes for installing ruby
+#### Notes for installing Ruby
+
+There are several ways to install Ruby.
 
   * Mac OS: Ruby is not installed natively on Mac OS, but, as with git, can be
-    found in the <a href="https://itunes.apple.com/us/genre/mac-developer-tools/id12002?mt=12" target="_blank">Mac Developer Tools</a>(XCode).
-  * An alternate technique for Mac OS, for users who have <a href="https://brew.sh" target="_blank">Homebrew</a>
-    installed:
+    found in the <a href="https://itunes.apple.com/us/genre/mac-developer-tools/id12002?mt=12" target="_blank">Mac Developer Tools</a>(XCode). 
+    You should make sure the Bundler Gem is installed:
     
     ```bash
-    $ brew install ruby
+    sudo gem install bundler
     ```
+  * Mac OS: for users who have 
+  <a href="https://brew.sh" target="_blank">Homebrew</a> installed:
+    
+    ```bash
+        $ brew install ruby
+        $ gem install bundler
+    ```
+        
   * For Windows:
     Install Ruby 1.9.3 or later with DevKit
       + Go to <a href="http://rubyinstaller.org/downloads" target="_blank">RubyInstaller</a>
@@ -101,27 +112,18 @@ identified below or by other means, these notes can safely be ignored.
       c:\Users\username\Downloads>ruby dk.rb init
       c:\Users\username\Downloads>ruby dk.rb review
       c:\Users\username\Downloads>ruby dk.rb install
+      c:\Users\username\Downloads>gem install bundler     
       ```
       
-  * In addition, you may find it convenient to install the Ruby Version Manager 
-    <a href="https://rvm.io/" target="_blank">RVM</a>. 
-    It is helpful if you need to swap between multiple Ruby versions.
+  * Any platform: <a href="https://rvm.io/" target="_blank">RVM</a>. 
+    This is useful if you need to swap between multiple Ruby versions.
     
-#### Notes for installing Sproutcore
+    ```bash
+       $ curl -sSL https://get.rfm.io | bash -s stable --ruby
+    ```
 
-Once you have ruby installed, you can install Sproutcore.
-
-  * The basic command is:
-
-  ```bash
-    $ gem install sproutcore -v 1.11
-  ```
-
-  * Mac OS: See <a href="http://sproutcore.com/install_mac/" target="_blank">Sproutcore On Mac OS X</a>
-  * Windows: See <a href="http://sproutcore.com/install_win/" target="_blank">Sproutcore On Windows</a>
-  * CODAP runs on Sproutcore version 1.11.*.
-  
-  
+   (Rvm installs the Bundler Gem automatically.)
+    
 ### Installing CODAP
 
 #### Get the CODAP Source
@@ -140,6 +142,14 @@ Once you have ruby installed, you can install Sproutcore.
     [Github Repository](https://github.com/concord-consortium/codap) and click on 
     "Fork".
 
+#### Install the Sproutcore Server Environment
+
+  * In a terminal window:
+  
+    ```bash
+        $ bundle install
+    ```
+
 #### Install NPM Packages
 
   * We assume you have the NodeJS and the Node Package Manager (npm) installed 
@@ -147,10 +157,10 @@ Once you have ruby installed, you can install Sproutcore.
   * In your terminal window, with the current working directory set to the CODAP 
     root directory, run the following commands:
     
-     ```bash
-     % npm install           # or 'yarn'
-     % npm run build:bundle
-     ```
+    ```bash
+         % npm install           # or 'yarn'
+         % npm run build:bundle
+    ```
 
 _At present, Windows users will need to run the above command from an environment 
 that supports standard Unix command line programs, such as Git Bash, installed above,
@@ -160,7 +170,6 @@ The terminal window mentioned above should be one of these._
      
 #### Run the CODAP Application Locally
 
-  * We assume you have Sproutcore installed on your system.
   * In your terminal window, with the current working directory set to the CODAP 
     root directory, run the following commands:
 
@@ -174,7 +183,7 @@ The terminal window mentioned above should be one of these._
     To run the application, enter the following URL into your web browser of 
     choice: <a href="http://localhost:4020/dg" target="_blank">http://localhost:4020/dg</a>.
     CODAP should run well on the latest release of modern mainstream browsers, 
-    including Chrome, Firefox, Safari, Edge, and IE 11.
+    including Chrome, Firefox, Safari, and Edge.
     
   * To verify your build there are two easy things to do:
   
@@ -239,7 +248,8 @@ files into the `apps/dg/resources/cloud-file-manager` directory in CODAP.
 There is an npm script named `build:codap` in the CFM repository which takes 
 care of all the details as long as the `codap` and `cloud-file-manager` 
 repositories are in sibling directories, i.e. something like `../projects/codap` 
-and `../projects/cloud-file-manager`. With this configuration, from within the `codap` repository, typing:
+and `../projects/cloud-file-manager`. With this configuration, from within the 
+`codap` repository, typing:
 ```
 $ npm run build:cfm
 ```
@@ -247,7 +257,8 @@ or from within the `cloud-file-manager` repository, typing:
 ```
 $ npm run build:codap
 ```
-will build the CFM and place the output files in the appropriate place in the `codap` repository. Under the hood, `npm run build:codap` executes the following 
+will build the CFM and place the output files in the appropriate place in the 
+`codap` repository. Under the hood, `npm run build:codap` executes the following 
 command:
     ```bash
     $ gulp clean-and-build --dest ../codap/apps/dg/resources/cloud-file-manager \
@@ -261,20 +272,33 @@ different destination path. After updating the CFM, simply reloading the page at
 
 ## Translation/Localization
 
-The master English strings file is `lang/strings/en-US.json`, which is a standard JSON file except that JavaScript-style comments are allowed. (Comments are stripped before use where appropriate.) Changes to English strings should be made in the master English strings file. All other language files are output files generated by script and are stored in their respective `.lproj` directories, following SproutCore localization convention. Translations for other languages are managed via the [CODAP](https://poeditor.com/projects/view?id=125447) project (authentication required) on [POEditor](https://poeditor.com), which provides free hosting services for open source projects.
+The master English strings file is `lang/strings/en-US.json`, which is a 
+standard JSON file except that JavaScript-style comments are allowed. (Comments 
+are stripped before use where appropriate.) Changes to English strings should 
+be made in the master English strings file. All other language files are output 
+files generated by script and are stored in their respective `.lproj` 
+directories, following SproutCore localization convention. Translations for 
+other languages are managed via the 
+[CODAP](https://poeditor.com/projects/view?id=125447) project (authentication 
+required) on [POEditor](https://poeditor.com), which provides free hosting 
+services for open source projects.
 
 ### Development
 
-After making changes to the master English strings file (`lang/strings/en-US.json`), run the `strings:build` script to strip comments and deploy the `apps/dg/english.lproj/strings.js` file for building:
+After making changes to the master English strings file 
+(`lang/strings/en-US.json`), run the `strings:build` script to strip comments 
+and deploy the `apps/dg/english.lproj/strings.js` file for building:
 ```
 npm run strings:build
 ```
 
-To push changes to the master English strings file to POEditor, run the `strings:push` script:
+To push changes to the master English strings file to POEditor, run 
+the `strings:push` script:
 ```
 npm run strings:push -- -a <poeditor-api-token>
 ```
-The API token must be provided as an argument to the `strings:push` script or it can be set as an environment variable:
+The API token must be provided as an argument to the `strings:push` script or 
+it can be set as an environment variable:
 ```
 export POEDITOR_API_TOKEN=<poeditor-api-token>
 ```
@@ -283,13 +307,30 @@ To update the strings files within the project, run the `strings:pull` script:
 ```
 npm run strings:pull -- -a <poeditor-api-token>
 ```
-As with the `strings:push` script, the API token must be provided or be set as an environment variable. The `strings:pull` script builds the English strings as well so all strings files will be up to date.
+As with the `strings:push` script, the API token must be provided or be set as 
+an environment variable. The `strings:pull` script builds the English strings 
+as well so all strings files will be up to date.
 
-After pulling updated strings, the modified files can be committed to git, turned into a Github Pull Request, etc. Note that POEditor supports [Github integration](https://poeditor.com/help/how_to_translate_a_language_file_from_a_github_project) which could potentially automate part of this, but that requires further investigation.
+After pulling updated strings, the modified files can be committed to git, 
+turned into a Github Pull Request, etc. Note that POEditor supports 
+[Github integration](https://poeditor.com/help/how_to_translate_a_language_file_from_a_github_project) 
+which could potentially automate part of this, but that requires further 
+investigation.
 
-Unicode escapes are converted to their UTF-8 equivalents when pushed, i.e. strings are viewed/edited in their "user" form in POEditor, and they remain in their UTF-8 form when pulled. For characters that are better left in their Unicode escape form, such as non-printable characters like ZERO-WIDTH-SPACE ("`\u200b`") and the RIGHT-TO-LEFT-MARK ("`\u200f`"), the scripts support a custom Unicode escape sequence such that "`[u200b]`" and "`[u200f]`" are converted to "`\u200b`" and "`\u200f`" respectively when pulled.
+Unicode escapes are converted to their UTF-8 equivalents when pushed, i.e. 
+strings are viewed/edited in their "user" form in POEditor, and they remain in 
+their UTF-8 form when pulled. For characters that are better left in their 
+Unicode escape form, such as non-printable characters like ZERO-WIDTH-SPACE 
+("`\u200b`") and the RIGHT-TO-LEFT-MARK ("`\u200f`"), the scripts support a 
+custom Unicode escape sequence such that "`[u200b]`" and "`[u200f]`" are 
+converted to "`\u200b`" and "`\u200f`" respectively when pulled.
 
-The ZERO-WIDTH-SPACE character can be used to indicate that the empty string is the correct translation for a string in a particular language. If the string were simply left untranslated, then POEditor would 1) show it as untranslated in the POEditor UI and 2) replace it with the English string when pulled. The ZERO-WIDTH-SPACE prevents POEditor from treating the string as untranslated, but it is rendered like an empty string.
+The ZERO-WIDTH-SPACE character can be used to indicate that the empty string is 
+the correct translation for a string in a particular language. If the string 
+were simply left untranslated, then POEditor would 1) show it as untranslated 
+in the POEditor UI and 2) replace it with the English string when pulled. The 
+ZERO-WIDTH-SPACE prevents POEditor from treating the string as untranslated, 
+but it is rendered like an empty string.
 
 ### Adding a language
 
@@ -297,6 +338,10 @@ To add a new language:
 
 1. Add the language to the POEditor project
 2. Add the language code to the list of languages in `bin/strings-pull-project.sh`
-3. Create a new `{lang}.lproj` folder for the language, e.g. `es.lproj` for Spanish.
-4. Copy the English `function_strings.json` (at `apps/dg/english.lproj/function_strings.json`) into the new `{lang}.lproj` folder. Translation of the `function_strings.json` is not currently supported.
-5. There may at some point be another step for configuring which builds should contain the new language, but for now all languages are built by default.
+3. Create a new `{lang}.lproj` folder for the language, e.g. `es.lproj` for 
+Spanish.
+4. Copy the English `function_strings.json` (at `apps/dg/english.lproj/function_strings.json`) i
+nto the new `{lang}.lproj` folder. Translation of the `function_strings.json` 
+is not currently supported.
+5. There may at some point be another step for configuring which builds should 
+contain the new language, but for now all languages are built by default.
