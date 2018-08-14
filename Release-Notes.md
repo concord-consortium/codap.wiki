@@ -1,3 +1,60 @@
+# Build 0454
+
+CODAP Build 0454 was completed on Tuesday, August 9, 2018 and released on August 14.
+It can be found here:
+http://codap.concord.org/releases/build_0454.
+Notably, the release includes fixes for a number of usability issues affecting 
+touch devices.
+
+The release includes the following additions or changes to
+the codeline since Build 0449.
+
+features...
+* [127504407](http://www.pivotaltracker.com/projects/1055240/stories/127504407) A movable line shows handles that indicate where you can grab it.
+* [158634123](http://www.pivotaltracker.com/projects/1055240/stories/158634123) Multiple Sampler plugins should each get a data set
+* [158703450](http://www.pivotaltracker.com/projects/1055240/stories/158703450) On touch and hold of toolbar icon, its the tooltip shows above it
+* [159155389](http://www.pivotaltracker.com/projects/1055240/stories/159155389) Can export map as a static image to a file or open in the drawtool
+
+bugs...
+* [128378435](http://www.pivotaltracker.com/projects/1055240/stories/128378435) Touchscreen: Inspector picker pane (e.g. graph ruler) should close if you tap on the icon again
+* [155195625](http://www.pivotaltracker.com/projects/1055240/stories/155195625) Bar Graph: Changing a numerical-> catgorical x-axis bar graph with missing values crashes CODAP
+* [158002546](http://www.pivotaltracker.com/projects/1055240/stories/158002546) API fails to send a failure in context creation
+* [158013700](http://www.pivotaltracker.com/projects/1055240/stories/158013700) Adding a new attribute in the data card causes attribute headers to double
+* [158121857](http://www.pivotaltracker.com/projects/1055240/stories/158121857) On touch systems no way (usually) to get Case Table or Case Card Attribute menus.
+* [158164084](http://www.pivotaltracker.com/projects/1055240/stories/158164084) Chromebook: Get a javascript error when trying to drag from an interactive to CODAP
+* [158197257](http://www.pivotaltracker.com/projects/1055240/stories/158197257) Case table delete cases does not delete the case when cases have been sorted
+* [158369218](http://www.pivotaltracker.com/projects/1055240/stories/158369218) Bizarre grouping behavior in presence of formula and selection
+* [158478317](http://www.pivotaltracker.com/projects/1055240/stories/158478317) Case table line doesn't redraw correctly when set aside cases are restored
+* [158544618](http://www.pivotaltracker.com/projects/1055240/stories/158544618) Open in Draw Tool and Export Image commands do not capture graph background color
+* [158697440](http://www.pivotaltracker.com/projects/1055240/stories/158697440) On touch systems the page as a whole should not scroll, just the document portion
+* [158697507](http://www.pivotaltracker.com/projects/1055240/stories/158697507) On touch systems, document scroll bars should not appear
+* [158700634](http://www.pivotaltracker.com/projects/1055240/stories/158700634) Dragging on touch systems sometimes selects text when it shouldn’t, and it’s very difficult to unselect.
+* [158700665](http://www.pivotaltracker.com/projects/1055240/stories/158700665) On touch it's difficult to position cursor in formula editor. Seems to require a long touch. A brief touch can make the cursor disappear entirely.
+* [158700720](http://www.pivotaltracker.com/projects/1055240/stories/158700720) Touch and hold on attribute name can lead to an iOS menu that is difficult to dismiss.
+* [158700870](http://www.pivotaltracker.com/projects/1055240/stories/158700870) Dragging attributes on touch should be easier
+* [158700968](http://www.pivotaltracker.com/projects/1055240/stories/158700968) On touch Help menu/CODAP web site does nothing, at least with emulator.
+* [158700996](http://www.pivotaltracker.com/projects/1055240/stories/158700996) On touch Hamburger/Revert just disappears when touched rather than bringing up submenu
+* [158701051](http://www.pivotaltracker.com/projects/1055240/stories/158701051) On touch unable to drag categories on graph to reorder them
+* [158703520](http://www.pivotaltracker.com/projects/1055240/stories/158703520) On touch, after using Plot Value or Plot Function, the formula editor cannot be brought up to edit the expression
+* [158751956](http://www.pivotaltracker.com/projects/1055240/stories/158751956) Clicking on scatterplot point can crash
+* [158844722](http://www.pivotaltracker.com/projects/1055240/stories/158844722) Turning a graph to a bar graph after axis change crashes CODAP
+* [158847808](http://www.pivotaltracker.com/projects/1055240/stories/158847808) Graph point size slider does not change the point size when graph is a dot chart
+* [158847891](http://www.pivotaltracker.com/projects/1055240/stories/158847891) Markov sample doc should not have two games already in the data set
+* [158849698](http://www.pivotaltracker.com/projects/1055240/stories/158849698) Mammals example document: attribute data should be editable by default
+* [158850689](http://www.pivotaltracker.com/projects/1055240/stories/158850689) Dot charts points are large and do not resize as more data is generated
+* [158926577](http://www.pivotaltracker.com/projects/1055240/stories/158926577) Delete case from index menu does not do anything
+* [159172337](http://www.pivotaltracker.com/projects/1055240/stories/159172337) When removing `di` URL parameter, remaining URL parameters should be preserved
+* [159386645](http://www.pivotaltracker.com/projects/1055240/stories/159386645) Crash of marquee select in dot chart when cases have been deleted
+* [159408178](http://www.pivotaltracker.com/projects/1055240/stories/159408178) Attribute menu on graph stays on until second tap
+* [159413201](http://www.pivotaltracker.com/projects/1055240/stories/159413201) On iPad, case card attribute menu does nothing
+* [159418765](http://www.pivotaltracker.com/projects/1055240/stories/159418765) On iPad, dragging attribute from table has an offset to where the actual element is
+* [159418877](http://www.pivotaltracker.com/projects/1055240/stories/159418877) On iPad, dragging attribute one collection to another or within the collection does not work
+* [159419901](http://www.pivotaltracker.com/projects/1055240/stories/159419901) Hidden points on a map comes back when user turns points back on
+* [159451147](http://www.pivotaltracker.com/projects/1055240/stories/159451147) Marquee select can freeze CODAP
+* [159533207](http://www.pivotaltracker.com/projects/1055240/stories/159533207) When assigning colors to categories, don't allow one of the colors to be the 'missing value' color.
+* [159580013](http://www.pivotaltracker.com/projects/1055240/stories/159580013) Undo of delete attribute gets an exception
+
+
 # Build 0449
 
 CODAP Build 0449 was completed on Tuesday, June 26, 2018 and released on June 28.
