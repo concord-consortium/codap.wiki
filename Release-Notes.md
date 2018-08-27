@@ -1,3 +1,25 @@
+# Build 0455
+
+CODAP Build 0455 was completed on Wednesday, August 22, 2018 and released on August 24.
+It can be found here:
+http://codap.concord.org/releases/build_0455.
+
+The release includes the following additions or changes to
+the codeline since Build 0454.
+
+features...
+* [141778481](http://www.pivotaltracker.com/projects/1055240/stories/141778481) The user can drag an attribute to the space between two levels of the hierarchy, thus creating an intermediate level.
+
+bugs...
+* [117569803](http://www.pivotaltracker.com/projects/1055240/stories/117569803) Copy share link does not copy (0454)
+* [153377116](http://www.pivotaltracker.com/projects/1055240/stories/153377116) Embedded mode CODAP should not override document title.
+* [156136722](http://www.pivotaltracker.com/projects/1055240/stories/156136722) Graph legend mismatch when cases are hidden
+* [156190945](http://www.pivotaltracker.com/projects/1055240/stories/156190945) CFM sub-menus (like Share) are not usable on tablets.
+* [158769723](http://www.pivotaltracker.com/projects/1055240/stories/158769723) Plugin API: get/itemBySearch fails to find numeric string
+* [159676633](http://www.pivotaltracker.com/projects/1055240/stories/159676633) Touch on graph does not select the component:
+* [159973384](http://www.pivotaltracker.com/projects/1055240/stories/159973384) Default graph with large number of cases should start displaying soon and go through multiple \"sprays\" of a relatively small number of points.
+
+
 # Build 0454
 
 CODAP Build 0454 was completed on Tuesday, August 9, 2018 and released on August 14.
