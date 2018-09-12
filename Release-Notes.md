@@ -1,3 +1,20 @@
+# Build 0458
+
+CODAP Build 0458 was completed on Thursday, September 6, 2018 and released on 
+September 7.
+It can be found here:
+http://codap.concord.org/releases/build_0458.
+
+bugs...
+* [157138995](http://www.pivotaltracker.com/projects/1055240/stories/157138995) Dragging attributes in case card sometimes doesn't work the first time.
+* [158196293](http://www.pivotaltracker.com/projects/1055240/stories/158196293) Drag of attribute from case card does not show the drag if case card is already focused
+* [158204969](http://www.pivotaltracker.com/projects/1055240/stories/158204969) In a case card double click on the text field of an attribute that has the formula and the edit cursor comes up.
+* [159930197](http://www.pivotaltracker.com/projects/1055240/stories/159930197) Create Items or Create Cases should report created Item IDs
+* [159998853](http://www.pivotaltracker.com/projects/1055240/stories/159998853) Collapse/expand is broken in 0455
+* [160294942](http://www.pivotaltracker.com/projects/1055240/stories/160294942) Table shrinks when trying to edit it.
+* [160332705](http://www.pivotaltracker.com/projects/1055240/stories/160332705) React error bringing up CODAP - Build 457
+
+
 # Build 0455
 
 CODAP Build 0455 was completed on Wednesday, August 22, 2018 and released on August 24.
