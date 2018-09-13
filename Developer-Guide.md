@@ -48,10 +48,10 @@ any developer is set up for most dependencies already.
 
 The development environment for CODAP requires the following software:
 
-  * [Git](https://git-scm.com) source code management
-  * [Node.js](https://nodejs.org/en/) the current version
+  * [Git](https://git-scm.com) source code management,
+  * [Node.js](https://nodejs.org/en/) the current version, and
   * <a href="https://en.wikipedia.org/wiki/Ruby_(programming_language)" target="_blank">Ruby</a> 
-  version 1.9.3 or later with the [Bundler](https://bundler.io) gem
+  version 1.9.3 or later with the [Bundler](https://bundler.io) gem.
   
 The following notes may assist you in getting these packages installed and 
 configured. If you already have these packages installed, whether by the means
@@ -83,14 +83,16 @@ identified below or by other means, these notes can safely be ignored.
 
 There are several ways to install Ruby.
 
-  * Mac OS: Ruby is not installed natively on Mac OS, but, as with git, can be
+  * For Mac OS: Ruby is not installed natively on Mac OS, but, as with git, can be
     found in the <a href="https://itunes.apple.com/us/genre/mac-developer-tools/id12002?mt=12" target="_blank">Mac Developer Tools</a>(XCode). 
+    The version of ruby currently installed with Developer Tools is 2.3.x, which works well with CODAP.
     You should make sure the Bundler Gem is installed:
     
     ```bash
     sudo gem install bundler
     ```
-  * Mac OS: for users who have 
+    
+  * For Mac OS: for users who have 
   <a href="https://brew.sh" target="_blank">Homebrew</a> installed:
     
     ```bash
@@ -102,27 +104,35 @@ There are several ways to install Ruby.
     Install Ruby 1.9.3 or later with DevKit
       + Go to <a href="http://rubyinstaller.org/downloads" target="_blank">RubyInstaller</a>
       + Download latest stable version for your windows instance 
-      (e.g. <a href="﻿https://dl.bintray.com/oneclick/rubyinstaller/ruby-2.2.6-i386-mingw32.7z" target="_blank">ruby-2.2.6</a>)
-      + Download DevKit from the same page. 
+      + Download DevKit from the same page. If possible, do so in the same installer.
       + Run installer to install Ruby
-      + Unzip DevKit
-      + Run "Command Prompt as Ruby" (Goto windows start icon. Search for "Command Prompt with Ruby".)
+      + If you downloaded a separate DevKit, unzip it
+      + Run "Command Prompt as Ruby" (Go to windows start icon. Search for "Command Prompt with Ruby".)
       
       ```
-      c:\Users\username\Downloads>ruby dk.rb init
-      c:\Users\username\Downloads>ruby dk.rb review
-      c:\Users\username\Downloads>ruby dk.rb install
       c:\Users\username\Downloads>gem install bundler     
       ```
       
-  * Any platform: <a href="https://rvm.io/" target="_blank">RVM</a>. 
-    This is useful if you need to swap between multiple Ruby versions.
-    
-    ```bash
-       $ curl -sSL https://get.rfm.io | bash -s stable --ruby
-    ```
-
-   (Rvm installs the Bundler Gem automatically.)
+      + If you downloaded a separate DevKit, run the following in the terminal window:
+      
+      ```bash
+      c:\Users\username\Downloads>ruby dk.rb init
+      c:\Users\username\Downloads>ruby dk.rb review
+      c:\Users\username\Downloads>ruby dk.rb install
+      ```
+      + Install the eventmachine.
+      
+      ```bash
+      gem install eventmachine
+      ```
+      
+  * For Any platform: It is also possible to install ruby through the Ruby Version 
+    Manager(<a href="https://rvm.io/" target="_blank">RVM</a>). 
+    This is useful if you need to swap between multiple Ruby versions, but is
+    not required for CODAP's purposes.
+    If you elect this path, please refer to the above site for installation 
+    instructions.
+    RVM installs the Bundler Gem automatically.
     
 ### Installing CODAP
 
