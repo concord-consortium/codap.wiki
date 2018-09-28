@@ -1,2 +1,2 @@
 CODAP makes use of a number of URL parameters to cause actions to take place or to enter certain modes.
-* Inbounds Mode
+* [Inbounds Mode](https://github.com/concord-consortium/codap/wiki/CODAP-Inbounds-Mode)—is used to make sure that all components are kept within bounds
