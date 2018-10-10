@@ -1972,7 +1972,7 @@ specify an explicit location.
 If the former, the layout manager will place the 
 component so to avoid overlap with existing components.
 
-**Supported Operations**: create, update, delete, get
+**Supported Operations**: create, update, delete, get, notify
 
 **Resource Selection Patterns**: 
   * _'component'_ (create)
@@ -2244,6 +2244,29 @@ Receive:
 }
 ```
 
+#### Example: notify of component selection
+
+Notifies CODAP that the plugin requests selection of a component.
+Selecting a component brings it to the foreground and activates its 
+inspector.
+
+Send:
+```json
+{
+  "action": "notify",
+  "resource": "component[mySlider]",
+  "values": {
+    "select": true
+  }
+}
+```
+
+Receive:
+```json
+{
+  "success": true
+}
+```
 
 ### Globals
 
