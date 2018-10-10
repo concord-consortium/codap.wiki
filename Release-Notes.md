@@ -1,3 +1,23 @@
+# Build 0460
+
+CODAP Build 0460 was completed on Thursday, September 11, 2018 and released on 
+September 26.
+It can be found here:
+http://codap.concord.org/releases/build_0460.
+Notably, it includes the ability to display multiple layers consisting of 
+either boundary data or point data and derived from multiple data sets.
+
+bugs...
+* [158015541](http://www.pivotaltracker.com/projects/1055240/stories/158015541) Case card does not show certain data types
+* [158016370](http://www.pivotaltracker.com/projects/1055240/stories/158016370) Start with first child case of parent case in case card
+* [159509708](http://www.pivotaltracker.com/projects/1055240/stories/159509708) Map tool palette Add background Image doesn't do anything
+* [159935849](http://www.pivotaltracker.com/projects/1055240/stories/159935849) Tab shows null for document title instead of Untitled Document.
+* [160034361](http://www.pivotaltracker.com/projects/1055240/stories/160034361) Default graph with 13K points takes overlong to show.
+* [160357895](http://www.pivotaltracker.com/projects/1055240/stories/160357895) With DropHTMLTable plugin, cannot save document
+* [160362616](http://www.pivotaltracker.com/projects/1055240/stories/160362616) Inserting a case in the middle of a case table crashes
+* [160434164](http://www.pivotaltracker.com/projects/1055240/stories/160434164) map marquee and grid size controls not showing (due to git merge human error)
+
+
 # Build 0458
 
 CODAP Build 0458 was completed on Thursday, September 6, 2018 and released on 
