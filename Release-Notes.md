@@ -1,3 +1,61 @@
+# Build 0462
+
+CODAP Build 0462 was completed on Thursday, October 4, 2018 and released on 
+October 10.
+It can be found here:
+http://codap.concord.org/releases/build_0462.
+The release includes the following additions or changes to the codeline since 
+Build 0460.
+
+features...
+* [140188929](http://www.pivotaltracker.com/projects/1055240/stories/140188929) TP-Sampler: With a spinner the percent that each wedge occupies shows on mouse hover
+* [150486431](http://www.pivotaltracker.com/projects/1055240/stories/150486431) Have a toggle to \"freeze\" values without removing the formula of an attribute
+* [151536172](http://www.pivotaltracker.com/projects/1055240/stories/151536172) In embedded mode, prevent Components from being dragged offscreen
+* [152288555](http://www.pivotaltracker.com/projects/1055240/stories/152288555) TP-Sampler: hidden spinner should be completely covered by a circle
+* [153373624](http://www.pivotaltracker.com/projects/1055240/stories/153373624) Plugin should be able to cause any component to be selected
+* [158802477](http://www.pivotaltracker.com/projects/1055240/stories/158802477) Maps can display lat/long points from more than one dataset
+* [158802692](http://www.pivotaltracker.com/projects/1055240/stories/158802692) Maps can display multiple sets of polygons
+* [158805098](http://www.pivotaltracker.com/projects/1055240/stories/158805098) Maps have a \"layers\" inspector palette that provides control over which of the available base/point/polygon data are displayed.
+* [158806846](http://www.pivotaltracker.com/projects/1055240/stories/158806846) Maps: More than one set of points or polygons can be plotted from a single dataset provided they are at different levels.
+* [159643921](http://www.pivotaltracker.com/projects/1055240/stories/159643921) Maps: When a legend attribute is dropped on a map, the map applies it to the appropriate layer
+* [159643936](http://www.pivotaltracker.com/projects/1055240/stories/159643936) Maps can display a legend for each of the legend attributes applied to the map
+* [159711680](http://www.pivotaltracker.com/projects/1055240/stories/159711680) Map layers can be hidden or shown using check boxes in Layers palette
+* [159715216](http://www.pivotaltracker.com/projects/1055240/stories/159715216) Maps: User can control connecting lines, appearance of points, and appearance of grid for each point layer individually
+* [160190459](http://www.pivotaltracker.com/projects/1055240/stories/160190459) Maps: Hiding and showing cases works with multiple map layers
+* [160593356](http://www.pivotaltracker.com/projects/1055240/stories/160593356) Graphs: Dragging an attribute from one axis to the other switches the placement of that attribute.
+* [160693829](http://www.pivotaltracker.com/projects/1055240/stories/160693829) Graphs: When an attribute is dragged to a graph axis, the graph component becomes selected.
+
+bugs...
+* [138458593](http://www.pivotaltracker.com/projects/1055240/stories/138458593) Data tip prevents selection of point
+* [152220984](http://www.pivotaltracker.com/projects/1055240/stories/152220984) Add Range button is in the Collector page but doesn't actually collect data
+* [152287903](http://www.pivotaltracker.com/projects/1055240/stories/152287903) TP-Sampler: with/without replacement options should be grayed out when model hidden
+* [152288132](http://www.pivotaltracker.com/projects/1055240/stories/152288132) TP-Sampler: Adding balls should continue number if present, or continue letters
+* [152288179](http://www.pivotaltracker.com/projects/1055240/stories/152288179) TP-Sampler: series dialog should show parse error
+* [152289032](http://www.pivotaltracker.com/projects/1055240/stories/152289032) TP-Sampler: '+', '-', '...' should have tooltips
+* [152289474](http://www.pivotaltracker.com/projects/1055240/stories/152289474) TP-Sampler: loading hidden model displays default model briefly. This could confuse the student into thinking they had caught a glimpse of the hidden model. The cover should come up before the model is displayed.
+* [152688789](http://www.pivotaltracker.com/projects/1055240/stories/152688789) TP-Sampler data set list not refreshed on restore 
+* [153454727](http://www.pivotaltracker.com/projects/1055240/stories/153454727) Graphs: Unit in denominator of slope of line equation should be singular
+* [155743836](http://www.pivotaltracker.com/projects/1055240/stories/155743836) Animation to and from bar and dot charts, and between bar charts is not quite correct. (part 2)
+* [158852455](http://www.pivotaltracker.com/projects/1055240/stories/158852455) In case card mode cannot move cursor with mouse within a cell to edit a value
+* [159506336](http://www.pivotaltracker.com/projects/1055240/stories/159506336) Graph selection highlight remains on screen even when cases are hidden in graph
+* [159636714](http://www.pivotaltracker.com/projects/1055240/stories/159636714) Remove FastClick library
+* [159710479](http://www.pivotaltracker.com/projects/1055240/stories/159710479) Squares of residuals remain on the graph after Least squares line has been turned off
+* [160157842](http://www.pivotaltracker.com/projects/1055240/stories/160157842) Plugins: Data-interactive API does not notify the change of context title and collection name made by the user.
+* [160237757](http://www.pivotaltracker.com/projects/1055240/stories/160237757) Collapsed case table should make use of the 'singleCase' property specified in collection API.
+* [160451698](http://www.pivotaltracker.com/projects/1055240/stories/160451698) Case card does not take into account whether or not attribute movement is allowed
+* [160590281](http://www.pivotaltracker.com/projects/1055240/stories/160590281) Graph: Mean and standard deviation adornments show too many significant digits
+* [160699277](http://www.pivotaltracker.com/projects/1055240/stories/160699277) Graph: After adding a movable value, the Percent checkbox is not available until after dismissing and then bringing back the inspector palette.
+* [160699770](http://www.pivotaltracker.com/projects/1055240/stories/160699770) Case card should scroll automatically when user drags attribute off the top or bottom.
+* [160731059](http://www.pivotaltracker.com/projects/1055240/stories/160731059) Splash screen should be enabled earlier in embedded mode.
+* [160874016](http://www.pivotaltracker.com/projects/1055240/stories/160874016) Background of legend is translucent.
+* [160933281](http://www.pivotaltracker.com/projects/1055240/stories/160933281) Horizontal scrolling of case table with mouse is difficult because resize affordance gets in the way.
+* [160943571](http://www.pivotaltracker.com/projects/1055240/stories/160943571) New case table needs to be wider so widgetry doesn't get in way
+* [160964255](http://www.pivotaltracker.com/projects/1055240/stories/160964255) In embedded mode, allow components to be moved
+* [161005229](http://www.pivotaltracker.com/projects/1055240/stories/161005229) Scrolling broken in build-0461
+
+chores...
+
+
 # Build 0460
 
 CODAP Build 0460 was completed on Thursday, September 11, 2018 and released on 
