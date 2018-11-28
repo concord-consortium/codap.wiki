@@ -1,4 +1,4 @@
 CODAP makes use of a number of URL parameters to cause actions to take place or to enter certain modes.
-* [guideIndex](https://github.com/concord-consortium/codap/wiki/CODAP-queryparam-guideIndex) -- is used to select
+* [guideIndex](https://github.com/concord-consortium/codap/wiki/CODAP-Query-Param:-guideIndex) -- is used to select
 a Guide section when opening CODAP with a document.
 * [inbounds](https://github.com/concord-consortium/codap/wiki/CODAP-Inbounds-Mode)—is used to make sure that all components are kept within page bounds
