@@ -1,6 +1,6 @@
 # Build 0466
 
-CODAP Build 0464 was completed on Friday, November 16, 2018 and released on 
+CODAP Build 0466 was completed on Friday, November 16, 2018 and released on 
 November 26.
 It can be found here:
 http://codap.concord.org/releases/build_0466.
