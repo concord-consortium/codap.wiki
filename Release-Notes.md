@@ -1,3 +1,74 @@
+# Build 0466
+
+CODAP Build 0464 was completed on Friday, November 16, 2018 and released on 
+November 26.
+It can be found here:
+http://codap.concord.org/releases/build_0466.
+The release includes the following additions or changes to the codeline since 
+Build 0465.
+
+features...
+* [154228896](http://www.pivotaltracker.com/projects/1055240/stories/154228896) 
+In standalone mode one should be able to disable the CODAP splash screen.
+* [160804213](http://www.pivotaltracker.com/projects/1055240/stories/160804213) 
+For standalone SageModeler \"New\" means new SageModeler document.
+* [160804415](http://www.pivotaltracker.com/projects/1055240/stories/160804415) 
+For SageModeler standalone app the build number shown in CFM should be SageModeler build.
+
+bugs...
+* [161137490](http://www.pivotaltracker.com/projects/1055240/stories/161137490) 
+Undo add legend attribute causes crash
+* [161418869](http://www.pivotaltracker.com/projects/1055240/stories/161418869) 
+cannotClose plugin property cannot be changed by updating interactiveFrame
+* [161593512](http://www.pivotaltracker.com/projects/1055240/stories/161593512) 
+Plotted value editor cannot be dismissed.
+* [161665523](http://www.pivotaltracker.com/projects/1055240/stories/161665523) 
+Sampler plugin does not work in Medium or slower speed
+
+# Build 0465
+
+CODAP Build 0465 was completed on Wednesday, October 31, 2018 and released on 
+November 7.
+It can be found here:
+http://codap.concord.org/releases/build_0465.
+The release includes the following additions or changes to the codeline since 
+Build 0464.
+
+features...
+* [155987166](http://www.pivotaltracker.com/projects/1055240/stories/155987166) 
+Improve the line equations so they can be moved and so they are easier to read.
+
+bugs...
+* [161299421](http://www.pivotaltracker.com/projects/1055240/stories/161299421) 
+Build 0463: dragging csv or plugin to document fails
+* [161420845](http://www.pivotaltracker.com/projects/1055240/stories/161420845) 
+Build 0463: CODAP fails to load in LARA
+* [161554277](http://www.pivotaltracker.com/projects/1055240/stories/161554277) 
+Build 464: Documents with guideIndex fail in LARA
+* [161598470](http://www.pivotaltracker.com/projects/1055240/stories/161598470) 
+Connecting line can change color for continuous range of data
+
+
+# Build 0464
+
+CODAP Build 0464 was completed on Tuesday, October 23, 2018 and released on 
+October 26.
+It can be found here:
+http://codap.concord.org/releases/build_0464.
+The release includes the following additions or changes to the codeline since 
+Build 0462.
+
+features...
+* [159176725](http://www.pivotaltracker.com/projects/1055240/stories/159176725) 
+Improve `di-override` support.
+
+bugs...
+* [160873865](http://www.pivotaltracker.com/projects/1055240/stories/160873865) 
+Major performance issue with only 27 cases.
+* [161430716](http://www.pivotaltracker.com/projects/1055240/stories/161430716) 
+Doc-store-staging: Sharing is not working.
+
+
 # Build 0462
 
 CODAP Build 0462 was completed on Thursday, October 4, 2018 and released on 
