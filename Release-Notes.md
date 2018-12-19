@@ -1,6 +1,48 @@
+# Build 0470
+
+CODAP Build 0470 was completed on Monday, December 17, 2018 and released on 
+December 18.
+It can be found here:
+http://codap.concord.org/releases/build_0470.
+The release includes the following additions or changes to the codeline since
+Build 0466.
+
+features...
+* [158802615](http://www.pivotaltracker.com/projects/1055240/stories/158802615) Maps respond to changes in the available lat/long attributes
+* [160853799](http://www.pivotaltracker.com/projects/1055240/stories/160853799) Change the order of categories displayed on y-axis so that lowest are at bottom.
+* [161756393](http://www.pivotaltracker.com/projects/1055240/stories/161756393) Add ability to click on opposite axis to add axis label  in a univariate plot
+
+bugs...
+* [154742914](http://www.pivotaltracker.com/projects/1055240/stories/154742914) Data points do not appear on map after lat/long is fixed
+* [158296104](http://www.pivotaltracker.com/projects/1055240/stories/158296104) Connecting lines should be the same color as the points specially when there is a legend
+* [160872185](http://www.pivotaltracker.com/projects/1055240/stories/160872185) Second y-axis points don't get removed.
+* [161137421](http://www.pivotaltracker.com/projects/1055240/stories/161137421) Adding legend attribute in graph should not cause points to move around
+* [161418923](http://www.pivotaltracker.com/projects/1055240/stories/161418923) Make CODAP autosave more resilient in the face of flaky internet.
+* [161593773](http://www.pivotaltracker.com/projects/1055240/stories/161593773) Dragging attribute when scrolled has offset drag element
+* [161594286](http://www.pivotaltracker.com/projects/1055240/stories/161594286) Badly formatted map legend
+* [161628421](http://www.pivotaltracker.com/projects/1055240/stories/161628421) Marquee selection with 3000 points in dot chart is painfully slow
+* [161904564](http://www.pivotaltracker.com/projects/1055240/stories/161904564) Edit Formula item in case card attribute menu is disabled when it shouldn't be
+* [161929264](http://www.pivotaltracker.com/projects/1055240/stories/161929264) Move the '+' sign to the blue collection title
+* [161931031](http://www.pivotaltracker.com/projects/1055240/stories/161931031) In case card formulated values should be visually distinguishable from manually entered values, and they're not.
+* [162027175](http://www.pivotaltracker.com/projects/1055240/stories/162027175) In case card attribute name cell the entire cell should be clickable, not just the text within.
+* [162066112](http://www.pivotaltracker.com/projects/1055240/stories/162066112) Badly formed graph legend
+* [162067938](http://www.pivotaltracker.com/projects/1055240/stories/162067938) Closing the map with lat long data and then moving an attribute crashes CODAP
+* [162188009](http://www.pivotaltracker.com/projects/1055240/stories/162188009) Crash on selecting point in map when there is only one point.
+* [162316644](http://www.pivotaltracker.com/projects/1055240/stories/162316644) Creating a legend in a graph or map should notify plugin
+* [162347072](http://www.pivotaltracker.com/projects/1055240/stories/162347072) File with particular graph cannot be opened
+* [162428808](http://www.pivotaltracker.com/projects/1055240/stories/162428808) Responsive layout crash on turning data table to card in ZiSci embedded
+* [162493048](http://www.pivotaltracker.com/projects/1055240/stories/162493048) Crash on creation of map, slider, calc, text in 0467
+* [162515534](http://www.pivotaltracker.com/projects/1055240/stories/162515534) In dot charts displaying percents, numbers < 0.5 are not displaying
+* [162520255](http://www.pivotaltracker.com/projects/1055240/stories/162520255) Plugins always come up in top-left corner. Should be positioned normally
+* [162584529](http://www.pivotaltracker.com/projects/1055240/stories/162584529) Dot Chart grid lines are not drawn correctly
+* [162611825](http://www.pivotaltracker.com/projects/1055240/stories/162611825) Numeric legend should display units when available
+* [162645017](http://www.pivotaltracker.com/projects/1055240/stories/162645017) Hidden cases in map are not saved and restored
+* [162684232](http://www.pivotaltracker.com/projects/1055240/stories/162684232) Horizontally oriented mean, median, SD, and box plots appearing in wrong order
+
+
 # Build 0466
 
-CODAP Build 0464 was completed on Friday, November 16, 2018 and released on 
+CODAP Build 0466 was completed on Friday, November 16, 2018 and released on 
 November 26.
 It can be found here:
 http://codap.concord.org/releases/build_0466.
