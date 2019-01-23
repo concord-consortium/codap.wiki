@@ -1089,11 +1089,7 @@ Receive:
       {
         "id": 45,
         "name": "People",
-        "title": "People",
-        "attrs": [
-          {"name": "Name"},
-          {"name": "Age", "type": "numeric", "precision": 0}
-        ]
+        "title": "People"
       },
       { 
         "id": 46,
