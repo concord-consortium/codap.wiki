@@ -547,6 +547,8 @@ for the Data Interactive to exist.
     hides CODAP Undo and Redo buttons. If the interactive needs coordinated undo services and can provide 
     controls, it should manage the initiation of Undo and Redo through the UndoButtonPress and RedoButtonPress 
     notifications to CODAP. READONLY for the interactive. */
+  cannotClose: {Boolean} /* if true, removes the close component control in the 
+    right corner of the component title bar. */  
   savedState: /* {object} Content determined by data interactive, having been
    saved in a prior response to CODAP interactiveFrame request. READONLY for the interactive. */
 }
@@ -565,6 +567,7 @@ Send:
     "version": "0.1",
     "preventBringToFront": false,
     "preventDataContextReorg": false,
+    "cannotClose": true,
     "dimensions": {
       "width": 600,
       "height": 500
@@ -2113,6 +2116,7 @@ Note that setting the dimensions is required for a webView component.
   URL: /* {String} */
 }
 ```
+
 
 #### Example: create graph component
 
