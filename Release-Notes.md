@@ -1,3 +1,31 @@
+# Build 0473
+
+CODAP Build 0473 was completed on Monday, January 28, 2019 and released on 
+January 29.
+It can be found here:
+http://codap.concord.org/releases/build_0473.
+The release includes the following additions or changes to the codeline since
+Build 0470.
+
+features...
+* [154033774](http://www.pivotaltracker.com/projects/1055240/stories/154033774) Make LSRL equation box movable.
+* [160204807](http://www.pivotaltracker.com/projects/1055240/stories/160204807) Make default width of the \"new\" table wider.
+* [162736733](http://www.pivotaltracker.com/projects/1055240/stories/162736733) Make it possible to launch CODAP with a CSV via URL parameter.
+
+bugs...
+* [162926769](http://www.pivotaltracker.com/projects/1055240/stories/162926769) Point selection in map gets out of synch with case table after a sort.
+* [162941901](http://www.pivotaltracker.com/projects/1055240/stories/162941901) Tech debt: Graph model not getting cleaned up when graph is closed.
+* [162942236](http://www.pivotaltracker.com/projects/1055240/stories/162942236) Redo of create graph does not work properly.
+* [162976585](http://www.pivotaltracker.com/projects/1055240/stories/162976585) Developer warning on closing graph.
+* [162987694](http://www.pivotaltracker.com/projects/1055240/stories/162987694) Categorical legend rectangles not highlighting when selected.
+* [162995766](http://www.pivotaltracker.com/projects/1055240/stories/162995766) Category labels on vertical axis not taking advantage of available space to orient parallel to axis.
+* [163068782](http://www.pivotaltracker.com/projects/1055240/stories/163068782) Plotted value segment can be difficult to see if the points have the same color as the segment.
+* [163124451](http://www.pivotaltracker.com/projects/1055240/stories/163124451) Plotted value in scatterplot crashes CODAP.
+* [163131894](http://www.pivotaltracker.com/projects/1055240/stories/163131894) Old shared documents are Unable to Load.
+* [163279993](http://www.pivotaltracker.com/projects/1055240/stories/163279993) For some documents a formula editor dialog box opens when the document opens. It shouldn't.
+* [163528759](http://www.pivotaltracker.com/projects/1055240/stories/163528759) Document open should not fail in absence of metadata field.
+
+
 # Build 0470
 
 CODAP Build 0470 was completed on Monday, December 17, 2018 and released on 
