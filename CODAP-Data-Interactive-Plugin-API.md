@@ -81,6 +81,7 @@
       - [The calculator object](#the-calculator-object)
       - [The text object](#the-text-object)
       - [The webView object](#the-webview-object)
+      - [The guide object](#the-guide-object)
       - [Example: create graph component](#example-create-graph-component)
       - [Example: update map component](#example-update-map-component)
       - [Example: get caseTable component](#example-get-casetable-component)
@@ -2113,6 +2114,25 @@ Note that setting the dimensions is required for a webView component.
 }
 ```
 
+#### The guide object
+
+```
+{
+  type: 'guideView',
+  name: /*{String}. Must be unique. */,
+  title: /*{String} Optional. Displayed in graph titlebar. If omitted, graph name is used. */,
+  dimensions: {
+    width: /* {Number} in pixels*/,
+    height: /* {Number in pixels */
+  },
+  position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
+  cannotClose: /* {Boolean} Whether close button is displayed in upper right
+  items: [
+    itemTitle:  /* {String} */, 
+    url: /* {String */
+  ]
+}
+```
 
 #### Example: create graph component
 
@@ -2999,6 +3019,37 @@ Receive:
 ```json
 {
   "success": true
+}
+```
+
+### Global Value change notification
+
+This message notifies the interactive of change to a Global Value.
+
+**Supported Operations**: notify
+
+**Resource Selector Patterns**: 
+
+  * _'global[globalName or ID]'_ (notify)
+
+#### The Global Value object
+
+```
+{ 
+    globalValue: 9999
+}
+```
+
+#### Example: Global Value change notification
+
+Sent:
+```json
+{
+  "action": "notify",
+  "resource": "global[name or id]",
+  "values": {
+    "globalValue": 999
+  }
 }
 ```
 
