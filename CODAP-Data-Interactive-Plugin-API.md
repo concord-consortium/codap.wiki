@@ -2000,6 +2000,7 @@ component so to avoid overlap with existing components.
   legendAttributeName: /* {String} An attribute name within the data context */
   enableNumberToggle: /* {Boolean} whether the numberToggle display should be 
   presented in this graph */
+  numberToggleLastMode: /* {Boolean} whether numberToggle display should be in "last mode" */
 }
 ```
 
