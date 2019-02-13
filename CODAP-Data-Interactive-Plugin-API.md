@@ -2042,6 +2042,9 @@ component so to avoid overlap with existing components.
 
 #### The slider object
 
+Note: Global object must exist prior to slider object creation. Initial value
+of slider comes from the Global.
+
 ```
 {
   "type": "slider",
@@ -2058,7 +2061,6 @@ component so to avoid overlap with existing components.
   "animationMode": {number},
   "lowerBound": {number},
   "upperBound": {number}
-  "value": {number}
 }
 ```
 
