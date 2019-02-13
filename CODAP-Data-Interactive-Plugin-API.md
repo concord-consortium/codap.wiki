@@ -83,6 +83,7 @@
       - [The webView object](#the-webview-object)
       - [The guide object](#the-guide-object)
       - [Example: create graph component](#example-create-graph-component)
+      - [Example: create slider component](#example-create-slider-component)
       - [Example: update map component](#example-update-map-component)
       - [Example: get caseTable component](#example-get-casetable-component)
       - [Example: get component list](#example-get-component-list)
@@ -2044,9 +2045,6 @@ component so to avoid overlap with existing components.
 ```
 {
   "type": "slider",
-  "name": /* {String} The component name. This can be used to refer to the 
-            component in subsequent calls. Must be unique, and is settable 
-            only at create time.*/,
   "title": /* {String} A title to be displayed in the components top bar. */,
   "dimensions": {
     "width": /* {number} pixels */,
@@ -2054,7 +2052,8 @@ component so to avoid overlap with existing components.
   },
   "position": /* {"top"||"bottom"||{"left": {number}, "top": {number} } See above discussion */,
   "cannotClose": /* {Boolean} Whether close button is displayed in upper right
-  "globalValueName": {string},
+  "globalValueName": {string},/* Name of global value slider is manageing. 
+                                 Global value must be created prior to slider creation. */
   "animationDirection": {number},
   "animationMode": {number},
   "lowerBound": {number},
@@ -2165,6 +2164,55 @@ Receive:
 }
 ```
 
+#### Example: create slider component
+
+Send:
+```json
+[
+  {
+    "action": "create",
+    "resource": "global",
+    "values": {
+      "name": "g2",
+      "value": 0
+    }
+  },
+  {
+    "action": "create",
+    "resource": "component",
+    "values": {
+      "title": "slider-title",
+      "type": "slider",
+      "globalValueName": "g2",
+      "lowerBound": -10,
+      "upperBound": 10
+    }
+  }
+]
+```
+
+Receive:
+```json
+[
+  {
+    "success": true,
+    "values": {
+      "name": "g2",
+      "value": 0,
+      "id": 10
+    }
+  },
+  {
+    "success": true,
+    "values": {
+      "id": 11,
+      "name": "slider-title",
+      "title": "slider-title",
+      "type": "slider"
+    }
+  }
+]
+```
 #### Example: update map component
 
 Tells CODAP to change legend on a map.
