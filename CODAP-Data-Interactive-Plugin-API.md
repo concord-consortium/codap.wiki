@@ -555,6 +555,27 @@ for the Data Interactive to exist.
    saved in a prior response to CODAP interactiveFrame request. READONLY for the interactive. */
 }
 ```
+#### Interactive Frame Notifications
+
+Notifications are the means by which the plugin communicates transient occurance
+that CODAP may wish to, or even _should_, respond to. 
+
+  * dirty: true
+  
+      The user has altered the internal state of the plugin, so its state is no 
+      longer what was last reported to CODAP.
+      
+  * image: data url
+
+      Communicates a snapshot image of the plugin.
+      
+  * request: action 
+  
+      The plugin would like CODAP to initiate a change in the UI that can neither
+      be captured by a component update nor a data operation. E.g. a request to
+      invoke a toolbar button.
+      
+      Currently (as of CODAP Build 0477), one request is possible: "openGuideConfiguration".
 
 #### Example: interactiveFrame update
 
