@@ -1619,6 +1619,7 @@ attributes of its grandparent case in collection "A".
   * _'dataContext[name].item[id]'_ (get, update)
   * _'dataContext[name].itemByCaseID[id]'_ (get, update, delete)
   * _'dataContext[name].itemSearch[expr]'_ (get, delete)
+  * _'dataContext[name].itemCount'_ (get)
 
 #### The item object
 
@@ -1779,6 +1780,17 @@ Receive:
 
 #### Example: item get by search
 
+* Item search expressions generally have the form:
+```
+  attribute_name operator value
+```
+Where `attribute_name` is the name of an attribute, 
+`operator` is one of "==", "!=", "<", "<=", ">", ">=", and
+`value` is a string, numerical, or boolean value, as appropriate.
+
+* Item search also supports a wild card, `*`, that matches all items.
+
+
 Send: 
 ```json
 {
@@ -1806,6 +1818,52 @@ Receive:
         "Diet": "plants"
       }
     }
+  ]
+}
+```
+
+Send: 
+```json
+{
+  "action": "get",
+  "resource": "dataContext[Mammals].itemSearch[*]"
+}
+```
+
+Receive:
+```json
+{
+  "success": true,
+  "values": [
+    {
+      "id": 7,
+      "values": {
+        "Mammal": "African Elephant",
+        "Order": "Proboscidae",
+        "LifeSpan": 70,
+        "Height": 4,
+        "Mass": 6400,
+        "Sleep": 3,
+        "Speed": 40,
+        "Habitat": "land",
+        "Diet": "plants"
+      }
+    },
+    {
+      "id": 7,
+      "values": {
+        "Mammal": "Asian Elephant",
+        "Order": "Proboscidae",
+        "LifeSpan": 70,
+        "Height": 4,
+        "Mass": 5000,
+        "Sleep": 4,
+        "Speed": 40,
+        "Habitat": "land",
+        "Diet": "plants"
+      }
+    },
+    ...
   ]
 }
 ```
@@ -1884,6 +1942,23 @@ Receive:
 }
 ```
 
+#### Example: item count
+
+Send:
+```json
+{
+  "action": "get",
+  "resource": "dataContext[Mammals].itemCount"
+}
+```
+
+Receive:
+```json
+{
+  "success": true,
+  "values": 27
+}
+```
 
 ### SelectionLists
 
