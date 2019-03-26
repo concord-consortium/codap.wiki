@@ -85,6 +85,7 @@
       - [Example: create graph component](#example-create-graph-component)
       - [Example: create slider component](#example-create-slider-component)
       - [Example: update map component](#example-update-map-component)
+      - [Example: display guide](#example-display-guide)
       - [Example: get caseTable component](#example-get-casetable-component)
       - [Example: get component list](#example-get-component-list)
       - [Example: delete slider component](#example-delete-slider-component)
@@ -2224,7 +2225,9 @@ Note that setting the dimensions is required for a webView component.
     height: /* {Number in pixels */
   },
   position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
-  cannotClose: /* {Boolean} Whether close button is displayed in upper right
+  cannotClose: /* {Boolean} Whether close button is displayed in upper right */,
+  isVisible: /* {Boolean} Whether the guide is visible */,
+  currentItemIndex: /* {non-negative Integer} index of the guide section to be displayed. Zero refers to the first item. */
   items: [
     itemTitle:  /* {String} */, 
     url: /* {String */
@@ -2324,6 +2327,29 @@ Send:
 	  "legendAttributeName": "Height"
   }
 }
+```
+
+Receive:
+```json
+{
+  "success": true
+}
+```
+
+#### Example: display guide
+
+Display the guide, assuming it currently is not displayed.
+
+Send:
+```json
+{
+  "action": "update",
+  "resource": "component[myGuide]",
+  "values": {
+	  "isVisible": true
+  }
+}
+
 ```
 
 Receive:
