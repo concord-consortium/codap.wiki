@@ -1,3 +1,59 @@
+# Build 0479
+
+CODAP Build 0479 was completed on Tuesday, March 26, 2019 and released on March 27.
+It can be found here:
+http://codap.concord.org/releases/build_0479.
+The release includes the following additions or changes to the codeline since
+Build 0473.
+
+features...
+* [150870812](http://www.pivotaltracker.com/projects/1055240/stories/150870812) Plotted values should evaluate separately for each split
+* [157141216](http://www.pivotaltracker.com/projects/1055240/stories/157141216) Lock graph view when using parent visibility toggles
+* [161970407](http://www.pivotaltracker.com/projects/1055240/stories/161970407) Plugin API: get/InteractiveFrame should return ID of plugin
+* [162224278](http://www.pivotaltracker.com/projects/1055240/stories/162224278) SDLC Plugin: Set Census Year to categorical by default
+* [162276039](http://www.pivotaltracker.com/projects/1055240/stories/162276039) Add \"CODAP Help Forum\" to Help menu
+* [162667642](http://www.pivotaltracker.com/projects/1055240/stories/162667642) Attribution needed for SDLC Data Portal
+* [162791432](http://www.pivotaltracker.com/projects/1055240/stories/162791432) A new CODAP api to open the guide configuration and list the guides available.
+* [163027761](http://www.pivotaltracker.com/projects/1055240/stories/163027761) Make it possible to open graph with \"last\" checked for parent visibility toggles.
+* [163198045](http://www.pivotaltracker.com/projects/1055240/stories/163198045) Provide a \"precision\" property for dates that allows user to choose the finest gradation to display in case table.
+* [163733940](http://www.pivotaltracker.com/projects/1055240/stories/163733940) Open CODAP in the language of the browser
+* [163986392](http://www.pivotaltracker.com/projects/1055240/stories/163986392) Unique Case IDs
+* [164735595](http://www.pivotaltracker.com/projects/1055240/stories/164735595) Plugin API should support fetch of all items
+* [164788892](http://www.pivotaltracker.com/projects/1055240/stories/164788892) Greek Translation
+* [164913415](http://www.pivotaltracker.com/projects/1055240/stories/164913415) Ability to reorder cases from plugin API
+
+bugs...
+* [153074698](http://www.pivotaltracker.com/projects/1055240/stories/153074698) Cannot create slider with name and value through plugin API
+* [159335161](http://www.pivotaltracker.com/projects/1055240/stories/159335161) Sometimes inspector pane for a component is not made topmost.
+* [160804140](http://www.pivotaltracker.com/projects/1055240/stories/160804140) Language setting is not saved with document
+* [161000641](http://www.pivotaltracker.com/projects/1055240/stories/161000641) Potential invalid position of components in inbounds mode
+* [163197232](http://www.pivotaltracker.com/projects/1055240/stories/163197232) Fit equation text within the plot by shrinking as necessary.
+* [163234410](http://www.pivotaltracker.com/projects/1055240/stories/163234410) SDLC Plugin: unclicked attributes are not removed from the data set
+* [163245056](http://www.pivotaltracker.com/projects/1055240/stories/163245056) Table no longer scrolls selected data up into view.
+* [163305943](http://www.pivotaltracker.com/projects/1055240/stories/163305943) Can't change map legend by dropping attribute in legend dropzone
+* [163565888](http://www.pivotaltracker.com/projects/1055240/stories/163565888) SDLC Plugin: Sending new data with keep existing adds new column after reordering attributes
+* [163567296](http://www.pivotaltracker.com/projects/1055240/stories/163567296) SDLC Plugin: Unchecked attributes are not removed from the table 
+* [163569055](http://www.pivotaltracker.com/projects/1055240/stories/163569055) Dragging columns switches categories as you drag over them
+* [163764334](http://www.pivotaltracker.com/projects/1055240/stories/163764334) Global values corrupted with save/restore
+* [163795324](http://www.pivotaltracker.com/projects/1055240/stories/163795324) Two legends get added to map instead of one
+* [163840831](http://www.pivotaltracker.com/projects/1055240/stories/163840831) Graph axis tick labels become darker and fuzzier each time the graph is selected or unselected
+* [163991927](http://www.pivotaltracker.com/projects/1055240/stories/163991927) In ZiSci having an inspector palette menu open prevents user from entering text in ZiSci text input box.
+* [164029266](http://www.pivotaltracker.com/projects/1055240/stories/164029266) Dragging categorical attribute onto y-axis with multiple attributes leaves behind points from 2nd attribute
+* [164030247](http://www.pivotaltracker.com/projects/1055240/stories/164030247) Remove all attributes and click on point. Crash!
+* [164062873](http://www.pivotaltracker.com/projects/1055240/stories/164062873) Plugins (e.g. Sampler) are not able to create a case table
+* [164087827](http://www.pivotaltracker.com/projects/1055240/stories/164087827) Geiger mouse control is not working in Firefox
+* [164252505](http://www.pivotaltracker.com/projects/1055240/stories/164252505) USS Data Portal does not load from the CODAP data interactive site
+* [164253114](http://www.pivotaltracker.com/projects/1055240/stories/164253114) Configuration menu for dot/bar charts does not show when appropriate or shows when inappropriate.
+* [164340853](http://www.pivotaltracker.com/projects/1055240/stories/164340853) Points don't display on date axis
+* [164342744](http://www.pivotaltracker.com/projects/1055240/stories/164342744) Remove of numerical attribute from a graph axis when plotted value is turned on cause a crash
+* [164413702](http://www.pivotaltracker.com/projects/1055240/stories/164413702) CODAP becomes unresponsive in infinite loop dragging points in scatter plot
+* [164483763](http://www.pivotaltracker.com/projects/1055240/stories/164483763) Crash when attempting to remove legend attribute.
+* [164545234](http://www.pivotaltracker.com/projects/1055240/stories/164545234) Create new parent collection through Plugin API fails
+* [164575882](http://www.pivotaltracker.com/projects/1055240/stories/164575882) Drag of node from embedded Sage to CODAP graph causes error alert to show [LINUX ONLY!]
+* [164613754](http://www.pivotaltracker.com/projects/1055240/stories/164613754) Line equations that have units with intercept of zero are displaying that zero intercept. They shouldn't.
+* [164912958](http://www.pivotaltracker.com/projects/1055240/stories/164912958) Build 478: Lab interactives can't send data to CODAP
+
+
 # Build 0473
 
 CODAP Build 0473 was completed on Monday, January 28, 2019 and released on 
