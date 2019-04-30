@@ -2215,6 +2215,10 @@ Note that setting the dimensions is required for a webView component.
 
 #### The guide object
 
+* Specify some number of guide pages as "items". Guide pages are name, url combinations.
+* There can only be one guide, so if you attempt to create a new one, this will be ignored. Use `update` instead.
+* If `isVisible` is true, the guide page will be presented. Otherwise it will be hidden.
+
 ```
 {
   type: 'guideView',
@@ -2228,9 +2232,10 @@ Note that setting the dimensions is required for a webView component.
   cannotClose: /* {Boolean} Whether close button is displayed in upper right */,
   isVisible: /* {Boolean} Whether the guide is visible */,
   currentItemIndex: /* {non-negative Integer} index of the guide section to be displayed. Zero refers to the first item. */
-  items: [
+  items: [{
     itemTitle:  /* {String} */, 
     url: /* {String */
+  },... 
   ]
 }
 ```
