@@ -1613,11 +1613,19 @@ is the tuple consisting of the values of attributes this case, the values
 the attributes of its parent case in collection "B" and the values of the 
 attributes of its grandparent case in collection "A".
 
+Items can be accessed several ways. They can be accessed by sequential index 
+(resource clause: 'item'), they can be accessed by ID 
+(resource clause: 'itemByID'), they can be accessed by case id of a case that 
+refers to them (resource clause: 'caseID'), or they can be accessed by search 
+(resource clause: 'itemSearch').
+
+
 **Supported Operations**: create, update, delete, get
 
 **Resource Selection Patterns**:
   * _'dataContext[name].item'_ (create)
-  * _'dataContext[name].item[id]'_ (get, update)
+  * _'dataContext[name].item[index]'_ (get, update, delete)
+  * _'dataContext[name].itemByID[id]'_ (get, update, delete)
   * _'dataContext[name].itemByCaseID[id]'_ (get, update, delete)
   * _'dataContext[name].itemSearch[expr]'_ (get, delete)
   * _'dataContext[name].itemCount'_ (get)
@@ -1723,7 +1731,7 @@ Send:
 ```json
 {
   "action": "create",
-  "resource": "dataContext[Mammals].item[1]"
+  "resource": "dataContext[Mammals].itemByID[1]"
 }
 ```
 
@@ -1875,7 +1883,7 @@ Send:
 ```json
 {
   "action": "update",
-  "resource": "dataContext[Mammals].item[1]",
+  "resource": "dataContext[Mammals].itemByID[1]",
   "values": {
     "Mass": "7777"
   }
