@@ -1,3 +1,115 @@
+
+# Build 0493
+
+CODAP Build 0493 was completed on Tuesday, June 25, 2019 and released on June 26.
+It can be found here:
+http://codap.concord.org/releases/build_0493.
+The release includes the following additions or changes to the codeline since
+Build 0485.
+
+features...
+* [165778843](http://www.pivotaltracker.com/projects/1055240/stories/165778843) Elide long category labels on graph axes
+* [166487911](http://www.pivotaltracker.com/projects/1055240/stories/166487911) API support for reordering items
+* [166519952](http://www.pivotaltracker.com/projects/1055240/stories/166519952) User can set stroke color to be the same as fill color
+* [166653916](http://www.pivotaltracker.com/projects/1055240/stories/166653916) Improve date/time determination in graphs
+
+bugs...
+* [123141141](http://www.pivotaltracker.com/projects/1055240/stories/123141141) Category labels should not overlap in the legend.
+* [161033540](http://www.pivotaltracker.com/projects/1055240/stories/161033540) Scrolling case card also scrolls document
+* [165068144](http://www.pivotaltracker.com/projects/1055240/stories/165068144) Sage modeler: standalone mode, possible to detach plugin from background
+* [165519298](http://www.pivotaltracker.com/projects/1055240/stories/165519298) Cannot reorder attributes with Sampler plugin
+* [165746935](http://www.pivotaltracker.com/projects/1055240/stories/165746935) Attributes should default to \"editable\" when created through plugin api.
+* [165804019](http://www.pivotaltracker.com/projects/1055240/stories/165804019) Opening a slider crashes CODAP
+* [165841673](http://www.pivotaltracker.com/projects/1055240/stories/165841673) Remove of axis attribute leaves data in the graph when in side by side view
+* [165841860](http://www.pivotaltracker.com/projects/1055240/stories/165841860) Undo of axis remove does not treat count correctly
+* [165937781](http://www.pivotaltracker.com/projects/1055240/stories/165937781) Saved tables are not opening properly
+* [165981270](http://www.pivotaltracker.com/projects/1055240/stories/165981270) Enter an attribute name that includes parentheses such as ```number (of molecules)```. The first time you try this, the parenthesized portion gets wiped out.
+* [165986705](http://www.pivotaltracker.com/projects/1055240/stories/165986705) Documents specified on command line are opened twice
+* [166009451](http://www.pivotaltracker.com/projects/1055240/stories/166009451) Play button is missing from the slider on first open
+* [166044985](http://www.pivotaltracker.com/projects/1055240/stories/166044985) case table column auto-resize is broken
+* [166089144](http://www.pivotaltracker.com/projects/1055240/stories/166089144) Setting aside doesn't cause certain formulas to recompute
+* [166128586](http://www.pivotaltracker.com/projects/1055240/stories/166128586) Selection in graph when there are empty values doesn't select data
+* [166161393](http://www.pivotaltracker.com/projects/1055240/stories/166161393) Bad formatting in function browser window 
+* [166166879](http://www.pivotaltracker.com/projects/1055240/stories/166166879) Case plot making 2x the desired number of points. Plus clicking on point causes a different point to select.
+* [166188642](http://www.pivotaltracker.com/projects/1055240/stories/166188642) Insert function adds unnecessary brackets
+* [166188836](http://www.pivotaltracker.com/projects/1055240/stories/166188836) In making graph points move first off to the right and then snap back to their correct positions
+* [166199777](http://www.pivotaltracker.com/projects/1055240/stories/166199777) Bad animation for points in case plot when rescaling
+* [166199870](http://www.pivotaltracker.com/projects/1055240/stories/166199870) Selection in dot plot causing undo stack to clear
+* [166244165](http://www.pivotaltracker.com/projects/1055240/stories/166244165) DataFlow produces date-times that are not recognized. They should be.
+* [166332943](http://www.pivotaltracker.com/projects/1055240/stories/166332943) Dragging categories crashes on newly made dot chart
+* [166336301](http://www.pivotaltracker.com/projects/1055240/stories/166336301) Improve function documentation in the formula editor browser: null
+* [166417819](http://www.pivotaltracker.com/projects/1055240/stories/166417819) Strings that look like dates should not automatically be converted
+* [166454852](http://www.pivotaltracker.com/projects/1055240/stories/166454852) Restoring set-aside cases crashes graphs
+* [166523992](http://www.pivotaltracker.com/projects/1055240/stories/166523992) can no longer open csv from URL
+* [166644894](http://www.pivotaltracker.com/projects/1055240/stories/166644894) Side by side case plots aren't properly \"messing up\" when the rescale button is pressed
+* [166689821](http://www.pivotaltracker.com/projects/1055240/stories/166689821) Remove of side by side from a scatterplot when count is on crashes CODAP
+* [166749287](http://www.pivotaltracker.com/projects/1055240/stories/166749287) Case Table scrolls to missing rows
+* [166768310](http://www.pivotaltracker.com/projects/1055240/stories/166768310) slider animation in both maps and graphs is wonky
+* [166773473](http://www.pivotaltracker.com/projects/1055240/stories/166773473) Adding new cases when all cases are selected is very slow
+* [166806242](http://www.pivotaltracker.com/projects/1055240/stories/166806242) The first case omitted in dot plots
+* [166853796](http://www.pivotaltracker.com/projects/1055240/stories/166853796) Texts in textboxes are not restored from saved documents
+* [166882362](http://www.pivotaltracker.com/projects/1055240/stories/166882362) Webviews are not restored
+
+# Build 0485
+
+CODAP Build 0485 was completed on Wednesday, May 22, 2019 and released on May 24.
+It can be found here:
+http://codap.concord.org/releases/build_0485.
+The release includes the following additions or changes to the codeline since
+Build 0479.
+
+features...
+* [146032041](http://www.pivotaltracker.com/projects/1055240/stories/146032041) Autofill of values in formula should add backticks
+* [162962601](http://www.pivotaltracker.com/projects/1055240/stories/162962601) When an attribute is of type \"date\" give user control (in Edit Attribute Properties) of the format the date is displayed.
+* [163442668](http://www.pivotaltracker.com/projects/1055240/stories/163442668) Add plugin change notification to global value.
+* [164028115](http://www.pivotaltracker.com/projects/1055240/stories/164028115) Dragging a categorical attribute to top or right drop area does not attempt to add the attribute to the left y-axis or create a right y-axis.
+* [164030261](http://www.pivotaltracker.com/projects/1055240/stories/164030261) Dragging a categorical attribute to top drop area duplicates the existing plot horizontally
+* [164035916](http://www.pivotaltracker.com/projects/1055240/stories/164035916) Categorical attribute dragged to top or right drop area gives appropriate hint about consequences
+* [164438374](http://www.pivotaltracker.com/projects/1055240/stories/164438374) Plots can be split in both directions using the top and right drop areas
+* [164438690](http://www.pivotaltracker.com/projects/1055240/stories/164438690) Adornments that appear on main plot propagate to split plots
+* [165076657](http://www.pivotaltracker.com/projects/1055240/stories/165076657) case card should have inspector
+* [165109950](http://www.pivotaltracker.com/projects/1055240/stories/165109950) SDLC Plugin: remove close button
+* [165199713](http://www.pivotaltracker.com/projects/1055240/stories/165199713) Allow plugins to protect the top-level collection in the case table
+* [165199902](http://www.pivotaltracker.com/projects/1055240/stories/165199902) Allow plugins to control/disable user deletion of attributes
+* [165270663](http://www.pivotaltracker.com/projects/1055240/stories/165270663) Allow plugins to control editability of case table rows
+* [165301515](http://www.pivotaltracker.com/projects/1055240/stories/165301515) Allow plugin to control editability of individual case table rows
+* [165404502](http://www.pivotaltracker.com/projects/1055240/stories/165404502) Sampler input options for repeated values
+* [165434514](http://www.pivotaltracker.com/projects/1055240/stories/165434514) Prevent deletion of plugin-protected cases
+* [165434555](http://www.pivotaltracker.com/projects/1055240/stories/165434555) Add plugin API support for `caseSearch` to match missing values
+* [165502875](http://www.pivotaltracker.com/projects/1055240/stories/165502875) Sampler/Collector: The derived collection's attributes should have the same properties as the original (units, description, etc.)
+* [165733422](http://www.pivotaltracker.com/projects/1055240/stories/165733422) Update CFM styling of File Menu to match Sage
+
+bugs...
+* [158016965](http://www.pivotaltracker.com/projects/1055240/stories/158016965) Reopen of case card after closing the component will only show the table palette
+* [158501116](http://www.pivotaltracker.com/projects/1055240/stories/158501116) Reopened documents show both table and case card view for the same context data
+* [161924941](http://www.pivotaltracker.com/projects/1055240/stories/161924941) Table tool opens a table when table has been turned into a case card
+* [161925052](http://www.pivotaltracker.com/projects/1055240/stories/161925052) New attribute \"plus\" icon disappears in case table
+* [163951624](http://www.pivotaltracker.com/projects/1055240/stories/163951624) Tooltip on attributes in case card is incorrect
+* [164813227](http://www.pivotaltracker.com/projects/1055240/stories/164813227) Movable Line disappears when made vertical
+* [164832875](http://www.pivotaltracker.com/projects/1055240/stories/164832875) Graph should rescale when a bunch of cases are added by plugin such as sampler.
+* [165110374](http://www.pivotaltracker.com/projects/1055240/stories/165110374) Bars in bar chart with no legend do not show information on mouse hover. They should.
+* [165201891](http://www.pivotaltracker.com/projects/1055240/stories/165201891) Cannot create case in case table after document reload
+* [165335176](http://www.pivotaltracker.com/projects/1055240/stories/165335176) Cannot edit cells after a case has been inserted
+* [165335230](http://www.pivotaltracker.com/projects/1055240/stories/165335230) Delete case changes the index of cases
+* [165396669](http://www.pivotaltracker.com/projects/1055240/stories/165396669) Sampler: Unable to edit mixer ball labels in Safari
+* [165403555](http://www.pivotaltracker.com/projects/1055240/stories/165403555) Open a table crashes CODAP
+* [165404373](http://www.pivotaltracker.com/projects/1055240/stories/165404373) \"caseIndex\" not working properly with \"first\" function.
+* [165418725](http://www.pivotaltracker.com/projects/1055240/stories/165418725) Plugin API for cannotClose for case table should apply to both table and case card
+* [165424978](http://www.pivotaltracker.com/projects/1055240/stories/165424978) Onboarding plugin does not have an associated data context so can't do any of the instructions
+* [165427033](http://www.pivotaltracker.com/projects/1055240/stories/165427033) Case table lines are drawn incorrectly when tables are shared
+* [165427918](http://www.pivotaltracker.com/projects/1055240/stories/165427918) Case card shows hidden attributes
+* [165498028](http://www.pivotaltracker.com/projects/1055240/stories/165498028) Onboarding plugin no longer checks to see if you have done the actions as instructed
+* [165498402](http://www.pivotaltracker.com/projects/1055240/stories/165498402) Firefox: Sampler speed bar is not coming up
+* [165838066](http://www.pivotaltracker.com/projects/1055240/stories/165838066) Markov  parent collection does not show data
+* [165839993](http://www.pivotaltracker.com/projects/1055240/stories/165839993) Can open multiple tiles of the same dataset
+* [165841503](http://www.pivotaltracker.com/projects/1055240/stories/165841503) Adding the same attribute after a remove disallows the add
+* [165860383](http://www.pivotaltracker.com/projects/1055240/stories/165860383) Horizontal axis hint says \"Layout vertical\"
+* [165860880](http://www.pivotaltracker.com/projects/1055240/stories/165860880) Cannot add numerical attribute to the right y-axis
+* [165868035](http://www.pivotaltracker.com/projects/1055240/stories/165868035) Swapping axis labels loses data
+* [165868347](http://www.pivotaltracker.com/projects/1055240/stories/165868347) Ghost line gets added to the collection when a new collection is made
+* [165868494](http://www.pivotaltracker.com/projects/1055240/stories/165868494) Moving an attribute to create a new collection crashes CODAP
+* [165915475](http://www.pivotaltracker.com/projects/1055240/stories/165915475) Four Seals sample doc crashes CODAP on open
+
 # Build 0479
 
 CODAP Build 0479 was completed on Tuesday, March 26, 2019 and released on March 27.
