@@ -1,3 +1,25 @@
+# Build 0496
+
+CODAP Build 0496 was completed on Wednesday, July 10, 2019 and released on June 12.
+It can be found here:
+http://codap.concord.org/releases/build_0496.
+The release includes the following additions or changes to the codeline since
+Build 0493.
+
+features...
+* [166856056](http://www.pivotaltracker.com/projects/1055240/stories/166856056) Case table should preserve edit state when handling plugin notifications (e.g. new/changed cases)
+* [166894511](http://www.pivotaltracker.com/projects/1055240/stories/166894511) Support multiple data interactive URL parameters
+
+bugs...
+* [159412885](http://www.pivotaltracker.com/projects/1055240/stories/159412885) Delete of added case not working
+* [164913775](http://www.pivotaltracker.com/projects/1055240/stories/164913775) Delete collection through API.
+* [166779701](http://www.pivotaltracker.com/projects/1055240/stories/166779701) Fix support for multiple plugins in standalone mode.
+* [166894198](http://www.pivotaltracker.com/projects/1055240/stories/166894198) Plugin API: changing case values can result in duplicate parent cases
+* [166903881](http://www.pivotaltracker.com/projects/1055240/stories/166903881) Points in a map do not get restored after being turned off
+* [166915590](http://www.pivotaltracker.com/projects/1055240/stories/166915590) Case Table: Input row allows non-editable attributes to be edited
+* [166918802](http://www.pivotaltracker.com/projects/1055240/stories/166918802) Non-renameable attributes should not be renameable
+* [167185387](http://www.pivotaltracker.com/projects/1055240/stories/167185387) deletable and renameable attribute properties not archived
+
 
 # Build 0493
 
