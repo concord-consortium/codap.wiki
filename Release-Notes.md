@@ -1,3 +1,27 @@
+# Build 0497
+
+CODAP Build 0497 was completed on Wednesday, July 17, 2019 and released on July 22.
+It can be found here:
+http://codap.concord.org/releases/build_0497.
+The release includes the following additions or changes to the codeline since
+Build 0496.
+
+bugs...
+* [154141373](http://www.pivotaltracker.com/projects/1055240/stories/154141373) Date-times should be displayed in their original form, not reformatted by CODAP
+* [162883153](http://www.pivotaltracker.com/projects/1055240/stories/162883153) Formula evaluation with mixture of child and sibling values fails
+* [164812894](http://www.pivotaltracker.com/projects/1055240/stories/164812894) Map legend cannot be change to categorical
+* [166597617](http://www.pivotaltracker.com/projects/1055240/stories/166597617) Layout side by side becomes a drop point even if it's behind the focused graph
+* [166805551](http://www.pivotaltracker.com/projects/1055240/stories/166805551) Date values are valid in Chrome but not in Firefox or Safari
+* [166852881](http://www.pivotaltracker.com/projects/1055240/stories/166852881) Attributes that are numbers but have been typed as categorical cannot be used for side-by-side layout
+* [166944109](http://www.pivotaltracker.com/projects/1055240/stories/166944109) If/then formula slows down case generation
+* [166944166](http://www.pivotaltracker.com/projects/1055240/stories/166944166) monthName formula does not work correctly
+* [167123327](http://www.pivotaltracker.com/projects/1055240/stories/167123327) When there are a lot of cases and a syntax error in an attribute formula, getting the menu for that attribute takes a long time.
+* [167208025](http://www.pivotaltracker.com/projects/1055240/stories/167208025) Imported URLS always open in top left of document on restore
+* [167212810](http://www.pivotaltracker.com/projects/1055240/stories/167212810) No data causes formula to not work and not report any error.
+* [167270145](http://www.pivotaltracker.com/projects/1055240/stories/167270145) Tables that are minimized and then closed cannot be expanded on restore.
+
+
+
 # Build 0496
 
 CODAP Build 0496 was completed on Wednesday, July 10, 2019 and released on June 12.
