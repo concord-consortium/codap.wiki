@@ -1,6 +1,49 @@
+# Build 0501
+
+CODAP Build 0501 was completed on Wednesday, September 30, 2019 and released on October 4.
+It can be found here:
+http://codap.concord.org/releases/build_0501.
+The release includes the following additions or changes to the codeline since
+Build 0497.
+
+features...
+* [165404444](http://www.pivotaltracker.com/projects/1055240/stories/165404444) Provide mean absolute deviation function (mad)
+* [165404455](http://www.pivotaltracker.com/projects/1055240/stories/165404455) Allow display of mean absolute deviation (MAD) in dot plots (in a manner similar to standard deviation)
+* [166614418](http://www.pivotaltracker.com/projects/1055240/stories/166614418) If more categorical values than a threshold, put excess in 'Other' bucket when graphing
+* [167957739](http://www.pivotaltracker.com/projects/1055240/stories/167957739) The user can choose between modified and unmodified boxplots
+* [168176944](http://www.pivotaltracker.com/projects/1055240/stories/168176944) Import CSV plugin offers subsampling when the CSV is large
+* [168176992](http://www.pivotaltracker.com/projects/1055240/stories/168176992) Import CSV plugin offers append or replace, when same or similar data set exists.
+
+bugs...
+* [160876693](http://www.pivotaltracker.com/projects/1055240/stories/160876693) If there is a legend on a map and data is added to the table, the new lat/long points don't show up in the map unless you drag/resize/rescale.
+* [161153671](http://www.pivotaltracker.com/projects/1055240/stories/161153671) Category labels are sometimes incorrect aligned with one edge of the category's bin.
+* [162582528](http://www.pivotaltracker.com/projects/1055240/stories/162582528) Map layers tool palette Measurement word gets cut off and click on empty space is a checkbox toggle
+* [166045085](http://www.pivotaltracker.com/projects/1055240/stories/166045085) Adding new attribute causes map legend to disappear
+* [166688655](http://www.pivotaltracker.com/projects/1055240/stories/166688655) Date doesn't graph correctly
+* [167030079](http://www.pivotaltracker.com/projects/1055240/stories/167030079) Non-renameable attributes should not be renameable in Case Card either.
+* [167345805](http://www.pivotaltracker.com/projects/1055240/stories/167345805) Performance Harness categorical graph is broken
+* [167388560](http://www.pivotaltracker.com/projects/1055240/stories/167388560) Stroke color isn't getting saved with attribute
+* [167411644](http://www.pivotaltracker.com/projects/1055240/stories/167411644) Can't calculate duration by subtracting dates
+* [167441482](http://www.pivotaltracker.com/projects/1055240/stories/167441482) Certain date/times are not shown correctly
+* [167441817](http://www.pivotaltracker.com/projects/1055240/stories/167441817) Map dropzone shows \"Layout side-by-side by [attribute]\" if attribute is categorical
+* [167443027](http://www.pivotaltracker.com/projects/1055240/stories/167443027) Graph doesn't plot cases with date
+* [167473825](http://www.pivotaltracker.com/projects/1055240/stories/167473825) Percents are being rounded in dot chart making them illegible
+* [167676405](http://www.pivotaltracker.com/projects/1055240/stories/167676405) Date-times within 12:00 AM to 1:00 AM and 12:00 PM to 1:00 PM are treated as though they are 12 hours later.
+* [167718608](http://www.pivotaltracker.com/projects/1055240/stories/167718608) Dates sorted as if they were strings
+* [167736467](http://www.pivotaltracker.com/projects/1055240/stories/167736467) Precision setting in attribute dialog does not behave as expected.
+* [167859104](http://www.pivotaltracker.com/projects/1055240/stories/167859104) Getting Started 2 Plugin fails on Rescale Axis step
+* [167882586](http://www.pivotaltracker.com/projects/1055240/stories/167882586) Slider does not show name or value on open
+* [168177180](http://www.pivotaltracker.com/projects/1055240/stories/168177180) Crash when removing left-axis attribute in presence of splitting on right.
+* [168183559](http://www.pivotaltracker.com/projects/1055240/stories/168183559) CODAP crashes when categorical axis is changed while graph adornment is showing
+* [168198831](http://www.pivotaltracker.com/projects/1055240/stories/168198831) Map should not deselect on first click
+* [168228166](http://www.pivotaltracker.com/projects/1055240/stories/168228166) Some points not plotting
+* [168231071](http://www.pivotaltracker.com/projects/1055240/stories/168231071) Can't plot right side axis when attribute is a formula
+* [168293939](http://www.pivotaltracker.com/projects/1055240/stories/168293939) In certain situations the right side axis doesn't appear when it should.
+* [168379214](http://www.pivotaltracker.com/projects/1055240/stories/168379214) Drag import of CSV doesn't work on Safari
+
 # Build 0497
 
-CODAP Build 0497 was completed on Wednesday, July 17, 2019 and released on July 22.
+CODAP Build 0497 was completed on Monday, July 17, 2019 and released on July 22.
 It can be found here:
 http://codap.concord.org/releases/build_0497.
 The release includes the following additions or changes to the codeline since
@@ -83,7 +126,7 @@ bugs...
 * [166199870](http://www.pivotaltracker.com/projects/1055240/stories/166199870) Selection in dot plot causing undo stack to clear
 * [166244165](http://www.pivotaltracker.com/projects/1055240/stories/166244165) DataFlow produces date-times that are not recognized. They should be.
 * [166332943](http://www.pivotaltracker.com/projects/1055240/stories/166332943) Dragging categories crashes on newly made dot chart
-* [166336301](http://www.pivotaltracker.com/projects/1055240/stories/166336301) Improve function documentation in the formula editor browser: null
+* [166336301](http://www.pivotaltracker.com/projects/1055240/stories/166336301) Improve function documentation in the formula editor browser
 * [166417819](http://www.pivotaltracker.com/projects/1055240/stories/166417819) Strings that look like dates should not automatically be converted
 * [166454852](http://www.pivotaltracker.com/projects/1055240/stories/166454852) Restoring set-aside cases crashes graphs
 * [166523992](http://www.pivotaltracker.com/projects/1055240/stories/166523992) can no longer open csv from URL
