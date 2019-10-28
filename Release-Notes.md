@@ -1,3 +1,43 @@
+# Build 0504
+
+CODAP Build 0501 was completed on Tuesday, October 22, 2019 and released on October 24.
+It can be found here:
+http://codap.concord.org/releases/build_0505.
+The release includes the following additions or changes to the codeline since
+Build 0501.
+
+features...
+* [151010597](http://www.pivotaltracker.com/projects/1055240/stories/151010597) Snapshot of graph should include the titlebar
+* [167476913](http://www.pivotaltracker.com/projects/1055240/stories/167476913) Date format in case table should not be overly precise
+* [167684669](http://www.pivotaltracker.com/projects/1055240/stories/167684669) Clicking on the table/card icon brings up a menu to change the view.
+* [168179984](http://www.pivotaltracker.com/projects/1055240/stories/168179984) Importer plugin imports GeoJSON
+* [168180034](http://www.pivotaltracker.com/projects/1055240/stories/168180034) Importer plugin imports tabular data from html fragments
+
+bugs...
+* [156420177](http://www.pivotaltracker.com/projects/1055240/stories/156420177) Changing the column width when adding a new attribute cause attribute name to be blank and makes the '+' disappear.
+* [157793674](http://www.pivotaltracker.com/projects/1055240/stories/157793674) Case table pushes columns to the right when adding a new attribute on the left side but scroll bar does not reflect this
+* [161168687](http://www.pivotaltracker.com/projects/1055240/stories/161168687) Dragging attributes from case card only works if the drag starts on the text, not if it starts from cell background.
+* [165937920](http://www.pivotaltracker.com/projects/1055240/stories/165937920) Position of saved tables (or other components) can prevent SageModeler controls from being seen.
+* [167263281](http://www.pivotaltracker.com/projects/1055240/stories/167263281) Graph with two numeric y-axes, doesn't load properly.
+* [167408169](http://www.pivotaltracker.com/projects/1055240/stories/167408169) Restore of set aside cases when there is a categorical graph open crashes CODAP
+* [167657938](http://www.pivotaltracker.com/projects/1055240/stories/167657938) Guide can't be made invisible until it is made visible
+* [167742682](http://www.pivotaltracker.com/projects/1055240/stories/167742682) Edit Attribute should show default values 
+* [167883225](http://www.pivotaltracker.com/projects/1055240/stories/167883225) Crash when removing attribute from left y-axis
+* [168019881](http://www.pivotaltracker.com/projects/1055240/stories/168019881) Case table scrolling misbehavior
+* [168062189](http://www.pivotaltracker.com/projects/1055240/stories/168062189) Collection title does not display properly over the viewable area of the collection
+* [168090759](http://www.pivotaltracker.com/projects/1055240/stories/168090759) Collection title gets off center when adding attribute
+* [168230708](http://www.pivotaltracker.com/projects/1055240/stories/168230708) dayOfWeekName formula comes back with TypeError when data is blank
+* [168320667](http://www.pivotaltracker.com/projects/1055240/stories/168320667) Plots with numeric y2 attribute don't show y2 points in split plots.
+* [168392829](http://www.pivotaltracker.com/projects/1055240/stories/168392829) Import plugin isn't removed when import complete
+* [168467258](http://www.pivotaltracker.com/projects/1055240/stories/168467258) Cannot drag categorical attribute to top of scatterplot with attribute on y2 
+* [168482093](http://www.pivotaltracker.com/projects/1055240/stories/168482093) Date points don't appear as graphed accurately when scale shows years
+* [168741658](http://www.pivotaltracker.com/projects/1055240/stories/168741658) Add attribute button (\"+\") is not displaying on CODAP tables
+* [168808917](http://www.pivotaltracker.com/projects/1055240/stories/168808917) Cannot drop case table attributes on graph under certain conditions
+* [168850394](http://www.pivotaltracker.com/projects/1055240/stories/168850394) data urls should never have query parameters attached when loaded as plugins.
+* [168991208](http://www.pivotaltracker.com/projects/1055240/stories/168991208) New case table opens with empty space on right.
+* [169265364](http://www.pivotaltracker.com/projects/1055240/stories/169265364) Formula Engine: Zero number causes minus not to work
+
+
 # Build 0501
 
 CODAP Build 0501 was completed on Wednesday, September 30, 2019 and released on October 4.
