@@ -1,8 +1,31 @@
+# Build 0507
+
+CODAP Build 0507 was completed on Thursday, November 21, 2019 and released on 
+November 22.
+It can be found here:
+http://codap.concord.org/releases/build_0507.
+The release includes the following additions or changes to the codeline since
+Build 0504.
+
+features...
+* [158043015](http://www.pivotaltracker.com/projects/1055240/stories/158043015) Automatically add back tics surrounding attribute names in formula editor when needed if user selects attribute using autocomplete.
+* [162106188](http://www.pivotaltracker.com/projects/1055240/stories/162106188) Move to CFM-style locale selector (Text instead of flags.)
+
+bugs...
+* [121675579](http://www.pivotaltracker.com/projects/1055240/stories/121675579) Connecting lines on a graph with more than one attribute on y-axis only draws lines for the first one.
+* [169188888](http://www.pivotaltracker.com/projects/1055240/stories/169188888) IFrame-Phone does not transfer Files and Dates.
+* [169274330](http://www.pivotaltracker.com/projects/1055240/stories/169274330) Imported dataset tries to reimport data when a copy is made.
+* [169440906](http://www.pivotaltracker.com/projects/1055240/stories/169440906) Text in case table column headings is spilling out.
+* [169469422](http://www.pivotaltracker.com/projects/1055240/stories/169469422) CODAP crashes with combination of formula, Least Squares Line, and parent toggle.
+* [169555593](http://www.pivotaltracker.com/projects/1055240/stories/169555593) IPUMS Terra-pop generated files do not load.
+* [169582166](http://www.pivotaltracker.com/projects/1055240/stories/169582166) "Index" doesn't fit in case table column header in some browsers.
+
+
 # Build 0504
 
-CODAP Build 0501 was completed on Tuesday, October 22, 2019 and released on October 24.
+CODAP Build 0504 was completed on Tuesday, October 22, 2019 and released on October 24.
 It can be found here:
-http://codap.concord.org/releases/build_0505.
+http://codap.concord.org/releases/build_0504.
 The release includes the following additions or changes to the codeline since
 Build 0501.
 
