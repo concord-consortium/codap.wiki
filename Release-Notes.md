@@ -1,3 +1,29 @@
+# Build 0508
+
+CODAP Build 0508 was completed on Thursday, December 12, 2019 and released on 
+December 16.
+It can be found here:
+http://codap.concord.org/releases/build_0508.
+The release includes the following additions or changes to the codeline since
+Build 0507.
+
+features...
+* [98323306](http://www.pivotaltracker.com/projects/1055240/stories/98323306) Connecting lines for left and right  and \"+\" axis in different colors
+* [157397073](http://www.pivotaltracker.com/projects/1055240/stories/157397073) You can create a new case in the case card
+* [169882082](http://www.pivotaltracker.com/projects/1055240/stories/169882082) SDLC plugin attributes built from multiple source attributes should be computed in plugin
+* [169936757](http://www.pivotaltracker.com/projects/1055240/stories/169936757) <return>, <shift-return>. <tab>, and <shift-tab> move editing focus to next and previous attribute in case card
+* [169983487](http://www.pivotaltracker.com/projects/1055240/stories/169983487) Persist selection state
+
+bugs...
+* [168406646](http://www.pivotaltracker.com/projects/1055240/stories/168406646) Can't import csvs in Sagemodeler
+* [168785079](http://www.pivotaltracker.com/projects/1055240/stories/168785079) Difficulty reading movable values
+* [168910909](http://www.pivotaltracker.com/projects/1055240/stories/168910909) Removing a movable value from a split plot only removes it from the \"root\" plot.
+* [168958696](http://www.pivotaltracker.com/projects/1055240/stories/168958696) Removing the top attribute from a scatter plot with right side y-axis crashes CODAP
+* [169266136](http://www.pivotaltracker.com/projects/1055240/stories/169266136) Inbounds with SageModeler launch doesn't resize canvas (or at least SageModeler) until interaction with CODAP components.
+* [169627085](http://www.pivotaltracker.com/projects/1055240/stories/169627085) Dropping 2nd attribute on left y-axis of a scatterplot fails to add attribute.
+* [169848096](http://www.pivotaltracker.com/projects/1055240/stories/169848096) Attribute description should have priority over formula for case table tool tip
+* [169908844](http://www.pivotaltracker.com/projects/1055240/stories/169908844) Numerical attributes get plotted as date-time
+
 # Build 0507
 
 CODAP Build 0507 was completed on Thursday, November 21, 2019 and released on 
