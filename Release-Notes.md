@@ -1,9 +1,34 @@
-# Build 0508
+# Build 0510
 
-CODAP Build 0508 was completed on Thursday, December 12, 2019 and released on 
+CODAP Build 0510 was completed on Wednesday, January 8, 2020 and released on 
+January 10.
+It can be found here:
+http://codap.concord.org/releases/build_0510.
+The release includes the following additions or changes to the codeline since
+Build 0509.
+
+bugs...
+* [161726274](http://www.pivotaltracker.com/projects/1055240/stories/161726274) Connecting lines inconsistencies and improvements
+* [169273758](http://www.pivotaltracker.com/projects/1055240/stories/169273758) Dragging tables from websites that doesn't include the <table> tag causes error message
+* [169486535](http://www.pivotaltracker.com/projects/1055240/stories/169486535) Date axis doesn't scale properly
+* [169650523](http://www.pivotaltracker.com/projects/1055240/stories/169650523) \"Set aside\" causes dot chart category labels to misrepresent their groups of dots
+* [170035739](http://www.pivotaltracker.com/projects/1055240/stories/170035739) Order of drawing connecting lines gets messed up with save and restore
+* [170054504](http://www.pivotaltracker.com/projects/1055240/stories/170054504) Movable point value can't be read when on top of a movable line or LSL
+* [170108865](http://www.pivotaltracker.com/projects/1055240/stories/170108865) Text component cannot be moved further down in document
+* [170164512](http://www.pivotaltracker.com/projects/1055240/stories/170164512) Data entry in case card is broken
+* [170187406](http://www.pivotaltracker.com/projects/1055240/stories/170187406) Documents are dirty on load
+* [170188769](http://www.pivotaltracker.com/projects/1055240/stories/170188769) Attempt to make a new case in child collection misbehaves
+* [170195070](http://www.pivotaltracker.com/projects/1055240/stories/170195070) Recurrence of numerical attributes plotted as date-time
+* [170240278](http://www.pivotaltracker.com/projects/1055240/stories/170240278) Case card values for attributes with formulas should not be editable
+* [170247014](http://www.pivotaltracker.com/projects/1055240/stories/170247014) In case table while editing a value, if the \"next\" value is for a non-editable attribute, <tab> doesn't correctly move to value beyond the non-editable one.
+* [170319777](http://www.pivotaltracker.com/projects/1055240/stories/170319777) Date formula displays time twice, in two formats in case table and case card
+
+# Build 0509
+
+CODAP Build 0509 was completed on Thursday, December 12, 2019 and released on 
 December 16.
 It can be found here:
-http://codap.concord.org/releases/build_0508.
+http://codap.concord.org/releases/build_0509.
 The release includes the following additions or changes to the codeline since
 Build 0507.
 
