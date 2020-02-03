@@ -20,6 +20,7 @@
   - [Translation/Localization](#translationlocalization)
     - [Development](#development)
     - [Adding a language](#adding-a-language)
+  - [Testing with Sage Modeler](#testing-with-sage-modeler)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -355,3 +356,11 @@ nto the new `{lang}.lproj` folder. Translation of the `function_strings.json`
 is not currently supported.
 5. There may at some point be another step for configuring which builds should 
 contain the new language, but for now all languages are built by default.
+
+## Testing with Sage Modeler
+
+This section assumes (a) you have a working CODAP development environment, (b)you know what Sage Modeler is and have a reason to test CODAP with it, and (c) the code you wish to debug is on the CODAP side, not the Sage Modeler side.
+
+* The following URL will invoke a local CODAP development instance in standalone mode with Sage Modeler occupying the entire workspace. It is functionally equivalent to the invocation on the Sage Modeler website.
+
+>  http://localhost:4020/dg?embeddedMode=yes&hideSplashScreen=yes&hideUndoRedoInComponent=yes&hideWebViewLoading=yes&standalone=SageModeler&di=http://sage.concord.org/sagemodeler.html%3Fstandalone%3Dtrue&di-override=sage&inbounds=true 
