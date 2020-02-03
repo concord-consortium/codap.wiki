@@ -1,3 +1,32 @@
+# Build 0513
+
+CODAP Build 0513 was completed on Tuesday, January 28, 2020 and released on 
+January 29.
+It can be found here:
+http://codap.concord.org/releases/build_0513.
+The release includes the following additions or changes to the codeline since
+Build 0510.
+
+features...
+* [169851515](http://www.pivotaltracker.com/projects/1055240/stories/169851515) Allow override of lang query parameter to game views 
+* [169879175](http://www.pivotaltracker.com/projects/1055240/stories/169879175) SDLC Plugin Summary Tab rewording
+* [170063162](http://www.pivotaltracker.com/projects/1055240/stories/170063162) Switch to displaying filename instead of data-uri when importing CSVs from SageModeler
+* [170605546](http://www.pivotaltracker.com/projects/1055240/stories/170605546) Easier attribute name editing in case table
+
+bugs...
+* [169216002](http://www.pivotaltracker.com/projects/1055240/stories/169216002) date formula doesn't calculate correctly from a milliseconds
+* [169266259](http://www.pivotaltracker.com/projects/1055240/stories/169266259) Loading of SageModeler docs results in unnecessary multiple reloadings of SageModeler.
+* [170054005](http://www.pivotaltracker.com/projects/1055240/stories/170054005) Removal of first y-axis attribute when there is more than one doesn't clear points for removed attribute.
+* [170163784](http://www.pivotaltracker.com/projects/1055240/stories/170163784) Import of random sample from large geojson data set is not working
+* [170194391](http://www.pivotaltracker.com/projects/1055240/stories/170194391) Set aside in the table doesn't show the correct mean/median value in the graph
+* [170317222](http://www.pivotaltracker.com/projects/1055240/stories/170317222) Should be able to dismiss case table attribute menu more easily
+* [170372076](http://www.pivotaltracker.com/projects/1055240/stories/170372076) Components have different Z order when restored
+* [170442897](http://www.pivotaltracker.com/projects/1055240/stories/170442897) Categories get repeated on 2nd categorical axis
+* [170591296](http://www.pivotaltracker.com/projects/1055240/stories/170591296) Creating new attribute in Case Table should commit last create
+* [170604983](http://www.pivotaltracker.com/projects/1055240/stories/170604983) Plugin name inference should ignore query parameters
+* [170637108](http://www.pivotaltracker.com/projects/1055240/stories/170637108) Data tip when there are two left y-axis only shows the second attribute data even if point hovered over is the first attribute data
+* [170677844](http://www.pivotaltracker.com/projects/1055240/stories/170677844) Data tips disappear when 2nd left axis attribute is removed
+
 # Build 0510
 
 CODAP Build 0510 was completed on Wednesday, January 8, 2020 and released on 
