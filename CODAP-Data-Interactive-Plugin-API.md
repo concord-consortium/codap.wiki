@@ -2082,9 +2082,18 @@ component so to avoid overlap with existing components.
 
 **Resource Selection Patterns**: 
   * _'component'_ (create)
-  * _'component[name]'_ (get, update, delete)
-  * _'component[id]'_ (get, update, delete)
+  * _'component[name]'_ (get, update, delete, notify)
+  * _'component[id]'_ (get, update, delete, notify)
   * _'componentList'_ (get)
+
+**Notifications**
+
+A component can issue a notification to influence other components in a limited 
+number of ways. It can cause another component to be selected and can cause 
+another component (e.g. a Case Table or Graph) to autoscale. It does this by issuing
+a notification specifying the target component as the resource and setting a 
+value of an object with a single property, 'request'. The property, 'request',
+should have the value of 'select' or 'autoScale'. 
 
 #### The graph object
 
