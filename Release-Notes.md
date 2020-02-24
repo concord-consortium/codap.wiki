@@ -1,5 +1,64 @@
 # Build 0513
 
+CODAP Build 0517 was completed on Thursday, February 20, 2020 and released on 
+February 21.
+It can be found here:
+http://codap.concord.org/releases/build_0517.
+The release includes the following additions or changes to the codeline since
+Build 0513.
+
+features...
+* [131475149](http://www.pivotaltracker.com/projects/1055240/stories/131475149) CODAP should display Histograms
+* [169881796](http://www.pivotaltracker.com/projects/1055240/stories/169881796) Add ability to auto-resize case table to plugin api
+* [169941550](http://www.pivotaltracker.com/projects/1055240/stories/169941550) The Inspector pane for dot plots has a configuration menu icon.
+* [169955157](http://www.pivotaltracker.com/projects/1055240/stories/169955157) Configuration inspector pane has interface for grouping into bins
+* [170393090](http://www.pivotaltracker.com/projects/1055240/stories/170393090) Points in a binned dot plot get grouped into 5 bins by default
+* [170837715](http://www.pivotaltracker.com/projects/1055240/stories/170837715) Adapt eepsmedia noaa-cdo plugin
+* [170837727](http://www.pivotaltracker.com/projects/1055240/stories/170837727) Add selection of weather station from CODAP map.
+* [170936842](http://www.pivotaltracker.com/projects/1055240/stories/170936842) NOAA-weather plugin should allow arbitrary DataTypes
+* [170959448](http://www.pivotaltracker.com/projects/1055240/stories/170959448) NOAA-weather plugin: add lat/long and elev to weather dataset.
+* [170965539](http://www.pivotaltracker.com/projects/1055240/stories/170965539) Binned dot plot can be converted histogram
+* [170965556](http://www.pivotaltracker.com/projects/1055240/stories/170965556) Bin boundaries can be dragged to change bin width
+* [171062898](http://www.pivotaltracker.com/projects/1055240/stories/171062898) NOAA weather: Busy cursor and button transition when fetching data
+* [171094637](http://www.pivotaltracker.com/projects/1055240/stories/171094637) Record whether daily or monthly summary in parent table
+* [171119605](http://www.pivotaltracker.com/projects/1055240/stories/171119605) NOAA Weather app: selecting Weather Station in Weather data selects in Weather Station table.
+* [171242753](http://www.pivotaltracker.com/projects/1055240/stories/171242753) Microdata portal configuration
+* [171269596](http://www.pivotaltracker.com/projects/1055240/stories/171269596) Add a hover tip for binned plot labels
+
+bugs...
+* [169955800](http://www.pivotaltracker.com/projects/1055240/stories/169955800) Tiles positioned to the right of the screen and closed causes inbound rule to break CODAP
+* [170186981](http://www.pivotaltracker.com/projects/1055240/stories/170186981) Sagemodeler csv import shows data blob instead of source
+* [170286456](http://www.pivotaltracker.com/projects/1055240/stories/170286456) SageModeler canvas does not resize as a CODAP component is outside browser window.
+* [170286609](http://www.pivotaltracker.com/projects/1055240/stories/170286609) SageModeler/CODAP does not see mouseup when mouse leaves canvas build 512
+* [170524148](http://www.pivotaltracker.com/projects/1055240/stories/170524148) Unable to add 2nd attribute to left y-axis
+* [170605727](http://www.pivotaltracker.com/projects/1055240/stories/170605727) Clicking on closed group in case table brings up index cell menu
+* [170738301](http://www.pivotaltracker.com/projects/1055240/stories/170738301) Case table cursor issues: add button, ghost line, index cells
+* [170738416](http://www.pivotaltracker.com/projects/1055240/stories/170738416) The expand/collapse icons between case tables should have a \"pointer\" cursor and tool tip.
+* [170873584](http://www.pivotaltracker.com/projects/1055240/stories/170873584) CSV Data import gets confused if units (or at least parens) are included in header row.
+* [170873920](http://www.pivotaltracker.com/projects/1055240/stories/170873920) Can't create graph with multiple y-axes if more than one dataset is present.
+* [170936612](http://www.pivotaltracker.com/projects/1055240/stories/170936612) NOAA-weather plugin should save and restore state
+* [171062713](http://www.pivotaltracker.com/projects/1055240/stories/171062713) \"di=\" brings plugin up in middle of screen.
+* [171062828](http://www.pivotaltracker.com/projects/1055240/stories/171062828) NOAA weather: Plugin should bring up bigger map with smaller points
+* [171062935](http://www.pivotaltracker.com/projects/1055240/stories/171062935) NOAA weather: Type error on data fetch
+* [171114609](http://www.pivotaltracker.com/projects/1055240/stories/171114609) Changing dot chart split layout to percent doesn't propagate to graphs other than the root.
+* [171159639](http://www.pivotaltracker.com/projects/1055240/stories/171159639) Can't plot right side axis when attribute formula evaluates 0/0 or NaN
+* [171237686](http://www.pivotaltracker.com/projects/1055240/stories/171237686) Count for histogram shows zero
+* [171242508](http://www.pivotaltracker.com/projects/1055240/stories/171242508) Import of CSV will fail in old documents if table matches existing
+* [171248130](http://www.pivotaltracker.com/projects/1055240/stories/171248130) Binned plot and histogram not sorting properly by legend categories.
+* [171258581](http://www.pivotaltracker.com/projects/1055240/stories/171258581) Abs function incorrectly reports the absolute value of a missing value as zero.
+* [171260789](http://www.pivotaltracker.com/projects/1055240/stories/171260789) For binned plot and histogram, dragging attribute to opposite axis doesn't work.
+* [171267540](http://www.pivotaltracker.com/projects/1055240/stories/171267540) On binned plot option to fuse dots into rectangles should not be present if the y-axis has an attribute.
+* [171269890](http://www.pivotaltracker.com/projects/1055240/stories/171269890) Count comes up as 0 in dot plots
+* [171284758](http://www.pivotaltracker.com/projects/1055240/stories/171284758) Selecting point after converting dot plot to binned dot plot crashes CODAP
+* [171286198](http://www.pivotaltracker.com/projects/1055240/stories/171286198) Bin width of zero crashes the webpage
+* [171293128](http://www.pivotaltracker.com/projects/1055240/stories/171293128) Attempting to split a histogram by a categorical attribute on the opposite axis messes up.
+* [171293654](http://www.pivotaltracker.com/projects/1055240/stories/171293654) Selecting a point in binned plot causes bin width and alignment to revert to default.
+* [171293692](http://www.pivotaltracker.com/projects/1055240/stories/171293692) Selecting a case should not wipe out the undo history
+* [171368261](http://www.pivotaltracker.com/projects/1055240/stories/171368261) CODAP gets stuck when dragging bin boundary
+
+
+# Build 0513
+
 CODAP Build 0513 was completed on Tuesday, January 28, 2020 and released on 
 January 29.
 It can be found here:
