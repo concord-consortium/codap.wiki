@@ -1,3 +1,29 @@
+# Build 0520
+
+CODAP Build 0520 was completed on Wednesday, March 4, 2020 and released on 
+Marth 6th.
+It can be found here:
+http://codap.concord.org/releases/build_0520.
+The release includes the following additions or changes to the codeline since
+Build 0517.
+
+features...
+* [171499763](http://www.pivotaltracker.com/projects/1055240/stories/171499763) Hover over map point shows a data tip that includes the value of the collection's first attribute
+
+bugs...
+* [169191092](http://www.pivotaltracker.com/projects/1055240/stories/169191092) Percentages do not update for split plots when you change row to column
+* [169764744](http://www.pivotaltracker.com/projects/1055240/stories/169764744) When user creates a component in CODAP, the document state sent to wds plugin has a zero width and height for the component.
+* [170738038](http://www.pivotaltracker.com/projects/1055240/stories/170738038) Component Dismiss Button and Minimize Button should have pointer cursor and tool tip
+* [171269803](http://www.pivotaltracker.com/projects/1055240/stories/171269803) Label format should be disabled when dot plot has been fused into bars
+* [171269861](http://www.pivotaltracker.com/projects/1055240/stories/171269861) Count remains in the y-axis after user unchecks Group into Bins in dot plots
+* [171286951](http://www.pivotaltracker.com/projects/1055240/stories/171286951) Moving an attribute from one axis to the other while in bin view crashes CODAP
+* [171391514](http://www.pivotaltracker.com/projects/1055240/stories/171391514) Google Drive downloads failing
+* [171429312](http://www.pivotaltracker.com/projects/1055240/stories/171429312) Certain attributes are not recognized as categorical for the purpose of splitting a plot.
+* [171496453](http://www.pivotaltracker.com/projects/1055240/stories/171496453) Plotting an attribute whose cases have no values yields a date time axis instead of default numeric axis.
+* [171522617](http://www.pivotaltracker.com/projects/1055240/stories/171522617) Attempting to drag attribute in presence of binned plot crashes CODAP
+* [171549593](http://www.pivotaltracker.com/projects/1055240/stories/171549593) CODAP freezes when you attempt to drag a movable value
+* [171552408](http://www.pivotaltracker.com/projects/1055240/stories/171552408) Dragging point in case plot, vertical movement is reversed
+
 # Build 0517
 
 CODAP Build 0517 was completed on Thursday, February 20, 2020 and released on 
