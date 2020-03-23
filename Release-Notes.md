@@ -1,7 +1,42 @@
+#Build 0523
+
+CODAP Build 0523 was completed on Friday, March 20, 2020 and released that day.
+It can be found here:
+http://codap.concord.org/releases/build_0523.
+The release includes the following additions or changes to the codeline since
+Build 0520.
+
+features...
+* [157211154](http://www.pivotaltracker.com/projects/1055240/stories/157211154) When more than one case is selected navigation is to the first (or last) selected case rather than to the first case in the collection
+* [158700917](http://www.pivotaltracker.com/projects/1055240/stories/158700917) On touch it's very difficult to resize components or even to know that they can be resized. 
+* [158703439](http://www.pivotaltracker.com/projects/1055240/stories/158703439) An attribute name and description shows when the attribute is touch-clicked in the case table
+* [166986432](http://www.pivotaltracker.com/projects/1055240/stories/166986432) Plugin that tracks user actions. User can click on an action and take the CODAP document back to the state it was in at the time of that action.
+* [166986509](http://www.pivotaltracker.com/projects/1055240/stories/166986509) A plugin can obtain from CODAP a complete JSON representation of the current state of the document.
+* [169743285](http://www.pivotaltracker.com/projects/1055240/stories/169743285) On making a new attribute in case card user can immediately edit attribute name.
+* [169764675](http://www.pivotaltracker.com/projects/1055240/stories/169764675) CODAP should respond to document/get through plugin API
+
+bugs...
+* [121247039](http://www.pivotaltracker.com/projects/1055240/stories/121247039) iPad: Table scrolling does not work
+* [150930667](http://www.pivotaltracker.com/projects/1055240/stories/150930667) On iPad when you create a new attribute the name field does not get edit focus. It should.
+* [157178963](http://www.pivotaltracker.com/projects/1055240/stories/157178963) Renaming collection in table doesn't carry over to card
+* [158201775](http://www.pivotaltracker.com/projects/1055240/stories/158201775) Table and case card have different behaviors
+* [159419359](http://www.pivotaltracker.com/projects/1055240/stories/159419359) On iPad, the navigation of arrows in a case card looks disabled after being tapped
+* [166423891](http://www.pivotaltracker.com/projects/1055240/stories/166423891) Case card tool palette doesn't automatically come up on first open
+* [171282011](http://www.pivotaltracker.com/projects/1055240/stories/171282011) Numeric values not plotting correctly
+* [171288246](http://www.pivotaltracker.com/projects/1055240/stories/171288246) Tiles positioned to the right of the screen reopens in the same area of the page even though it is not in display view
+* [171388470](http://www.pivotaltracker.com/projects/1055240/stories/171388470) Binned plot doesn't survive attempt to turn it into a scatterplot
+* [171474665](http://www.pivotaltracker.com/projects/1055240/stories/171474665) Plus icon on case table for making new attributes doesn't work on touch
+* [171475756](http://www.pivotaltracker.com/projects/1055240/stories/171475756) Attribute menu cannot be brought up by touching on column header in case table.
+* [171587490](http://www.pivotaltracker.com/projects/1055240/stories/171587490) None of the affordances on the case card respond to touch.
+* [171709682](http://www.pivotaltracker.com/projects/1055240/stories/171709682) Can't edit a data cell after attribute was moved to a new collection in case card mode
+* [171752173](http://www.pivotaltracker.com/projects/1055240/stories/171752173) Closing graph with histogram brings up crash alert
+* [171793101](http://www.pivotaltracker.com/projects/1055240/stories/171793101) Incorrect log message when switching from case table to case card
+
+
 # Build 0520
 
 CODAP Build 0520 was completed on Wednesday, March 4, 2020 and released on 
-Marth 6th.
+March 6th.
 It can be found here:
 http://codap.concord.org/releases/build_0520.
 The release includes the following additions or changes to the codeline since
