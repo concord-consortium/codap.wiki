@@ -1,3 +1,32 @@
+#Build 0524
+
+CODAP Build 0524 was completed on Monday, March 23, 2020 and released on March 24.
+It can be found here:
+http://codap.concord.org/releases/build_0524.
+The release includes the following additions or changes to the codeline since
+Build 0523.
+
+features...
+* [157138901](http://www.pivotaltracker.com/projects/1055240/stories/157138901) Allow the collection header to bleed into the next column
+* [158851772](http://www.pivotaltracker.com/projects/1055240/stories/158851772) Ability to resize the attribute column in case card mode
+* [170678246](http://www.pivotaltracker.com/projects/1055240/stories/170678246) Rename attribute menu item should also be in case card
+* [171912998](http://www.pivotaltracker.com/projects/1055240/stories/171912998) Case card should allow editing collection name
+
+bugs...
+* [166428378](http://www.pivotaltracker.com/projects/1055240/stories/166428378) Case card attribute tip doesn't show formula correctly
+* [170366226](http://www.pivotaltracker.com/projects/1055240/stories/170366226) date formula treats null or blank in argument as valid value and except for first argument converts non-numeric text to 1 or 0
+* [170738267](http://www.pivotaltracker.com/projects/1055240/stories/170738267) Vacant parts of component title bars should have a \"grab\" cursor
+* [171031320](http://www.pivotaltracker.com/projects/1055240/stories/171031320) Side by side bar chart behaves badly when scale is switched to percent
+* [171260032](http://www.pivotaltracker.com/projects/1055240/stories/171260032) CODAP arithmetic and trig functions that rely on Javascript Math functions uniformly treat CODAP's missing values as zero.
+* [171388259](http://www.pivotaltracker.com/projects/1055240/stories/171388259) Hiding selected/unselected cases causes bins to return to their initial configuration.
+* [171392230](http://www.pivotaltracker.com/projects/1055240/stories/171392230) Fused dot plot changed to dot chart crashes CODAP
+* [171394762](http://www.pivotaltracker.com/projects/1055240/stories/171394762) Removing attribute while in bin view with Count on crashes CODAP
+* [171775168](http://www.pivotaltracker.com/projects/1055240/stories/171775168) Cannot add categorical attribute to non-numeric axis of binned dot plot
+* [171821072](http://www.pivotaltracker.com/projects/1055240/stories/171821072) iPad: Collapse of child table causes drop zone to hide the expand icons
+* [171839695](http://www.pivotaltracker.com/projects/1055240/stories/171839695) Click anywhere in case card should select component
+* [171870249](http://www.pivotaltracker.com/projects/1055240/stories/171870249) Map does not respond to hide selected case for boundary data
+* [171902869](http://www.pivotaltracker.com/projects/1055240/stories/171902869) In 0522 dates get plotted numerically
+
 #Build 0523
 
 CODAP Build 0523 was completed on Friday, March 20, 2020 and released that day.
