@@ -1,4 +1,4 @@
-#Build 0524
+# Build 0524
 
 CODAP Build 0524 was completed on Monday, March 23, 2020 and released on March 24.
 It can be found here:
@@ -27,7 +27,8 @@ bugs...
 * [171870249](http://www.pivotaltracker.com/projects/1055240/stories/171870249) Map does not respond to hide selected case for boundary data
 * [171902869](http://www.pivotaltracker.com/projects/1055240/stories/171902869) In 0522 dates get plotted numerically
 
-#Build 0523
+# Build 0523
+>>>>>>> 802641f64adca54f3d358e3477935f58b120684b
 
 CODAP Build 0523 was completed on Friday, March 20, 2020 and released that day.
 It can be found here:
