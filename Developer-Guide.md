@@ -169,7 +169,7 @@ There are several ways to install Ruby.
     root directory, run the following commands:
     
     ```bash
-         % npm install           # or 'yarn'
+         % npm install
          % npm run build:bundle
     ```
 
@@ -178,14 +178,20 @@ that supports standard Unix command line programs, such as Git Bash, installed a
 <a href="https://cygwin.com/install.html" target="_blank">cygwin</a>, or 
 <a href="https://msdn.microsoft.com/en-us/commandline/wsl/about" target="_blank">bash in windows</a>. 
 The terminal window mentioned above should be one of these._
-     
+
+The contents of the bundle change periodically as dependencies are changed. Whenever a code update requires updating the bundle the above steps can be used to build an updated bundle. To simplify the process, the `sync` script will update git submodules, install/update npm modules, and rebuild the bundle.
+
+```bash
+    $ npm run sync
+```
+
 #### Run the CODAP Application Locally
 
   * In your terminal window, with the current working directory set to the CODAP 
     root directory, run the following commands:
 
      ```bash
-     $ sc-server --allow-from-ips='*.*.*.*'
+     $ npm start    # or "sc-server --allow-from-ips='*.*.*.*'"
      ```
 
   * This runs the 
@@ -208,7 +214,7 @@ The terminal window mentioned above should be one of these._
       This should execute without error.
     
 #### Troubleshooting
-
+  * If your local version of CODAP fails to build, try `npm run clean` and/or `npm run sync` and try again.
   * If your local version of CODAP fails to load, check the output in the 
     terminal window where you ran 'sc-server' and check your browser's console.
 
@@ -225,11 +231,13 @@ scripts for local development are listed below.
 See the `package.json` file for the full list of available scripts.
 
 - `npm run build:bundle` - builds the library bundle required by CODAP. Must be 
-run before running CODAP locally for the first time.
+run before running CODAP locally for the first time or after bundle contents change.
 - `npm run clean` - deletes the `tmp` directory and other build products
 - `npm run clean-and-serve` - runs the `clean` script and then starts `sc-server`
 - `npm run codap` - starts `sc-server`
 - `npm run lint` - runs ESLint/JSHint over the sources
+- `npm run start` - starts `sc-server`
+- `npm run sync` - runs `clean`, updates submodules, runs npm install, and builds the bundle
 - `npm run test` - runs CODAP's unit tests
 
 _Note that some of these commands require unix or unix-like command line programs,
