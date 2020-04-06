@@ -2055,12 +2055,23 @@ Receive:
 {
   "success": true,
   "values": [
-    25,
-    29,
-    30
+    {
+      "collectionID": 3,
+      "collectionName": "Mammals",
+      "caseID": 36
+    },
+    {
+      "collectionID": 3,
+      "collectionName": "Mammals",
+      "caseID": 37
+    },
+    {
+      "collectionID": 3,
+      "collectionName": "Mammals",
+      "caseID": 25
+    }
   ]
-}
-```
+}```
 
 ### Components
 
