@@ -1,3 +1,31 @@
+# Build 0526
+
+CODAP Build 0526 was completed on Friday, April 3, 2020 and released that day.
+It can be found here:
+http://codap.concord.org/releases/build_0526.
+The release includes the following additions or changes to the codeline since
+Build 0524.
+
+features...
+* [171913001](http://www.pivotaltracker.com/projects/1055240/stories/171913001) Case card should show touch tooltips for attributes on touch devices
+* [171965133](http://www.pivotaltracker.com/projects/1055240/stories/171965133) Component resize handle appears on bottom right corner.
+* [171983753](http://www.pivotaltracker.com/projects/1055240/stories/171983753) Reskin Weather-X plugin
+* [172061063](http://www.pivotaltracker.com/projects/1055240/stories/172061063) Add Japanese terms to map constants
+
+bugs...
+* [171397606](http://www.pivotaltracker.com/projects/1055240/stories/171397606) Bin view can have a non plotted categorical axis
+* [171908377](http://www.pivotaltracker.com/projects/1055240/stories/171908377) Formula hours and minutes are not calculated correctly
+* [171909254](http://www.pivotaltracker.com/projects/1055240/stories/171909254) Movable line squares no longer act as handles
+* [171932577](http://www.pivotaltracker.com/projects/1055240/stories/171932577) Removing numerical attribute from axis while in bin view crashes CODAP
+* [171938740](http://www.pivotaltracker.com/projects/1055240/stories/171938740) Attributes with underscores don't match for CSV import
+* [171981408](http://www.pivotaltracker.com/projects/1055240/stories/171981408) Case table component lacks drop shadow that all other components have
+* [171987585](http://www.pivotaltracker.com/projects/1055240/stories/171987585) Case card column adjustment should work for each collection independently
+* [172066288](http://www.pivotaltracker.com/projects/1055240/stories/172066288) In 0524 CODAP was not responding to the request to update the document.
+* [172135190](http://www.pivotaltracker.com/projects/1055240/stories/172135190) Sampler size is not saved and restored properly
+* [172137127](http://www.pivotaltracker.com/projects/1055240/stories/172137127) Fix function browser on touch devices
+* [172158066](http://www.pivotaltracker.com/projects/1055240/stories/172158066) In case card view, have to enter data twice to get it to stick
+
+
 # Build 0524
 
 CODAP Build 0524 was completed on Monday, March 23, 2020 and released on March 24.
