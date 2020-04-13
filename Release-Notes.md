@@ -1,3 +1,17 @@
+# Build 0528
+
+CODAP Build 0528 was completed on Wednesday, April 8, 2020 and released April 13th.
+It can be found here:
+http://codap.concord.org/releases/build_0528.
+The release includes the following additions or changes to the codeline since
+Build 0526.
+
+bugs...
+* [171987694](http://www.pivotaltracker.com/projects/1055240/stories/171987694) Case card column resize should be undoable.
+* [172082752](http://www.pivotaltracker.com/projects/1055240/stories/172082752) Log to server if origin is any concord server.
+* [172182512](http://www.pivotaltracker.com/projects/1055240/stories/172182512) Graph scale not being properly restored from a saved document
+* [172191220](http://www.pivotaltracker.com/projects/1055240/stories/172191220) When a minimized graph component is maximized, the x-axis label doesn't show.
+
 # Build 0526
 
 CODAP Build 0526 was completed on Friday, April 3, 2020 and released that day.
