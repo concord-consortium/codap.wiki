@@ -1,3 +1,33 @@
+# Build 0531
+
+CODAP Build 0531 was completed on Wednesday, April 16, 2020 and released that day.
+It can be found here:
+http://codap.concord.org/releases/build_0531.
+The release includes the following additions or changes to the codeline since
+Build 0528.
+
+features...
+* [171522656](http://www.pivotaltracker.com/projects/1055240/stories/171522656) When the user is dragging a bin boundary in a binned plot, the \"anchored\" boundary gets thick.
+* [172319717](http://www.pivotaltracker.com/projects/1055240/stories/172319717) Plugins can specify own Plugin Menu icon
+
+bugs...
+* [155246327](http://www.pivotaltracker.com/projects/1055240/stories/155246327) Bar Graph: Changing a bar chart x-axis or legend from a child attribute to a parent attribute crashes CODAP
+* [171008953](http://www.pivotaltracker.com/projects/1055240/stories/171008953) Point size slider for maps misbehaves
+* [171285373](http://www.pivotaltracker.com/projects/1055240/stories/171285373) Binned plot axis doesn't update properly when new data comes in.
+* [171909116](http://www.pivotaltracker.com/projects/1055240/stories/171909116) Count disappears when switching from Fused to bin view
+* [171984098](http://www.pivotaltracker.com/projects/1055240/stories/171984098) Weather-X Plugin: icons fuzzy on Retina displays
+* [171984360](http://www.pivotaltracker.com/projects/1055240/stories/171984360) Weather-x plugin: Day range picker difficult to use and poorly integrated
+* [172158137](http://www.pivotaltracker.com/projects/1055240/stories/172158137) WeatherX plugin: Clicking on the calendar icon does nothing
+* [172206015](http://www.pivotaltracker.com/projects/1055240/stories/172206015) WeatherX plugin contract button doesn't work after scrolling
+* [172206056](http://www.pivotaltracker.com/projects/1055240/stories/172206056) WeatherX plugin expand contract buttons need to be bigger
+* [172231049](http://www.pivotaltracker.com/projects/1055240/stories/172231049) Plugin menu isn't wide enough to accommodate Weather plugin
+* [172266192](http://www.pivotaltracker.com/projects/1055240/stories/172266192) Changing numeric attribute to categorical is broken
+* [172271502](http://www.pivotaltracker.com/projects/1055240/stories/172271502) Undo of toggling case card to case table crashes
+* [172340775](http://www.pivotaltracker.com/projects/1055240/stories/172340775) Boundary lookup fail when plugins are present
+* [172358305](http://www.pivotaltracker.com/projects/1055240/stories/172358305) In componentMode if a document should show only a case card, it also shows case table.
+* [172359237](http://www.pivotaltracker.com/projects/1055240/stories/172359237) Improve wording of hover tip for connected line in presence of legend
+* [172363443](http://www.pivotaltracker.com/projects/1055240/stories/172363443) In 0529 opening a graph in Markov causes crash
+
 # Build 0528
 
 CODAP Build 0528 was completed on Wednesday, April 8, 2020 and released April 13th.
