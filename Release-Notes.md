@@ -1,6 +1,19 @@
+# Build 0532
+
+CODAP Build 0532 was completed on Wednesday, April 22, 2020 and released April 23.
+It can be found here:
+http://codap.concord.org/releases/build_0532.
+The release includes the following additions or changes to the codeline since
+Build 0531.
+
+bugs...
+* [172364120](http://www.pivotaltracker.com/projects/1055240/stories/172364120) Switching from categorical to numerical in graph.
+* [172366270](http://www.pivotaltracker.com/projects/1055240/stories/172366270) Weather-X plugin: Dates come up wrong in table.
+
+
 # Build 0531
 
-CODAP Build 0531 was completed on Wednesday, April 16, 2020 and released that day.
+CODAP Build 0531 was completed on Thursday, April 16, 2020 and released that day.
 It can be found here:
 http://codap.concord.org/releases/build_0531.
 The release includes the following additions or changes to the codeline since
