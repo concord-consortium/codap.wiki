@@ -1,3 +1,26 @@
+# Build 0534
+
+CODAP Build 0534 was completed on Wednesday, May 6, 2020 and released May 7.
+It can be found here:
+http://codap.concord.org/releases/build_0534.
+The release includes the following additions or changes to the codeline since
+Build 0532.
+
+features...
+* [169881811](http://www.pivotaltracker.com/projects/1055240/stories/169881811) Microdata Porta: Auto-resize case-table when it is created or structurally modified
+* [172322300](http://www.pivotaltracker.com/projects/1055240/stories/172322300) Need a way to link to a localized version of the Help Page
+* [172570482](http://www.pivotaltracker.com/projects/1055240/stories/172570482) Weather Plugin: should have "clear data" button
+* [172570507](http://www.pivotaltracker.com/projects/1055240/stories/172570507) Weather plugin: update date range immediately on change
+
+bugs...
+* [161168636](http://www.pivotaltracker.com/projects/1055240/stories/161168636) Dot chart has \"hole\" and data tip displays under points
+* [171482120](http://www.pivotaltracker.com/projects/1055240/stories/171482120) Exporting graph as png does not preserve transparency
+* [172255739](http://www.pivotaltracker.com/projects/1055240/stories/172255739) Category color assignments don't survive **Delete All Cases**
+* [172482994](http://www.pivotaltracker.com/projects/1055240/stories/172482994) Chinese versions no longer available?
+* [172511925](http://www.pivotaltracker.com/projects/1055240/stories/172511925) Movable line doesn't restore
+* [172520999](http://www.pivotaltracker.com/projects/1055240/stories/172520999) Hide unselected does not work when there are no cases selected in a graph
+* [172592035](http://www.pivotaltracker.com/projects/1055240/stories/172592035) Oddities when duplicating Four Seals example document
+
 # Build 0532
 
 CODAP Build 0532 was completed on Wednesday, April 22, 2020 and released April 23.
