@@ -1,3 +1,31 @@
+# Build 0535
+
+CODAP Build 0535 was completed on Wednesday, May 13, 2020 and released May 15.
+It can be found here:
+http://codap.concord.org/releases/build_0535.
+The release includes the following additions or changes to the codeline since
+Build 0534.
+
+features...
+* [172442593](http://www.pivotaltracker.com/projects/1055240/stories/172442593) Rich text can be saved and restored
+* [172442660](http://www.pivotaltracker.com/projects/1055240/stories/172442660) The RTE toolbar hides when component is not selected and shows when it is
+* [172442757](http://www.pivotaltracker.com/projects/1055240/stories/172442757) RTE editing activation and blurring
+* [172443059](http://www.pivotaltracker.com/projects/1055240/stories/172443059) RTE supports undo/redo at a grain size similar to the current text component
+* [172443117](http://www.pivotaltracker.com/projects/1055240/stories/172443117) The default font for the RTE is similar in size to current font but supports bold, italic, etc.
+* [172443219](http://www.pivotaltracker.com/projects/1055240/stories/172443219) Images can be embedded in RTE text
+* [172444230](http://www.pivotaltracker.com/projects/1055240/stories/172444230) RTE font size can be changed at the component level
+* [172682917](http://www.pivotaltracker.com/projects/1055240/stories/172682917) Handle dialog boxes better in RTE
+
+bugs...
+* [154695479](http://www.pivotaltracker.com/projects/1055240/stories/154695479) Removing an attribute can result in certain points not appearing.
+* [170142729](http://www.pivotaltracker.com/projects/1055240/stories/170142729) German translation issues
+* [172561086](http://www.pivotaltracker.com/projects/1055240/stories/172561086) Significant portions of CFM dialogs no longer translated.
+* [172613358](http://www.pivotaltracker.com/projects/1055240/stories/172613358) Delete case with categorical data crashes CODAP
+* [172614841](http://www.pivotaltracker.com/projects/1055240/stories/172614841) In bin view, show all after hiding all comes back a lot denser
+* [172664075](http://www.pivotaltracker.com/projects/1055240/stories/172664075) Sorting messes up selection in graph
+* [172721821](http://www.pivotaltracker.com/projects/1055240/stories/172721821) Parachute model on github.io examples page does not record mass and size
+
+
 # Build 0534
 
 CODAP Build 0534 was completed on Wednesday, May 6, 2020 and released May 7.
