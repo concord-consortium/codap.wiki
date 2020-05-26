@@ -1654,7 +1654,7 @@ Send:
 ```json
 {
   "action": "create",
-  "resource": "item",
+  "resource": "dataContext[Mammals].item",
   "values": {
       "Mammal": "Lion",
       "Order": "Carnivora",
@@ -1687,7 +1687,7 @@ Send:
 ```json
 {
   "action": "create",
-  "resource": "item",
+  "resource": "dataContext[Mammals].item",
   "values": [{
         "Mammal": "Jaguar",
         "Order": "Carnivora",
