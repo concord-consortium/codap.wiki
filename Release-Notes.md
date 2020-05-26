@@ -1,3 +1,25 @@
+# Build 0537
+
+CODAP Build 0537 was completed on Wednesday, May 20, 2020 and released May 21.
+It can be found here:
+http://codap.concord.org/releases/build_0537.
+The release includes the following additions or changes to the codeline since
+Build 0535.
+
+features...
+* [161064939](http://www.pivotaltracker.com/projects/1055240/stories/161064939) TP-Sampler: User can change the name "value" to be something else appropriate to their model
+* [172749977](http://www.pivotaltracker.com/projects/1055240/stories/172749977) Number function strips off non-numeric characters
+* [172749990](http://www.pivotaltracker.com/projects/1055240/stories/172749990) "Treat as numeric" strips off non-numeric characters from attribute values to be able to plot values that have '$' or ',' characters, or anything else.
+
+bugs...
+* [172253491](http://www.pivotaltracker.com/projects/1055240/stories/172253491) Can't drop an attribute to make a grandparent collection in case card
+* [172443159](http://www.pivotaltracker.com/projects/1055240/stories/172443159) Change in font color doesn't happen until color palette is dismissed
+* [172457536](http://www.pivotaltracker.com/projects/1055240/stories/172457536) On Safari, no ability to add text to RTE
+* [172585167](http://www.pivotaltracker.com/projects/1055240/stories/172585167) TP-Sampler: Text in Sampler becomes garbled
+* [172699058](http://www.pivotaltracker.com/projects/1055240/stories/172699058) TP-Sampler's Collector breaks after Clear Data
+* [172740925](http://www.pivotaltracker.com/projects/1055240/stories/172740925) Wrong percents in binned plot split by categorical
+* [172897806](http://www.pivotaltracker.com/projects/1055240/stories/172897806) CFM reverted to partial translation
+
 # Build 0535
 
 CODAP Build 0535 was completed on Wednesday, May 13, 2020 and released May 15.
