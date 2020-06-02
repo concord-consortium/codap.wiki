@@ -1,3 +1,37 @@
+# Build 0538
+
+CODAP Build 0538 was completed on Wednesday, May 27, 2020 and released May 28.
+It can be found here:
+http://codap.concord.org/releases/build_0538.
+The release includes the following additions or changes to the codeline since
+Build 0537.
+
+features...
+* [170730143](http://www.pivotaltracker.com/projects/1055240/stories/170730143) "Show measures for selection" works for all applicable measures
+* [171429334](http://www.pivotaltracker.com/projects/1055240/stories/171429334) Type attributes with binary values as categorical as a workaround to a current CODAP bug.
+* [172750051](http://www.pivotaltracker.com/projects/1055240/stories/172750051) Comparison operators work with dates
+* [172961031](http://www.pivotaltracker.com/projects/1055240/stories/172961031) Hover over points in case plot shows a data tip
+
+bugs...
+* [160697866](http://www.pivotaltracker.com/projects/1055240/stories/160697866) When an attribute is sorted, selection in a graph no longer selects the correct case in case table.
+* [172083309](http://www.pivotaltracker.com/projects/1055240/stories/172083309) Component title edit should cause Plugin notification
+* [172481744](http://www.pivotaltracker.com/projects/1055240/stories/172481744) Switching from categorical to numerical in graph keeps bin view
+* [172727189](http://www.pivotaltracker.com/projects/1055240/stories/172727189) Graph axes label remember the first attribute that was added to them
+* [172727619](http://www.pivotaltracker.com/projects/1055240/stories/172727619) Changing bin size does not stick when legend is added
+* [172752636](http://www.pivotaltracker.com/projects/1055240/stories/172752636) Treat as categorical doesn't carry across split plots
+* [172809001](http://www.pivotaltracker.com/projects/1055240/stories/172809001) **Hide selected cases** in categorical plot leaves specious selection behind
+* [172863031](http://www.pivotaltracker.com/projects/1055240/stories/172863031) Treat as numeric does not rescale axis to encompass all values
+* [172894682](http://www.pivotaltracker.com/projects/1055240/stories/172894682) Hide unselected in graph doesn't propagate to split plots
+* [172894896](http://www.pivotaltracker.com/projects/1055240/stories/172894896) **Set aside unselected cases** in case table does not propagate to change what we see in graphs with split plots
+* [172897841](http://www.pivotaltracker.com/projects/1055240/stories/172897841) Drag of attribute to subplot axis doesn't change the graph
+* [172900923](http://www.pivotaltracker.com/projects/1055240/stories/172900923) Undo of layout side by side broken and crashes
+* [172960941](http://www.pivotaltracker.com/projects/1055240/stories/172960941) Empty case plot doesn't show selection
+* [172963257](http://www.pivotaltracker.com/projects/1055240/stories/172963257) Hours and minutes are not calculating correctly?
+* [172970547](http://www.pivotaltracker.com/projects/1055240/stories/172970547) Selection in graph doesn’t hold when points displayed are changed through slider
+* [172993587](http://www.pivotaltracker.com/projects/1055240/stories/172993587) Show Measures for Selection not computing LSRLs correctly
+* [173018765](http://www.pivotaltracker.com/projects/1055240/stories/173018765) Y-axis label is too close to the left edge of the graph
+
+
 # Build 0537
 
 CODAP Build 0537 was completed on Wednesday, May 20, 2020 and released May 21.
