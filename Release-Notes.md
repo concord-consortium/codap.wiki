@@ -1,3 +1,19 @@
+# Build 0539
+
+CODAP Build 0539 was completed on Wednesday, June 3, 2020 and released June 4.
+It can be found here:
+http://codap.concord.org/releases/build_0539.
+There was a single change: the inclusion of the Microdata Portal as a standard
+plugin.
+
+bugs...
+* [172461043](http://www.pivotaltracker.com/projects/1055240/stories/172461043) Microdata portal: text edits.
+* [172461151](http://www.pivotaltracker.com/projects/1055240/stories/172461151) Microdata portal: year attribute should always be included in fetch.
+* [172461291](http://www.pivotaltracker.com/projects/1055240/stories/172461291) Microdata Portal: style adjustments.
+* [172461562](http://www.pivotaltracker.com/projects/1055240/stories/172461562) Microdata portal: attributes and section header lines can lose alignment.
+* [172468577](http://www.pivotaltracker.com/projects/1055240/stories/172468577) Microdata portal: controls should have tooltips and appropriate cursors.
+* [172479307](http://www.pivotaltracker.com/projects/1055240/stories/172479307) WeatherX plugin sometimes doesn't load on first try.
+
 # Build 0538
 
 CODAP Build 0538 was completed on Wednesday, May 27, 2020 and released May 28.
