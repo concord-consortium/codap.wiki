@@ -1,3 +1,30 @@
+# Build 0541
+CODAP Build 0541 was completed on Wednesday, June 10, 2020 and released June 12.
+It can be found here:
+http://codap.concord.org/releases/build_0541.
+The release includes the following additions or changes to the codeline since
+Build 0539.
+
+features...
+* [171987036](http://www.pivotaltracker.com/projects/1055240/stories/171987036) Microdata portal: align colors, fonts, dimensions to new UI design
+* [171987093](http://www.pivotaltracker.com/projects/1055240/stories/171987093) Microdata portal: Implement header and basic footer from new UI design
+* [171987273](http://www.pivotaltracker.com/projects/1055240/stories/171987273) Microdata Portal: Convert principal tabs to pulldowns
+* [171987319](http://www.pivotaltracker.com/projects/1055240/stories/171987319) Microdata Portal: Checkbox toggles display of attribute descriptions
+* [171987629](http://www.pivotaltracker.com/projects/1055240/stories/171987629) Microdata Portal: implement \"info\" pop-up
+* [173119713](http://www.pivotaltracker.com/projects/1055240/stories/173119713) CODAP has a `uniqueValues` function that returns the number of unique values for its argument.
+* [173135044](http://www.pivotaltracker.com/projects/1055240/stories/173135044) Plugins in Plugin menu should open to expected size
+* [173205292](http://www.pivotaltracker.com/projects/1055240/stories/173205292) RTE should notify through API when user completes an edit
+
+bugs...
+* [172742655](http://www.pivotaltracker.com/projects/1055240/stories/172742655) NOAA Weather portal info page links don't all work properly
+* [172899662](http://www.pivotaltracker.com/projects/1055240/stories/172899662) Weather Plugin: day range should permit setting dates back to the date of first available daily summaries
+* [173024509](http://www.pivotaltracker.com/projects/1055240/stories/173024509) Weather plugin: restoring existing document doesn't always restore state.
+* [173195856](http://www.pivotaltracker.com/projects/1055240/stories/173195856) Remove *Sample* as an attribute produced by microdata plugin
+* [173205328](http://www.pivotaltracker.com/projects/1055240/stories/173205328) The document/update API doesn't allow setting the title of components
+* [173256592](http://www.pivotaltracker.com/projects/1055240/stories/173256592) Weather plugin: fix bug: can't add new observations if dataset deleted
+* [173279430](http://www.pivotaltracker.com/projects/1055240/stories/173279430) When using Story Builder sliders are not properly saved and restored in moments.
+
+
 # Build 0539
 
 CODAP Build 0539 was completed on Wednesday, June 3, 2020 and released June 4.
