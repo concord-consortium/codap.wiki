@@ -1,3 +1,43 @@
+# Build 0543
+CODAP Build 0543 was completed on Wednesday, July 2, 2020 and released that day.
+It can be found here:
+http://codap.concord.org/releases/build_0543.
+The release includes the following additions or changes to the codeline since
+Build 0542.
+
+features...
+* [173523261](http://www.pivotaltracker.com/projects/1055240/stories/173523261) With the function **patternMatches** the user specifies a string and a regular expression. The result is the number of matches.
+* [173543786](http://www.pivotaltracker.com/projects/1055240/stories/173543786) **wordListMatches** counts the words from a list occurring in a string
+* [173575989](http://www.pivotaltracker.com/projects/1055240/stories/173575989) Allow *Percent* as an option for univariate plots when **Show measures for selection** is in effect
+
+bugs...
+* [173119592](http://www.pivotaltracker.com/projects/1055240/stories/173119592) First click on text component title doesn't start the editing
+* [173320607](http://www.pivotaltracker.com/projects/1055240/stories/173320607) On Safari Case Card does not scroll
+* [173343507](http://www.pivotaltracker.com/projects/1055240/stories/173343507) In case card changing value of attribute for selected parent case should change it for all children
+* [173364754](http://www.pivotaltracker.com/projects/1055240/stories/173364754) Rescale numeric axis doesn't work properly for attribute typed as numeric that contains non-numeric values
+* [173436963](http://www.pivotaltracker.com/projects/1055240/stories/173436963) Undo attribute removal disables adornments
+* [173454486](http://www.pivotaltracker.com/projects/1055240/stories/173454486) Weather plugin should use same calendar for month range selection as day range
+* [173500044](http://www.pivotaltracker.com/projects/1055240/stories/173500044) **Show Outliers** option not propagating to split plots
+* [173523032](http://www.pivotaltracker.com/projects/1055240/stories/173523032) With **Story Builder** graphs that have had adornments added to them don't properly remove adornments when going to prior moment
+* [173540773](http://www.pivotaltracker.com/projects/1055240/stories/173540773) function_strings changes should be propagated to translations.
+* [173590146](http://www.pivotaltracker.com/projects/1055240/stories/173590146) Weather plugin: on conversion metric/standard, empty values are converted to zero. 
+* [173616449](http://www.pivotaltracker.com/projects/1055240/stories/173616449) Shift-click on point should add/subtract to selection in graph
+
+# Build 0542
+CODAP Build 0542 was completed on Wednesday, June 24, 2020 and released June 26.
+It can be found here:
+http://codap.concord.org/releases/build_0542.
+The release includes the following additions or changes to the codeline since
+Build 0541.
+
+features...
+* [172206526](http://www.pivotaltracker.com/projects/1055240/stories/172206526) User can change weather plugin data units from metric to standard.
+* [173068000](http://www.pivotaltracker.com/projects/1055240/stories/173068000) Improvements to resize column in case table.
+
+bugs...
+* [173498487](http://www.pivotaltracker.com/projects/1055240/stories/173498487) Drag and drop import is no longer putting source info in text component.
+
+
 # Build 0541
 CODAP Build 0541 was completed on Wednesday, June 10, 2020 and released June 12.
 It can be found here:
@@ -3810,17 +3850,17 @@ details.
 Add support for save and restore of Data Interactive state when using the
 PostMessage Data Interactive API.
 
-* *Usability*: [PT #80161868](https:i//www.pivotaltracker.com/story/show/80161868)
+* *Usability*: [PT #80161868](https://www.pivotaltracker.com/story/show/80161868)
 In DG.mainPage.addGraph removed check for &#39;gameIsReady&#39; as an obstacle
 to being able to creating a graph in these documents.
-* *Formulas*: [PT #80229148](https:i//www.pivotaltracker.com/story/show/80229148)
+* *Formulas*: [PT #80229148](https://www.pivotaltracker.com/story/show/80229148)
 Added *secondsToDate* and *month* to the list of functions available in the
 formula editor. Implemented these functions in FormulaContext.
-* *Performance*: [PT #80227482](https:i//www.pivotaltracker.com/story/show/80227482)
+* *Performance*: [PT #80227482](https://www.pivotaltracker.com/story/show/80227482)
 Removed call to DG.store.commitRecords in DG.Component.createComponent because
 it caused (apparently unnecessary) performance degradation in creation of
 components.
-* *Bug Fix*: [PT #80161868](https:i//www.pivotaltracker.com/story/show/80161868)
+* *Bug Fix*: [PT #80161868](https://www.pivotaltracker.com/story/show/80161868)
 Connect documents to their proper contexts when opening.
 * *Bug Fixes*: Fix several bugs where CODAP state changes did not mark
 the current document as 'dirty' and in need of save. These bugs were exposed by
