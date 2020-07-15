@@ -1,3 +1,26 @@
+# Build 0545
+CODAP Build 0545 was completed on Monday, July 13, 2020 and released on July 14.
+It can be found here:
+http://codap.concord.org/releases/build_0545.
+The release includes the following additions or changes to the codeline since
+Build 0543.
+
+features...
+* [173015729](http://www.pivotaltracker.com/projects/1055240/stories/173015729) On import from a URL, the URL appears in the text component that reports the source.
+* [173299578](http://www.pivotaltracker.com/projects/1055240/stories/173299578) The **code </>** formatting option is not useful for our audience. Remove it.
+
+bugs...
+* [163567513](http://www.pivotaltracker.com/projects/1055240/stories/163567513) Microdata Portal: Graph does not get updated when new data replaces old data.
+* [172461098](http://www.pivotaltracker.com/projects/1055240/stories/172461098) Microdata Portal: Reorganize summary section
+* [172590277](http://www.pivotaltracker.com/projects/1055240/stories/172590277) Modify attribute descriptions to remove the initial "reports"
+* [172591351](http://www.pivotaltracker.com/projects/1055240/stories/172591351) Google Analytics issues
+* [173015636](http://www.pivotaltracker.com/projects/1055240/stories/173015636) On import text component should not be selected as active component
+* [173502459](http://www.pivotaltracker.com/projects/1055240/stories/173502459) Ruler menu doesn't disappear from graph when user clicks inside text area
+* [173597290](http://www.pivotaltracker.com/projects/1055240/stories/173597290) Importer and Microdata Portal fail with /app URL
+* [173629171](http://www.pivotaltracker.com/projects/1055240/stories/173629171) Crash when axes flipped prior to adding categorical with counts showing
+* [173676240](http://www.pivotaltracker.com/projects/1055240/stories/173676240) Undo of splitting a plot crashes
+* [173713008](http://www.pivotaltracker.com/projects/1055240/stories/173713008) CORS failures should produce clearer error message in Importer.
+
 # Build 0543
 CODAP Build 0543 was completed on Wednesday, July 2, 2020 and released that day.
 It can be found here:
