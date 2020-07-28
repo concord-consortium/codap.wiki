@@ -1,3 +1,24 @@
+# Build 0547
+CODAP Build 0547 was completed on Tueday, July 21, 2020 and released on July 22.
+It can be found here:
+http://codap.concord.org/releases/build_0547.
+The release includes the following additions or changes to the codeline since
+Build 0545.
+
+features...
+* [173732763](http://www.pivotaltracker.com/projects/1055240/stories/173732763) Marquee select in dot chart can begin on a point
+
+bugs...
+* [172721106](http://www.pivotaltracker.com/projects/1055240/stories/172721106) Auto-scroll not happening when adding new line at bottom
+* [173260782](http://www.pivotaltracker.com/projects/1055240/stories/173260782) Rich Text editor: cannot enter Japanese or Chinese characters using keyboard
+* [173634384](http://www.pivotaltracker.com/projects/1055240/stories/173634384) Very difficult to close a minimized component
+* [173754553](http://www.pivotaltracker.com/projects/1055240/stories/173754553) Right side y axis data do not graph correctly when in cat v num
+* [173774410](http://www.pivotaltracker.com/projects/1055240/stories/173774410) Connecting line for right y-axis is the wrong color
+* [173899902](http://www.pivotaltracker.com/projects/1055240/stories/173899902) Minimized components can be expanded
+* [173900400](http://www.pivotaltracker.com/projects/1055240/stories/173900400) Set aside in categorical graphs causes all data points to disappear
+* [173904220](http://www.pivotaltracker.com/projects/1055240/stories/173904220) Importer should trim parenthetic clause when it has inferred type.
+
+
 # Build 0545
 CODAP Build 0545 was completed on Monday, July 13, 2020 and released on July 14.
 It can be found here:
