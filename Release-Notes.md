@@ -1,3 +1,22 @@
+# Build 0548
+CODAP Build 0548 was completed on Wednesday, July 29, 2020 and released on July 30.
+It can be found here:
+http://codap.concord.org/releases/build_0548.
+The release includes the following additions or changes to the codeline since
+Build 0547.
+
+features...
+* [173502654](http://www.pivotaltracker.com/projects/1055240/stories/173502654) Split attribute names in case table headers in word boundaries and hyphenate if there is room
+
+bugs...
+* [168150603](http://www.pivotaltracker.com/projects/1055240/stories/168150603) Data for secondary axis doesn't show up in restored document
+* [168155326](http://www.pivotaltracker.com/projects/1055240/stories/168155326) On a 2d numeric graph, can't drag second attr to left-y axis
+* [168300353](http://www.pivotaltracker.com/projects/1055240/stories/168300353) Dates missing in graph prior to 1970
+* [173022532](http://www.pivotaltracker.com/projects/1055240/stories/173022532) Crash when replacing multiple y-axis attributes with an empty attribute
+* [173905895](http://www.pivotaltracker.com/projects/1055240/stories/173905895) Standard plugins should come to front when clicked on.
+* [174028113](http://www.pivotaltracker.com/projects/1055240/stories/174028113) Crashes introduced by splitting plot on right axis
+* [174052920](http://www.pivotaltracker.com/projects/1055240/stories/174052920) Import of CSV fails to import columns with underscore ('_') in name.
+
 # Build 0547
 CODAP Build 0547 was completed on Tueday, July 21, 2020 and released on July 22.
 It can be found here:
