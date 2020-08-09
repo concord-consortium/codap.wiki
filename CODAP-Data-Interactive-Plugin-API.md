@@ -1871,8 +1871,7 @@ Receive:
         "Habitat": "land",
         "Diet": "plants"
       }
-    },
-    ...
+    }
   ]
 }
 ```
@@ -3206,7 +3205,8 @@ a notice.
 
 #### Example: Selection list change notification
 
-Notes:
+Notes: The "extend" property indicates whether the given cases have been
+added to the selection (true) or represent a new selection (false).
 
 Send:
 ```json
@@ -3215,9 +3215,20 @@ Send:
   "resource": "dataContext[Mammals].selectionList",
   "values": {
     "operation": "selectCases",
-    "result": [
-      34, 35, 69
-    ]
+    "result": {
+      "cases": [
+        { "id": 15,
+          "values": {
+            "SampleDate": "12/1/2015",
+            "Age": 12,
+            "Height": 66,
+            "Favorite": "Vanilla"
+          }
+        }
+      ],
+      "extend": false,
+      "success": true
+    }
   }
 }
 ```
