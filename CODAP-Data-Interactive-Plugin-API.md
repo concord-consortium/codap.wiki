@@ -1477,7 +1477,7 @@ Send:
 ```json
 {
   "action": "get",
-  "resource": "collection[People].caseByIndex[0]"
+  "resource": "dataContext[Mammals].collection[Diets].caseByIndex[0]"
 }
 ```
 
@@ -1486,12 +1486,19 @@ Receive:
 {
   "success": true,
   "values": {
-    "id": 8,
-    "values": {
-      "Name": "Jim",
-      "Age": 15,
-      "Height": 68
-    }
+    "case": {
+      "id": 53,
+      "parent": null,
+      "collection": {
+        "name": "Diets",
+        "id": 52
+      },
+      "values": {
+        "Diet": "plants"
+      },
+      "children": [ 13,14,20,21,25,36,37]
+    },
+    "caseIndex": 0
   }
 }
 ```
