@@ -1,3 +1,16 @@
+# Build 0549
+CODAP Build 0549 was completed on Monday, August 3, 2020 and released on August 4.
+It can be found here:
+http://codap.concord.org/releases/build_0549.
+The release includes the following additions or changes to the codeline since
+Build 0548.
+
+bugs...
+* [173859715](http://www.pivotaltracker.com/projects/1055240/stories/173859715) Split plots don't properly lay out when parent visibility toggle is used to hide one category
+* [174103357](http://www.pivotaltracker.com/projects/1055240/stories/174103357) New attribute  dragged when a map is open crashes CODAP
+* [174149646](http://www.pivotaltracker.com/projects/1055240/stories/174149646) Drag of Sage Attribute to axis causes error
+* [174151612](http://www.pivotaltracker.com/projects/1055240/stories/174151612) Drag and Drop of Sage node name to non-dropzone triggers import in CODAP 
+
 # Build 0548
 CODAP Build 0548 was completed on Wednesday, July 29, 2020 and released on July 30.
 It can be found here:
