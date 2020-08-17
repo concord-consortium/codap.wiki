@@ -1,3 +1,16 @@
+# Build 0551
+CODAP Build 0551 was completed on Wednesday, August 12, 2020 and released on August 14.
+It can be found here:
+http://codap.concord.org/releases/build_0551.
+The main purpose of this release was to include CFM 1.0.0 which incorporates conversion to S3-based document management.
+The release includes the following additions or changes to the codeline since
+Build 0549.
+
+bugs...
+* [174199920](http://www.pivotaltracker.com/projects/1055240/stories/174199920) CODAP component tool palette menu does not go away when component is defocused in Sagemodeler
+* [174200135](http://www.pivotaltracker.com/projects/1055240/stories/174200135) guideIndex url param is ignored if di and di-override param is also included (at least with SageModeler as plugin)
+* [174240409](http://www.pivotaltracker.com/projects/1055240/stories/174240409) Incorrect legend layout in graph on initial display
+
 # Build 0549
 CODAP Build 0549 was completed on Monday, August 3, 2020 and released on August 4.
 It can be found here:
