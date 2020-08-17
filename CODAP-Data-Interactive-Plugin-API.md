@@ -1477,7 +1477,7 @@ Send:
 ```json
 {
   "action": "get",
-  "resource": "collection[People].caseByIndex[0]"
+  "resource": "dataContext[Mammals].collection[Diets].caseByIndex[0]"
 }
 ```
 
@@ -1486,12 +1486,19 @@ Receive:
 {
   "success": true,
   "values": {
-    "id": 8,
-    "values": {
-      "Name": "Jim",
-      "Age": 15,
-      "Height": 68
-    }
+    "case": {
+      "id": 53,
+      "parent": null,
+      "collection": {
+        "name": "Diets",
+        "id": 52
+      },
+      "values": {
+        "Diet": "plants"
+      },
+      "children": [ 13,14,20,21,25,36,37]
+    },
+    "caseIndex": 0
   }
 }
 ```
@@ -1871,8 +1878,7 @@ Receive:
         "Habitat": "land",
         "Diet": "plants"
       }
-    },
-    ...
+    }
   ]
 }
 ```
@@ -3206,7 +3212,8 @@ a notice.
 
 #### Example: Selection list change notification
 
-Notes:
+Notes: The "extend" property indicates whether the given cases have been
+added to the selection (true) or represent a new selection (false).
 
 Send:
 ```json
@@ -3215,9 +3222,20 @@ Send:
   "resource": "dataContext[Mammals].selectionList",
   "values": {
     "operation": "selectCases",
-    "result": [
-      34, 35, 69
-    ]
+    "result": {
+      "cases": [
+        { "id": 15,
+          "values": {
+            "SampleDate": "12/1/2015",
+            "Age": 12,
+            "Height": 66,
+            "Favorite": "Vanilla"
+          }
+        }
+      ],
+      "extend": false,
+      "success": true
+    }
   }
 }
 ```
