@@ -1,3 +1,20 @@
+# Build 0552
+CODAP Build 0552 was completed on Wednesday, August 19, 2020 and released on August 21.
+It can be found here:
+http://codap.concord.org/releases/build_0552.
+The release includes the following additions or changes to the codeline since
+Build 0551.
+
+features...
+* [173203989](http://www.pivotaltracker.com/projects/1055240/stories/173203989) Provide feedback that **Show Measures for Selection** is enabled
+* [173859773](http://www.pivotaltracker.com/projects/1055240/stories/173859773) Movable value in graph \"snaps\" to tick values
+* [174389098](http://www.pivotaltracker.com/projects/1055240/stories/174389098) Copy case data to clipboard from case table or case card Inspector
+
+bugs...
+* [168646066](http://www.pivotaltracker.com/projects/1055240/stories/168646066) Graphs with numeric attributes on left, right, and bottom axes don't split properly with categorical attribute on top
+* [174369832](http://www.pivotaltracker.com/projects/1055240/stories/174369832) Increase the height of the CFM bar
+* [174406679](http://www.pivotaltracker.com/projects/1055240/stories/174406679) CFM sometimes fails on startup on fresh Safari
+
 # Build 0551
 CODAP Build 0551 was completed on Wednesday, August 12, 2020 and released on August 14.
 It can be found here:
