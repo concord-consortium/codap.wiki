@@ -68,6 +68,7 @@
       - [Example: item update by item id](#example-item-update-by-item-id)
       - [Example: item update by case id](#example-item-update-by-case-id)
       - [Example: item delete by search](#example-item-delete-by-search)
+      - [Example: update multiple items](#example-update-multiple-items)
     - [SelectionLists](#selectionlists)
       - [The selectionList object](#the-selectionlist-object)
       - [Example: selectionList create](#example-selectionlist-create)
@@ -1630,7 +1631,7 @@ refers to them (resource clause: 'caseID'), or they can be accessed by search
 **Supported Operations**: create, update, delete, get
 
 **Resource Selection Patterns**:
-  * _'dataContext[name].item'_ (create)
+  * _'dataContext[name].item'_ (create, update)
   * _'dataContext[name].item[index]'_ (get, update, delete)
   * _'dataContext[name].itemByID[id]'_ (get, update, delete)
   * _'dataContext[name].itemByCaseID[id]'_ (get, update, delete)
@@ -1930,6 +1931,45 @@ Receive:
   }
 }
 ```
+
+#### Example: update multiple items
+
+Its possible to update multiple items in a single request. Use the resource 
+specification without indicating an `id`. 
+Specify values as an array of item objects, _with_ `id`, as in the example below. 
+
+Send:
+```json
+{
+  "action": "update",
+  "resource": "dataContext[Mammals].item",
+  "values": [
+     {
+       "id": "id:1A4G6RaW9X2bc_H",
+       "values": {
+         "Height": "60"
+       }
+     },   
+     {
+       "id": "id:q3MZKW6nMofQhx_H",
+       "values": {
+         "Height": "60"
+       }
+     }  
+  ]
+}
+```
+
+Receive:
+``json
+{
+  "success": true,
+  "values": {
+    "createdCases": {},
+    "deletedCases": {}
+  }
+}
+``
 
 #### Example: item delete by search
 
