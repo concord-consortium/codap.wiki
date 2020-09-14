@@ -1,3 +1,19 @@
+# Build 0553
+CODAP Build 0553 was completed on Tuesday, September 2, 2020 and released on 
+September 9.
+It can be found here:
+http://codap.concord.org/releases/build_0553.
+The release includes the following additions or changes to the codeline since
+Build 0552.
+
+features...
+* [174390977](http://www.pivotaltracker.com/projects/1055240/stories/174390977) User can paste data into a dataset using a case table or case card Inspector menu
+
+bugs...
+* [173070420](http://www.pivotaltracker.com/projects/1055240/stories/173070420) Restored set aside points does not show data tips
+* [174606216](http://www.pivotaltracker.com/projects/1055240/stories/174606216) Update CFM Strings
+* [174637046](http://www.pivotaltracker.com/projects/1055240/stories/174637046) When importing csv, space between name and unit paren confuses name recognition
+
 # Build 0552
 CODAP Build 0552 was completed on Wednesday, August 19, 2020 and released on August 21.
 It can be found here:
