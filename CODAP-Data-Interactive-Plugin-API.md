@@ -20,6 +20,7 @@
   - [Data Interactive-Initiated Actions](#data-interactive-initiated-actions)
     - [InteractiveFrames](#interactiveframes)
       - [The interactiveFrame object](#the-interactiveframe-object)
+      - [Interactive Frame Notifications](#interactive-frame-notifications)
       - [Example: interactiveFrame update](#example-interactiveframe-update)
       - [Example: interactiveFrame get](#example-interactiveframe-get)
       - [Example: interactiveFrame notify plugin is dirty](#example-interactiveframe-notify-plugin-is-dirty)
@@ -51,6 +52,7 @@
     - [Cases](#cases)
       - [The case object](#the-case-object)
       - [Example: create case](#example-create-case)
+      - [Example: update multiple cases by ID](#example-update-multiple-cases-by-id)
       - [Example: update case by ID](#example-update-case-by-id)
       - [Example: get case by index](#example-get-case-by-index)
       - [Example: get case by ID](#example-get-case-by-id)
@@ -67,8 +69,9 @@
       - [Example: item get by search](#example-item-get-by-search)
       - [Example: item update by item id](#example-item-update-by-item-id)
       - [Example: item update by case id](#example-item-update-by-case-id)
-      - [Example: item delete by search](#example-item-delete-by-search)
       - [Example: update multiple items](#example-update-multiple-items)
+      - [Example: item delete by search](#example-item-delete-by-search)
+      - [Example: item count](#example-item-count)
     - [SelectionLists](#selectionlists)
       - [The selectionList object](#the-selectionlist-object)
       - [Example: selectionList create](#example-selectionlist-create)
@@ -90,6 +93,7 @@
       - [Example: get caseTable component](#example-get-casetable-component)
       - [Example: get component list](#example-get-component-list)
       - [Example: delete slider component](#example-delete-slider-component)
+      - [Example: notify of component selection](#example-notify-of-component-selection)
     - [Globals](#globals)
       - [The global object](#the-global-object)
       - [Example: create global](#example-create-global)
@@ -127,6 +131,9 @@
     - [Selection list change notifications](#selection-list-change-notifications)
       - [The Selection list change notification object](#the-selection-list-change-notification-object)
       - [Example: Selection list change notification](#example-selection-list-change-notification)
+    - [Global Value change notification](#global-value-change-notification)
+      - [The Global Value object](#the-global-value-object)
+      - [Example: Global Value change notification](#example-global-value-change-notification)
   - [Simple Plugin Example](#simple-plugin-example)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -135,7 +142,7 @@
 
 ## Introduction
 
-This document is intended to aid developers of CODAP Data Interactives.
+This document is intended to aid developers of CODAP Data Interactive Plugins.
 It describes the API by which Data Interactives interact with their CODAP
 host environment and send data for presentation by other CODAP components.
 
@@ -739,8 +746,8 @@ Send:
   "action": "create",
   "resource": "dataContext",
   "values": {
-    "name": "DataSet2",
-    "title": "A second data set",
+    "name": "DataSet",
+    "title": "A data set about people",
     "collections": [ {
       "name": "People",
       "title": "Data about People",
@@ -761,12 +768,12 @@ Send:
 Receive:
 
 ```json
-
 {
   "success": true,
   "values": {
-    "id": 2,
-    "name": "DataSet2"
+    "name": "DataSet",
+    "id": 17,
+    "title": "A data set about people"
   }
 }
 ```
@@ -806,7 +813,7 @@ Send:
 ```json
 {
   "action": "update",
-  "resource": "dataContext[DataContext1]",
+  "resource": "dataContext[DataSet]",
   "values": {
     "title": "A new title for the data set"
   }
@@ -831,7 +838,7 @@ Send:
 ```json
 {
   "action": "delete",
-  "resource": "dataContext[DataContext1]"
+  "resource": "dataContext[DataSet]"
 }
 ```
 
@@ -900,12 +907,12 @@ Receive:
   "success": true,
   "values": [ {
         "id": 2,
-        "name": "DataCard2",
+        "name": "DataSet2",
         "title": "A new title for the data set"
       },
       {
         "id": 3,
-        "name": "DataCard3",
+        "name": "DataSet3",
         "title": "Another title for the data set"
       }
     ]
@@ -1368,13 +1375,13 @@ an individual member of a larger aggregate.
 **Resource Selector Patterns**: 
 
   * _'collection[name].allCases'_ (get, delete)<sup>1</sup>
-  * _'collection[name].case'_ (create)<sup>1</sup>
+  * _'collection[name].case'_ (create, update)<sup>1</sup>
   * _'collection[name].caseByID[id]'_ (get, update, delete)<sup>1</sup>
   * _'collection[name].caseByIndex[id]'_ (get, update, delete)<sup>1</sup>
   * _'collection[name].caseCount'_ (get)<sup>1</sup>
   * _'collection[name].caseSearch[search-expression]'_ (get)<sup>1</sup>
   * _'dataContext[name].collection[name].allCases'_ (delete)
-  * _'dataContext[name].collection[name].case'_ (create) 
+  * _'dataContext[name].collection[name].case'_ (create, update) 
   * _'dataContext[name].collection[name].caseByID[id]'_ (get, update, delete)
   * _'dataContext[name].collection[name].caseByIndex[index]'_ (get, update, delete)
   * _'dataContext[name].collection[name].caseCount_ (get)
@@ -1398,7 +1405,9 @@ an individual member of a larger aggregate.
 #### Example: create case
 
 Notes:
-
+* You can create one or more cases this way.
+* If the cases refer to a parent case, the parent must already exist.
+* Cases in child collections must have a parent.
 
 Send:
 ```json
@@ -1440,8 +1449,53 @@ Receive:
   ]
 }
 ```
+
+#### Example: update multiple cases by ID
+
+Notes:
+* If a referenced case doesn't exist in CODAP. This will not cause the request
+  to be failed.
+* If a referenced attribute doesn't exist, it will be be ignored. This will not 
+  cause the request to be failed.
+* The response message will list the cases found and updated, even if the 
+  attribute was not found or an attribute value was the same as the existing value.
+  
+Send:
+```json
+{
+  "action": "update",
+  "resource": "dataContext[Mammals].collection[Mammals].case",
+  "values": [
+    {
+      "id": 13,
+      "values":  {
+        "LifeSpan": 17
+       }
+    },
+    {
+      "id": 14,
+      "values":  {
+        "LifeSpan": 34
+       }
+    }
+  ]
+}
+```
+
+Receive:
+```json
+{
+  "success": true,
+  "caseIDs": [
+    13,
+    14
+  ]
+}
+```
+
 #### Example: update case by ID
-Effect: Updates a case.
+
+Effect: Updates a single case.
 
 Notes:
   * Case ID is unique and sufficient within a DataContext, so 'collection[...]' 
@@ -1681,12 +1735,13 @@ Receive:
 ```json
 {
   "success": true,
-  "values": {
-    "caseIDs": [
-      6, 7
-    ]
-  }
-}  
+  "caseIDs": [
+    57
+  ],
+  "itemIDs": [
+    "id:AoD-mEmPTNCCS9SC"
+  ]
+}
 ```
 
 #### Example: item create multiple items
@@ -1725,12 +1780,15 @@ Receive:
 ```json
 {
   "success": true,
-  "values": {
-    "caseIDs": [
-      4, 5, 6
-    ]
-  }
-}  
+  "caseIDs": [
+    58,
+    59
+  ],
+  "itemIDs": [
+    "id:GTaBRDxhb4yP8yaN",
+    "id:B5XmlRCjaRRqRGcH"
+  ]
+} 
 ```
 
 #### Example: item get by item id
@@ -1738,8 +1796,8 @@ Receive:
 Send: 
 ```json
 {
-  "action": "create",
-  "resource": "dataContext[Mammals].itemByID[1]"
+  "action": "get",
+  "resource": "dataContext[Mammals].itemByID[id:u__D8skHsFBskPdd]"
 }
 ```
 
@@ -1748,18 +1806,18 @@ Receive:
 {
   "success": true,
   "values": {
-    "id": 1,
     "values": {
-      "Mammal": "Asian Elephant",
+      "Mammal": "African Elephant",
       "Order": "Proboscidae",
-      "LifeSpan": 70,
-      "Height": 3,
-      "Mass": 5000,
-      "Sleep": 4,
+      "LifeSpan": 17,
+      "Height": 4,
+      "Mass": 6400,
+      "Sleep": 3,
       "Speed": 40,
       "Habitat": "land",
       "Diet": "plants"
-    }
+    },
+    "id": "id:u__D8skHsFBskPdd"
   }
 }
 ```
@@ -1779,7 +1837,6 @@ Receive:
 {
   "success": true,
   "values": {
-    "id": 7,
     "values": {
       "Mammal": "Donkey",
       "Order": "Perissodactyla",
@@ -1790,7 +1847,8 @@ Receive:
       "Speed": 50,
       "Habitat": "land",
       "Diet": "plants"
-    }
+    },
+    "id": "id:abP83Pfzfs3ZDygR"
   }
 }
 ```
@@ -1805,7 +1863,7 @@ Where `attribute_name` is the name of an attribute,
 `operator` is one of "==", "!=", "<", "<=", ">", ">=", and
 `value` is a string, numerical, or boolean value, as appropriate.
 
-* Item search also supports a wild card, `*`, that matches all items.
+* Item search also supports a wild card, `*`, that matches all items. 
 
 
 Send: 
@@ -1822,7 +1880,6 @@ Receive:
   "success": true,
   "values": [
     {
-      "id": 7,
       "values": {
         "Mammal": "Donkey",
         "Order": "Perissodactyla",
@@ -1833,7 +1890,8 @@ Receive:
         "Speed": 50,
         "Habitat": "land",
         "Diet": "plants"
-      }
+      },
+      "id": "id:abP83Pfzfs3ZDygR"
     }
   ]
 }
@@ -1853,33 +1911,34 @@ Receive:
   "success": true,
   "values": [
     {
-      "id": 7,
       "values": {
         "Mammal": "African Elephant",
         "Order": "Proboscidae",
-        "LifeSpan": 70,
+        "LifeSpan": 17,
         "Height": 4,
         "Mass": 6400,
         "Sleep": 3,
         "Speed": 40,
         "Habitat": "land",
         "Diet": "plants"
-      }
+      },
+      "id": "id:u__D8skHsFBskPdd"
     },
     {
-      "id": 7,
       "values": {
         "Mammal": "Asian Elephant",
         "Order": "Proboscidae",
-        "LifeSpan": 70,
-        "Height": 4,
+        "LifeSpan": 34,
+        "Height": 3,
         "Mass": 5000,
         "Sleep": 4,
         "Speed": 40,
         "Habitat": "land",
         "Diet": "plants"
-      }
-    }
+      },
+      "id": "id:NiHdzbygLteiLirP"
+    },
+...
   ]
 }
 ```
@@ -1890,7 +1949,7 @@ Send:
 ```json
 {
   "action": "update",
-  "resource": "dataContext[Mammals].itemByID[1]",
+  "resource": "dataContext[Mammals].itemByID[id:u__D8skHsFBskPdd]",
   "values": {
     "Mass": "7777"
   }
@@ -1986,13 +2045,13 @@ Receive:
 {
   "success": true,
   "values": [
-    0,
-    1,
-    7,
-    8,
-    12,
-    23,
-    24
+    "id:u__D8skHsFBskPdd",
+    "id:NiHdzbygLteiLirP",
+    "id:abP83Pfzfs3ZDygR",
+    "id:V06SOWduQzzlzEQa",
+    "id:cKL2c3V9I8yx8Q8w",
+    "id:_qFN98M8J9K4SguK",
+    "id:S6SjvuM1rqEaKPyv"
   ]
 }
 ```
