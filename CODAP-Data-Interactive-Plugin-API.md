@@ -586,7 +586,7 @@ that CODAP may wish to, or even _should_, respond to.
       
       Currently (as of CODAP Build 0477), one request is possible: "openGuideConfiguration".
 
-#### Example: interactiveFrame update
+#### Example: Update Interactive Frame
 
 Send:
 ```json
@@ -615,7 +615,7 @@ Receive:
 }
 ```
 
-#### Example: interactiveFrame get
+#### Example: Get Interactive Frame
 
 Send:
 ```json
@@ -645,7 +645,7 @@ Receive:
 }
 ```
 
-#### Example: interactiveFrame notify plugin is dirty
+#### Example: Notify Interactive Frame is dirty
 
 Notifies CODAP that a change has occurred causing the plugin to be dirty. If 
 auto-save is enabled, this will trigger an autosave. As a normal part of the
@@ -670,7 +670,7 @@ Receive:
 }
 ```
 
-#### Example: interactiveFrame notify snapshot image is available
+#### Example: Notify Interactive Frame has screenshot
 
 Notifies CODAP that a snapshot of the plugin's state is available, and passes 
 that image. Image is expected to be a base64 data url with content type image/png or image/gif.
@@ -693,6 +693,7 @@ Receive:
 }
 ```
 
+#### Example: Request Guide Configuration Menu
 ### DataContexts
 
 Specifies the properties of the set of collections that are organized in a 
@@ -733,7 +734,7 @@ the first line contains the names of the attributes.
 }
 ```
 
-#### Example: data context create
+#### Example: Create Data Context
 
 Notes:
   * The collections for a data context can be created with this command simply 
@@ -801,7 +802,7 @@ Receive:
 }
 ```
 
-#### Example: dataContext update
+#### Example: Update Data Context
 
 Notes:
   * The data context name, once created, cannot be changed.
@@ -827,7 +828,7 @@ Receive:
 }
 ```
 
-#### Example: dataContext delete
+#### Example: Delete Data Context
 
 Notes:
 
@@ -849,7 +850,7 @@ Receive:
 }
 ```
 
-#### Example: dataContext get
+#### Example: Get Data Context
 
 Notes:
 
@@ -887,7 +888,7 @@ Receive:
   }
 }
 ```
-#### Example: get dataContext list
+#### Example: Get Data Context List
 
 Notes: 
 
@@ -1710,7 +1711,7 @@ The item object is a map of non-formula attribute names to values. For example:
 }
 ```
 
-#### Example: item create one item
+#### Example: Create One Item
 
 Send: 
 ```json
@@ -1744,7 +1745,7 @@ Receive:
 }
 ```
 
-#### Example: item create multiple items
+#### Example: Create Items
 
 Send: 
 ```json
@@ -2621,7 +2622,7 @@ Global values, in CODAP are named values that can be manipulated with a slider.
 }
 ```
 
-#### Example: create global
+#### Example: Create Global Value
 
 Send:
 ```json
@@ -2647,7 +2648,7 @@ Receive:
 }
 ```
 
-#### Example: update global
+#### Example: Update Global Value
 
 Notes: 
 * name may not be modified through this API.
@@ -2672,7 +2673,7 @@ Receive:
 ```
 
 
-#### Example: get global
+#### Example: Get Global Value
 
 Notes: 
 
@@ -2696,7 +2697,7 @@ Receive:
 }
 ```
 
-#### Example: get list of globals
+#### Example: Get Global Value List
 
 Notes: 
 
