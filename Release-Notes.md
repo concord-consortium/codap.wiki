@@ -1,3 +1,40 @@
+# Build 0555
+CODAP Build 0555 was completed on Monday, September 28, 2020 and released on 
+September 29.
+It can be found here:
+http://codap.concord.org/releases/build_0555.
+The release includes the following additions or changes to the codeline since
+Build 0554.
+
+features...
+* [154772944](http://www.pivotaltracker.com/projects/1055240/stories/154772944) The user can hide and unhide attributes in case tables and cards
+* [173671848](http://www.pivotaltracker.com/projects/1055240/stories/173671848) With **Story Builder** datasets that have been altered get properly saved and restored in moments.
+* [174590668](http://www.pivotaltracker.com/projects/1055240/stories/174590668) If an attribute is marked as Numeric, formula engine should treat it as a number
+
+bugs...
+* [174696121](http://www.pivotaltracker.com/projects/1055240/stories/174696121) Graph rescales inappropriately
+* [174720882](http://www.pivotaltracker.com/projects/1055240/stories/174720882) Change in map legend attribute name is not showing up
+* [174720946](http://www.pivotaltracker.com/projects/1055240/stories/174720946) Count and show measures for selected crashes CODAP
+* [174731899](http://www.pivotaltracker.com/projects/1055240/stories/174731899) Case card *Hide Attribute* menu item should be hidden for last attribute in a collection.
+* [174898209](http://www.pivotaltracker.com/projects/1055240/stories/174898209) Case card '+' for **add case** is easily confused with '+' for **add attribute**
+* [174961572](http://www.pivotaltracker.com/projects/1055240/stories/174961572) Hide attribute should have the same behavior in case card as in table
+
+# Build 0554
+CODAP Build 0554 was completed on Monday, September 21, 2020 and released on 
+September 23.
+It can be found here:
+http://codap.concord.org/releases/build_0554.
+The release includes the following additions or changes to the codeline since
+Build 0553.
+
+features...
+* [174462078](http://www.pivotaltracker.com/projects/1055240/stories/174462078) The **combinations** function computes the number of ways of the number of ways of taking *k* items from a set of *n* items
+
+bugs...
+* [174633642](http://www.pivotaltracker.com/projects/1055240/stories/174633642) updating cases or items with Plugin API takes a long time
+* [174647617](http://www.pivotaltracker.com/projects/1055240/stories/174647617) <esc> key should cancel Importer dialog box.
+* [174720472](http://www.pivotaltracker.com/projects/1055240/stories/174720472) Allow paste of tab delimited data
+
 # Build 0553
 CODAP Build 0553 was completed on Tuesday, September 2, 2020 and released on 
 September 9.
