@@ -1375,22 +1375,16 @@ an individual member of a larger aggregate.
 
 **Resource Selector Patterns**: 
 
-  * _'collection[name].allCases'_ (get, delete)<sup>1</sup>
-  * _'collection[name].case'_ (create, update)<sup>1</sup>
-  * _'collection[name].caseByID[id]'_ (get, update, delete)<sup>1</sup>
-  * _'collection[name].caseByIndex[id]'_ (get, update, delete)<sup>1</sup>
-  * _'collection[name].caseCount'_ (get)<sup>1</sup>
-  * _'collection[name].caseSearch[search-expression]'_ (get)<sup>1</sup>
-  * _'dataContext[name].collection[name].allCases'_ (delete)
   * _'dataContext[name].collection[name].case'_ (create, update) 
+  * _'dataContext[name].collection[name].allCases'_ (delete)
   * _'dataContext[name].collection[name].caseByID[id]'_ (get, update, delete)
   * _'dataContext[name].collection[name].caseByIndex[index]'_ (get, update, delete)
   * _'dataContext[name].collection[name].caseCount_ (get)
-  * _'dataContext[name].collection[name].caseSearch[search-expression]'_ (get)
-  * _'caseByID[id]'_ (get)<sup>1</sup>
+  * _'dataContext[name].collection[name].caseSearch[search-expression]'_ (get)<sup>1</sup>
+  * _'dataContext[name].collection[name].caseFormulaSearch[search-expression]'_ (get)
   * _'dataContext[name].caseByID[id]'_ (get, update, delete)
 
-<sup>1</sup> Pattern applies to default data context
+<sup>1</sup> Deprecated: use caseFormulaSearch.
 
 #### The case object
 
@@ -1414,7 +1408,7 @@ Send:
 ```json
 {
   "action": "create",
-  "resource": "collection[Measurements].case",
+  "resource": "dataContext[People].collection[Measurements].case",
   "values":[
     {
       "parent": 12,
@@ -1506,7 +1500,7 @@ Send:
 ```json
 {
   "action": "update",
-  "resource": "collection[People].caseByID[15]",
+  "resource": "dataContext[People].collection[People].caseByID[15]",
   "values": {
     "values": {
       "Favorite": "Chocolate"
@@ -1565,7 +1559,7 @@ Send:
 ```json
 {
   "action": "get",
-  "resource": "collection[People].caseByID[15]"
+  "resource": "dataContext[People].collection[People].caseByID[15]"
 }
 ```
 Receive:
@@ -1585,34 +1579,93 @@ Receive:
 }
 ```
 
+#### Example: get case by formula search
+
+Notes:
+  * Returns the cases that satisfy a formula expression. Formula expressions in
+    CODAP are used to set the values of formula attributes. The CODAP website
+    has a description of the syntax: https://codap.concord.org/help/work-functions.
+    All cases are returned for which the formula returns a truthy value 
+    (boolean true, a non-zero number, or a non-empty string).
+  * All strings must be quoted and attribute names should be surrounded by 
+    backquotes if they contain spaces or non-ascii characters.
+  * Use of this resource is preferred to the 'caseSearch' resource.
+  
+Send:
+```json
+{
+  "action": "get",
+  "resource": "dataContext[Mammals].collection[Mammals].caseFormulaSearch[Mass=max(Mass)]"
+}
+```
+
+Receive:
+```json
+{
+  "success": true,
+  "values": [
+    {
+      "id": 13,
+      "parent": null,
+      "collection": {
+        "name": "Mammals",
+        "id": 3
+      },
+      "values": {
+        "Order": "Proboscidae",
+        "Mammal": "African Elephant",
+        "LifeSpan": 70,
+        "Height": 4,
+        "Mass": 6400,
+        "Sleep": 3,
+        "Speed": 40,
+        "Habitat": "land",
+        "Diet": "plants"
+      }
+    }
+  ]
+}
+```
 #### Example: get case by search
 
 Notes:
   * Only simple expressions are supported of the form: `attr oper value` where 
     'attr' is an attribute name, 'oper' is one of '==', '!=', '<', '>', '<=', 
     or '>=', and 'value' is a numeric or string value.
+  * This API endpoint is deprecated in favor of the more capable caseFormulaSearch.
   
 Send:
 ```json
 {
   "action": "get",
-  "resource": "collection[People].caseSearch[Name==Jim]"
+  "resource": "dataContext[Mammals].collection[Mammals].caseSearch[Mammal==Lion]"
 }
 ```
 Receive:
 ```json
 {
   "success": true,
-  "values": {
-    "case": {
-    "id": 8,
+  "values": [
+    {
+      "id": 30,
+      "parent": null,
+      "collection": {
+        "name": "Mammals",
+        "id": 3
+      },
       "values": {
-        "Name": "Jim",
-        "Age": 15,
-        "Height": 68
+        "Mammal": "Lion",
+        "Order": "Carnivora",
+        "LifeSpan": 15,
+        "Height": 2.5,
+        "Mass": 250,
+        "Sleep": 20,
+        "Speed": 80,
+        "Habitat": "land",
+        "Diet": "meat"
       }
     }
-  }
+  ]
 }
 ```
 
@@ -1622,7 +1675,7 @@ Send:
 ```json
 {
   "action": "delete",
-  "resource": "dataContext[DataCard].collection[Measurements].caseByIndex[15]"
+  "resource": "dataContext[People].collection[Measurements].caseByIndex[15]"
 }
 ```
 
@@ -1638,7 +1691,7 @@ Send:
 ```json
 {
   "action": "delete",
-  "resource": "dataContext[DataCard].collection[Measurements].allCases"
+  "resource": "dataContext[People].collection[Measurements].allCases"
 }
 ```
 
@@ -1654,7 +1707,7 @@ Send:
 ```json
 {
   "action": "get",
-  "resource": "dataContext[DataCard].collection[Measurements].caseCount"
+  "resource": "dataContext[People].collection[Measurements].caseCount"
 }
 ```
 
