@@ -1,3 +1,31 @@
+# Build 0558
+CODAP Build 0558 was completed on Tueday, October 6, 2020 and released on 
+October 7.
+It can be found here:
+http://codap.concord.org/releases/build_0558.
+The release includes the following additions or changes to the codeline since
+Build 0555.
+
+features...
+* [174590644](http://www.pivotaltracker.com/projects/1055240/stories/174590644) If an attribute is marked as Numeric, Case Table should treat it as a number
+* [174783607](http://www.pivotaltracker.com/projects/1055240/stories/174783607) API: update/itemByCaseID is too slow
+
+bugs...
+* [127510677](http://www.pivotaltracker.com/projects/1055240/stories/127510677) Area map choropleth color editor always comes up as black
+* [166259822](http://www.pivotaltracker.com/projects/1055240/stories/166259822) Click and drag on  component title should allow component drag.
+* [173299892](http://www.pivotaltracker.com/projects/1055240/stories/173299892) Dragging and dropping text within the RTE should not trigger CODAP's import mechanism.
+* [174682744](http://www.pivotaltracker.com/projects/1055240/stories/174682744) CSV Import: empty or comma only leading rows should be ignored
+* [174810564](http://www.pivotaltracker.com/projects/1055240/stories/174810564) Hiding an attribute through plugin API is not reflected in the Case Table.
+* [174910716](http://www.pivotaltracker.com/projects/1055240/stories/174910716) Change in legend attribute color is not propagating to other graph and map legends
+* [174915188](http://www.pivotaltracker.com/projects/1055240/stories/174915188) Change in legend color on graph is not propagating to map polygons
+* [174992511](http://www.pivotaltracker.com/projects/1055240/stories/174992511) Attribute name in case table sometimes garbled
+* [175004852](http://www.pivotaltracker.com/projects/1055240/stories/175004852) In case card, the number of categorical values reported should not include empty values
+* [175019035](http://www.pivotaltracker.com/projects/1055240/stories/175019035) Current edit in case card should be closed when click occurs outside the edit field
+* [175088268](http://www.pivotaltracker.com/projects/1055240/stories/175088268) Can't edit slider name
+* [175104044](http://www.pivotaltracker.com/projects/1055240/stories/175104044) Plotted Value of mean() does not work as of 0554
+* [175129080](http://www.pivotaltracker.com/projects/1055240/stories/175129080) Cannot drag attribute from case table
+* [175146764](http://www.pivotaltracker.com/projects/1055240/stories/175146764) Changing point color causes crash
+
 # Build 0555
 CODAP Build 0555 was completed on Monday, September 28, 2020 and released on 
 September 29.
