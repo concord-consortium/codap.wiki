@@ -1,5 +1,14 @@
+# Build 0559
+CODAP Build 0559 was completed on Friday, October 16, 2020, and released on 
+that day.
+It can be found here:
+http://codap.concord.org/releases/build_0559.
+It was an emergency build, responding to Google Drive changes that broke our 
+ability to open documents stored there. The single change was to reference the
+Cloud File Manager, version 1.1.1.
+
 # Build 0558
-CODAP Build 0558 was completed on Tueday, October 6, 2020 and released on 
+CODAP Build 0558 was completed on Tuesday, October 6, 2020 and released on 
 October 7.
 It can be found here:
 http://codap.concord.org/releases/build_0558.
