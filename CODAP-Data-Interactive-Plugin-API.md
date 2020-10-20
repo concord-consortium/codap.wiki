@@ -233,7 +233,7 @@ A Data Interactive following the above pattern would look like this:
 
   * *Set up environment*
     * Initialize IFramePhone connection
-    * Find out if the interactive has saved prior state by getting the 
+    * Find out if the interactive has saved prior state by getting the
     interactiveFrame.
     * Set the desired layout in CODAP by updating the interactiveFrame
     * Establish the structure of the data by creating a data context. This
@@ -284,7 +284,7 @@ Returns: an IFramePhone instance. This object has a method, *call*,
 that is used to issue commands to CODAP.
 
 When CODAP activates a connection it will send this message to the Data Interactive: `{message: "codap-present"}`. This message is an historical artifact and doesn't conform to the pattern of requests and replies subsequently exchanged. It can, however, be taken as an indication that the communication is active.
- 
+
 ### Names, IDs, and Titles
 
 CODAP has a two parallel schemes for referencing objects. Data Interactives may
@@ -293,7 +293,7 @@ generally specify the value of this property and are responsible for its
 uniqueness within its scope. Internally, CODAP will also assign an 'id'
 property and will use these values in references. The purpose of this dual
 naming is to facilitate the writing of data interactives without having to
-deal with the complexities of chaining asynchronous requests. 
+deal with the complexities of chaining asynchronous requests.
 Plugins can generally use either the 'name' property or the 'id' property in
 a resource clause of a request.
 
@@ -305,7 +305,7 @@ Titles are generally mutable. Titles are arbitrary strings. The title is
 employed where ever the object is referred to in the user interface, but, if
 absent, the name will be used.
 
-An important exception to this rule is the Attribute. 
+An important exception to this rule is the Attribute.
 This is for historical reasons.
 Attribute names are mutable through the UI.
 Attribute names are displayed in the Case Table and graphs.
@@ -313,21 +313,21 @@ Attribute names are displayed in the Case Table and graphs.
 ### Collections and Cases versus Items
 
 CODAP presents a hierarchical view of a data set. A data set may have multiple
-collections organized in series. Each collection has a set of cases and cases 
-in a superordinate collection are related to one or more cases (called child 
-cases) in the immediate subordinate collection. Every case in a subordinate 
-collection is related to exactly one parent case in the collection's immediately 
-superordinate collection. 
+collections organized in series. Each collection has a set of cases and cases
+in a superordinate collection are related to one or more cases (called child
+cases) in the immediate subordinate collection. Every case in a subordinate
+collection is related to exactly one parent case in the collection's immediately
+superordinate collection.
 
 This collections and cases view of a data set is engrained deeply in CODAP and
-is the Data Interactive API primarily supports this view. However, there is 
+is the Data Interactive API primarily supports this view. However, there is
 another view of data that has limited support through this API, that of Data Items.
-You can think of a Data Item as the union of attributes of a case in the 
+You can think of a Data Item as the union of attributes of a case in the
 most subordinate collection with the attributes of each of its ancestor cases.
-For example, using JSON object syntax to describe cases, if you have two 
+For example, using JSON object syntax to describe cases, if you have two
 collections, and a case in the parent collection has attributes:
 ```json
-{ "Mfr": "Chevrolet", "Model": "Equinox" } 
+{ "Mfr": "Chevrolet", "Model": "Equinox" }
 ```
 and a child case has:
 ```json
@@ -343,7 +343,7 @@ From the perspective of the Data Interactive, there can be several benefits to t
 view of data. If the data interactive is creating data and
 adding it to a data set in CODAP, it can be simpler to create items than it is to
 manage cases in a collection hierarchy. A CODAP user can reorganize the collection
-hierarchy, unless specifically prevented by the Data Interactive owning the 
+hierarchy, unless specifically prevented by the Data Interactive owning the
 data set. If the Data Interactive is only adding items, it permit this sort of
 reorganization.
 
@@ -351,8 +351,8 @@ Note: At this moment, creation is the only operation supported for data items.
 
 ### The Structure of Messages
 
-Request objects, generally, are JSON objects with 'action', 'resource', 
-and 'values' properties. This is true whether the request was initiated by the 
+Request objects, generally, are JSON objects with 'action', 'resource',
+and 'values' properties. This is true whether the request was initiated by the
 Data Interactive or by CODAP. They look like this:
 
 ```json
@@ -375,17 +375,17 @@ Data Interactive or by CODAP. They look like this:
   * *update* requests a modification of a resource in CODAP
   * *get* requests a facsimile of a resource from CODAP
   * *delete* requests the removal of a resource from CODAP
-  * *notify* informs CODAP or the DI of an event, possibly providing identifying 
+  * *notify* informs CODAP or the DI of an event, possibly providing identifying
   information about resources involved in the event.
 
  * **resource**: selects a resource or collection of resources. Resource selectors
  are strings.
- 
+
  * **values**: An object or an array. For the 'create' action, passes one or
  more instances of the named object. For update, passes an object fragment
 with changed values.
 
-Generally, 'create', 'update', and 'notify' requests require a 'values' property, and 
+Generally, 'create', 'update', and 'notify' requests require a 'values' property, and
 'get' and 'delete' requests do not.
 
 Response objects look like this:
@@ -394,7 +394,7 @@ Response objects look like this:
 {
   "success": true,
   "values": {
-    
+
   }
 }
 ```
@@ -402,14 +402,14 @@ Response objects look like this:
   * **success**: a boolean indicating whether the action completed successfully.
   * **values**: Optional.
 
-Generally, a success value will always be provided. 'Create' requests will 
+Generally, a success value will always be provided. 'Create' requests will
 return identifying information about the objects created. 'Get' requests will
-return a copy of the current state of the object. It will have a high degree 
-of resemblance to the corresponding section of a CODAP document. Responses to 
+return a copy of the current state of the object. It will have a high degree
+of resemblance to the corresponding section of a CODAP document. Responses to
 'update', 'delete', or 'notify' requests will generally not contain a 'values'
 property.
 
-If an action fails, the "success" property will be set to false. An error message 
+If an action fails, the "success" property will be set to false. An error message
 may be present, as follows:
 
 ```json
@@ -422,11 +422,11 @@ may be present, as follows:
 ```
 
 Often the API provides a list resource parallel to the principal object types.
-These are, naturally enough, named by appending 'List' to the base type. For 
-example, the list resource for the DataContext base type is DataContextList 
-and the list resource for the Attribute base type is AttributeList. List 
-resources are provided as as a basic query capability. They generally only 
-support the 'get' action, and they will return only identifying properties 
+These are, naturally enough, named by appending 'List' to the base type. For
+example, the list resource for the DataContext base type is DataContextList
+and the list resource for the Attribute base type is AttributeList. List
+resources are provided as as a basic query capability. They generally only
+support the 'get' action, and they will return only identifying properties
 of the objects.
 
 #### Compound requests
@@ -454,7 +454,7 @@ Send:
     "resource": "interactiveFrame"
   }]
 ```          
-   
+
 Receive:
 ```json
   [{
@@ -474,42 +474,42 @@ Receive:
 
 ### Data Types and Typeless Data
 
-CODAP makes an effort to be flexible about data types. 
+CODAP makes an effort to be flexible about data types.
 It will attempt to determine the most appropriate interpretation of the data-type
 for the context in which it is presented regardless of how it was introduced
 to CODAP. Here are the data types CODAP currently understands:
 
-  * Numeric: Basically, integers or positive or negative decimal numbers. Numeric data 
-    may be sent to CODAP as Javascript numbers or as numeric strings. General the 
+  * Numeric: Basically, integers or positive or negative decimal numbers. Numeric data
+    may be sent to CODAP as Javascript numbers or as numeric strings. General the
     English/US interpretation of numeric strings is applied. Periods are interpreted as
-    decimal points. Commas as grouping separators are not recognized, nor, are commas 
+    decimal points. Commas as grouping separators are not recognized, nor, are commas
     as decimal points, as is the interpretation in continental Europe.
-  * Date: Dates or date/times. Generally, these are received by CODAP as strings. 
+  * Date: Dates or date/times. Generally, these are received by CODAP as strings.
     ISO dates or typical US date formats are generally recognized. Recognized US
-    date formats include ```dd-mmm-yyyy```, ```dd-mmm-yy```, ```mm/dd/yy```, 
-    ```mm/dd/yyyy``` (where ‘mmm' is three letter month *string* and ‘mm’ is 
-    one or two digit month *number*. For example 22-may-2016 or 05/22/16.) 
-    US time formats recognise ```hh:mm```, ```hh:mm:ss```, ```hh:mm:ss.ddd```. 
-    ```AM``` or ```PM``` may be applied. If omitted, times will be interpretted 
-    as 24hour times. Times are recognised as a part of a date/time string, but 
-    not recognized independently. ISO date 
-    formats include: ```yyyy-mm-dd```, ```yyyy-mm-dd hh:mm:ss```, 
+    date formats include ```dd-mmm-yyyy```, ```dd-mmm-yy```, ```mm/dd/yy```,
+    ```mm/dd/yyyy``` (where ‘mmm' is three letter month *string* and ‘mm’ is
+    one or two digit month *number*. For example 22-may-2016 or 05/22/16.)
+    US time formats recognise ```hh:mm```, ```hh:mm:ss```, ```hh:mm:ss.ddd```.
+    ```AM``` or ```PM``` may be applied. If omitted, times will be interpretted
+    as 24hour times. Times are recognised as a part of a date/time string, but
+    not recognized independently. ISO date
+    formats include: ```yyyy-mm-dd```, ```yyyy-mm-dd hh:mm:ss```,
     ```yyyy-mm-ddThh:mm:ss```, but not ```yyyy-mm-dd hh:mm```. Time zones are not
     understood.
-  * Nominal: Strings that don't look like numbers or dates are interpreted to 
+  * Nominal: Strings that don't look like numbers or dates are interpreted to
     have this data type. Boolean values are also classified as Nominal.
-  * Color: CODAP recognizes strings as colors if they conform to CSS synta for 
+  * Color: CODAP recognizes strings as colors if they conform to CSS synta for
     rgb, rgba, or hex colors.
 
 ### Drag and Drop of Attributes
 
-You can drag attributes from a plugin to the CODAP main page under certain 
-circumstances. This is useful for plugins that wish to permit the users to 
+You can drag attributes from a plugin to the CODAP main page under certain
+circumstances. This is useful for plugins that wish to permit the users to
 configure the axes of a graph, for example. To do this, the plugin must have the
-same origin as the CODAP instance (this is a browser enforced limitation.) You 
+same origin as the CODAP instance (this is a browser enforced limitation.) You
 must also specify a special data transfer mime type in the DragStart handler.
-In this case, the mime type will carry data needed for CODAP to determine the 
-attribute. It must be "application/x-codap-attr-xxx", where "xxx" is replaced 
+In this case, the mime type will carry data needed for CODAP to determine the
+attribute. It must be "application/x-codap-attr-xxx", where "xxx" is replaced
 with the id of the attribute that you have previously retrieved from CODAP. Like:
 
 ```javascript
@@ -526,11 +526,11 @@ below.
 
 Used to pass information relevant to the embedding of the interactive's iFrame in CODAP.
 The 'create' action is not supported, because, the frame will have already been created
-for the Data Interactive to exist. 
+for the Data Interactive to exist.
 
 **Supported Operations**: update, get, notify
 
-**Resource Selector Patterns**: 
+**Resource Selector Patterns**:
 
   * _'interactiveFrame'_ (update, get, notify)
 
@@ -545,20 +545,20 @@ for the Data Interactive to exist.
     width: {Number} in pixels,
     height: {Number} in pixels
   },
-  preventBringToFront: {Boolean} /* If true, prevents the data interactive 
+  preventBringToFront: {Boolean} /* If true, prevents the data interactive
     from coming to the foreground upon selection. This may be desirable to allow
     graphs to be superimposed above the interactive. */
   preventDataContextReorg: {Boolean} /* If true, prevents the default data set for the data interactive
     from being reorganized in ways that the data interactive is unprepared to handle. For example, prevents
     operations that would create new collections or remove collections in the data set. */
-  externalUndoAvailable: {Boolean} /* Indicates to the interactive that the current CODAP mode supports 
+  externalUndoAvailable: {Boolean} /* Indicates to the interactive that the current CODAP mode supports
     undo and can manage
     undo for the Data Interactive. See Undo topics elsewhere in this document. READONLY for the interactive. */
   standaloneUndoModeAvailable: {Boolean} /* Indicates to the interactive that CODAP is running in a mode that
-    hides CODAP Undo and Redo buttons. If the interactive needs coordinated undo services and can provide 
-    controls, it should manage the initiation of Undo and Redo through the UndoButtonPress and RedoButtonPress 
+    hides CODAP Undo and Redo buttons. If the interactive needs coordinated undo services and can provide
+    controls, it should manage the initiation of Undo and Redo through the UndoButtonPress and RedoButtonPress
     notifications to CODAP. READONLY for the interactive. */
-  cannotClose: {Boolean} /* if true, removes the close component control in the 
+  cannotClose: {Boolean} /* if true, removes the close component control in the
     right corner of the component title bar. */  
   savedState: /* {object} Content determined by data interactive, having been
    saved in a prior response to CODAP interactiveFrame request. READONLY for the interactive. */
@@ -567,23 +567,23 @@ for the Data Interactive to exist.
 #### Interactive Frame Notifications
 
 Notifications are the means by which the plugin communicates transient occurance
-that CODAP may wish to, or even _should_, respond to. 
+that CODAP may wish to, or even _should_, respond to.
 
   * dirty: true
-  
-      The user has altered the internal state of the plugin, so its state is no 
+
+      The user has altered the internal state of the plugin, so its state is no
       longer what was last reported to CODAP.
-      
+
   * image: data url
 
       Communicates a snapshot image of the plugin.
-      
-  * request: action 
-  
+
+  * request: action
+
       The plugin would like CODAP to initiate a change in the UI that can neither
       be captured by a component update nor a data operation. E.g. a request to
       invoke a toolbar button.
-      
+
       Currently (as of CODAP Build 0477), one request is possible: "openGuideConfiguration".
 
 #### Example: Update Interactive Frame
@@ -647,7 +647,7 @@ Receive:
 
 #### Example: Notify Interactive Frame is dirty
 
-Notifies CODAP that a change has occurred causing the plugin to be dirty. If 
+Notifies CODAP that a change has occurred causing the plugin to be dirty. If
 auto-save is enabled, this will trigger an autosave. As a normal part of the
 document save process, CODAP will request the plugin's state and incorporate it
 into the current CODAP document.
@@ -672,7 +672,7 @@ Receive:
 
 #### Example: Notify Interactive Frame has screenshot
 
-Notifies CODAP that a snapshot of the plugin's state is available, and passes 
+Notifies CODAP that a snapshot of the plugin's state is available, and passes
 that image. Image is expected to be a base64 data url with content type image/png or image/gif.
 
 Send:
@@ -696,24 +696,24 @@ Receive:
 #### Example: Request Guide Configuration Menu
 ### DataContexts
 
-Specifies the properties of the set of collections that are organized in a 
+Specifies the properties of the set of collections that are organized in a
 hierarchy. An interactive may create more than one data context.
-A data context will be created by default for each data interactive at the 
-time it is first requested. The default data context can be referred to by 
+A data context will be created by default for each data interactive at the
+time it is first requested. The default data context can be referred to by
 the name _dataContext_ without brackets.
 
-The API permits a plugin to create a Data Context from a URL referencing a 
+The API permits a plugin to create a Data Context from a URL referencing a
 data set that CODAP can interpret. Most often, this data set is a CSV formatted
-or tab-delimited text file. CODAP will infer the structure of the data set from 
-the data it reads in. In the case of a CSV or tab-delimited text file, CODAP 
-assumes that file is structured as a flat, non-hierarchical, data set and that 
+or tab-delimited text file. CODAP will infer the structure of the data set from
+the data it reads in. In the case of a CSV or tab-delimited text file, CODAP
+assumes that file is structured as a flat, non-hierarchical, data set and that
 the first line contains the names of the attributes.
 
 **Supported Operations**: create, update, get, delete
 
-**Resource Selector Patterns**: 
+**Resource Selector Patterns**:
 
-  * _dataContext_ (for create action or to refer to Data Interactive's default 
+  * _dataContext_ (for create action or to refer to Data Interactive's default
   data context for update, get, and delete actions)
   * _dataContext[name]_ (update, get, delete)
   * _dataContextList_ (get list)
@@ -723,12 +723,12 @@ the first line contains the names of the attributes.
 ```
 {
   values: {
-    name: /* {String} A unique string by which the interactive will refer to 
+    name: /* {String} A unique string by which the interactive will refer to
             this data context. Once set, is cannot be changed.*/
-    title: /* {String} Optional string to be used as the title of the case table 
+    title: /* {String} Optional string to be used as the title of the case table
             for this data context. If not provided, _name_ will be displayed.*/
     description: /* {String} Currently not used but may be displayed in the future. */
-    collections: /* {Object} Collections contained by the data context. (See 
+    collections: /* {Object} Collections contained by the data context. (See
             below for object definition. ) */
   }
 }
@@ -737,8 +737,8 @@ the first line contains the names of the attributes.
 #### Example: Create Data Context
 
 Notes:
-  * The collections for a data context can be created with this command simply 
-    by providing the collection object in the values property of the request. 
+  * The collections for a data context can be created with this command simply
+    by providing the collection object in the values property of the request.
     See below for the structure of the collection object.
 
 Send:
@@ -780,7 +780,7 @@ Receive:
 ```
 #### Example: create dataContext from URL
 
-Notes: 
+Notes:
 * To succeed the URL must be configured to allow foreign origin requests.
 * As noted above, the URL would usually point to a CSV or tab-delimited file.
 
@@ -807,7 +807,7 @@ Receive:
 Notes:
   * The data context name, once created, cannot be changed.
   * Although collections can be created through the above 'create' action, they
-    cannot be updated through this dataContext 'update' action. Use the 
+    cannot be updated through this dataContext 'update' action. Use the
     'update operation of the 'collection' object.
 
 Send:
@@ -832,7 +832,7 @@ Receive:
 
 Notes:
 
-  * The named data context will be removed from CODAP with all its 
+  * The named data context will be removed from CODAP with all its
     collections and their associated attributes and case data.
 
 Send:
@@ -854,7 +854,7 @@ Receive:
 
 Notes:
 
-  * The get operation will return an object that contains any collections 
+  * The get operation will return an object that contains any collections
     defined for the dataContext, and the collection attributes, but will not
     contain any case data.
 
@@ -890,7 +890,7 @@ Receive:
 ```
 #### Example: Get Data Context List
 
-Notes: 
+Notes:
 
   * Will return identifying properties for each dataContext.
 
@@ -930,13 +930,13 @@ child cases in the child collection.
 
 **Supported Operations**: create, update, get, delete
 
-**Resource Selector Patterns**: 
+**Resource Selector Patterns**:
   * _'collection'_ (create)<sup>1</sup>
   * _'collection[name]'_ (update, get, delete)<sup>1</sup>
   * _'collectionList'_ (get list)<sup>1</sup>
   * _'dataContext[name].collection'_ (create)
-  * _'dataContext[name].collection[name]'_ (update, get, delete) 
-  * _'dataContext[name].collectionList'_ (get list) 
+  * _'dataContext[name].collection[name]'_ (update, get, delete)
+  * _'dataContext[name].collectionList'_ (get list)
 
 <sup>1</sup> Pattern applies to default data context
 
@@ -944,19 +944,19 @@ child cases in the child collection.
 
 ```
 {
-    "name": /* {String} A unique string by which the interactive will refer to 
+    "name": /* {String} A unique string by which the interactive will refer to
                 this collection. Once set, is cannot be changed.*/,
-    title: /* {String} Optional string to be used as the title of this 
+    title: /* {String} Optional string to be used as the title of this
                 collection as reflected in the case table*/,
-    description: /* {String} Currently not used but may be displayed in the 
+    description: /* {String} Currently not used but may be displayed in the
                 future.*/,
-    parent: /* {String} Name of parent collection. The parent collection should 
+    parent: /* {String} Name of parent collection. The parent collection should
                 have been created before it can be referred to. If no parent is
                 provided, the collection will be appended as the last collection
-                in the collection list. "_root_" is a reserved name. It 
-                designates that this collection should be created as the parent 
+                in the collection list. "_root_" is a reserved name. It
+                designates that this collection should be created as the parent
                 collection to the current parent collection. */
-    attrs:/* {[Object]} Optional array of attribute objects. The attribute 
+    attrs:/* {[Object]} Optional array of attribute objects. The attribute
                 object is defined below.*/,
     labels: /* {Object} Each of these fields is optional. */
     	singleCase: /* {String} used to refer to a single case. E.g. 'observation'*/,
@@ -984,15 +984,15 @@ Notes:
     as the root collection of the hierarchy: the ancestor of all other collections.
   * The values property can contain either a single collection or an array of
     collections. If an array is specified, they should be ordered first parent
-    to last child. The example shows a hierarchy with two collections, 
-    "People" and "Measurements". "Measurements is a child collection of 
+    to last child. The example shows a hierarchy with two collections,
+    "People" and "Measurements". "Measurements is a child collection of
     "People."
 
 Send:
 ```json
 {
   "action": "create",
-  "resource": "collection", 
+  "resource": "collection",
   "values": [{
       "name": "People",
       "title": "Data about People",
@@ -1014,11 +1014,11 @@ Receive:
 ```json
 {
   "success": true,
-  "values": [ 
+  "values": [
     {
       "id": 35,
       "name": "People"
-    }, 
+    },
     {
       "id": 36,
       "name": "Measurements"
@@ -1031,20 +1031,20 @@ Receive:
 
 Notes:
   * The collection name, once created, cannot be changed.
-  * The 'update' action cannot be used to update the collection parent. 
-  * The 'update' action of collection should not be used to update the 
-  attribute definitions. If, for example, you need to add one or more additional 
-  attributes you should perform a [create action on the collection's attribute 
-  resource](#example-attribute-create). If you need to delete an attribute or 
-  change its properties you would perform a [delete](#example-attribute-delete) 
-  or [update](#example-attribute-update) attribute operation. 
+  * The 'update' action cannot be used to update the collection parent.
+  * The 'update' action of collection should not be used to update the
+  attribute definitions. If, for example, you need to add one or more additional
+  attributes you should perform a [create action on the collection's attribute
+  resource](#example-attribute-create). If you need to delete an attribute or
+  change its properties you would perform a [delete](#example-attribute-delete)
+  or [update](#example-attribute-update) attribute operation.
   * Only one object can be updated per request.
 
 Send:
 ```json
 {
   "action": "update",
-  "resource": "dataContext[DataCard2].collection[People]", 
+  "resource": "dataContext[DataCard2].collection[People]",
   "values": {
     "title": "Students",
     "labels": {
@@ -1068,7 +1068,7 @@ Send:
 ```json
 {
   "action": "get",
-  "resource": "dataContext[DataCard2].collection[People]" 
+  "resource": "dataContext[DataCard2].collection[People]"
 }
 ```
 
@@ -1107,13 +1107,13 @@ Receive:
 }
 ```
 
-#### Example: collection list get 
+#### Example: collection list get
 
 Send:
 ```json
 {
   "action": "get",
-  "resource": "dataContext[DataCard2].collectionList" 
+  "resource": "dataContext[DataCard2].collectionList"
 }
 ```
 
@@ -1127,7 +1127,7 @@ Receive:
         "name": "People",
         "title": "People"
       },
-      { 
+      {
         "id": 46,
         "name": "Measurements",
         "title": "Measurements"
@@ -1138,17 +1138,17 @@ Receive:
 
 ### Attributes
 
-Attributes are typed properties of cases. 
+Attributes are typed properties of cases.
 They may be numeric or categorical (numbers or strings).
 
 **Supported Operations**: create, update, get, delete
 
-**Resource Selector Patterns**: 
+**Resource Selector Patterns**:
   * _'collection[name].attribute'_ (create)<sup>1</sup>
   * _'collection[name].attribute[name]'_ (update, get, delete)<sup>1</sup>
   * _'collection[name].attributeList'_ (get list)<sup>1</sup>
-  * _'dataContext[name].collection[name].attribute'_ (create) 
-  * _'dataContext[name].collection[name].attribute[name]'_ (update, get, 
+  * _'dataContext[name].collection[name].attribute'_ (create)
+  * _'dataContext[name].collection[name].attribute[name]'_ (update, get,
   delete)
   * _'dataContext[name].collection[name].attributeList'_ (get list)
 
@@ -1160,31 +1160,31 @@ They may be numeric or categorical (numbers or strings).
 {
     "name": /* {String}  Names must (a) be unique within the attributes of the
                     data context, and (b) be made up of letters, numbers and underscores.
-                    Names which do not meet these criteria will be modified on creation to fit these 
+                    Names which do not meet these criteria will be modified on creation to fit these
                     rules. Spaces and punctuation will be converted to underscores. */,
-    "title": /* {String}. If not specified, the title of an attribute defaults to 
+    "title": /* {String}. If not specified, the title of an attribute defaults to
   	                its name. */,
-    "type": /* {'numeric' | 'categorical'} Optional. If not 
-                    specified, CODAP will decide dynamically whether to treat 
-                    the attribute as numeric or categorical based on the 
+    "type": /* {'numeric' | 'categorical'} Optional. If not
+                    specified, CODAP will decide dynamically whether to treat
+                    the attribute as numeric or categorical based on the
                     presence of non-null, non-numeric values.*/,
-    "colormap": /* {Object} Optional. For categorical attributes, a hashmap of values 
-                    to colors as hex strings. For numeric attributes, an object 
-                    with color assignments for the keys 'high-attribute-color', 
+    "colormap": /* {Object} Optional. For categorical attributes, a hashmap of values
+                    to colors as hex strings. For numeric attributes, an object
+                    with color assignments for the keys 'high-attribute-color',
                     'low-attribute-color', and 'attribute-color'. */
-    "description": /* {String} Optional. A descriptive string that will appear 
-                    in the form of a tooltip in various situations 
+    "description": /* {String} Optional. A descriptive string that will appear
+                    in the form of a tooltip in various situations
                     when user hovers over attribute name. */,
-    "editable": /* {Boolean} Whether the values of the attribute can be edited by the user. 
+    "editable": /* {Boolean} Whether the values of the attribute can be edited by the user.
                     Defaults to true. */,
-    "formula": /* {String} Optional. An expression. If present, the value of this attribute will be the 
+    "formula": /* {String} Optional. An expression. If present, the value of this attribute will be the
                     result of evaluation of the expression. ToDo URL to help page */,
     "hidden": /* {Boolean} Whether the attribute is hidden. Caution: use with care as there is currently
                     no UI support for managing hidden attributes from the CODAP side. */,
-    "precision": /* {Number} For numeric attributes, the number of 
-                    digits to the right of the decimal point that will be 
+    "precision": /* {Number} For numeric attributes, the number of
+                    digits to the right of the decimal point that will be
                     displayed in case table. Defaults to two. */,
-    "unit": /* {String} Optional. The units of a numeric attribute. Displayed 
+    "unit": /* {String} Optional. The units of a numeric attribute. Displayed
                     in various places in the user interface. */
 }
 ```
@@ -1200,19 +1200,19 @@ Send:
 {
   "action": "create",
   "resource": "dataContext[DataCard2].collection[Measurements].attribute",
-  "values": [ 
+  "values": [
     {
       "name": "sampleDate",
       "title": "date of sample",
       "type": "dateTime"
-    }, 
+    },
     {
       "name": "Age",
       "title": "Age",
       "type": "numeric",
       "description": "Age of person in years",
       "precision": 0
-    }, 
+    },
     {
       "name": "Height",
       "title": "Height",
@@ -1223,7 +1223,7 @@ Send:
         "high-attribute-color": "#0000ff",
         "attribute-color": "#ccccff"
       }
-    }, 
+    },
     {
       "name": "Flavor",
       "title": "Favorite ice cream flavor",
@@ -1254,7 +1254,7 @@ Send:
 ```json
 {
   "action": "update",
-  "resource": "dataContext[DataCard2].collection[People].attribute[Height]", 
+  "resource": "dataContext[DataCard2].collection[People].attribute[Height]",
   "values": {
       "precision": 2
     }
@@ -1323,7 +1323,7 @@ Send:
 ```json
 {
   "action": "get",
-  "resource": "dataContext[DataCard2].collection[Measurements].attributeList" 
+  "resource": "dataContext[DataCard2].collection[Measurements].attributeList"
 }
 ```
 
@@ -1352,7 +1352,7 @@ an attribute from one location to another within the data set.
   * _'collection[name].attributeLocation'_ (update)
   * _'dataContext[name].collection[name].attributeLocation'_ (update)
   * _'dataContext[name].attributeLocation'_ (update)
-  
+
 #### The attributeLocation object
 
 ```
@@ -1366,16 +1366,16 @@ an attribute from one location to another within the data set.
 
 A case is an item which can be characterized by some knowable attributes.
 It may be a thing that can be measured and described, or it may be an event or
-observation. A case may describe the characteristics of an aggregate or it 
+observation. A case may describe the characteristics of an aggregate or it
 may be
 an individual member of a larger aggregate.
 
 
 **Supported Operations**: create, update, get, delete
 
-**Resource Selector Patterns**: 
+**Resource Selector Patterns**:
 
-  * _'dataContext[name].collection[name].case'_ (create, update) 
+  * _'dataContext[name].collection[name].case'_ (create, update)
   * _'dataContext[name].collection[name].allCases'_ (delete)
   * _'dataContext[name].collection[name].caseByID[id]'_ (get, update, delete)
   * _'dataContext[name].collection[name].caseByIndex[index]'_ (get, update, delete)
@@ -1450,11 +1450,11 @@ Receive:
 Notes:
 * If a referenced case doesn't exist in CODAP. This will not cause the request
   to be failed.
-* If a referenced attribute doesn't exist, it will be be ignored. This will not 
+* If a referenced attribute doesn't exist, it will be be ignored. This will not
   cause the request to be failed.
-* The response message will list the cases found and updated, even if the 
+* The response message will list the cases found and updated, even if the
   attribute was not found or an attribute value was the same as the existing value.
-  
+
 Send:
 ```json
 {
@@ -1493,7 +1493,7 @@ Receive:
 Effect: Updates a single case.
 
 Notes:
-  * Case ID is unique and sufficient within a DataContext, so 'collection[...]' 
+  * Case ID is unique and sufficient within a DataContext, so 'collection[...]'
     phrase in the resource name is not required.
 
 Send:
@@ -1519,10 +1519,10 @@ Receive:
 
   * Index values are numeric and range from *0* to *n-1* where *n* is the number
    of cases in the collection.
-  * Cases are ordered as in the case tables: grouped so that the children of 
-  each parent are together. Within this group they are ordered by arrival: 
+  * Cases are ordered as in the case tables: grouped so that the children of
+  each parent are together. Within this group they are ordered by arrival:
   oldest cases first.
-   
+
 Send:
 ```json
 {
@@ -1585,12 +1585,12 @@ Notes:
   * Returns the cases that satisfy a formula expression. Formula expressions in
     CODAP are used to set the values of formula attributes. The CODAP website
     has a description of the syntax: https://codap.concord.org/help/work-functions.
-    All cases are returned for which the formula returns a truthy value 
+    All cases are returned for which the formula returns a truthy value
     (boolean true, a non-zero number, or a non-empty string).
-  * All strings must be quoted and attribute names should be surrounded by 
+  * All strings must be quoted and attribute names should be surrounded by
     backquotes if they contain spaces or non-ascii characters.
   * Use of this resource is preferred to the 'caseSearch' resource.
-  
+
 Send:
 ```json
 {
@@ -1629,11 +1629,11 @@ Receive:
 #### Example: get case by search
 
 Notes:
-  * Only simple expressions are supported of the form: `attr oper value` where 
-    'attr' is an attribute name, 'oper' is one of '==', '!=', '<', '>', '<=', 
+  * Only simple expressions are supported of the form: `attr oper value` where
+    'attr' is an attribute name, 'oper' is one of '==', '!=', '<', '>', '<=',
     or '>=', and 'value' is a numeric or string value.
   * This API endpoint is deprecated in favor of the more capable caseFormulaSearch.
-  
+
 Send:
 ```json
 {
@@ -1721,18 +1721,18 @@ Receive:
 
 ### Items
 
-Data Items are an alternate view of a data set. A data item can be thought of as a 
+Data Items are an alternate view of a data set. A data item can be thought of as a
 "complete" case: the union of a leaf (rightmost) case with its ancestor cases.
 That is, if you have a data set with three hierarchical collections, "A", "B", and
-"C", and suppose you have a case in collection "C", then its associated Data Item 
-is the tuple consisting of the values of attributes this case, the values 
-the attributes of its parent case in collection "B" and the values of the 
+"C", and suppose you have a case in collection "C", then its associated Data Item
+is the tuple consisting of the values of attributes this case, the values
+the attributes of its parent case in collection "B" and the values of the
 attributes of its grandparent case in collection "A".
 
-Items can be accessed several ways. They can be accessed by sequential index 
-(resource clause: 'item'), they can be accessed by ID 
-(resource clause: 'itemByID'), they can be accessed by case id of a case that 
-refers to them (resource clause: 'caseID'), or they can be accessed by search 
+Items can be accessed several ways. They can be accessed by sequential index
+(resource clause: 'item'), they can be accessed by ID
+(resource clause: 'itemByID'), they can be accessed by case id of a case that
+refers to them (resource clause: 'caseID'), or they can be accessed by search
 (resource clause: 'itemSearch').
 
 
@@ -1766,7 +1766,7 @@ The item object is a map of non-formula attribute names to values. For example:
 
 #### Example: Create One Item
 
-Send: 
+Send:
 ```json
 {
   "action": "create",
@@ -1800,7 +1800,7 @@ Receive:
 
 #### Example: Create Items
 
-Send: 
+Send:
 ```json
 {
   "action": "create",
@@ -1842,12 +1842,12 @@ Receive:
     "id:GTaBRDxhb4yP8yaN",
     "id:B5XmlRCjaRRqRGcH"
   ]
-} 
+}
 ```
 
 #### Example: item get by item id
 
-Send: 
+Send:
 ```json
 {
   "action": "get",
@@ -1878,7 +1878,7 @@ Receive:
 
 #### Example: item get by case id
 
-Send: 
+Send:
 ```json
 {
   "action": "get",
@@ -1913,14 +1913,14 @@ Receive:
 ```
   attribute_name operator value
 ```
-Where `attribute_name` is the name of an attribute, 
+Where `attribute_name` is the name of an attribute,
 `operator` is one of "==", "!=", "<", "<=", ">", ">=", and
 `value` is a string, numerical, or boolean value, as appropriate.
 
-* Item search also supports a wild card, `*`, that matches all items. 
+* Item search also supports a wild card, `*`, that matches all items.
 
 
-Send: 
+Send:
 ```json
 {
   "action": "get",
@@ -1951,7 +1951,7 @@ Receive:
 }
 ```
 
-Send: 
+Send:
 ```json
 {
   "action": "get",
@@ -1999,7 +1999,7 @@ Receive:
 
 #### Example: item update by item id
 
-Send: 
+Send:
 ```json
 {
   "action": "update",
@@ -2023,7 +2023,7 @@ Receive:
 
 #### Example: item update by case id
 
-Send: 
+Send:
 ```json
 {
   "action": "update",
@@ -2047,9 +2047,9 @@ Receive:
 
 #### Example: update multiple items
 
-Its possible to update multiple items in a single request. Use the resource 
-specification without indicating an `id`. 
-Specify values as an array of item objects, _with_ `id`, as in the example below. 
+Its possible to update multiple items in a single request. Use the resource
+specification without indicating an `id`.
+Specify values as an array of item objects, _with_ `id`, as in the example below.
 
 Send:
 ```json
@@ -2086,7 +2086,7 @@ Receive:
 
 #### Example: item delete by search
 
-Send: 
+Send:
 ```json
 {
   "action": "delete",
@@ -2134,14 +2134,14 @@ This API is for managing selection of cases in CODAP.
 
 **Supported Operations**: create, update, get
 
-**Resource Selection Patterns**: 
+**Resource Selection Patterns**:
   * _'dataContext[name].selectionList'_ (create, update, get)
   * _'selectionList'_ (create, update, get for default data context)
 
 #### The selectionList object
 
 The selectionList object is just an array of case ids. Cases may belong to
-different collections. Selection is inherited by the children of cases, so 
+different collections. Selection is inherited by the children of cases, so
 more cases may be displayed in CODAP after the selectionList request is sent.
 
 ```json
@@ -2178,7 +2178,7 @@ Receive:
 
 Notes
   * selectionList update adds to the existing selection.
-  
+
 Send:
 ```json
 {
@@ -2235,23 +2235,23 @@ Receive:
 
 ### Components
 
-Components are independently manipulated graphical elements in the CODAP UI. 
+Components are independently manipulated graphical elements in the CODAP UI.
 They can be positioned and sized.
 Often they present a visualization of an underlying data set.
 For example, graphs, case tables, maps, and sliders are all components.
 
-Component objects share a base set of properties that identify them and 
-position and size them in the UI. 
+Component objects share a base set of properties that identify them and
+position and size them in the UI.
 They may add additional configuration properties according to their type.
 
-The position property can specify a positioning rule ('top' or 'bottom') or 
-specify an explicit location. 
-If the former, the layout manager will place the 
+The position property can specify a positioning rule ('top' or 'bottom') or
+specify an explicit location.
+If the former, the layout manager will place the
 component so to avoid overlap with existing components.
 
 **Supported Operations**: create, update, delete, get, notify
 
-**Resource Selection Patterns**: 
+**Resource Selection Patterns**:
   * _'component'_ (create)
   * _'component[name]'_ (get, update, delete, notify)
   * _'component[id]'_ (get, update, delete, notify)
@@ -2259,12 +2259,12 @@ component so to avoid overlap with existing components.
 
 **Notifications**
 
-A component can issue a notification to influence other components in a limited 
-number of ways. It can cause another component to be selected and can cause 
+A component can issue a notification to influence other components in a limited
+number of ways. It can cause another component to be selected and can cause
 another component (e.g. a Case Table or Graph) to autoscale. It does this by issuing
-a notification specifying the target component as the resource and setting a 
+a notification specifying the target component as the resource and setting a
 value of an object with a single property, 'request'. The property, 'request',
-should have the value of 'select' or 'autoScale'. 
+should have the value of 'select' or 'autoScale'.
 
 #### The graph object
 
@@ -2284,7 +2284,7 @@ should have the value of 'select' or 'autoScale'.
   yAttributeName: /* {String} An attribute name within the data context */,
   y2AttributeName: /* {String} An attribute name within the data context */,
   legendAttributeName: /* {String} An attribute name within the data context */
-  enableNumberToggle: /* {Boolean} whether the numberToggle display should be 
+  enableNumberToggle: /* {Boolean} whether the numberToggle display should be
   presented in this graph */
   numberToggleLastMode: /* {Boolean} whether numberToggle display should be in "last mode" */
 }
@@ -2322,6 +2322,8 @@ should have the value of 'select' or 'autoScale'.
   cannotClose: /* {Boolean} Whether close button is displayed in upper right
   dataContext: /* {String} Name of a data context */
   legendAttributeName: /* {String} Name of the attribute to be displayed in the legend. Optional. */
+  center: /* {Array} a two element array consisting of a decimal latitude and longitude of the desired map center. */
+  zoom: /* {Number} A zoom factor. 1: entire globe, higher numbers closer in. */
 }
 ```
 
@@ -2340,7 +2342,7 @@ of slider comes from the Global.
   },
   "position": /* {"top"||"bottom"||{"left": {number}, "top": {number} } See above discussion */,
   "cannotClose": /* {Boolean} Whether close button is displayed in upper right
-  "globalValueName": {string},/* Name of global value slider is manageing. 
+  "globalValueName": {string},/* Name of global value slider is manageing.
                                  Global value must be created prior to slider creation. */
   "animationDirection": {number},
   "animationMode": {number},
@@ -2421,9 +2423,9 @@ Note that setting the dimensions is required for a webView component.
   isVisible: /* {Boolean} Whether the guide is visible */,
   currentItemIndex: /* {non-negative Integer} index of the guide section to be displayed. Zero refers to the first item. */
   items: [{
-    itemTitle:  /* {String} */, 
+    itemTitle:  /* {String} */,
     url: /* {String */
-  },... 
+  },...
   ]
 }
 ```
@@ -2517,7 +2519,9 @@ Send:
   "action": "update",
   "resource": "component[myMap]",
   "values": {
-	  "legendAttributeName": "Height"
+	  "legendAttributeName": "Height",
+    "center": [34.75, -114.328],
+    "zoom": 6
   }
 }
 ```
@@ -2633,7 +2637,7 @@ Receive:
 #### Example: notify of component selection
 
 Notifies CODAP that the plugin requests selection of a component.
-Selecting a component brings it to the foreground and activates its 
+Selecting a component brings it to the foreground and activates its
 inspector.
 
 Send:
@@ -2665,7 +2669,7 @@ Global values, in CODAP are named values that can be manipulated with a slider.
   * _global_ (create)
   * _global[name]_ (update, get)
   * _globalList_ (get)
-  
+
 #### The global object
 
 ```
@@ -2703,7 +2707,7 @@ Receive:
 
 #### Example: Update Global Value
 
-Notes: 
+Notes:
 * name may not be modified through this API.
 
 Send:
@@ -2728,7 +2732,7 @@ Receive:
 
 #### Example: Get Global Value
 
-Notes: 
+Notes:
 
 Send:
 ```json
@@ -2752,7 +2756,7 @@ Receive:
 
 #### Example: Get Global Value List
 
-Notes: 
+Notes:
 
 Send:
 ```json
@@ -2782,13 +2786,13 @@ Receive:
 ### LogMessages
 
 Tells CODAP to log a message to CODAP's Log Server.
-As a side effect, notifies CODAP that the plugin's state has changed in a 
+As a side effect, notifies CODAP that the plugin's state has changed in a
 material way, and CODAP should consider this state to be "dirty". If autosave
 is enabled for CODAP this will trigger document save activity.
 
 **Supported Operations**: notify
 
-**Resource Selector Patterns**: 
+**Resource Selector Patterns**:
   * _'logMessage'_ (notify)
 
 #### The logMessage object
@@ -2830,14 +2834,14 @@ Receive:
 Notifies CODAP of a Data Interactive Change relating to Undo/Redo according to the
 'operation' property.
 
-If the operation is 'undoableActionPerformed', notifies CODAP that the DI has 
-performed an undoable action. 
-This is used when the DI expects CODAP to take control over undoing and 
+If the operation is 'undoableActionPerformed', notifies CODAP that the DI has
+performed an undoable action.
+This is used when the DI expects CODAP to take control over undoing and
 redoing actions.
-No arguments are sent, CODAP simply adds a "data interactive undoable action" 
-to its undo stack, and when a user clicks Undo and Redo at the appropriate 
-point in the stack, CODAP sends undoAction or redoAction to the DI as appropriate. 
-The Data Interactive is responsible for maintaining its own undo stack, CODAP 
+No arguments are sent, CODAP simply adds a "data interactive undoable action"
+to its undo stack, and when a user clicks Undo and Redo at the appropriate
+point in the stack, CODAP sends undoAction or redoAction to the DI as appropriate.
+The Data Interactive is responsible for maintaining its own undo stack, CODAP
 is simply responsible for initiating the undo or redo events.
 
 If the operation is 'UndoButtonPressed', or 'RedoButtonPressed', then we assume the
@@ -2846,13 +2850,13 @@ on this control. CODAP will respond to this event by performing the action as if
 its own undo or redo button had been pressed.
 
 CODAP replies will include a brief summary of the state of the undo and redo stacks.
-If there is an undoable action on the undo stack, codap replies will report 
-"canUndo" as true. Likewise, if the is a redoable action on the redo stack it 
+If there is an undoable action on the undo stack, codap replies will report
+"canUndo" as true. Likewise, if the is a redoable action on the redo stack it
 will report "canRedo" as true.
 
 **Supported Operations**: notify
 
-**Resource Selector Patterns**: 
+**Resource Selector Patterns**:
   * _'undoChangeNotice'_ (notify)
 
 #### The undoChangeNotice object
@@ -2915,9 +2919,9 @@ Receive:
 
 ### LogMessageMonitor
 
-When a DI registers for log messages and a log message is matched against 
-the parameters in the register call the DI will receive a "notify" action 
-on the "logMessageNotice" resource with the log message plus information 
+When a DI registers for log messages and a log message is matched against
+the parameters in the register call the DI will receive a "notify" action
+on the "logMessageNotice" resource with the log message plus information
 about how the log message was matched.
 
 **Supported Operations**: `register`, `unregister`
@@ -2945,18 +2949,18 @@ Data Interactive-initiated actions.
 The request is encapsulated in a command object,
 and the requester receives replies asynchronously through a callback.
 
-The Data Interactive should register a dispatch function by providing it as an 
+The Data Interactive should register a dispatch function by providing it as an
 argument when initiating IFramePhone. Like this:
 
 ```javascript
-this.codapPhone = new iframePhone.IframePhoneRpcEndpoint(requestHandler, 
+this.codapPhone = new iframePhone.IframePhoneRpcEndpoint(requestHandler,
         "data-interactive", window.parent);
 ```
-Here, 'requestHandler' is a function that will be called to handle requests from 
-CODAP. As with the Data Interactive to CODAP request traffic, the payload 
-of the CODAP to Data Interactive requests is a serializable object of the same form. 
-The object will have an 'action' and 'resource' field, and may have a 'values' 
-field. The payload of the response from the Data Interactive should consist of a 
+Here, 'requestHandler' is a function that will be called to handle requests from
+CODAP. As with the Data Interactive to CODAP request traffic, the payload
+of the CODAP to Data Interactive requests is a serializable object of the same form.
+The object will have an 'action' and 'resource' field, and may have a 'values'
+field. The payload of the response from the Data Interactive should consist of a
 serializable object with a 'success' field and possibly a 'values' field.
 
 ```json
@@ -2992,31 +2996,31 @@ It should be called with the results of executing the command handler.
 If the Data Interactive has persistent state,
 it should implement a request handler that dispatches to implementation of
 saveState function. It should implement a 'get' request to 'interactiveState'
-as a part of its initialization to retrieve the state it may have previously 
+as a part of its initialization to retrieve the state it may have previously
 saved.
 If it does not have persistent state,
 it need not implement a request handler at this time.
 The requests from CODAP will be ignored.
 
-Likewise, if the data interactive does not support exchange of other resources, 
+Likewise, if the data interactive does not support exchange of other resources,
 it can ignore these actions as well.
 
-Most actions flowing from CODAP to the data interactives are notifications. The 
-intent is to alert the data interactive of some event occurring in CODAP that 
-may be of interest to the interactive. Often, no meaningful data will 
-accompany the request. The interactive is expected to query further if it 
+Most actions flowing from CODAP to the data interactives are notifications. The
+intent is to alert the data interactive of some event occurring in CODAP that
+may be of interest to the interactive. Often, no meaningful data will
+accompany the request. The interactive is expected to query further if it
 requires details.
 
 ### interactiveState
 
-The interactiveState is an arbitrary JSON object defined by the Data 
+The interactiveState is an arbitrary JSON object defined by the Data
 Interactive. It is requested by CODAP when CODAP wishes to save the state of the
-entire CODAP application. It can be retrieved by the data interactive as a 
+entire CODAP application. It can be retrieved by the data interactive as a
 part of the interactiveState object.
 
 **Supported Operations**: get
 
-**Resource Selector Patterns**: 
+**Resource Selector Patterns**:
 
   * _'interactiveState'_ (get)
 
@@ -3025,7 +3029,7 @@ part of the interactiveState object.
 Notes:
 
   * Occurs when CODAP is about to save its application state as a document.
-  * If the data interactive does not maintain state from one invocation to 
+  * If the data interactive does not maintain state from one invocation to
     another it can ignore this request.
 
 CODAP Sends:
@@ -3047,26 +3051,26 @@ Data Interactive Sends:
 
 ### undoChangeNotice
 
-This request notifies the interactive of undo request activity. These 
-notifications refer to undoableActionPerformed notices sent from the 
-interactive to CODAP. If an interactive implements undo and/or redo and 
+This request notifies the interactive of undo request activity. These
+notifications refer to undoableActionPerformed notices sent from the
+interactive to CODAP. If an interactive implements undo and/or redo and
 wishes to participate in CODAP's undo/redo stack, these actions permit this.
 
 The following notifications are possible:
 
-  * _'undoAction'_ will be sent when a user requests undo and a previously 
+  * _'undoAction'_ will be sent when a user requests undo and a previously
   registered 'undoableActionPerformed' notice from this DI is at the top
   of the undo stack.
-  * _'redoAction'_ will be sent when a user requests redo and a previously 
+  * _'redoAction'_ will be sent when a user requests redo and a previously
   registered 'undoableActionPerformed' notice from this DI is at the top
   of the redo stack.
   * _'clearUndo'_ will be sent when a user requests an activity that would
-    break the undo stack and this DI has previously registered an 
-    'undoableActionPerformed' notice. 
+    break the undo stack and this DI has previously registered an
+    'undoableActionPerformed' notice.
   * _'redoAction'_ will be sent when a user requests an activity that would
-    break the undo stack and this DI has previously registered an 
+    break the undo stack and this DI has previously registered an
     'undoableActionPerformed' notice that has been undone.
-    
+
 CODAP will send an indication of the status of the undo stack. It will set the
 'canUndo' property to true, iff there are undoable actions on the stack whether
 they are plugin related undo actions or not. Likewise, it will set the 'canRedo',
@@ -3074,7 +3078,7 @@ property iff there are redoable actions on the stack.
 
 **Supported Operations**: notify
 
-**Resource Selector Patterns**: 
+**Resource Selector Patterns**:
 
   * _'undoChangeNotice'_ (notify)
 
@@ -3113,12 +3117,12 @@ Receive:
 ### documentChangeNotice
 
 This request notifies the interactive of document level activity. Examples of
-such activity include the creation or destruction of globals, or 
+such activity include the creation or destruction of globals, or
 data contexts.
 
 **Supported Operations**: notify
 
-**Resource Selector Patterns**: 
+**Resource Selector Patterns**:
 
   * _'documentChangeNotice'_ (notify)
 
@@ -3133,7 +3137,7 @@ data contexts.
 The following operations are possible:
 
 | Operation               | Description                                       |
-| ----------------------- | ------------------------------------------------- | 
+| ----------------------- | ------------------------------------------------- |
 | dataContextCountChanged | This count of dataContexts change, indicating addition or removal of one or more data contexts |
 
 #### Example: documentChangeNotice notify
@@ -3166,7 +3170,7 @@ to specific component types.
 
 **Supported Operations**: notify
 
-**Resource Selector Patterns**: 
+**Resource Selector Patterns**:
 
   * _'component'_  (notify)
 
@@ -3183,18 +3187,18 @@ to specific component types.
 
 ### Collection change notifications
 
-This message notifies the interactive of change to a 
+This message notifies the interactive of change to a
 collection.
-Examples of such activity include the creation, modification, or destruction 
+Examples of such activity include the creation, modification, or destruction
 of collection instances.
-Events initiated directly by the data interactive are suppressed from this 
-notification, although events that are an indirect consequence may result in 
+Events initiated directly by the data interactive are suppressed from this
+notification, although events that are an indirect consequence may result in
 a notice.
 Notifications may or may not provide some information about the event.
 
 **Supported Operations**: notify
 
-**Resource Selector Patterns**: 
+**Resource Selector Patterns**:
 
   * _'dataContext[dataContextName].collection'_ (notify)
 
@@ -3233,18 +3237,18 @@ Receive:
 ```
 
 ### Attribute change notifications
-This message notifies the interactive of change to an 
+This message notifies the interactive of change to an
 attribute.
-Examples of such activity include the creation, modification, repositioning, or 
+Examples of such activity include the creation, modification, repositioning, or
 destruction of attribute instances.
-Events initiated directly by the data interactive are suppressed from this 
-notification, although events that are an indirect consequence may result in 
+Events initiated directly by the data interactive are suppressed from this
+notification, although events that are an indirect consequence may result in
 a notice.
 Notifications may or may not provide some information about the event.
 
 **Supported Operations**: notify
 
-**Resource Selector Patterns**: 
+**Resource Selector Patterns**:
 
   * _'dataContext[dataContextName].attribute'_ (notify)
 
@@ -3285,16 +3289,16 @@ Receive:
 ### Case change notifications
 
 This message notifies the interactive of change to one or more cases.
-Examples of such activity include the creation, modification, or 
+Examples of such activity include the creation, modification, or
 destruction of cases.
-Events initiated directly by the data interactive are suppressed from this 
-notification, although events that are an indirect consequence may result in 
+Events initiated directly by the data interactive are suppressed from this
+notification, although events that are an indirect consequence may result in
 a notice.
 Notifications may or may not provide some information about the event.
 
 **Supported Operations**: notify
 
-**Resource Selector Patterns**: 
+**Resource Selector Patterns**:
 
   * _'dataContext[dataContextName].case'_ (notify)
 
@@ -3336,20 +3340,20 @@ Receive:
 
 ### Selection list change notifications
 
-This message notifies the interactive of change to the selection list for a 
+This message notifies the interactive of change to the selection list for a
 data context.
 Each data context has exactly one selection list, though the list may be empty
 at any given moment.
 Selection lists are lists of case ids.
-Examples of such activity include the changes in the membership of a 
+Examples of such activity include the changes in the membership of a
 selection list.
-Events initiated directly by the data interactive are suppressed from this 
-notification, although events that are an indirect consequence may result in 
+Events initiated directly by the data interactive are suppressed from this
+notification, although events that are an indirect consequence may result in
 a notice.
 
 **Supported Operations**: notify
 
-**Resource Selector Patterns**: 
+**Resource Selector Patterns**:
 
   * _'dataContext[dataContextName].selectionList'_ (notify)
 
@@ -3406,14 +3410,14 @@ This message notifies the interactive of change to a Global Value.
 
 **Supported Operations**: notify
 
-**Resource Selector Patterns**: 
+**Resource Selector Patterns**:
 
   * _'global[globalName or ID]'_ (notify)
 
 #### The Global Value object
 
 ```
-{ 
+{
     globalValue: 9999
 }
 ```
