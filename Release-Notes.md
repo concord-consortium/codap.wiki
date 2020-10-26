@@ -1,3 +1,26 @@
+# Build 0560
+
+CODAP Build 0560 was completed on Monday, October 19, 2020, and released on 
+October 21.
+It can be found here:
+http://codap.concord.org/releases/build_0560.
+The release includes the following additions or changes to the codeline since
+Build 0559.
+
+features...
+* [168876394](http://www.pivotaltracker.com/projects/1055240/stories/168876394) User can \"join\" datasets by dragging an attribute from one dataset onto an attribute on another.
+
+bugs...
+* [173755817](http://www.pivotaltracker.com/projects/1055240/stories/173755817) Top split axis doesn't display for new graph in presence of multiple datasets
+* [173757027](http://www.pivotaltracker.com/projects/1055240/stories/173757027) Graph does not show points when split by boolean attribute
+* [174960646](http://www.pivotaltracker.com/projects/1055240/stories/174960646) Show measures for selected only shows up in first table panel when in side by side
+* [174960835](http://www.pivotaltracker.com/projects/1055240/stories/174960835) Removing axis attribute with show measures in a side by side crashes CODAP
+* [175205908](http://www.pivotaltracker.com/projects/1055240/stories/175205908) Crash on iPad on attempt to open case table ruler menu
+* [175272022](http://www.pivotaltracker.com/projects/1055240/stories/175272022) Join tip for case card sometimes only shows top half
+* [175275634](http://www.pivotaltracker.com/projects/1055240/stories/175275634) Importer fails to detect duplicate dataset when special characters in attribute name
+* [175277049](http://www.pivotaltracker.com/projects/1055240/stories/175277049) Non-unique attributes names can be created through CSV import
+* [175333994](http://www.pivotaltracker.com/projects/1055240/stories/175333994) Attributes can have duplicate names when unit is entered in the attribute editor
+
 # Build 0559
 CODAP Build 0559 was completed on Friday, October 16, 2020, and released on 
 that day.
