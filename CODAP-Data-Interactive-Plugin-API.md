@@ -560,6 +560,10 @@ for the Data Interactive to exist.
     notifications to CODAP. READONLY for the interactive. */
   cannotClose: {Boolean} /* if true, removes the close component control in the
     right corner of the component title bar. */  
+  cannotChangeSize: { /* If true, the user will not be able to change the flagged dimension */
+    width: {Boolean}
+    height: {Boolean}
+  }   
   savedState: /* {object} Content determined by data interactive, having been
    saved in a prior response to CODAP interactiveFrame request. READONLY for the interactive. */
 }
