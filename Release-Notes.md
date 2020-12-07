@@ -1,3 +1,69 @@
+# Build 0564
+
+CODAP Build 0564 was completed on Monday, November 30, 2020, and released on 
+December 2.
+It can be found here:
+http://codap.concord.org/releases/build_0564.
+The release includes the following additions or changes to the codeline since
+Build 0561.
+
+features...
+* [175294381](http://www.pivotaltracker.com/projects/1055240/stories/175294381) When additional cases are selected in a graph, the case table scrolls to them
+* [175578805](http://www.pivotaltracker.com/projects/1055240/stories/175578805) Weather plugin: Search for weather station by geo name
+
+bugs...
+* [174720929](http://www.pivotaltracker.com/projects/1055240/stories/174720929) Parent toggles don't show when show measures for selection is turned on
+* [174721072](http://www.pivotaltracker.com/projects/1055240/stories/174721072) Show measures for selection does not show when plotted function is turned on
+* [175040198](http://www.pivotaltracker.com/projects/1055240/stories/175040198) Column and row percents are flipped when horizontal and vertical axes switched.
+* [175378001](http://www.pivotaltracker.com/projects/1055240/stories/175378001) Case table joins expands the case table to beyond the viewable area
+* [175383294](http://www.pivotaltracker.com/projects/1055240/stories/175383294) Side by side with previously selected points has issues
+* [175386975](http://www.pivotaltracker.com/projects/1055240/stories/175386975) Mean line is not shown correctly when side by side is added
+* [175400378](http://www.pivotaltracker.com/projects/1055240/stories/175400378) Side by side layout doesn't work well when switching axis from numeric to qualitative and vice versa
+* [175445858](http://www.pivotaltracker.com/projects/1055240/stories/175445858) CODAP Sharing dialog is showing simplified Chinese when traditional Chinese is selected
+* [175463619](http://www.pivotaltracker.com/projects/1055240/stories/175463619) If Google Drive file open fails it can corrupt the file
+* [175470099](http://www.pivotaltracker.com/projects/1055240/stories/175470099) Numeric values in case card are displayed left justified
+* [175507977](http://www.pivotaltracker.com/projects/1055240/stories/175507977) Crash on re-randomize when there is a bar chart
+* [175508579](http://www.pivotaltracker.com/projects/1055240/stories/175508579) Bar chart axis is “count” when it should say “percent.”
+* [175566078](http://www.pivotaltracker.com/projects/1055240/stories/175566078) Dates don't work for map legend
+* [175567517](http://www.pivotaltracker.com/projects/1055240/stories/175567517) Plotted value does not recompute when show measures for selected is turned on
+* [175567809](http://www.pivotaltracker.com/projects/1055240/stories/175567809) Data tip does not change when attributes are reordered
+
+# Build 0563
+
+CODAP Build 0564 was completed on Tuesday, November 17, 2020, and released on 
+November 18.
+It can be found here:
+http://codap.concord.org/releases/build_0563.
+
+# Build 0561
+
+CODAP Build 0561 was completed on Monday, November 2, 2020, and released on 
+November 4.
+It can be found here:
+http://codap.concord.org/releases/build_0561.
+The release includes the following additions or changes to the codeline since
+Build 0560.
+
+features...
+* [174910998](http://www.pivotaltracker.com/projects/1055240/stories/174910998) Weather plugin: add hourly data
+* [175104992](http://www.pivotaltracker.com/projects/1055240/stories/175104992) Plugins can search for cases using formula expressions.
+* [175128291](http://www.pivotaltracker.com/projects/1055240/stories/175128291) A \"tip\" shows when dragging attribute over another attribute for a join
+* [175175179](http://www.pivotaltracker.com/projects/1055240/stories/175175179) Weather plugin should geolocate user if new document
+* [175175284](http://www.pivotaltracker.com/projects/1055240/stories/175175284) When map is opened without content, it should be centered on user's position
+* [175219823](http://www.pivotaltracker.com/projects/1055240/stories/175219823) Drop hints showing when attribute is to be dropped on a graph or map should be easier to read.
+* [175277458](http://www.pivotaltracker.com/projects/1055240/stories/175277458) Plugin API supports map center and zoom
+
+bugs...
+* [175135774](http://www.pivotaltracker.com/projects/1055240/stories/175135774) Case card isn't respecting numeric type attributes
+* [175175487](http://www.pivotaltracker.com/projects/1055240/stories/175175487) Plotted value only appears on first categorical attribute with show measures
+* [175212159](http://www.pivotaltracker.com/projects/1055240/stories/175212159) Minimize and close buttons in table title bar don't show up unless you enter the body of the table first.
+* [175273035](http://www.pivotaltracker.com/projects/1055240/stories/175273035) Importer shouldn't display data url in text component
+* [175290776](http://www.pivotaltracker.com/projects/1055240/stories/175290776) Data tip should not show an attribute value twice.
+* [175308054](http://www.pivotaltracker.com/projects/1055240/stories/175308054) A scatterplot with connecting lines has point (and line) color changed does not restore with the saved line color
+* [175318592](http://www.pivotaltracker.com/projects/1055240/stories/175318592) The dataTip for points in a graph that is plotting only parent-level attributes should come from that level
+* [175417995](http://www.pivotaltracker.com/projects/1055240/stories/175417995) With a movable value counts don't properly reflect \"Show Measures\"
+* [175445700](http://www.pivotaltracker.com/projects/1055240/stories/175445700) Sampler plugin opens all tables
+
 # Build 0560
 
 CODAP Build 0560 was completed on Monday, October 19, 2020, and released on 
