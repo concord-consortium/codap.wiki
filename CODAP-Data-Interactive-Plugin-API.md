@@ -2308,6 +2308,7 @@ should have the value of 'select' or 'autoScale'.
   position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
   cannotClose: /* {Boolean} Whether close button is displayed in upper right
   dataContext: /* {String} Name of a data context */
+  horizontalScrollOffset: /* {Number} Scroll offset in pixels from the left. */
 }
 ```
 
