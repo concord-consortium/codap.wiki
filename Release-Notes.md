@@ -1,3 +1,91 @@
+# Build 0567
+
+CODAP Build 0567 was completed on Monday, February 1, 2021, and released on
+February 3.
+It can be found here:
+http://codap.concord.org/releases/build_0567.
+The release includes the following additions or changes to the codeline since
+Build 0565.
+
+features...
+* [142165593](http://www.pivotaltracker.com/projects/1055240/stories/142165593) In Sampler when you switch from spinner to mixer, the mixer acquires the spinner sectors as balls
+* [174775393](http://www.pivotaltracker.com/projects/1055240/stories/174775393) **[CODAP]** Case table row heights can be changed dynamically
+* [174776114](http://www.pivotaltracker.com/projects/1055240/stories/174776114) **[CODAP]** Bar charts may have computed bar lengths
+* [175334838](http://www.pivotaltracker.com/projects/1055240/stories/175334838) Improve design of Story Builder plugin
+* [175573900](http://www.pivotaltracker.com/projects/1055240/stories/175573900) Add apiKey to Google Drive provider CFM options
+* [175578866](http://www.pivotaltracker.com/projects/1055240/stories/175578866) Weather plugin: disable submit when date outside weather stations reporting range
+* [175879045](http://www.pivotaltracker.com/projects/1055240/stories/175879045) Plugins can specify that their height/width cannot be changed
+* [175944498](http://www.pivotaltracker.com/projects/1055240/stories/175944498) Wide hierarchical tables should be able to be opened scrolled to the right
+* [176026882](http://www.pivotaltracker.com/projects/1055240/stories/176026882) Improvements to click behavior in case table
+* [176038360](http://www.pivotaltracker.com/projects/1055240/stories/176038360) Table should be able to expand beyond table max width when user drags the corner control or right component boundary
+* [176081154](http://www.pivotaltracker.com/projects/1055240/stories/176081154) Case Table auto-rescale should not modify component size
+* [176471082](http://www.pivotaltracker.com/projects/1055240/stories/176471082) API allows for setting aside and restoring cases
+* [176471470](http://www.pivotaltracker.com/projects/1055240/stories/176471470) Export case data should not export or copy hidden attributes or hidden cases
+
+bugs...
+* [154937608](http://www.pivotaltracker.com/projects/1055240/stories/154937608) Bar graph: CODAP crashes when bar graph is connected to Markov
+* [175841283](http://www.pivotaltracker.com/projects/1055240/stories/175841283) Sorting a child attribute sometimes causes a parent attribute to reorder
+* [175944794](http://www.pivotaltracker.com/projects/1055240/stories/175944794) When case table width is altered by attribute creation, snaps back to previous size when case table is touched.
+* [175945180](http://www.pivotaltracker.com/projects/1055240/stories/175945180) Weather plugin: units transition problems
+* [175945872](http://www.pivotaltracker.com/projects/1055240/stories/175945872) Graph axis doesn't respond to attribute removal
+* [175994414](http://www.pivotaltracker.com/projects/1055240/stories/175994414) Values for newly created case treated as zero in computation of LSRL
+* [175997021](http://www.pivotaltracker.com/projects/1055240/stories/175997021) Rescaling the map should only use data from visible layers
+* [176003587](http://www.pivotaltracker.com/projects/1055240/stories/176003587) Dragging legend categories not working properly
+* [176003607](http://www.pivotaltracker.com/projects/1055240/stories/176003607) Categorical legend doesn't display properly in map
+* [176121015](http://www.pivotaltracker.com/projects/1055240/stories/176121015) Case table/card appears after sampling when it shouldn't
+* [176216048](http://www.pivotaltracker.com/projects/1055240/stories/176216048) Animation from line plot to dot plot is incorrect.
+* [176260962](http://www.pivotaltracker.com/projects/1055240/stories/176260962) Map crash when deleting dataset
+* [176261185](http://www.pivotaltracker.com/projects/1055240/stories/176261185) Map fails to appear when opening saved document.
+* [176273291](http://www.pivotaltracker.com/projects/1055240/stories/176273291) Table positioning problem in Sage Modeler
+* [176286926](http://www.pivotaltracker.com/projects/1055240/stories/176286926) Undo of removing 2nd y-axis attribute doesn't work
+* [176320254](http://www.pivotaltracker.com/projects/1055240/stories/176320254) Dates should appear right-justified in case table and case card.
+* [176351932](http://www.pivotaltracker.com/projects/1055240/stories/176351932) Suppress the attribute menu when dragging attribute header to widen it. 
+* [176365904](http://www.pivotaltracker.com/projects/1055240/stories/176365904) Case table column widths revert after attribute menu dismissed
+* [176416840](http://www.pivotaltracker.com/projects/1055240/stories/176416840) Dragging date axis in middle (translate) causes points to disappear
+* [176422929](http://www.pivotaltracker.com/projects/1055240/stories/176422929) Map should not rescale when first getting data from NOAA Weather portal
+* [176439395](http://www.pivotaltracker.com/projects/1055240/stories/176439395) Table does not resize when new collection is created
+* [176444939](http://www.pivotaltracker.com/projects/1055240/stories/176444939) Weather plugin does not initialize if location service is off for the computer
+* [176446249](http://www.pivotaltracker.com/projects/1055240/stories/176446249) Case card shows two scroll bars
+* [176485021](http://www.pivotaltracker.com/projects/1055240/stories/176485021) Computed bar chart isn't animating properly
+* [176485373](http://www.pivotaltracker.com/projects/1055240/stories/176485373) Sage: case table opens with zero width/height
+* [176509107](http://www.pivotaltracker.com/projects/1055240/stories/176509107) Labels should be centered when displaying points as bars
+* [176520197](http://www.pivotaltracker.com/projects/1055240/stories/176520197) Undo/redo of moving from count/percent to formula bar charts and vice versa is buggy
+* [176624303](http://www.pivotaltracker.com/projects/1055240/stories/176624303) Multiple LSRLs can be mislabeled
+* [176624945](http://www.pivotaltracker.com/projects/1055240/stories/176624945) Crash when sorting
+* [176692788](http://www.pivotaltracker.com/projects/1055240/stories/176692788) CODAP crashes when graphing numbers not in the rightmost collection
+* [176705810](http://www.pivotaltracker.com/projects/1055240/stories/176705810) Bar chart stays on graph when axis is switched from numerical to categorical
+* [176726261](http://www.pivotaltracker.com/projects/1055240/stories/176726261) \"cannotClose\" broken.
+
+
+# Build 0565
+
+CODAP Build 0565 was completed on Monday, January 4, 2021, and released on
+January 11.
+It can be found here:
+http://codap.concord.org/releases/build_0565.
+The release includes the following additions or changes to the codeline since
+Build 0564.
+
+features...
+* [174636023](http://www.pivotaltracker.com/projects/1055240/stories/174636023) If a data set is appended through import provide a parent grouping for each distinct data set.
+* [175578842](http://www.pivotaltracker.com/projects/1055240/stories/175578842) Weather plugin: Active date ranges should say \"to present\" when the end date corresponds to sample date.
+* [175753018](http://www.pivotaltracker.com/projects/1055240/stories/175753018) Import: when appending new import, create initial import index. 
+* [175753027](http://www.pivotaltracker.com/projects/1055240/stories/175753027) weather plugin: up and down arrows should work for geoname selection.
+* [175767792](http://www.pivotaltracker.com/projects/1055240/stories/175767792) weather plugin: if plugin centers map on user position, set the station to nearest that position
+* [175825998](http://www.pivotaltracker.com/projects/1055240/stories/175825998) Dot charts and bar charts colored by a numeric attribute sort cases by the values of that attribute.
+* [175898623](http://www.pivotaltracker.com/projects/1055240/stories/175898623) A randomBinomial(N,p) function produces a random integer from a binomial distribution
+* [175911287](http://www.pivotaltracker.com/projects/1055240/stories/175911287) Plugin API \"isResizable\" property for updating interactiveFrame object
+* [175924080](http://www.pivotaltracker.com/projects/1055240/stories/175924080) The \"randomPick\" function chooses at random from a list
+
+bugs...
+* [129724523](http://www.pivotaltracker.com/projects/1055240/stories/129724523) Resize right edge of case table allows expansion of rightmost column
+* [175042415](http://www.pivotaltracker.com/projects/1055240/stories/175042415) RTE FF vs Chrome text for escaping characters is not stripped
+* [175767648](http://www.pivotaltracker.com/projects/1055240/stories/175767648) Adding weather data from second station causes crash
+* [175854492](http://www.pivotaltracker.com/projects/1055240/stories/175854492) Bar chart doesn't respond to categorical attribute placed on opposite axis
+* [175854547](http://www.pivotaltracker.com/projects/1055240/stories/175854547) iPad: Can't get the minimize and close icons on components
+* [175896515](http://www.pivotaltracker.com/projects/1055240/stories/175896515) Axis with two categories still makes OTHER when short of space
+* [175901894](http://www.pivotaltracker.com/projects/1055240/stories/175901894) Slider should not allow vertical resize
+
 # Build 0564
 
 CODAP Build 0564 was completed on Monday, November 30, 2020, and released on 
