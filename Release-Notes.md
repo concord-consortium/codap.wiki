@@ -1,3 +1,21 @@
+# Build 0568
+
+CODAP Build 0568 was completed on Monday, February 8, 2021, and released on
+February 9.
+It can be found here:
+http://codap.concord.org/releases/build_0568.
+The release includes the following additions or changes to the codeline since
+Build 0567.
+
+features...
+* [151491120](http://www.pivotaltracker.com/projects/1055240/stories/151491120) Hollylynne: Provide an API by which a plug-in can cause the \"index\" to not show; i.e. be hidden
+* [165092519](http://www.pivotaltracker.com/projects/1055240/stories/165092519) Sampler: The Refresh List button is unnecessary. Plugin should always be showing the correct list.
+
+bugs...
+* [165092564](http://www.pivotaltracker.com/projects/1055240/stories/165092564) Sampler: Collector does not update when the name of a dataset is changed.
+* [176443113](http://www.pivotaltracker.com/projects/1055240/stories/176443113) Google Drive logo is gone from Google Drive login for opening docs
+* [176787178](http://www.pivotaltracker.com/projects/1055240/stories/176787178) case table broken on dataset with many attributes
+
 # Build 0567
 
 CODAP Build 0567 was completed on Monday, February 1, 2021, and released on
