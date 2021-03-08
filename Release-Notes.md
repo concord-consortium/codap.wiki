@@ -1,3 +1,26 @@
+# Build 0572
+
+CODAP Build 0572 was completed on Tuesday, March 2, 2021, and released that day.
+It can be found here:
+http://codap.concord.org/releases/build_0572.
+The release includes the following additions or changes to the codeline since
+Build 0569.
+
+features...
+* [173065076](http://www.pivotaltracker.com/projects/1055240/stories/173065076) Images imported into CODAP as data URI resize to fit their containing component
+* [177007314](http://www.pivotaltracker.com/projects/1055240/stories/177007314) The user can choose to display only selected cases in a graph
+
+bugs...
+* [174104186](http://www.pivotaltracker.com/projects/1055240/stories/174104186) Data tip always show first attribute of the rightmost collection
+* [176690941](http://www.pivotaltracker.com/projects/1055240/stories/176690941) Summary date is right justified in case card
+* [176692714](http://www.pivotaltracker.com/projects/1055240/stories/176692714) Bar chart axis scale does not rescale automatically
+* [176792469](http://www.pivotaltracker.com/projects/1055240/stories/176792469) Last case table attribute made very wide when importing narrow CSV.
+* [176813639](http://www.pivotaltracker.com/projects/1055240/stories/176813639) Hidden attributes cause menu choice on graph axis label to be off.
+* [176984324](http://www.pivotaltracker.com/projects/1055240/stories/176984324) Selected map polygon wrongly colored red
+* [177068002](http://www.pivotaltracker.com/projects/1055240/stories/177068002) Web pages component open with \"Unknown Game\" title
+* [177070442](http://www.pivotaltracker.com/projects/1055240/stories/177070442) Display only selected cases only works on one graph
+* [177081662](http://www.pivotaltracker.com/projects/1055240/stories/177081662) Movable line causes crash in 0570
+
 # Build 0569
 
 CODAP Build 0569 was completed on Tuesday, February 16, 2021, and released on
