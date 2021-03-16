@@ -744,6 +744,9 @@ Notes:
   * The collections for a data context can be created with this command simply
     by providing the collection object in the values property of the request.
     See below for the structure of the collection object.
+  * If there is already a data context present in the document a new data context
+    with that name will not be made. Instead, the result will contain information
+    about the existing data context.
 
 Send:
 ```json
