@@ -21,18 +21,21 @@
     - [InteractiveFrames](#interactiveframes)
       - [The interactiveFrame object](#the-interactiveframe-object)
       - [Interactive Frame Notifications](#interactive-frame-notifications)
-      - [Example: interactiveFrame update](#example-interactiveframe-update)
-      - [Example: interactiveFrame get](#example-interactiveframe-get)
-      - [Example: interactiveFrame notify plugin is dirty](#example-interactiveframe-notify-plugin-is-dirty)
-      - [Example: interactiveFrame notify snapshot image is available](#example-interactiveframe-notify-snapshot-image-is-available)
+      - [Example: Update Interactive Frame](#example-update-interactive-frame)
+      - [Example: Get Interactive Frame](#example-get-interactive-frame)
+      - [Example: Notify Interactive Frame is dirty](#example-notify-interactive-frame-is-dirty)
+      - [Example: Notify Interactive Frame has screenshot](#example-notify-interactive-frame-has-screenshot)
+      - [Example: Request Guide Configuration Menu](#example-request-guide-configuration-menu)
     - [DataContexts](#datacontexts)
-      - [The dataContext object](#the-datacontext-object)
-      - [Example: data context create](#example-data-context-create)
-      - [Example: create dataContext from URL](#example-create-datacontext-from-url)
-      - [Example: dataContext update](#example-datacontext-update)
-      - [Example: dataContext delete](#example-datacontext-delete)
-      - [Example: dataContext get](#example-datacontext-get)
-      - [Example: get dataContext list](#example-get-datacontext-list)
+        - [The dataContext object](#the-datacontext-object)
+        - [Example: Create Data Context](#example-create-data-context)
+        - [Example: create dataContext from URL](#example-create-datacontext-from-url)
+        - [Example: Update Data Context](#example-update-data-context)
+        - [Example: Delete Data Context](#example-delete-data-context)
+        - [Example: Get Data Context](#example-get-data-context)
+        - [Example: Get Data Context List](#example-get-data-context-list)
+        - [Example: set aside cases](#example-set-aside-cases)
+        - [Example: restore set-aside cases](#example-restore-set-aside-cases)
     - [Collections](#collections)
       - [The collection object](#the-collection-object)
       - [Example: collection create](#example-collection-create)
@@ -56,22 +59,23 @@
       - [Example: update case by ID](#example-update-case-by-id)
       - [Example: get case by index](#example-get-case-by-index)
       - [Example: get case by ID](#example-get-case-by-id)
+      - [Example: get case by formula search](#example-get-case-by-formula-search)
       - [Example: get case by search](#example-get-case-by-search)
       - [Example: delete case by Index](#example-delete-case-by-index)
       - [Example: delete all cases](#example-delete-all-cases)
       - [Example: count cases](#example-count-cases)
     - [Items](#items)
-      - [The item object](#the-item-object)
-      - [Example: item create one item](#example-item-create-one-item)
-      - [Example: item create multiple items](#example-item-create-multiple-items)
-      - [Example: item get by item id](#example-item-get-by-item-id)
-      - [Example: item get by case id](#example-item-get-by-case-id)
-      - [Example: item get by search](#example-item-get-by-search)
-      - [Example: item update by item id](#example-item-update-by-item-id)
-      - [Example: item update by case id](#example-item-update-by-case-id)
-      - [Example: update multiple items](#example-update-multiple-items)
-      - [Example: item delete by search](#example-item-delete-by-search)
-      - [Example: item count](#example-item-count)
+        - [The item object](#the-item-object)
+        - [Example: Create One Item](#example-create-one-item)
+        - [Example: Create Items](#example-create-items)
+        - [Example: item get by item id](#example-item-get-by-item-id)
+        - [Example: item get by case id](#example-item-get-by-case-id)
+        - [Example: item get by search](#example-item-get-by-search)
+        - [Example: item update by item id](#example-item-update-by-item-id)
+        - [Example: item update by case id](#example-item-update-by-case-id)
+        - [Example: update multiple items](#example-update-multiple-items)
+        - [Example: item delete by search](#example-item-delete-by-search)
+        - [Example: item count](#example-item-count)
     - [SelectionLists](#selectionlists)
       - [The selectionList object](#the-selectionlist-object)
       - [Example: selectionList create](#example-selectionlist-create)
@@ -95,11 +99,11 @@
       - [Example: delete slider component](#example-delete-slider-component)
       - [Example: notify of component selection](#example-notify-of-component-selection)
     - [Globals](#globals)
-      - [The global object](#the-global-object)
-      - [Example: create global](#example-create-global)
-      - [Example: update global](#example-update-global)
-      - [Example: get global](#example-get-global)
-      - [Example: get list of globals](#example-get-list-of-globals)
+        - [The global object](#the-global-object)
+        - [Example: Create Global Value](#example-create-global-value)
+        - [Example: Update Global Value](#example-update-global-value)
+        - [Example: Get Global Value](#example-get-global-value)
+        - [Example: Get Global Value List](#example-get-global-value-list)
     - [LogMessages](#logmessages)
       - [The logMessage object](#the-logmessage-object)
       - [Example: logMessage notify](#example-logmessage-notify)
@@ -717,10 +721,10 @@ the first line contains the names of the attributes.
 
 **Resource Selector Patterns**:
 
-  * _dataContext_ (for create action or to refer to Data Interactive's default
+* _dataContext_ (for create action or to refer to Data Interactive's default
   data context for update, get, and delete actions)
-  * _dataContext[name]_ (update, get, delete)
-  * _dataContextList_ (get list)
+* _dataContext[name]_ (update, get, delete, notify)
+* _dataContextList_ (get list)
   * _dataContextByURL_ (create)
 
 #### The dataContext object
@@ -916,24 +920,73 @@ Receive:
   "values": [ {
         "id": 2,
         "name": "DataSet2",
-        "title": "A new title for the data set"
-      },
-      {
-        "id": 3,
-        "name": "DataSet3",
-        "title": "Another title for the data set"
-      }
-    ]
+    "title": "A new title for the data set"
+  },
+    {
+      "id": 3,
+      "name": "DataSet3",
+      "title": "Another title for the data set"
+    }
+  ]
 }
 ```
+
+#### Example: set aside cases
+
+Send:
+
+```json
+{
+  "action": "notify",
+  "resource": "dataContext[Mammals]",
+  "values": {
+    "request": "setAside",
+    "caseIDs": [
+      13,
+      14
+    ]
+  }
+}
+```
+
+Receive:
+
+```json
+{
+  "success": true
+}
+```
+
+#### Example: restore set-aside cases
+
+Send:
+
+```json
+{
+  "action": "notify",
+  "resource": "dataContext[Mammals]",
+  "values": {
+    "request": "restoreSetasides"
+  }
+}
+```
+
+Receive:
+
+```json
+{
+  "success": true
+}
+```
+
 ### Collections
 
-A collection is a set of cases with a particular group of attributes.
-A collection is a part of a Data Context. It may have a parent collection
-and/or a child collection. If it has a parent collection, then each of its
-cases will have exactly one parent case in the parent collection.
-If it has a child collection, then each member case will have some number of
-child cases in the child collection.
+A collection is a set of cases with a particular group of attributes. A
+collection is a part of a Data Context. It may have a parent collection and/or a
+child collection. If it has a parent collection, then each of its cases will
+have exactly one parent case in the parent collection. If it has a child
+collection, then each member case will have some number of child cases in the
+child collection.
 
 **Supported Operations**: create, update, get, delete
 
@@ -2311,6 +2364,8 @@ should have the value of 'select' or 'autoScale'.
   position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
   cannotClose: /* {Boolean} Whether close button is displayed in upper right
   dataContext: /* {String} Name of a data context */
+  horizontalScrollOffset: /* {Number} Scroll offset in pixels from the left. */
+  isIndexHidden: /* {Boolean} Whether the index column is shown in case table collections */
 }
 ```
 
