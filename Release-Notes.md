@@ -1,3 +1,26 @@
+# Build 0573
+
+CODAP Build 0573 was completed on Monday, March 15, 2021, and released on March 16.
+It can be found here:
+http://codap.concord.org/releases/build_0573.
+The release includes the following additions or changes to the codeline since
+Build 0572.
+
+features...
+* [173134957](http://www.pivotaltracker.com/projects/1055240/stories/173134957) Sampler and Draw tool should have icons
+* [177259111](http://www.pivotaltracker.com/projects/1055240/stories/177259111) Cease creation of text component when importing CSVs
+* [177291503](http://www.pivotaltracker.com/projects/1055240/stories/177291503) Import CSV should auto-resize tables with few attributes
+
+bugs...
+* [177070138](http://www.pivotaltracker.com/projects/1055240/stories/177070138) Display only selected cases doesn't behave correctly when there are no axis attributes
+* [177070414](http://www.pivotaltracker.com/projects/1055240/stories/177070414) Display only selected does not display selected when turned on before points are selected
+* [177144754](http://www.pivotaltracker.com/projects/1055240/stories/177144754) Display only selected does not rescale axis when selected cases are not in the same scale
+* [177152832](http://www.pivotaltracker.com/projects/1055240/stories/177152832) Connecting lines does not always work for second attribute on y-axis
+* [177187585](http://www.pivotaltracker.com/projects/1055240/stories/177187585) Formula evaluation error
+* [177247970](http://www.pivotaltracker.com/projects/1055240/stories/177247970) When switching back from bars to points the vertical axis scale doesn't return to original setting.
+* [177320934](http://www.pivotaltracker.com/projects/1055240/stories/177320934) Graph does not update when data is added to table
+* [177345691](http://www.pivotaltracker.com/projects/1055240/stories/177345691) Plugins can make dataContexts that have identical names. Bad idea.
+
 # Build 0572
 
 CODAP Build 0572 was completed on Tuesday, March 2, 2021, and released that day.
