@@ -1,3 +1,23 @@
+# Build 0575
+
+CODAP Build 0575 was completed on Tuesday, March 30, 2021, and released on that day.
+It can be found here:
+http://codap.concord.org/releases/build_0575.
+The release includes the following additions or changes to the codeline since
+Build 0573.
+
+bugs...
+* [176989793](http://www.pivotaltracker.com/projects/1055240/stories/176989793) Case Table collection name edit box can be larger than available area.
+* [177353461](http://www.pivotaltracker.com/projects/1055240/stories/177353461) CaseCard creation through the API fails
+* [177371033](http://www.pivotaltracker.com/projects/1055240/stories/177371033) Table does not resize when making new collections after switching from case card
+* [177385924](http://www.pivotaltracker.com/projects/1055240/stories/177385924) Four-seals example: EDC Logo loads slowly in Safari
+* [177427331](http://www.pivotaltracker.com/projects/1055240/stories/177427331) Movable value on plot with numeric vertical axis only allows movement to tick mark values
+* [177518829](http://www.pivotaltracker.com/projects/1055240/stories/177518829) CODAP case table does not respond to plugin request to make attributes visible.
+* [177522334](http://www.pivotaltracker.com/projects/1055240/stories/177522334) Movable value doesn't adjust properly to switching x&y axes
+* [177564230](http://www.pivotaltracker.com/projects/1055240/stories/177564230) Sample document doesn't display embedded web page.
+* [177564608](http://www.pivotaltracker.com/projects/1055240/stories/177564608) Four Seals example document—values of day are not all integers
+* [177570372](http://www.pivotaltracker.com/projects/1055240/stories/177570372) Closing graph with movable value crashes
+
 # Build 0573
 
 CODAP Build 0573 was completed on Monday, March 15, 2021, and released on March 16.
