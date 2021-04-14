@@ -1,3 +1,19 @@
+# Build 0576
+
+CODAP Build 0576 was completed on Monday, April 12 2021, and released on April 13.
+It can be found here:
+http://codap.concord.org/releases/build_0576.
+The release includes the following additions or changes to the codeline since
+Build 0575.
+
+features...
+* [160395930](http://www.pivotaltracker.com/projects/1055240/stories/160395930) Movable value should be splittable across categorical splits
+
+bugs...
+* [177580919](http://www.pivotaltracker.com/projects/1055240/stories/177580919) New Case table opens wider than columns
+* [177627582](http://www.pivotaltracker.com/projects/1055240/stories/177627582) Weather plugin: Difficulty transitioning from metric to standard and back
+* [177727709](http://www.pivotaltracker.com/projects/1055240/stories/177727709) Plugin API: itemCount counts deleted cases.
+
 # Build 0575
 
 CODAP Build 0575 was completed on Tuesday, March 30, 2021, and released on that day.
