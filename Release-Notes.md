@@ -1,3 +1,29 @@
+# Build 0577
+
+CODAP Build 0577 was completed on Tuesday, April 20 2021, and released on April 21.
+It can be found here:
+http://codap.concord.org/releases/build_0577.
+The release includes the following additions or changes to the codeline since
+Build 0576.
+
+features...
+* [152689276](http://www.pivotaltracker.com/projects/1055240/stories/152689276) Tayler—TP-Sampler: (UI Design) Experiment number should auto-increment when model changes or sample size changes, but require manual increment otherwise
+* [177479590](http://www.pivotaltracker.com/projects/1055240/stories/177479590) Use Kelly colors to determine point colors with multiple y attributes
+
+bugs...
+* [90705308](http://www.pivotaltracker.com/projects/1055240/stories/90705308) Data tip does not include right vertical axis info
+* [100688582](http://www.pivotaltracker.com/projects/1055240/stories/100688582) Right categorical vertical axis is left orphaned when categorical x-axis is removed.
+* [177043800](http://www.pivotaltracker.com/projects/1055240/stories/177043800) Create case table opens wider than normal in SageModeler
+* [177479690](http://www.pivotaltracker.com/projects/1055240/stories/177479690) With multiple y-axis attributes, changing the color of the first attribute changes the point color but not the color shown on the axis.
+* [177568668](http://www.pivotaltracker.com/projects/1055240/stories/177568668) Switching axis label with movable value one does not respect decimal place
+* [177619423](http://www.pivotaltracker.com/projects/1055240/stories/177619423) Legends with missing values bugs & inconsistency
+* [177625865](http://www.pivotaltracker.com/projects/1055240/stories/177625865) Connecting lines missing for one of the y-axis attributes
+* [177684430](http://www.pivotaltracker.com/projects/1055240/stories/177684430) Crash on dropping attribute into scatterplot with LSRL
+* [177690647](http://www.pivotaltracker.com/projects/1055240/stories/177690647) Story Builder map bug - points lost from map in transition to new moment
+* [177751243](http://www.pivotaltracker.com/projects/1055240/stories/177751243) Ruler icon menu doesn't respond to first click after adding movable value
+* [177796901](http://www.pivotaltracker.com/projects/1055240/stories/177796901) Adding a movable value after showing percents in a split dot plot produces wrong result.
+
+
 # Build 0576
 
 CODAP Build 0576 was completed on Monday, April 12 2021, and released on April 13.
