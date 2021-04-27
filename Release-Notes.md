@@ -1,3 +1,24 @@
+# Build 0578
+
+CODAP Build 0578 was completed on Tuesday, April 27 2021, and released on that day.
+It can be found here:
+http://codap.concord.org/releases/build_0578.
+The release includes the following additions or changes to the codeline since
+Build 0577.
+
+features...
+* [154221247](http://www.pivotaltracker.com/projects/1055240/stories/154221247) Provide a \"modelDescription\" attribute at the experiment level that gets filled in automatically but that can be edited by the user.
+* [175711470](http://www.pivotaltracker.com/projects/1055240/stories/175711470) Users can hide the points in a graph
+* [177259120](http://www.pivotaltracker.com/projects/1055240/stories/177259120) Case Table and Case Card have inspector to display dataset metadata
+* [177259140](http://www.pivotaltracker.com/projects/1055240/stories/177259140) Case table/card Metadata display permits setting filenames and URLs when they are missing.
+* [177913708](http://www.pivotaltracker.com/projects/1055240/stories/177913708) Thai Translation
+
+bugs...
+* [177635360](http://www.pivotaltracker.com/projects/1055240/stories/177635360) Legend color mismatch
+* [177863519](http://www.pivotaltracker.com/projects/1055240/stories/177863519) Point size slider doesn't work for case plot
+* [177879598](http://www.pivotaltracker.com/projects/1055240/stories/177879598) Connecting line points won't go to zero
+
+
 # Build 0577
 
 CODAP Build 0577 was completed on Tuesday, April 20 2021, and released on April 21.
