@@ -1,3 +1,19 @@
+# Build 0579
+
+CODAP Build 0579 was completed on Tuesday, May 3 2021, and released on May 4.
+It can be found here:
+http://codap.concord.org/releases/build_0579.
+The release includes the following additions or changes to the codeline since
+Build 0578.
+
+features...
+* [177787317](http://www.pivotaltracker.com/projects/1055240/stories/177787317) If all attributes at the childmost level of the dataset are deleted, CODAP deletes all the cases at that level.
+* [177939073](http://www.pivotaltracker.com/projects/1055240/stories/177939073) Add Choosy as a builtin plugin
+* [177957157](http://www.pivotaltracker.com/projects/1055240/stories/177957157) Missing values when displayed as polygons on maps are transparent, not opaque grey.
+
+bugs...
+* [177939028](http://www.pivotaltracker.com/projects/1055240/stories/177939028) Display Only Selected doesn't work properly with connecting lines.
+
 # Build 0578
 
 CODAP Build 0578 was completed on Tuesday, April 27 2021, and released on that day.
