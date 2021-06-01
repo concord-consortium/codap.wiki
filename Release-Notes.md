@@ -1,3 +1,32 @@
+# Build 0582
+
+CODAP Build 0582 was completed on Wednesday, May 25 2021, and released on May 27.
+It can be found here:
+http://codap.concord.org/releases/build_0582.
+The release includes the following additions or changes to the codeline since
+Build 0580.
+
+bugs...
+* [177753237](http://www.pivotaltracker.com/projects/1055240/stories/177753237) Switching from CaseTable to CaseCard with single column dataset fails if inspector is present.
+* [177856266](http://www.pivotaltracker.com/projects/1055240/stories/177856266) Sampler does not increment experiment number when making a new case
+* [177936908](http://www.pivotaltracker.com/projects/1055240/stories/177936908) Box plot does not rescale
+* [177988566](http://www.pivotaltracker.com/projects/1055240/stories/177988566) Story Builder response to \"Do you want to save?\" doesn't work
+* [178028090](http://www.pivotaltracker.com/projects/1055240/stories/178028090) Window resize sometimes makes table data disappear when inBounds=true
+* [178130846](http://www.pivotaltracker.com/projects/1055240/stories/178130846) 2nd attribute on left y-axis doesn't respond to changes properly
+* [178223877](http://www.pivotaltracker.com/projects/1055240/stories/178223877) case table headers duplicated after minimization
+
+
+# Build 0580
+
+CODAP Build 0580 was completed on Tuesday, May 17 2021, and released on May 18th.
+It can be found here:
+http://codap.concord.org/releases/build_0580.
+The release includes the following additions or changes to the codeline since
+Build 0579.
+
+features...
+* [178004642](http://www.pivotaltracker.com/projects/1055240/stories/178004642) The patternMatches and includes functions would be more useful if it were case insensitive rather than case sensitive.
+
 # Build 0579
 
 CODAP Build 0579 was completed on Tuesday, May 3 2021, and released on May 4.
