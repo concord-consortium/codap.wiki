@@ -1,3 +1,23 @@
+# Build 0584
+
+CODAP Build 0584 was completed on Monday, June 14, 2021, and released on June 16.
+It can be found here:
+http://codap.concord.org/releases/build_0584.
+The release includes the following additions or changes to the codeline since
+Build 0583.
+
+features...
+* [175004844](http://www.pivotaltracker.com/projects/1055240/stories/175004844) In case card the user can deselect all cases by clicking deselect icon or white space below attribute list
+
+bugs...
+* [177439839](http://www.pivotaltracker.com/projects/1055240/stories/177439839) Can't close component on first click (sometimes)
+* [178253618](http://www.pivotaltracker.com/projects/1055240/stories/178253618) Not all text shows in case table cell
+* [178274944](http://www.pivotaltracker.com/projects/1055240/stories/178274944) Squares of residuals in presence of legend is (wrongly) drawing to all sets of points.
+* [178287002](http://www.pivotaltracker.com/projects/1055240/stories/178287002) Crash when fusing dots to histogram
+* [178334998](http://www.pivotaltracker.com/projects/1055240/stories/178334998) r-squared superscript doesn't display properly on Safari
+* [178345421](http://www.pivotaltracker.com/projects/1055240/stories/178345421) Bar chart alignment not correct for side-by-side bar charts.
+* [178366007](http://www.pivotaltracker.com/projects/1055240/stories/178366007) Percents and Counts in binned plot are wrong
+
 # Build 0583
 
 CODAP Build 0583 was completed on Monday, June 7 2021, and released on June 8.
