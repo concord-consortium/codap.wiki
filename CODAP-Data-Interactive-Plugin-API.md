@@ -19,30 +19,30 @@
     - [Drag and Drop of Attributes](#drag-and-drop-of-attributes)
   - [Data Interactive-Initiated Actions](#data-interactive-initiated-actions)
     - [InteractiveFrames](#interactiveframes)
-        - [The interactiveFrame object](#the-interactiveframe-object)
-        - [Interactive Frame Notifications](#interactive-frame-notifications)
-        - [Example: Update Interactive Frame](#example-update-interactive-frame)
-        - [Example: Get Interactive Frame](#example-get-interactive-frame)
-        - [Example: Notify Interactive Frame is dirty](#example-notify-interactive-frame-is-dirty)
-        - [Example: Notify Interactive Frame has screenshot](#example-notify-interactive-frame-has-screenshot)
-        - [Example: Request Guide Configuration Menu](#example-request-guide-configuration-menu)
+      - [The interactiveFrame object](#the-interactiveframe-object)
+      - [Interactive Frame Notifications](#interactive-frame-notifications)
+      - [Example: Update Interactive Frame](#example-update-interactive-frame)
+      - [Example: Get Interactive Frame](#example-get-interactive-frame)
+      - [Example: Notify Interactive Frame is dirty](#example-notify-interactive-frame-is-dirty)
+      - [Example: Notify Interactive Frame has screenshot](#example-notify-interactive-frame-has-screenshot)
+      - [Example: Request Guide Configuration Menu](#example-request-guide-configuration-menu)
     - [DataContexts](#datacontexts)
-        - [The dataContext object](#the-datacontext-object)
-        - [Example: Create Data Context](#example-create-data-context)
-        - [Example: create dataContext from URL](#example-create-datacontext-from-url)
-        - [Example: Update Data Context](#example-update-data-context)
-        - [Example: Delete Data Context](#example-delete-data-context)
-        - [Example: Get Data Context](#example-get-data-context)
-        - [Example: Get Data Context List](#example-get-data-context-list)
-        - [Example: set aside cases](#example-set-aside-cases)
-        - [Example: restore set-aside cases](#example-restore-set-aside-cases)
+      - [The dataContext object](#the-datacontext-object)
+      - [Example: Create Data Context](#example-create-data-context)
+      - [Example: create dataContext from URL](#example-create-datacontext-from-url)
+      - [Example: Update Data Context](#example-update-data-context)
+      - [Example: Delete Data Context](#example-delete-data-context)
+      - [Example: Get Data Context](#example-get-data-context)
+      - [Example: Get Data Context List](#example-get-data-context-list)
+      - [Example: set aside cases](#example-set-aside-cases)
+      - [Example: restore set-aside cases](#example-restore-set-aside-cases)
     - [Collections](#collections)
-        - [The collection object](#the-collection-object)
-        - [Example: collection create](#example-collection-create)
-        - [Example: collection update](#example-collection-update)
-        - [Example: collection get](#example-collection-get)
-        - [Example: collection delete](#example-collection-delete)
-        - [Example: collection list get](#example-collection-list-get)
+      - [The collection object](#the-collection-object)
+      - [Example: collection create](#example-collection-create)
+      - [Example: collection update](#example-collection-update)
+      - [Example: collection get](#example-collection-get)
+      - [Example: collection delete](#example-collection-delete)
+      - [Example: collection list get](#example-collection-list-get)
     - [Attributes](#attributes)
       - [The attribute object](#the-attribute-object)
       - [Example: attribute create](#example-attribute-create)
@@ -65,22 +65,22 @@
       - [Example: delete all cases](#example-delete-all-cases)
       - [Example: count cases](#example-count-cases)
     - [Items](#items)
-        - [The item object](#the-item-object)
-        - [Example: Create One Item](#example-create-one-item)
-        - [Example: Create Items](#example-create-items)
-        - [Example: item get by item id](#example-item-get-by-item-id)
-        - [Example: item get by case id](#example-item-get-by-case-id)
-        - [Example: item get by search](#example-item-get-by-search)
-        - [Example: item update by item id](#example-item-update-by-item-id)
-        - [Example: item update by case id](#example-item-update-by-case-id)
-        - [Example: update multiple items](#example-update-multiple-items)
-        - [Example: item delete by search](#example-item-delete-by-search)
-        - [Example: item count](#example-item-count)
+      - [The item object](#the-item-object)
+      - [Example: Create One Item](#example-create-one-item)
+      - [Example: Create Items](#example-create-items)
+      - [Example: item get by item id](#example-item-get-by-item-id)
+      - [Example: item get by case id](#example-item-get-by-case-id)
+      - [Example: item get by search](#example-item-get-by-search)
+      - [Example: item update by item id](#example-item-update-by-item-id)
+      - [Example: item update by case id](#example-item-update-by-case-id)
+      - [Example: update multiple items](#example-update-multiple-items)
+      - [Example: item delete by search](#example-item-delete-by-search)
+      - [Example: item count](#example-item-count)
     - [SelectionLists](#selectionlists)
-        - [The selectionList object](#the-selectionlist-object)
-        - [Example: selectionList create](#example-selectionlist-create)
-        - [Example: selectionList update](#example-selectionlist-update)
-        - [Example: selectionList get](#example-selectionlist-get)
+      - [The selectionList object](#the-selectionlist-object)
+      - [Example: selectionList create](#example-selectionlist-create)
+      - [Example: selectionList update](#example-selectionlist-update)
+      - [Example: selectionList get](#example-selectionlist-get)
     - [Components](#components)
       - [The graph object](#the-graph-object)
       - [The caseTable object](#the-casetable-object)
@@ -99,23 +99,23 @@
       - [Example: delete slider component](#example-delete-slider-component)
       - [Example: notify of component selection](#example-notify-of-component-selection)
     - [Globals](#globals)
-        - [The global object](#the-global-object)
-        - [Example: Create Global Value](#example-create-global-value)
-        - [Example: Update Global Value](#example-update-global-value)
-        - [Example: Get Global Value](#example-get-global-value)
-        - [Example: Get Global Value List](#example-get-global-value-list)
+      - [The global object](#the-global-object)
+      - [Example: Create Global Value](#example-create-global-value)
+      - [Example: Update Global Value](#example-update-global-value)
+      - [Example: Get Global Value](#example-get-global-value)
+      - [Example: Get Global Value List](#example-get-global-value-list)
     - [Formula Engine](#formula-engine)
-        - [The argument object](#the-argument-object)
-        - [The function object](#the-function-object)
-        - [Example: get information about built-in functions](#example-get-information-about-built-in-functions)
-        - [Example: evaluate a CODAP formula](#example-evaluate-a-codap-formula)
+      - [The argument object](#the-argument-object)
+      - [The function object](#the-function-object)
+      - [Example: get information about built-in functions](#example-get-information-about-built-in-functions)
+      - [Example: evaluate a CODAP formula](#example-evaluate-a-codap-formula)
     - [LogMessages](#logmessages)
-        - [The logMessage object](#the-logmessage-object)
-        - [Example: logMessage notify](#example-logmessage-notify)
+      - [The logMessage object](#the-logmessage-object)
+      - [Example: logMessage notify](#example-logmessage-notify)
     - [UndoChangeNotices](#undochangenotices)
-        - [The undoChangeNotice object](#the-undochangenotice-object)
-        - [Example: undoChangeNotice notify](#example-undochangenotice-notify)
-        - [Example: undoButtonPress notify](#example-undobuttonpress-notify)
+      - [The undoChangeNotice object](#the-undochangenotice-object)
+      - [Example: undoChangeNotice notify](#example-undochangenotice-notify)
+      - [Example: undoButtonPress notify](#example-undobuttonpress-notify)
     - [LogMessageMonitor](#logmessagemonitor)
   - [CODAP-Initiated Actions](#codap-initiated-actions)
     - [interactiveState](#interactivestate)
@@ -124,9 +124,10 @@
       - [The undoChangeNotice object](#the-undochangenotice-object-1)
       - [Example: undoChangeNotice notify](#example-undochangenotice-notify-1)
     - [documentChangeNotice](#documentchangenotice)
-        - [The documentChangeNotice object](#the-documentchangenotice-object)
-        - [Example: dataContextCountChanged notify](#example-datacontextcountchanged-notify)
-        - [Example: dataContextDeleted notice](#example-datacontextdeleted-notice)
+      - [The documentChangeNotice object](#the-documentchangenotice-object)
+      - [Example: documentChangeNotice notify of dataContextCountChanged](#example-documentchangenotice-notify-of-datacontextcountchanged)
+      - [Example: dataContextDeleted notice](#example-datacontextdeleted-notice)
+      - [Example: documentChangeNotice notify of updateDocumentBegun | updateDocumentEnded](#example-documentchangenotice-notify-of-updatedocumentbegun--updatedocumentended)
     - [Component change notifications](#component-change-notifications)
       - [The component change object](#the-component-change-object)
     - [Collection change notifications](#collection-change-notifications)
@@ -3326,8 +3327,10 @@ The following operations are possible:
 | ----------------------- | ------------------------------------------------- |
 | dataContextCountChanged | This count of dataContexts change, indicating addition or removal of one or more data contexts |
 | dataContextDeleted      | This indicates the deletion of a data context     |
+| updateDocumentBegun | CODAP has received a new document object and has begun processing and updating its current state |
+| updateDocumentEnded | CODAP has finished updating its state using a received document object. This notification is sent after a 200ms delay so that final notifications from the update process itself will have been sent |
 
-#### Example: dataContextCountChanged notify
+#### Example: documentChangeNotice notify of dataContextCountChanged
 
 Notes:
 
@@ -3362,6 +3365,34 @@ Send:
     "operation": "dataContextDeleted",
     "deletedContext": "Context Name"
   }
+}
+```
+Receive:
+```json
+{
+  "success": true
+}
+```
+
+#### Example: documentChangeNotice notify of updateDocumentBegun | updateDocumentEnded
+
+Notes:
+
+Send:
+```json
+{
+  "action": "notify",
+  "resource": "documentChangeNotice",
+  "values": {
+    "operation": "updateDocumentBegun" // or "updateDocumentEnded"
+  }
+}
+```
+
+Receive:
+```json
+{
+  "success": true
 }
 ```
 
