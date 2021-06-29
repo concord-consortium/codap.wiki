@@ -19,13 +19,13 @@
     - [Drag and Drop of Attributes](#drag-and-drop-of-attributes)
   - [Data Interactive-Initiated Actions](#data-interactive-initiated-actions)
     - [InteractiveFrames](#interactiveframes)
-      - [The interactiveFrame object](#the-interactiveframe-object)
-      - [Interactive Frame Notifications](#interactive-frame-notifications)
-      - [Example: Update Interactive Frame](#example-update-interactive-frame)
-      - [Example: Get Interactive Frame](#example-get-interactive-frame)
-      - [Example: Notify Interactive Frame is dirty](#example-notify-interactive-frame-is-dirty)
-      - [Example: Notify Interactive Frame has screenshot](#example-notify-interactive-frame-has-screenshot)
-      - [Example: Request Guide Configuration Menu](#example-request-guide-configuration-menu)
+        - [The interactiveFrame object](#the-interactiveframe-object)
+        - [Interactive Frame Notifications](#interactive-frame-notifications)
+        - [Example: Update Interactive Frame](#example-update-interactive-frame)
+        - [Example: Get Interactive Frame](#example-get-interactive-frame)
+        - [Example: Notify Interactive Frame is dirty](#example-notify-interactive-frame-is-dirty)
+        - [Example: Notify Interactive Frame has screenshot](#example-notify-interactive-frame-has-screenshot)
+        - [Example: Request Guide Configuration Menu](#example-request-guide-configuration-menu)
     - [DataContexts](#datacontexts)
         - [The dataContext object](#the-datacontext-object)
         - [Example: Create Data Context](#example-create-data-context)
@@ -37,12 +37,12 @@
         - [Example: set aside cases](#example-set-aside-cases)
         - [Example: restore set-aside cases](#example-restore-set-aside-cases)
     - [Collections](#collections)
-      - [The collection object](#the-collection-object)
-      - [Example: collection create](#example-collection-create)
-      - [Example: collection update](#example-collection-update)
-      - [Example: collection get](#example-collection-get)
-      - [Example: collection delete](#example-collection-delete)
-      - [Example: collection list get](#example-collection-list-get)
+        - [The collection object](#the-collection-object)
+        - [Example: collection create](#example-collection-create)
+        - [Example: collection update](#example-collection-update)
+        - [Example: collection get](#example-collection-get)
+        - [Example: collection delete](#example-collection-delete)
+        - [Example: collection list get](#example-collection-list-get)
     - [Attributes](#attributes)
       - [The attribute object](#the-attribute-object)
       - [Example: attribute create](#example-attribute-create)
@@ -77,10 +77,10 @@
         - [Example: item delete by search](#example-item-delete-by-search)
         - [Example: item count](#example-item-count)
     - [SelectionLists](#selectionlists)
-      - [The selectionList object](#the-selectionlist-object)
-      - [Example: selectionList create](#example-selectionlist-create)
-      - [Example: selectionList update](#example-selectionlist-update)
-      - [Example: selectionList get](#example-selectionlist-get)
+        - [The selectionList object](#the-selectionlist-object)
+        - [Example: selectionList create](#example-selectionlist-create)
+        - [Example: selectionList update](#example-selectionlist-update)
+        - [Example: selectionList get](#example-selectionlist-get)
     - [Components](#components)
       - [The graph object](#the-graph-object)
       - [The caseTable object](#the-casetable-object)
@@ -104,13 +104,18 @@
         - [Example: Update Global Value](#example-update-global-value)
         - [Example: Get Global Value](#example-get-global-value)
         - [Example: Get Global Value List](#example-get-global-value-list)
+    - [Formula Engine](#formula-engine)
+        - [The argument object](#the-argument-object)
+        - [The function object](#the-function-object)
+        - [Example: get information about built-in functions](#example-get-information-about-built-in-functions)
+        - [Example: evaluate a CODAP formula](#example-evaluate-a-codap-formula)
     - [LogMessages](#logmessages)
-      - [The logMessage object](#the-logmessage-object)
-      - [Example: logMessage notify](#example-logmessage-notify)
+        - [The logMessage object](#the-logmessage-object)
+        - [Example: logMessage notify](#example-logmessage-notify)
     - [UndoChangeNotices](#undochangenotices)
-      - [The undoChangeNotice object](#the-undochangenotice-object)
-      - [Example: undoChangeNotice notify](#example-undochangenotice-notify)
-      - [Example: undoButtonPress notify](#example-undobuttonpress-notify)
+        - [The undoChangeNotice object](#the-undochangenotice-object)
+        - [Example: undoChangeNotice notify](#example-undochangenotice-notify)
+        - [Example: undoButtonPress notify](#example-undobuttonpress-notify)
     - [LogMessageMonitor](#logmessagemonitor)
   - [CODAP-Initiated Actions](#codap-initiated-actions)
     - [interactiveState](#interactivestate)
@@ -119,8 +124,9 @@
       - [The undoChangeNotice object](#the-undochangenotice-object-1)
       - [Example: undoChangeNotice notify](#example-undochangenotice-notify-1)
     - [documentChangeNotice](#documentchangenotice)
-      - [The documentChangeNotice object](#the-documentchangenotice-object)
-      - [Example: documentChangeNotice notify](#example-documentchangenotice-notify)
+        - [The documentChangeNotice object](#the-documentchangenotice-object)
+        - [Example: dataContextCountChanged notify](#example-datacontextcountchanged-notify)
+        - [Example: dataContextDeleted notice](#example-datacontextdeleted-notice)
     - [Component change notifications](#component-change-notifications)
       - [The component change object](#the-component-change-object)
     - [Collection change notifications](#collection-change-notifications)
@@ -260,7 +266,8 @@ This API requires the
 [IFramePhone Library](https://github.com/concord-consortium/iframe-phone.git).
 It may be included in your HTML page, like this:
 ```html
-  <script src="js/iframe-phone.js" language="javascript"></script>
+
+<script src="js/iframe-phone.js" type="text/javascript"></script>
 ```
 There are no other dependencies for a Data Interactive.
 The Data Interactive will be placed in an IFrame and will be a draggable,
@@ -500,10 +507,10 @@ to CODAP. Here are the data types CODAP currently understands:
     formats include: ```yyyy-mm-dd```, ```yyyy-mm-dd hh:mm:ss```,
     ```yyyy-mm-ddThh:mm:ss```, but not ```yyyy-mm-dd hh:mm```. Time zones are not
     understood.
-  * Nominal: Strings that don't look like numbers or dates are interpreted to
-    have this data type. Boolean values are also classified as Nominal.
-  * Color: CODAP recognizes strings as colors if they conform to CSS synta for
-    rgb, rgba, or hex colors.
+* Nominal: Strings that don't look like numbers or dates are interpreted to have
+  this data type. Boolean values are also classified as Nominal.
+* Color: CODAP recognizes strings as colors if they conform to CSS syntax for
+  rgb, rgba, or hex colors.
 
 ### Drag and Drop of Attributes
 
@@ -574,8 +581,8 @@ for the Data Interactive to exist.
 ```
 #### Interactive Frame Notifications
 
-Notifications are the means by which the plugin communicates transient occurance
-that CODAP may wish to, or even _should_, respond to.
+Notifications are the means by which the plugin communicates transient
+occurrence that CODAP may wish to, or even _should_, respond to.
 
   * dirty: true
 
@@ -2835,8 +2842,8 @@ Receive:
   "success": true,
   "values": [{
       "name": "v1",
-      "value": 0
-    },
+    "value": 0
+  },
     {
       "name": "x",
       "value": 2
@@ -2845,12 +2852,129 @@ Receive:
 }
 ```
 
+### Formula Engine
+
+The Formula Engine can be used to evaluate and get information about CODAP
+formulas from your plugin.
+
+**Supported Operations**: get, notify
+
+**Resource Selector Patterns**:
+
+* _'formulaEngine'_ (get, notify)
+
+#### The argument object
+
+```
+{
+  name: /* {String} The name of the argument. */
+  description: /* {String} The description of the argument. */
+  required: /* {Boolean} Whether the argument is required. */
+  type: /* {String} The type of the argument, e.g. "number", "string",
+           "boolean", etc. */
+}
+```
+
+#### The function object
+
+```
+{
+  name: /* {String} The name of the function. */
+  displayName: /* {String} The display name of the function. */
+  description: /* {String} The description of the function. */
+  category: /* {String} The category of the function. Can be "Arithmetic
+               Functions", "Data/Time Functions", "Lookup Functions",
+               "Other Functions", "Statistical Functions", "String Functions",
+               or "Trigonometric Functions". */
+  args: /* {[Argument]} An array of argument objects representing the arguments
+           to this function. */
+  examples: /* {[String]} An array of example formulas using this function */
+  maxArgs: /* {Number} The maximum number of arguments allowed */
+  minArgs: /* {Number} The minimum number of arguments allowed */
+}
+```
+
+#### Example: get information about built-in functions
+
+Send:
+
+```json
+{
+  "action": "get",
+  "resource": "formulaEngine"
+}
+```
+
+Receive:
+
+```
+{
+  "success": true,
+  "values": {
+    "Arithmetic Functions": {
+      "abs": { "name": "abs", "displayName": "abs", ... },
+      ...
+    },
+    "Date/Time Functions": {
+      "date": { "name": "date", "displayName": "date", ... },
+      ...
+    },
+    ...
+  }
+}
+```
+
+#### Example: evaluate a CODAP formula
+
+Notes:
+
+- The records field should contain an array of environments in which the given
+  formula gets evaluated.
+- As many results will be produced as the number of records.
+
+Send:
+
+```json
+{
+  "action": "notify",
+  "resource": "formulaEngine",
+  "values": {
+    "request": "evalExpression",
+    "source": "a + 1",
+    "records": [
+      {
+        "a": 1
+      },
+      {
+        "a": 2
+      },
+      {
+        "a": 3
+      }
+    ]
+  }
+}
+```
+
+Receive:
+
+```json
+{
+  "success": true,
+  "values": [
+    2,
+    3,
+    4
+  ]
+}
+```
+
 ### LogMessages
 
-Tells CODAP to log a message to CODAP's Log Server.
-As a side effect, notifies CODAP that the plugin's state has changed in a
-material way, and CODAP should consider this state to be "dirty". If autosave
-is enabled for CODAP this will trigger document save activity.
+Tells CODAP to log a message to CODAP's Log Server. As a side effect, notifies
+CODAP that the plugin's state has changed in a material way, and CODAP should
+consider this state to be "dirty". If autosave is enabled for CODAP this will
+trigger document save activity.
 
 **Supported Operations**: notify
 
@@ -3201,8 +3325,9 @@ The following operations are possible:
 | Operation               | Description                                       |
 | ----------------------- | ------------------------------------------------- |
 | dataContextCountChanged | This count of dataContexts change, indicating addition or removal of one or more data contexts |
+| dataContextDeleted      | This indicates the deletion of a data context     |
 
-#### Example: documentChangeNotice notify
+#### Example: dataContextCountChanged notify
 
 Notes:
 
@@ -3218,17 +3343,33 @@ Send:
 ```
 
 Receive:
+
 ```json
 {
   "success": true
 }
 ```
 
+#### Example: dataContextDeleted notice
+
+Send:
+
+```json
+{
+  "actions": "notify",
+  "resource": "documentChangeNotice",
+  "values": {
+    "operation": "dataContextDeleted",
+    "deletedContext": "Context Name"
+  }
+}
+```
+
 ### Component change notifications
 
-This message notifies the interactive of component changes. Examples of such activity
-include component create, delete, move, or resize or significant events specific
-to specific component types.
+This message notifies the interactive of component changes. Examples of such
+activity include component create, delete, move, or resize or significant events
+specific to specific component types.
 
 **Supported Operations**: notify
 
