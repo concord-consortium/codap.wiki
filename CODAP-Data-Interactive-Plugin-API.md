@@ -3201,8 +3201,10 @@ The following operations are possible:
 | Operation               | Description                                       |
 | ----------------------- | ------------------------------------------------- |
 | dataContextCountChanged | This count of dataContexts change, indicating addition or removal of one or more data contexts |
+| updateDocumentBegun | CODAP has received a new document object and has begun processing and updating its current state |
+| updateDocumentEnded | CODAP has finished updating its state using a received document object. This notification is sent after a 200ms delay so that final notifications from the update process itself will have been sent |
 
-#### Example: documentChangeNotice notify
+#### Example: documentChangeNotice notify of dataContextCountChanged
 
 Notes:
 
@@ -3213,6 +3215,28 @@ Send:
   "resource": "documentChangeNotice",
   "values": {
     "operation": "dataContextCountChanged"
+  }
+}
+```
+
+Receive:
+```json
+{
+  "success": true
+}
+```
+
+#### Example: documentChangeNotice notify of updateDocumentBegun | updateDocumentEnded
+
+Notes:
+
+Send:
+```json
+{
+  "action": "notify",
+  "resource": "documentChangeNotice",
+  "values": {
+    "operation": "updateDocumentBegun" // or "updateDocumentEnded"
   }
 }
 ```
