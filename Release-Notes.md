@@ -1,3 +1,210 @@
+# Build 0584
+
+CODAP Build 0584 was completed on Monday, June 14, 2021, and released on June 16.
+It can be found here:
+http://codap.concord.org/releases/build_0584.
+The release includes the following additions or changes to the codeline since
+Build 0583.
+
+features...
+* [175004844](http://www.pivotaltracker.com/projects/1055240/stories/175004844) In case card the user can deselect all cases by clicking deselect icon or white space below attribute list
+
+bugs...
+* [177439839](http://www.pivotaltracker.com/projects/1055240/stories/177439839) Can't close component on first click (sometimes)
+* [178253618](http://www.pivotaltracker.com/projects/1055240/stories/178253618) Not all text shows in case table cell
+* [178274944](http://www.pivotaltracker.com/projects/1055240/stories/178274944) Squares of residuals in presence of legend is (wrongly) drawing to all sets of points.
+* [178287002](http://www.pivotaltracker.com/projects/1055240/stories/178287002) Crash when fusing dots to histogram
+* [178334998](http://www.pivotaltracker.com/projects/1055240/stories/178334998) r-squared superscript doesn't display properly on Safari
+* [178345421](http://www.pivotaltracker.com/projects/1055240/stories/178345421) Bar chart alignment not correct for side-by-side bar charts.
+* [178366007](http://www.pivotaltracker.com/projects/1055240/stories/178366007) Percents and Counts in binned plot are wrong
+
+# Build 0583
+
+CODAP Build 0583 was completed on Monday, June 7 2021, and released on June 8.
+It can be found here:
+http://codap.concord.org/releases/build_0583.
+The release includes the following additions or changes to the codeline since
+Build 0582.
+
+features...
+* [153454671](http://www.pivotaltracker.com/projects/1055240/stories/153454671) Italicize attribute names in line equations to help distinguish them from units
+* [177258832](http://www.pivotaltracker.com/projects/1055240/stories/177258832) Functions support rolling averages
+* [177599000](http://www.pivotaltracker.com/projects/1055240/stories/177599000) MOVABLE Data Entry Row per level/grouping - update data entry row
+* [177648710](http://www.pivotaltracker.com/projects/1055240/stories/177648710) MOVABLE Data Entry Row per level/grouping - add interaction with expanded groups/rows
+* [177648733](http://www.pivotaltracker.com/projects/1055240/stories/177648733) MOVABLE Data Entry Row per level/grouping - add interaction with collapsed groups/rows
+* [177648744](http://www.pivotaltracker.com/projects/1055240/stories/177648744) MOVABLE Data Entry Row per level/grouping - update contextual menu
+* [178029358](http://www.pivotaltracker.com/projects/1055240/stories/178029358) Give Choosy an icon
+* [178054515](http://www.pivotaltracker.com/projects/1055240/stories/178054515) When dragging entry row, table should auto-scroll when you get to top or bottom
+* [178217728](http://www.pivotaltracker.com/projects/1055240/stories/178217728) Remove ability to resize height of table rows from draggable insertion row.
+* [178217998](http://www.pivotaltracker.com/projects/1055240/stories/178217998) Make it possible to drag insertion row into first index position for a set of child cases.
+
+bugs...
+* [161932946](http://www.pivotaltracker.com/projects/1055240/stories/161932946) Case table grouping lines should include \"ghost row\"
+* [177859862](http://www.pivotaltracker.com/projects/1055240/stories/177859862) Connecting lines colors do not match
+* [178055028](http://www.pivotaltracker.com/projects/1055240/stories/178055028) Move data entry row here menu item brings the data entry row above the clicked row.
+* [178055102](http://www.pivotaltracker.com/projects/1055240/stories/178055102) Data entry row is hidden by horizontal scroll bar
+* [178055209](http://www.pivotaltracker.com/projects/1055240/stories/178055209) With groups all collapsed data entry row behavior is mysterious
+* [178055246](http://www.pivotaltracker.com/projects/1055240/stories/178055246) Data entry row should not have a menu
+* [178098639](http://www.pivotaltracker.com/projects/1055240/stories/178098639) Cursor moves and erases the bottom row
+* [178099327](http://www.pivotaltracker.com/projects/1055240/stories/178099327) Can't move editable row before or after a blank inserted case in parent collection
+* [178102448](http://www.pivotaltracker.com/projects/1055240/stories/178102448) Inserting cases after when selecting row right above the editable row adds the cases at the end of the cases
+* [178217778](http://www.pivotaltracker.com/projects/1055240/stories/178217778) Insertion row does not move down to second index when placed at top of table.
+* [178217893](http://www.pivotaltracker.com/projects/1055240/stories/178217893) Separator line sometimes does not indicate insertion row is the last row of the last group of child cases.
+* [178249176](http://www.pivotaltracker.com/projects/1055240/stories/178249176) Only one category of points shows up
+* [178249815](http://www.pivotaltracker.com/projects/1055240/stories/178249815) Renaming attribute wipes out units
+* [178273084](http://www.pivotaltracker.com/projects/1055240/stories/178273084) Boundary Objects all grouped together when used in parent collection
+
+# Build 0582
+
+CODAP Build 0582 was completed on Wednesday, May 25 2021, and released on May 27.
+It can be found here:
+http://codap.concord.org/releases/build_0582.
+The release includes the following additions or changes to the codeline since
+Build 0580.
+
+bugs...
+* [177753237](http://www.pivotaltracker.com/projects/1055240/stories/177753237) Switching from CaseTable to CaseCard with single column dataset fails if inspector is present.
+* [177856266](http://www.pivotaltracker.com/projects/1055240/stories/177856266) Sampler does not increment experiment number when making a new case
+* [177936908](http://www.pivotaltracker.com/projects/1055240/stories/177936908) Box plot does not rescale
+* [177988566](http://www.pivotaltracker.com/projects/1055240/stories/177988566) Story Builder response to \"Do you want to save?\" doesn't work
+* [178028090](http://www.pivotaltracker.com/projects/1055240/stories/178028090) Window resize sometimes makes table data disappear when inBounds=true
+* [178130846](http://www.pivotaltracker.com/projects/1055240/stories/178130846) 2nd attribute on left y-axis doesn't respond to changes properly
+* [178223877](http://www.pivotaltracker.com/projects/1055240/stories/178223877) case table headers duplicated after minimization
+
+
+# Build 0580
+
+CODAP Build 0580 was completed on Tuesday, May 17 2021, and released on May 18th.
+It can be found here:
+http://codap.concord.org/releases/build_0580.
+The release includes the following additions or changes to the codeline since
+Build 0579.
+
+features...
+* [178004642](http://www.pivotaltracker.com/projects/1055240/stories/178004642) The patternMatches and includes functions would be more useful if it were case insensitive rather than case sensitive.
+
+# Build 0579
+
+CODAP Build 0579 was completed on Tuesday, May 3 2021, and released on May 4.
+It can be found here:
+http://codap.concord.org/releases/build_0579.
+The release includes the following additions or changes to the codeline since
+Build 0578.
+
+features...
+* [177787317](http://www.pivotaltracker.com/projects/1055240/stories/177787317) If all attributes at the childmost level of the dataset are deleted, CODAP deletes all the cases at that level.
+* [177939073](http://www.pivotaltracker.com/projects/1055240/stories/177939073) Add Choosy as a builtin plugin
+* [177957157](http://www.pivotaltracker.com/projects/1055240/stories/177957157) Missing values when displayed as polygons on maps are transparent, not opaque grey.
+
+bugs...
+* [177939028](http://www.pivotaltracker.com/projects/1055240/stories/177939028) Display Only Selected doesn't work properly with connecting lines.
+
+# Build 0578
+
+CODAP Build 0578 was completed on Tuesday, April 27 2021, and released on that day.
+It can be found here:
+http://codap.concord.org/releases/build_0578.
+The release includes the following additions or changes to the codeline since
+Build 0577.
+
+features...
+* [154221247](http://www.pivotaltracker.com/projects/1055240/stories/154221247) Provide a \"modelDescription\" attribute at the experiment level that gets filled in automatically but that can be edited by the user.
+* [175711470](http://www.pivotaltracker.com/projects/1055240/stories/175711470) Users can hide the points in a graph
+* [177259120](http://www.pivotaltracker.com/projects/1055240/stories/177259120) Case Table and Case Card have inspector to display dataset metadata
+* [177259140](http://www.pivotaltracker.com/projects/1055240/stories/177259140) Case table/card Metadata display permits setting filenames and URLs when they are missing.
+* [177913708](http://www.pivotaltracker.com/projects/1055240/stories/177913708) Thai Translation
+
+bugs...
+* [177635360](http://www.pivotaltracker.com/projects/1055240/stories/177635360) Legend color mismatch
+* [177863519](http://www.pivotaltracker.com/projects/1055240/stories/177863519) Point size slider doesn't work for case plot
+* [177879598](http://www.pivotaltracker.com/projects/1055240/stories/177879598) Connecting line points won't go to zero
+
+
+# Build 0577
+
+CODAP Build 0577 was completed on Tuesday, April 20 2021, and released on April 21.
+It can be found here:
+http://codap.concord.org/releases/build_0577.
+The release includes the following additions or changes to the codeline since
+Build 0576.
+
+features...
+* [152689276](http://www.pivotaltracker.com/projects/1055240/stories/152689276) Tayler—TP-Sampler: (UI Design) Experiment number should auto-increment when model changes or sample size changes, but require manual increment otherwise
+* [177479590](http://www.pivotaltracker.com/projects/1055240/stories/177479590) Use Kelly colors to determine point colors with multiple y attributes
+
+bugs...
+* [90705308](http://www.pivotaltracker.com/projects/1055240/stories/90705308) Data tip does not include right vertical axis info
+* [100688582](http://www.pivotaltracker.com/projects/1055240/stories/100688582) Right categorical vertical axis is left orphaned when categorical x-axis is removed.
+* [177043800](http://www.pivotaltracker.com/projects/1055240/stories/177043800) Create case table opens wider than normal in SageModeler
+* [177479690](http://www.pivotaltracker.com/projects/1055240/stories/177479690) With multiple y-axis attributes, changing the color of the first attribute changes the point color but not the color shown on the axis.
+* [177568668](http://www.pivotaltracker.com/projects/1055240/stories/177568668) Switching axis label with movable value one does not respect decimal place
+* [177619423](http://www.pivotaltracker.com/projects/1055240/stories/177619423) Legends with missing values bugs & inconsistency
+* [177625865](http://www.pivotaltracker.com/projects/1055240/stories/177625865) Connecting lines missing for one of the y-axis attributes
+* [177684430](http://www.pivotaltracker.com/projects/1055240/stories/177684430) Crash on dropping attribute into scatterplot with LSRL
+* [177690647](http://www.pivotaltracker.com/projects/1055240/stories/177690647) Story Builder map bug - points lost from map in transition to new moment
+* [177751243](http://www.pivotaltracker.com/projects/1055240/stories/177751243) Ruler icon menu doesn't respond to first click after adding movable value
+* [177796901](http://www.pivotaltracker.com/projects/1055240/stories/177796901) Adding a movable value after showing percents in a split dot plot produces wrong result.
+
+
+# Build 0576
+
+CODAP Build 0576 was completed on Monday, April 12 2021, and released on April 13.
+It can be found here:
+http://codap.concord.org/releases/build_0576.
+The release includes the following additions or changes to the codeline since
+Build 0575.
+
+features...
+* [160395930](http://www.pivotaltracker.com/projects/1055240/stories/160395930) Movable value should be splittable across categorical splits
+
+bugs...
+* [177580919](http://www.pivotaltracker.com/projects/1055240/stories/177580919) New Case table opens wider than columns
+* [177627582](http://www.pivotaltracker.com/projects/1055240/stories/177627582) Weather plugin: Difficulty transitioning from metric to standard and back
+* [177727709](http://www.pivotaltracker.com/projects/1055240/stories/177727709) Plugin API: itemCount counts deleted cases.
+
+# Build 0575
+
+CODAP Build 0575 was completed on Tuesday, March 30, 2021, and released on that day.
+It can be found here:
+http://codap.concord.org/releases/build_0575.
+The release includes the following additions or changes to the codeline since
+Build 0573.
+
+bugs...
+* [176989793](http://www.pivotaltracker.com/projects/1055240/stories/176989793) Case Table collection name edit box can be larger than available area.
+* [177353461](http://www.pivotaltracker.com/projects/1055240/stories/177353461) CaseCard creation through the API fails
+* [177371033](http://www.pivotaltracker.com/projects/1055240/stories/177371033) Table does not resize when making new collections after switching from case card
+* [177385924](http://www.pivotaltracker.com/projects/1055240/stories/177385924) Four-seals example: EDC Logo loads slowly in Safari
+* [177427331](http://www.pivotaltracker.com/projects/1055240/stories/177427331) Movable value on plot with numeric vertical axis only allows movement to tick mark values
+* [177518829](http://www.pivotaltracker.com/projects/1055240/stories/177518829) CODAP case table does not respond to plugin request to make attributes visible.
+* [177522334](http://www.pivotaltracker.com/projects/1055240/stories/177522334) Movable value doesn't adjust properly to switching x&y axes
+* [177564230](http://www.pivotaltracker.com/projects/1055240/stories/177564230) Sample document doesn't display embedded web page.
+* [177564608](http://www.pivotaltracker.com/projects/1055240/stories/177564608) Four Seals example document—values of day are not all integers
+* [177570372](http://www.pivotaltracker.com/projects/1055240/stories/177570372) Closing graph with movable value crashes
+
+# Build 0573
+
+CODAP Build 0573 was completed on Monday, March 15, 2021, and released on March 16.
+It can be found here:
+http://codap.concord.org/releases/build_0573.
+The release includes the following additions or changes to the codeline since
+Build 0572.
+
+features...
+* [173134957](http://www.pivotaltracker.com/projects/1055240/stories/173134957) Sampler and Draw tool should have icons
+* [177259111](http://www.pivotaltracker.com/projects/1055240/stories/177259111) Cease creation of text component when importing CSVs
+* [177291503](http://www.pivotaltracker.com/projects/1055240/stories/177291503) Import CSV should auto-resize tables with few attributes
+
+bugs...
+* [177070138](http://www.pivotaltracker.com/projects/1055240/stories/177070138) Display only selected cases doesn't behave correctly when there are no axis attributes
+* [177070414](http://www.pivotaltracker.com/projects/1055240/stories/177070414) Display only selected does not display selected when turned on before points are selected
+* [177144754](http://www.pivotaltracker.com/projects/1055240/stories/177144754) Display only selected does not rescale axis when selected cases are not in the same scale
+* [177152832](http://www.pivotaltracker.com/projects/1055240/stories/177152832) Connecting lines does not always work for second attribute on y-axis
+* [177187585](http://www.pivotaltracker.com/projects/1055240/stories/177187585) Formula evaluation error
+* [177247970](http://www.pivotaltracker.com/projects/1055240/stories/177247970) When switching back from bars to points the vertical axis scale doesn't return to original setting.
+* [177320934](http://www.pivotaltracker.com/projects/1055240/stories/177320934) Graph does not update when data is added to table
+* [177345691](http://www.pivotaltracker.com/projects/1055240/stories/177345691) Plugins can make dataContexts that have identical names. Bad idea.
+
 # Build 0572
 
 CODAP Build 0572 was completed on Tuesday, March 2, 2021, and released that day.
@@ -31,7 +238,7 @@ The release includes the following additions or changes to the codeline since
 Build 0568.
 
 features...
-* [165551514](http://www.pivotaltracker.com/projects/1055240/stories/165551514) **[CODAP Sampler]** Sampler should have an \"about\" tab
+* [165551514](http://www.pivotaltracker.com/projects/1055240/stories/165551514) Sampler should have an \"about\" tab
 
 bugs...
 * [140189885](http://www.pivotaltracker.com/projects/1055240/stories/140189885) Must be able to change collection names in data set generated by sampler
@@ -71,8 +278,8 @@ Build 0565.
 
 features...
 * [142165593](http://www.pivotaltracker.com/projects/1055240/stories/142165593) In Sampler when you switch from spinner to mixer, the mixer acquires the spinner sectors as balls
-* [174775393](http://www.pivotaltracker.com/projects/1055240/stories/174775393) **[CODAP]** Case table row heights can be changed dynamically
-* [174776114](http://www.pivotaltracker.com/projects/1055240/stories/174776114) **[CODAP]** Bar charts may have computed bar lengths
+* [174775393](http://www.pivotaltracker.com/projects/1055240/stories/174775393) Case table row heights can be changed dynamically
+* [174776114](http://www.pivotaltracker.com/projects/1055240/stories/174776114) Bar charts may have computed bar lengths
 * [175334838](http://www.pivotaltracker.com/projects/1055240/stories/175334838) Improve design of Story Builder plugin
 * [175573900](http://www.pivotaltracker.com/projects/1055240/stories/175573900) Add apiKey to Google Drive provider CFM options
 * [175578866](http://www.pivotaltracker.com/projects/1055240/stories/175578866) Weather plugin: disable submit when date outside weather stations reporting range
