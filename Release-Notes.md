@@ -1,3 +1,29 @@
+# Build 0585
+
+CODAP Build 0584 was completed on Monday, June 28, 2021, and released on July 1.
+It can be found here:
+http://codap.concord.org/releases/build_0585.
+The release includes the following additions or changes to the codeline since
+Build 0584.
+
+features...
+* [178510332](http://www.pivotaltracker.com/projects/1055240/stories/178510332) Units in linear equation are colored gray
+
+bugs...
+* [178132550](http://www.pivotaltracker.com/projects/1055240/stories/178132550) Plugin API doesn't return values for some formula-based items.
+* [178286172](http://www.pivotaltracker.com/projects/1055240/stories/178286172) Plugin API: delete collection causes type error
+* [178310286](http://www.pivotaltracker.com/projects/1055240/stories/178310286) Edit row does not have tool tip
+* [178453584](http://www.pivotaltracker.com/projects/1055240/stories/178453584) Reverting side-by side layout to a single graph causes bars to not stack correctly
+* [178453915](http://www.pivotaltracker.com/projects/1055240/stories/178453915) Plotted value is not removed when attribute is removed
+* [178454394](http://www.pivotaltracker.com/projects/1055240/stories/178454394) In Firefox, when you drag the yellow datatip it occupies the whole graph instead of preserving it's size
+* [178455183](http://www.pivotaltracker.com/projects/1055240/stories/178455183) Percent and Counts state does not match with what is displayed
+* [178457556](http://www.pivotaltracker.com/projects/1055240/stories/178457556) Table errors are no longer as descriptive
+* [178457770](http://www.pivotaltracker.com/projects/1055240/stories/178457770) Cannot create Text Component with plaintext value through plugin API
+* [178546648](http://www.pivotaltracker.com/projects/1055240/stories/178546648) Undo of **Fuse Dots into Bars** does nothing
+* [178546725](http://www.pivotaltracker.com/projects/1055240/stories/178546725) Categorical attribute with numeric values doesn't work properly for side-by-side split
+* [178564191](http://www.pivotaltracker.com/projects/1055240/stories/178564191) Typos in formula documentation
+* [178575087](http://www.pivotaltracker.com/projects/1055240/stories/178575087) The most recent dataset created through the plugin API prevents reorg
+
 # Build 0584
 
 CODAP Build 0584 was completed on Monday, June 14, 2021, and released on June 16.
