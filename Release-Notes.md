@@ -1,6 +1,20 @@
+# Build 0586
+
+CODAP Build 0586 was completed on Tuesday, July 6, 2021, and released on July 8.
+It can be found here:
+http://codap.concord.org/releases/build_0586.
+The release includes the following additions or changes to the codeline since
+Build 0585.
+
+bugs...
+* [157757278](http://www.pivotaltracker.com/projects/1055240/stories/157757278) Legend colors are the same when set asides are restored.
+* [177752170](http://www.pivotaltracker.com/projects/1055240/stories/177752170) Case table headers loses hyphenated state when restored from case card
+* [177856638](http://www.pivotaltracker.com/projects/1055240/stories/177856638) Graphs with side by side layout does not rescale the axis for each section
+* [178743723](http://www.pivotaltracker.com/projects/1055240/stories/178743723) Drawing a univariant plot and then fusing the dots crashes CODAP
+
 # Build 0585
 
-CODAP Build 0584 was completed on Monday, June 28, 2021, and released on July 1.
+CODAP Build 0585 was completed on Monday, June 28, 2021, and released on July 1.
 It can be found here:
 http://codap.concord.org/releases/build_0585.
 The release includes the following additions or changes to the codeline since
