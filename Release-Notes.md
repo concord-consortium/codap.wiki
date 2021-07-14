@@ -1,3 +1,18 @@
+# Build 0587
+
+CODAP Build 0587 was completed on Monday, July 12, 2021, and released on July 14.
+It can be found here:
+http://codap.concord.org/releases/build_0587.
+The release includes the following additions or changes to the codeline since
+Build 0586.
+
+bugs...
+* [177860348](http://www.pivotaltracker.com/projects/1055240/stories/177860348) Can't add a numerical attibute to right side y-axis after adding a categorical attribute
+* [178513967](http://www.pivotaltracker.com/projects/1055240/stories/178513967) Binned dot plot with dates not showing date labels
+* [178658632](http://www.pivotaltracker.com/projects/1055240/stories/178658632) Problems changing types of numbers in the \"year\" range
+* [178715216](http://www.pivotaltracker.com/projects/1055240/stories/178715216) 2nd y-axis points not appearing in side-by-side plots (order dependent)
+
+
 # Build 0586
 
 CODAP Build 0586 was completed on Tuesday, July 6, 2021, and released on July 8.
