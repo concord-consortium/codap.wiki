@@ -1,3 +1,34 @@
+# Build 0588
+
+CODAP Build 0588 was completed on Monday, July 26, 2021, and released on July 29.
+It can be found here:
+http://codap.concord.org/releases/build_0588.
+The release includes the following additions or changes to the codeline since
+Build 0587.
+
+features...
+* [178345539](http://www.pivotaltracker.com/projects/1055240/stories/178345539) Additional keys simplify access to PUMAs database
+* [178561823](http://www.pivotaltracker.com/projects/1055240/stories/178561823) Mean and median show their values (w/o hover)
+* [178830876](http://www.pivotaltracker.com/projects/1055240/stories/178830876) If the precision of numeric attribute is zero, axis scales with that attribute show only integers.
+* [178847453](http://www.pivotaltracker.com/projects/1055240/stories/178847453) The user can insert multiple cases even in an empty table
+* [178993622](http://www.pivotaltracker.com/projects/1055240/stories/178993622) Type testing functions added to CODAP's function set
+
+bugs...
+* [108483490](http://www.pivotaltracker.com/projects/1055240/stories/108483490) Right y-axis data points do not match the axis label color
+* [175773021](http://www.pivotaltracker.com/projects/1055240/stories/175773021) Attribute formula gives incorrect results after attribute move
+* [178434382](http://www.pivotaltracker.com/projects/1055240/stories/178434382) Up and Down Keyboard arrows select the next or previous rows
+* [178743890](http://www.pivotaltracker.com/projects/1055240/stories/178743890) Redo after undoing Fuse Dots into Bars crashes CODAP
+* [178805053](http://www.pivotaltracker.com/projects/1055240/stories/178805053) Create component from plugin should be undoable.
+* [178835266](http://www.pivotaltracker.com/projects/1055240/stories/178835266) Dragging axis scale in middle doesn't work properly
+* [178837957](http://www.pivotaltracker.com/projects/1055240/stories/178837957) Point disappears after drag
+* [178846180](http://www.pivotaltracker.com/projects/1055240/stories/178846180) Hidden components trigger rescaling of visible components when inbound=true.
+* [178847561](http://www.pivotaltracker.com/projects/1055240/stories/178847561) When the legend is a date, the points are not colored
+* [178914022](http://www.pivotaltracker.com/projects/1055240/stories/178914022) Changing legend attribute from numeric to categorical should allow production of LSRLs
+* [178921078](http://www.pivotaltracker.com/projects/1055240/stories/178921078) Weather plugin: Changing Units doesn't stick
+* [178921082](http://www.pivotaltracker.com/projects/1055240/stories/178921082) Weather plugin: double data for Boulder Municipal Airport
+* [178964186](http://www.pivotaltracker.com/projects/1055240/stories/178964186) Plugin API FormulaEngine resource: revert to use Formula.evaluate()
+
+
 # Build 0587
 
 CODAP Build 0587 was completed on Monday, July 12, 2021, and released on July 14.
