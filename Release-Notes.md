@@ -1,6 +1,25 @@
+# Build 0590
+
+CODAP Build 0590 was completed on Monday, August 9, 2021, and released on August 11th.
+It can be found here:
+http://codap.concord.org/releases/build_0590.
+The release includes the following additions or changes to the codeline since
+Build 0589.
+
+features...
+* [179027655](http://www.pivotaltracker.com/projects/1055240/stories/179027655) Ability to update dataset metadata
+* [179096729](http://www.pivotaltracker.com/projects/1055240/stories/179096729) Include Transformer Plugin as a Standard Plugin
+
+bugs...
+* [178948747](http://www.pivotaltracker.com/projects/1055240/stories/178948747) Story Builder with Calculator component in one or more moments causes CODAP to crash
+* [178948877](http://www.pivotaltracker.com/projects/1055240/stories/178948877) Story Builder with Graph Component with cases set aside causes the case table to not display properly
+* [178978592](http://www.pivotaltracker.com/projects/1055240/stories/178978592) 2nd y-axis attribute doesn't get removed when graph changes from num v num to num v cat
+* [178978824](http://www.pivotaltracker.com/projects/1055240/stories/178978824) 2nd y-axis attribute only added to first side by side layout graph
+* [179149119](http://www.pivotaltracker.com/projects/1055240/stories/179149119) Save this transformer in the transformer plugin doesn't work
+
 # Build 0589
 
-CODAP Build 0589 was completed on Tuesday, August, 2021, and released on August 5th.
+CODAP Build 0589 was completed on Tuesday, August 3, 2021, and released on August 5th.
 It can be found here:
 http://codap.concord.org/releases/build_0589.
 The release includes the following additions or changes to the codeline since
