@@ -1,3 +1,19 @@
+# Build 0589
+
+CODAP Build 0589 was completed on Tuesday, August, 2021, and released on August 5th.
+It can be found here:
+http://codap.concord.org/releases/build_0589.
+The release includes the following additions or changes to the codeline since
+Build 0588.
+
+features...
+* [#179167002] (http://www.pivotaltracker.com/projects/1055240/stories/179167002) Include Story Builder Plugin as a standard plugin.
+
+bugs...
+* [179016457](http://www.pivotaltracker.com/projects/1055240/stories/179016457) Delete of last attribute in a collection fails to cause a notification.
+* [179033599](http://www.pivotaltracker.com/projects/1055240/stories/179033599) Plugin API: Delete last attribute in a collection does not delete collection.
+
+
 # Build 0588
 
 CODAP Build 0588 was completed on Monday, July 26, 2021, and released on July 29.
