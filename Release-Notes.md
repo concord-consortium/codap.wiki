@@ -1,6 +1,7 @@
 # Build 0590
 
-CODAP Build 0590 was completed on Monday, August 9, 2021, and released on August 11th.
+CODAP Build 0590 was completed on Monday, August 9, 2021, 
+and released on August 11th.
 It can be found here:
 http://codap.concord.org/releases/build_0590.
 The release includes the following additions or changes to the codeline since
