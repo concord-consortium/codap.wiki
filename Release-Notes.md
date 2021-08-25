@@ -1,3 +1,25 @@
+# Build 0592
+
+CODAP Build 0592 was completed on Monday, August 2, 2021,
+and released on August 25th.
+It can be found here:
+http://codap.concord.org/releases/build_0592.
+The release includes the following additions or changes to the codeline since
+Build 0590.
+
+features...
+* [178884543](http://www.pivotaltracker.com/projects/1055240/stories/178884543) Export Case Data includes attribute description information and dataset metadata, import uses metadata, if found.
+
+bugs...
+* [176015681](http://www.pivotaltracker.com/projects/1055240/stories/176015681) Switching monthly/daily/hourly should not change date range selection
+* [179088703](http://www.pivotaltracker.com/projects/1055240/stories/179088703) Undo for legend in a graph doesn't undo all the way
+* [179088922](http://www.pivotaltracker.com/projects/1055240/stories/179088922) Adding a legend to the map component and then removing it erases states from the map
+* [179088978](http://www.pivotaltracker.com/projects/1055240/stories/179088978) Undo for legend in a map doesn't undo except for the last action
+* [179125502](http://www.pivotaltracker.com/projects/1055240/stories/179125502) Developer warnings appear when moving from moment to moment in Story Builder
+* [179125543](http://www.pivotaltracker.com/projects/1055240/stories/179125543) Standard deviation shown on graph is incorrect
+* [179148754](http://www.pivotaltracker.com/projects/1055240/stories/179148754) Input row does not always accept single click to start typing
+* [179199566](http://www.pivotaltracker.com/projects/1055240/stories/179199566) Saved transformer does not apply on new datasets
+
 # Build 0590
 
 CODAP Build 0590 was completed on Monday, August 9, 2021, 
