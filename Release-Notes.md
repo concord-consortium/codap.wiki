@@ -1,6 +1,6 @@
 # Build 0592
 
-CODAP Build 0592 was completed on Monday, August 2, 2021,
+CODAP Build 0592 was completed on Monday, August 23, 2021,
 and released on August 25th.
 It can be found here:
 http://codap.concord.org/releases/build_0592.
