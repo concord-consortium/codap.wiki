@@ -1,3 +1,26 @@
+# Build 0593
+
+CODAP Build 0593 was completed on Monday, September 6, 2021,
+and released on September 8th.
+It can be found here:
+http://codap.concord.org/releases/build_0593.
+The release includes the following additions or changes to the codeline since
+Build 0592.
+
+features...
+* [179154473](http://www.pivotaltracker.com/projects/1055240/stories/179154473) Labels for dot plot measures are off by default with option to turn on in ruler menu
+* [179167206](http://www.pivotaltracker.com/projects/1055240/stories/179167206) Google Sheets plugin should behave like other importers
+* [179323744](http://www.pivotaltracker.com/projects/1055240/stories/179323744) Update DrawToolPlugin for new DrawTool.
+
+bugs...
+* [175644609](http://www.pivotaltracker.com/projects/1055240/stories/175644609) Qualitative second y-axis should not show numbers
+* [175772169](http://www.pivotaltracker.com/projects/1055240/stories/175772169) Dates don't work for graph legend
+* [179166920](http://www.pivotaltracker.com/projects/1055240/stories/179166920) When undoing "add attribute" to map legend a spurious undo "panning" appears in undo stream
+* [179309596](http://www.pivotaltracker.com/projects/1055240/stories/179309596) Inspector menu still showing when document is opened by dragging
+
+In addition, an update to the CFM Library has been incorporated.
+It supports a new provider that employes CC's Interactive API.
+
 # Build 0592
 
 CODAP Build 0592 was completed on Monday, August 23, 2021,
