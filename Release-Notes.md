@@ -1,3 +1,22 @@
+# Build 0594
+
+CODAP Build 0594 was completed on Monday, September 13, 2021,
+and released on September 15th.
+It can be found here:
+http://codap.concord.org/releases/build_0594.
+The release includes the following additions or changes to the codeline since
+Build 0593.
+
+bugs...
+* [166917708](http://www.pivotaltracker.com/projects/1055240/stories/166917708) Clicking a state in an area map doesn't always select the state
+* [171203046](http://www.pivotaltracker.com/projects/1055240/stories/171203046) If SageModeler variable name has parens things break when trying to make graphs.
+* [175772241](http://www.pivotaltracker.com/projects/1055240/stories/175772241) Four Seals Day attribute doesn't work as a legend
+* [176950302](http://www.pivotaltracker.com/projects/1055240/stories/176950302) Strange things on trying to import csv with attribute names in parens
+* [177935787](http://www.pivotaltracker.com/projects/1055240/stories/177935787) 2nd left vertical axis connecting lines doesn't change color when legend is changed 
+* [179334218](http://www.pivotaltracker.com/projects/1055240/stories/179334218) Documentation missing for \"set aside\" feature
+* [179375661](http://www.pivotaltracker.com/projects/1055240/stories/179375661) Restoring set aside cases doesn't restore computed values if formula deleted before restore
+* [179530101](http://www.pivotaltracker.com/projects/1055240/stories/179530101) Unable to get rid of attribute units
+
 # Build 0593
 
 CODAP Build 0593 was completed on Monday, September 6, 2021,
