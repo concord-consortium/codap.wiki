@@ -540,7 +540,7 @@ Used to pass information relevant to the embedding of the interactive's iFrame i
 The 'create' action is not supported, because, the frame will have already been created
 for the Data Interactive to exist.
 
-**Supported Operations**: update, get, notify
+**Supported Actions**: update, get, notify
 
 **Resource Selector Patterns**:
 
@@ -725,7 +725,7 @@ the data it reads in. In the case of a CSV or tab-delimited text file, CODAP
 assumes that file is structured as a flat, non-hierarchical, data set and that
 the first line contains the names of the attributes.
 
-**Supported Operations**: create, update, get, delete
+**Supported Actions**: create, update, get, delete
 
 **Resource Selector Patterns**:
 
@@ -996,7 +996,7 @@ have exactly one parent case in the parent collection. If it has a child
 collection, then each member case will have some number of child cases in the
 child collection.
 
-**Supported Operations**: create, update, get, delete
+**Supported Actions**: create, update, get, delete
 
 **Resource Selector Patterns**:
   * _'collection'_ (create)<sup>1</sup>
@@ -1209,7 +1209,7 @@ Receive:
 Attributes are typed properties of cases.
 They may be numeric or categorical (numbers or strings).
 
-**Supported Operations**: create, update, get, delete
+**Supported Actions**: create, update, get, delete
 
 **Resource Selector Patterns**:
   * _'collection[name].attribute'_ (create)<sup>1</sup>
@@ -1439,7 +1439,7 @@ may be
 an individual member of a larger aggregate.
 
 
-**Supported Operations**: create, update, get, delete
+**Supported Actions**: create, update, get, delete
 
 **Resource Selector Patterns**:
 
@@ -1804,7 +1804,7 @@ refers to them (resource clause: 'caseID'), or they can be accessed by search
 (resource clause: 'itemSearch').
 
 
-**Supported Operations**: create, update, delete, get
+**Supported Actions**: create, update, delete, get
 
 **Resource Selection Patterns**:
   * _'dataContext[name].item'_ (create, update)
@@ -2200,7 +2200,7 @@ Receive:
 
 This API is for managing selection of cases in CODAP.
 
-**Supported Operations**: create, update, get
+**Supported Actions**: create, update, get
 
 **Resource Selection Patterns**:
   * _'dataContext[name].selectionList'_ (create, update, get)
@@ -2317,7 +2317,7 @@ specify an explicit location.
 If the former, the layout manager will place the
 component so to avoid overlap with existing components.
 
-**Supported Operations**: create, update, delete, get, notify
+**Supported Actions**: create, update, delete, get, notify
 
 **Resource Selection Patterns**:
   * _'component'_ (create)
@@ -2732,7 +2732,7 @@ Receive:
 
 Global values, in CODAP are named values that can be manipulated with a slider.
 
-**Supported Operations**: create, update, get
+**Supported Actions**: create, update, get
 
 **Resource Selector Patterns**:
 
@@ -2858,7 +2858,7 @@ Receive:
 The Formula Engine can be used to evaluate and get information about CODAP
 formulas from your plugin.
 
-**Supported Operations**: get, notify
+**Supported Actions**: get, notify
 
 **Resource Selector Patterns**:
 
@@ -2977,7 +2977,7 @@ CODAP that the plugin's state has changed in a material way, and CODAP should
 consider this state to be "dirty". If autosave is enabled for CODAP this will
 trigger document save activity.
 
-**Supported Operations**: notify
+**Supported Actions**: notify
 
 **Resource Selector Patterns**:
   * _'logMessage'_ (notify)
@@ -3041,7 +3041,7 @@ If there is an undoable action on the undo stack, codap replies will report
 "canUndo" as true. Likewise, if the is a redoable action on the redo stack it
 will report "canRedo" as true.
 
-**Supported Operations**: notify
+**Supported Actions**: notify
 
 **Resource Selector Patterns**:
   * _'undoChangeNotice'_ (notify)
@@ -3111,7 +3111,7 @@ the parameters in the register call the DI will receive a "notify" action
 on the "logMessageNotice" resource with the log message plus information
 about how the log message was matched.
 
-**Supported Operations**: `register`, `unregister`
+**Supported Actions**: `register`, `unregister`
 
 `register` - this takes at least one of the following parameters which are used to match incoming log messages
 
@@ -3205,7 +3205,7 @@ Interactive. It is requested by CODAP when CODAP wishes to save the state of the
 entire CODAP application. It can be retrieved by the data interactive as a
 part of the interactiveState object.
 
-**Supported Operations**: get
+**Supported Actions**: get
 
 **Resource Selector Patterns**:
 
@@ -3263,7 +3263,7 @@ CODAP will send an indication of the status of the undo stack. It will set the
 they are plugin related undo actions or not. Likewise, it will set the 'canRedo',
 property iff there are redoable actions on the stack.
 
-**Supported Operations**: notify
+**Supported Actions**: notify
 
 **Resource Selector Patterns**:
 
@@ -3281,7 +3281,7 @@ property iff there are redoable actions on the stack.
 
 #### Example: undoChangeNotice notify
 
-Send:
+CODAP Sends:
 ```json
 {
   "action": "notify",
@@ -3294,7 +3294,7 @@ Send:
 }
 ```
 
-Receive:
+Response:
 ```json
 {
   "success": true
@@ -3307,7 +3307,7 @@ This request notifies the interactive of document level activity. Examples of
 such activity include the creation or destruction of globals, or
 data contexts.
 
-**Supported Operations**: notify
+**Supported Actions**: notify
 
 **Resource Selector Patterns**:
 
@@ -3334,7 +3334,7 @@ The following operations are possible:
 
 Notes:
 
-Send:
+CODAP Sends:
 ```json
 {
   "action": "notify",
@@ -3345,7 +3345,7 @@ Send:
 }
 ```
 
-Receive:
+Response:
 
 ```json
 {
@@ -3355,7 +3355,7 @@ Receive:
 
 #### Example: dataContextDeleted notice
 
-Send:
+CODAP Sends:
 
 ```json
 {
@@ -3367,7 +3367,7 @@ Send:
   }
 }
 ```
-Receive:
+Response:
 ```json
 {
   "success": true
@@ -3378,7 +3378,7 @@ Receive:
 
 Notes:
 
-Send:
+CODAP Sends:
 ```json
 {
   "action": "notify",
@@ -3389,7 +3389,7 @@ Send:
 }
 ```
 
-Receive:
+Response:
 ```json
 {
   "success": true
@@ -3402,7 +3402,7 @@ This message notifies the interactive of component changes. Examples of such
 activity include component create, delete, move, or resize or significant events
 specific to specific component types.
 
-**Supported Operations**: notify
+**Supported Actions**: notify
 
 **Resource Selector Patterns**:
 
@@ -3430,7 +3430,7 @@ notification, although events that are an indirect consequence may result in
 a notice.
 Notifications may or may not provide some information about the event.
 
-**Supported Operations**: notify
+**Supported Actions**: notify
 
 **Resource Selector Patterns**:
 
@@ -3450,7 +3450,7 @@ Notifications may or may not provide some information about the event.
 
 Notes:
 
-Send:
+CODAP Sends:
 ```json
 {
   "action": "notify",
@@ -3463,7 +3463,7 @@ Send:
 }
 ```
 
-Receive:
+Response:
 ```json
 {
   "success": true
@@ -3480,7 +3480,7 @@ notification, although events that are an indirect consequence may result in
 a notice.
 Notifications may or may not provide some information about the event.
 
-**Supported Operations**: notify
+**Supported Actions**: notify
 
 **Resource Selector Patterns**:
 
@@ -3500,7 +3500,7 @@ Notifications may or may not provide some information about the event.
 
 Notes:
 
-Send:
+CODAP Sends:
 ```json
 {
   "action": "notify",
@@ -3513,7 +3513,7 @@ Send:
 }
 ```
 
-Receive:
+Response:
 ```json
 {
   "success": true
@@ -3530,7 +3530,7 @@ notification, although events that are an indirect consequence may result in
 a notice.
 Notifications may or may not provide some information about the event.
 
-**Supported Operations**: notify
+**Supported Actions**: notify
 
 **Resource Selector Patterns**:
 
@@ -3550,7 +3550,7 @@ Notifications may or may not provide some information about the event.
 
 Notes:
 
-Send:
+CODAP Sends:
 ```json
 {
   "action": "notify",
@@ -3564,7 +3564,7 @@ Send:
 }
 ```
 
-Receive:
+Response:
 ```json
 {
   "success": true
@@ -3585,7 +3585,7 @@ Events initiated directly by the data interactive are suppressed from this
 notification, although events that are an indirect consequence may result in
 a notice.
 
-**Supported Operations**: notify
+**Supported Actions**: notify
 
 **Resource Selector Patterns**:
 
@@ -3606,7 +3606,7 @@ a notice.
 Notes: The "extend" property indicates whether the given cases have been
 added to the selection (true) or represent a new selection (false).
 
-Send:
+CODAP Sends:
 ```json
 {
   "action": "notify",
@@ -3631,7 +3631,7 @@ Send:
 }
 ```
 
-Receive:
+Response:
 ```json
 {
   "success": true
@@ -3642,7 +3642,7 @@ Receive:
 
 This message notifies the interactive of change to a Global Value.
 
-**Supported Operations**: notify
+**Supported Actions**: notify
 
 **Resource Selector Patterns**:
 
@@ -3658,7 +3658,7 @@ This message notifies the interactive of change to a Global Value.
 
 #### Example: Global Value change notification
 
-Sent:
+CODAP Sends:
 ```json
 {
   "action": "notify",
@@ -3666,6 +3666,79 @@ Sent:
   "values": {
     "globalValue": 999
   }
+}
+```
+
+Response:
+```json
+{
+  "success": true
+}
+```
+
+### Drag and Drop Notifications
+
+Notifications from CODAP to plugin that the user has dragged an attribute
+over the plugin. Because of trust barriers and technology differences the 
+plugin cannot receive these events directly so they are transmitted through the
+API. The plugin can handle these notifications in a manner quite similar to the
+way they might handle the corresponding DOM events.
+
+**Supported Actions**: notify
+
+**Resource Selector Patterns**: 
+
+  * dragDrop[attribute]
+
+**Operations**:
+  * dragstart
+  * dragend
+  * dragenter
+  * dragexit
+  * drag
+  * drop
+
+#### Example: drop attribute
+
+This is, of course the culmination of the drag operation. It occurs when the user
+releases the mouse button and the pointer is over the plugin in question. Note 
+that the position values are pixel values in the plugin's coordinate space.
+
+CODAP Sends:
+```json
+{
+  "action": "notify",
+  "resource": "dragDrop[attribute]",
+  "valuse": {
+    "operation": "drop",
+    "text": "Order",
+    "attribute": {
+      "id": 25,
+      "name": "Order",
+      "title": "Order"
+    },
+    "collection": {
+      "id": 24,
+      "name": "Mammals",
+      "title": "Mammals"
+    },
+    "context": {
+      "id": 23,
+      "name": "Mammals",
+      "title": "Mammals"
+    },
+    "position": {
+      "x": 69,
+      "y": 445
+    }
+  }
+}
+```
+
+Response:
+```json
+{
+  "success": true
 }
 ```
 
