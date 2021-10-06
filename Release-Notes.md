@@ -1,3 +1,24 @@
+# Build 0597
+
+CODAP Build 0597 was completed on Wednesday, September 29, 2021,
+and released on September 30th.
+It can be found here:
+http://codap.concord.org/releases/build_0597.
+The release includes the following additions or changes to the codeline since
+Build 0594.
+
+features...
+* [179568668](http://www.pivotaltracker.com/projects/1055240/stories/179568668) Choosy should respond automatically to addition of new dataset
+
+bugs...
+* [173859426](http://www.pivotaltracker.com/projects/1055240/stories/173859426) Graph background image disappears if locked to axes unless both axes are categorical
+* [175730778](http://www.pivotaltracker.com/projects/1055240/stories/175730778) Bar chart percentage scale shows all bars as 100%
+* [177118798](http://www.pivotaltracker.com/projects/1055240/stories/177118798) CFM typo
+* [179516096](http://www.pivotaltracker.com/projects/1055240/stories/179516096) Draw tool canvas doesn't expand when component height and width are changed.
+* [179548532](http://www.pivotaltracker.com/projects/1055240/stories/179548532) Choosy brings up unnecessary dialog box
+* [179568512](http://www.pivotaltracker.com/projects/1055240/stories/179568512) Choosy can't handle dragged in datasets
+* [179610900](http://www.pivotaltracker.com/projects/1055240/stories/179610900) CFM First save broken for Gdrive provider 
+
 # Build 0594
 
 CODAP Build 0594 was completed on Monday, September 13, 2021,
