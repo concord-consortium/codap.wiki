@@ -145,6 +145,8 @@
     - [Global Value change notification](#global-value-change-notification)
       - [The Global Value object](#the-global-value-object)
       - [Example: Global Value change notification](#example-global-value-change-notification)
+    - [Drag and Drop Notifications](#drag-and-drop-notifications)
+      - [Example: drop attribute](#example-drop-attribute)
   - [Simple Plugin Example](#simple-plugin-example)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
