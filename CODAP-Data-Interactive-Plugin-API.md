@@ -3696,7 +3696,7 @@ way they might handle the corresponding DOM events.
   * dragstart
   * dragend
   * dragenter
-  * dragexit
+  * dragleave
   * drag
   * drop
 
@@ -3711,7 +3711,7 @@ CODAP Sends:
 {
   "action": "notify",
   "resource": "dragDrop[attribute]",
-  "valuse": {
+  "values": {
     "operation": "drop",
     "text": "Order",
     "attribute": {
