@@ -1,3 +1,22 @@
+# Build 0598
+
+CODAP Build 0598 was completed on Wednesday, October 6, 2021,
+and released on October 7th.
+It can be found here:
+http://codap.concord.org/releases/build_0598.
+The release includes the following additions or changes to the codeline since
+Build 0597.
+
+features...
+* [178591845](http://www.pivotaltracker.com/projects/1055240/stories/178591845) User can drag from CODAP into plugin
+* [179136312](http://www.pivotaltracker.com/projects/1055240/stories/179136312) Story Builder text edit needs improvement
+
+bugs...
+* [177051413](http://www.pivotaltracker.com/projects/1055240/stories/177051413) Undo/redo issues with Image Component
+* [178848711](http://www.pivotaltracker.com/projects/1055240/stories/178848711) In Story Builder, graph doesn't restore properly in moment that has a deleted attribute.
+* [179645845](http://www.pivotaltracker.com/projects/1055240/stories/179645845) CODAP Data Interactives site still includes Flash-based Plugins
+* [179744967](http://www.pivotaltracker.com/projects/1055240/stories/179744967) Japanese map example file fails to load
+
 # Build 0597
 
 CODAP Build 0597 was completed on Wednesday, September 29, 2021,
