@@ -1,3 +1,47 @@
+# Build 0606
+
+CODAP Build 0606 was completed on Monday, November 29, 2021,
+and released on November 30th.
+It can be found here:
+http://codap.concord.org/releases/build_0606.
+The release includes the following additions or changes to the codeline since
+Build 0600.
+
+features...
+* [179756863](http://www.pivotaltracker.com/projects/1055240/stories/179756863) story builder plugin needs an icon
+* [179810507](http://www.pivotaltracker.com/projects/1055240/stories/179810507) User can Delete Formula Keeping Values from attribute menu in case card
+* [179922961](http://www.pivotaltracker.com/projects/1055240/stories/179922961) Weather plugin should display local times
+
+bugs...
+* [170850616](http://www.pivotaltracker.com/projects/1055240/stories/170850616) Drag and drop of local file into open dialog just replaces SageModeler with text of JSON file.
+* [179516238](http://www.pivotaltracker.com/projects/1055240/stories/179516238) Dragging data from graph can delete data from table.
+* [179531507](http://www.pivotaltracker.com/projects/1055240/stories/179531507) Formula doesn't update on certain re-org
+* [179599434](http://www.pivotaltracker.com/projects/1055240/stories/179599434) Tooltips on graph connecting lines cause error
+* [179893239](http://www.pivotaltracker.com/projects/1055240/stories/179893239) Story Builder should register selection as a change
+* [179981050](http://www.pivotaltracker.com/projects/1055240/stories/179981050) Google Drive Connections time out without a good way to re-authenticate
+* [180001189](http://www.pivotaltracker.com/projects/1055240/stories/180001189) Choosy shouldn't be inserting \"undefined\" as part of an attribute description when the attribute's group is changed.
+* [180002050](http://www.pivotaltracker.com/projects/1055240/stories/180002050) Crash in CODAP using Story Builder
+* [180004289](http://www.pivotaltracker.com/projects/1055240/stories/180004289) A hidden attribute should not show as the caption attribute in a data tip
+* [180049808](http://www.pivotaltracker.com/projects/1055240/stories/180049808) Document does not grow to fully encompass components that have been dragged below the bottom of the browser window.
+* [180133122](http://www.pivotaltracker.com/projects/1055240/stories/180133122) Zigzags come back
+* [180239299](http://www.pivotaltracker.com/projects/1055240/stories/180239299) Dates when hovering over points in graphs are displaying in 24-hour time even when the case table is displaying them in AM/PM format.
+* [180252205](http://www.pivotaltracker.com/projects/1055240/stories/180252205) Certain numeric attributes aren't being treated as numeric
+* [180271914](http://www.pivotaltracker.com/projects/1055240/stories/180271914) Dataset import dates off by a factor of 1000.
+* [180337078](http://www.pivotaltracker.com/projects/1055240/stories/180337078) Some standard plugins fail to open
+
+# Build 0600
+
+CODAP Build 0600 was completed on Tuesday, November 2, 2021,
+and released the same day.
+It can be found here:
+http://codap.concord.org/releases/build_0560.
+The release includes the following additions or changes to the codeline since
+Build 0598.
+
+bugs...
+* [179890874](http://www.pivotaltracker.com/projects/1055240/stories/179890874) Dragging attribute when plugin present causes error in log
+* [179893974](http://www.pivotaltracker.com/projects/1055240/stories/179893974) Resize case table column is not undoable
+
 # Build 0598
 
 CODAP Build 0598 was completed on Wednesday, October 6, 2021,
