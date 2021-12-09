@@ -1,3 +1,28 @@
+# Build 0607
+
+CODAP Build 0607 was completed on Monday, December 6, 2021,
+and released on December 8th.
+It can be found here:
+http://codap.concord.org/releases/build_0607.
+The release includes the following additions or changes to the codeline since
+Build 0606.
+
+features...
+* [178488038](http://www.pivotaltracker.com/projects/1055240/stories/178488038) When an attribute is renamed, formulas that mention that attribute update to refer to it by the new name
+* [178591749](http://www.pivotaltracker.com/projects/1055240/stories/178591749) Attribute can have type \"checkbox\" and it should display as such in the case table
+* [179645724](http://www.pivotaltracker.com/projects/1055240/stories/179645724) CODAP Data Interactives Site should be reorganized
+* [179690812](http://www.pivotaltracker.com/projects/1055240/stories/179690812) Table menu includes a \"new table from clipboard\" option
+* [180077964](http://www.pivotaltracker.com/projects/1055240/stories/180077964) Checkbox types should display as checkboxes in case card.
+
+bugs...
+* [179893545](http://www.pivotaltracker.com/projects/1055240/stories/179893545) Story Builder is not dealing with deleted datasets.
+* [180282269](http://www.pivotaltracker.com/projects/1055240/stories/180282269) Deleting dataContext is not notifying plugins
+* [180446273](http://www.pivotaltracker.com/projects/1055240/stories/180446273) Measure labels (mean, median, …) are displayed outside the visible area for certain axis scales.
+* [180485206](http://www.pivotaltracker.com/projects/1055240/stories/180485206) Wrong data tip for points on time series graph
+* [180522961](http://www.pivotaltracker.com/projects/1055240/stories/180522961) NOAA Weather portal is not reporting units for pressure
+* [180523086](http://www.pivotaltracker.com/projects/1055240/stories/180523086) CODAP becomes unresponsive showing LSRLs
+* [180524787](http://www.pivotaltracker.com/projects/1055240/stories/180524787) LSRLs reappear  when hidden cases are shown
+
 # Build 0606
 
 CODAP Build 0606 was completed on Monday, November 29, 2021,
