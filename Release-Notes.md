@@ -1,11 +1,64 @@
+# Build 0613
+
+CODAP Build 0613 was completed on Tuesday, January 18, 2022, and released
+January 19. It can be found here:
+http://codap.concord.org/releases/build_0613. The release includes the following
+additions or changes to the codeline since Build 0611.
+
+bugs...
+
+* [143346195](http://www.pivotaltracker.com/projects/1055240/stories/143346195)
+  CODAP should display large numbers with commas
+* [180892247](http://www.pivotaltracker.com/projects/1055240/stories/180892247)
+  CFM: Alphabetic characters where bullets should be in file dialogs
+* [180954499](http://www.pivotaltracker.com/projects/1055240/stories/180954499)
+  Geojson thumbnails in the case table are sometimes empty although the shape is
+  valid.
+
+# Build 0611
+
+CODAP Build 0611 was completed on Tuesday, January 11, 2022, and released that
+day. It can be found here:
+http://codap.concord.org/releases/build_0611. The release includes the following
+additions or changes to the codeline since Build 0607.
+
+features...
+
+* [179908204](http://www.pivotaltracker.com/projects/1055240/stories/179908204)
+  Plugin Site index should have search capability
+* [180464076](http://www.pivotaltracker.com/projects/1055240/stories/180464076)
+  Help menu includes link to a privacy policy
+* [180860377](http://www.pivotaltracker.com/projects/1055240/stories/180860377)
+  Include Brazilian Portuguese translation
+
+bugs...
+
+* [177345539](http://www.pivotaltracker.com/projects/1055240/stories/177345539)
+  Safari won't open documents launched from Google Drive
+* [177585274](http://www.pivotaltracker.com/projects/1055240/stories/177585274)
+  case table headers sometimes duplicate part of attribute name on second line
+* [178981622](http://www.pivotaltracker.com/projects/1055240/stories/178981622)
+  Image jumps from one text component to another
+* [179597699](http://www.pivotaltracker.com/projects/1055240/stories/179597699)
+  CFM: Google Drive can get stuck 'connecting'
+* [180425474](http://www.pivotaltracker.com/projects/1055240/stories/180425474)
+  If user creates attribute name with parens included, embedding this in a
+  formula using the type-ahead feature doesn't insert the attribute name
+  properly.
+* [180578517](http://www.pivotaltracker.com/projects/1055240/stories/180578517)
+  When Edit Formula is chosen for an attribute in a case card the edit focus
+  should immediately be in the formula editor
+* [180642662](http://www.pivotaltracker.com/projects/1055240/stories/180642662)
+  Map legend shows no color & polygons are all the same color
+* [180859479](http://www.pivotaltracker.com/projects/1055240/stories/180859479)
+  \"Getting Started\" document: Drag data from plugin fails on Chrome 97
+
 # Build 0607
 
-CODAP Build 0607 was completed on Monday, December 6, 2021,
-and released on December 8th.
-It can be found here:
-http://codap.concord.org/releases/build_0607.
-The release includes the following additions or changes to the codeline since
-Build 0606.
+CODAP Build 0607 was completed on Monday, December 6, 2021, and released on
+December 8th. It can be found here:
+http://codap.concord.org/releases/build_0607. The release includes the following
+additions or changes to the codeline since Build 0606.
 
 features...
 * [178488038](http://www.pivotaltracker.com/projects/1055240/stories/178488038) When an attribute is renamed, formulas that mention that attribute update to refer to it by the new name
@@ -206,7 +259,6 @@ bugs...
 * [179016457](http://www.pivotaltracker.com/projects/1055240/stories/179016457) Delete of last attribute in a collection fails to cause a notification.
 * [179033599](http://www.pivotaltracker.com/projects/1055240/stories/179033599) Plugin API: Delete last attribute in a collection does not delete collection.
 
-
 # Build 0588
 
 CODAP Build 0588 was completed on Monday, July 26, 2021, and released on July 29.
@@ -237,7 +289,6 @@ bugs...
 * [178921082](http://www.pivotaltracker.com/projects/1055240/stories/178921082) Weather plugin: double data for Boulder Municipal Airport
 * [178964186](http://www.pivotaltracker.com/projects/1055240/stories/178964186) Plugin API FormulaEngine resource: revert to use Formula.evaluate()
 
-
 # Build 0587
 
 CODAP Build 0587 was completed on Monday, July 12, 2021, and released on July 14.
@@ -251,7 +302,6 @@ bugs...
 * [178513967](http://www.pivotaltracker.com/projects/1055240/stories/178513967) Binned dot plot with dates not showing date labels
 * [178658632](http://www.pivotaltracker.com/projects/1055240/stories/178658632) Problems changing types of numbers in the \"year\" range
 * [178715216](http://www.pivotaltracker.com/projects/1055240/stories/178715216) 2nd y-axis points not appearing in side-by-side plots (order dependent)
-
 
 # Build 0586
 
@@ -366,7 +416,6 @@ bugs...
 * [178130846](http://www.pivotaltracker.com/projects/1055240/stories/178130846) 2nd attribute on left y-axis doesn't respond to changes properly
 * [178223877](http://www.pivotaltracker.com/projects/1055240/stories/178223877) case table headers duplicated after minimization
 
-
 # Build 0580
 
 CODAP Build 0580 was completed on Tuesday, May 17 2021, and released on May 18th.
@@ -414,7 +463,6 @@ bugs...
 * [177863519](http://www.pivotaltracker.com/projects/1055240/stories/177863519) Point size slider doesn't work for case plot
 * [177879598](http://www.pivotaltracker.com/projects/1055240/stories/177879598) Connecting line points won't go to zero
 
-
 # Build 0577
 
 CODAP Build 0577 was completed on Tuesday, April 20 2021, and released on April 21.
@@ -439,7 +487,6 @@ bugs...
 * [177690647](http://www.pivotaltracker.com/projects/1055240/stories/177690647) Story Builder map bug - points lost from map in transition to new moment
 * [177751243](http://www.pivotaltracker.com/projects/1055240/stories/177751243) Ruler icon menu doesn't respond to first click after adding movable value
 * [177796901](http://www.pivotaltracker.com/projects/1055240/stories/177796901) Adding a movable value after showing percents in a split dot plot produces wrong result.
-
 
 # Build 0576
 
@@ -543,7 +590,6 @@ bugs...
 * [176905984](http://www.pivotaltracker.com/projects/1055240/stories/176905984) When the API for update/selectionList specifies an empty array of cases, all cases should deselect
 * [176950127](http://www.pivotaltracker.com/projects/1055240/stories/176950127) Undo from case plot to dot plot doesn't show points
 
-
 # Build 0568
 
 CODAP Build 0568 was completed on Monday, February 8, 2021, and released on
@@ -619,7 +665,6 @@ bugs...
 * [176692788](http://www.pivotaltracker.com/projects/1055240/stories/176692788) CODAP crashes when graphing numbers not in the rightmost collection
 * [176705810](http://www.pivotaltracker.com/projects/1055240/stories/176705810) Bar chart stays on graph when axis is switched from numerical to categorical
 * [176726261](http://www.pivotaltracker.com/projects/1055240/stories/176726261) \"cannotClose\" broken.
-
 
 # Build 0565
 
@@ -911,7 +956,6 @@ bugs...
 * [173900400](http://www.pivotaltracker.com/projects/1055240/stories/173900400) Set aside in categorical graphs causes all data points to disappear
 * [173904220](http://www.pivotaltracker.com/projects/1055240/stories/173904220) Importer should trim parenthetic clause when it has inferred type.
 
-
 # Build 0545
 CODAP Build 0545 was completed on Monday, July 13, 2020 and released on July 14.
 It can be found here:
@@ -974,7 +1018,6 @@ features...
 bugs...
 * [173498487](http://www.pivotaltracker.com/projects/1055240/stories/173498487) Drag and drop import is no longer putting source info in text component.
 
-
 # Build 0541
 CODAP Build 0541 was completed on Wednesday, June 10, 2020 and released June 12.
 It can be found here:
@@ -1000,7 +1043,6 @@ bugs...
 * [173205328](http://www.pivotaltracker.com/projects/1055240/stories/173205328) The document/update API doesn't allow setting the title of components
 * [173256592](http://www.pivotaltracker.com/projects/1055240/stories/173256592) Weather plugin: fix bug: can't add new observations if dataset deleted
 * [173279430](http://www.pivotaltracker.com/projects/1055240/stories/173279430) When using Story Builder sliders are not properly saved and restored in moments.
-
 
 # Build 0539
 
@@ -1051,7 +1093,6 @@ bugs...
 * [172993587](http://www.pivotaltracker.com/projects/1055240/stories/172993587) Show Measures for Selection not computing LSRLs correctly
 * [173018765](http://www.pivotaltracker.com/projects/1055240/stories/173018765) Y-axis label is too close to the left edge of the graph
 
-
 # Build 0537
 
 CODAP Build 0537 was completed on Wednesday, May 20, 2020 and released May 21.
@@ -1101,7 +1142,6 @@ bugs...
 * [172664075](http://www.pivotaltracker.com/projects/1055240/stories/172664075) Sorting messes up selection in graph
 * [172721821](http://www.pivotaltracker.com/projects/1055240/stories/172721821) Parachute model on github.io examples page does not record mass and size
 
-
 # Build 0534
 
 CODAP Build 0534 was completed on Wednesday, May 6, 2020 and released May 7.
@@ -1136,7 +1176,6 @@ Build 0531.
 bugs...
 * [172364120](http://www.pivotaltracker.com/projects/1055240/stories/172364120) Switching from categorical to numerical in graph.
 * [172366270](http://www.pivotaltracker.com/projects/1055240/stories/172366270) Weather-X plugin: Dates come up wrong in table.
-
 
 # Build 0531
 
@@ -1209,7 +1248,6 @@ bugs...
 * [172137127](http://www.pivotaltracker.com/projects/1055240/stories/172137127) Fix function browser on touch devices
 * [172158066](http://www.pivotaltracker.com/projects/1055240/stories/172158066) In case card view, have to enter data twice to get it to stick
 
-
 # Build 0524
 
 CODAP Build 0524 was completed on Monday, March 23, 2020 and released on March 24.
@@ -1240,7 +1278,7 @@ bugs...
 * [171902869](http://www.pivotaltracker.com/projects/1055240/stories/171902869) In 0522 dates get plotted numerically
 
 # Build 0523
->>>>>>> 802641f64adca54f3d358e3477935f58b120684b
+> >>>>>> 802641f64adca54f3d358e3477935f58b120684b
 
 CODAP Build 0523 was completed on Friday, March 20, 2020 and released that day.
 It can be found here:
@@ -1273,7 +1311,6 @@ bugs...
 * [171709682](http://www.pivotaltracker.com/projects/1055240/stories/171709682) Can't edit a data cell after attribute was moved to a new collection in case card mode
 * [171752173](http://www.pivotaltracker.com/projects/1055240/stories/171752173) Closing graph with histogram brings up crash alert
 * [171793101](http://www.pivotaltracker.com/projects/1055240/stories/171793101) Incorrect log message when switching from case table to case card
-
 
 # Build 0520
 
@@ -1358,7 +1395,6 @@ bugs...
 * [171293654](http://www.pivotaltracker.com/projects/1055240/stories/171293654) Selecting a point in binned plot causes bin width and alignment to revert to default.
 * [171293692](http://www.pivotaltracker.com/projects/1055240/stories/171293692) Selecting a case should not wipe out the undo history
 * [171368261](http://www.pivotaltracker.com/projects/1055240/stories/171368261) CODAP gets stuck when dragging bin boundary
-
 
 # Build 0513
 
@@ -1462,7 +1498,6 @@ bugs...
 * [169555593](http://www.pivotaltracker.com/projects/1055240/stories/169555593) IPUMS Terra-pop generated files do not load.
 * [169582166](http://www.pivotaltracker.com/projects/1055240/stories/169582166) "Index" doesn't fit in case table column header in some browsers.
 
-
 # Build 0504
 
 CODAP Build 0504 was completed on Tuesday, October 22, 2019 and released on October 24.
@@ -1501,7 +1536,6 @@ bugs...
 * [168850394](http://www.pivotaltracker.com/projects/1055240/stories/168850394) data urls should never have query parameters attached when loaded as plugins.
 * [168991208](http://www.pivotaltracker.com/projects/1055240/stories/168991208) New case table opens with empty space on right.
 * [169265364](http://www.pivotaltracker.com/projects/1055240/stories/169265364) Formula Engine: Zero number causes minus not to work
-
 
 # Build 0501
 
@@ -1568,8 +1602,6 @@ bugs...
 * [167212810](http://www.pivotaltracker.com/projects/1055240/stories/167212810) No data causes formula to not work and not report any error.
 * [167270145](http://www.pivotaltracker.com/projects/1055240/stories/167270145) Tables that are minimized and then closed cannot be expanded on restore.
 
-
-
 # Build 0496
 
 CODAP Build 0496 was completed on Wednesday, July 10, 2019 and released on June 12.
@@ -1591,7 +1623,6 @@ bugs...
 * [166915590](http://www.pivotaltracker.com/projects/1055240/stories/166915590) Case Table: Input row allows non-editable attributes to be edited
 * [166918802](http://www.pivotaltracker.com/projects/1055240/stories/166918802) Non-renameable attributes should not be renameable
 * [167185387](http://www.pivotaltracker.com/projects/1055240/stories/167185387) deletable and renameable attribute properties not archived
-
 
 # Build 0493
 
@@ -1759,7 +1790,6 @@ bugs...
 * [164613754](http://www.pivotaltracker.com/projects/1055240/stories/164613754) Line equations that have units with intercept of zero are displaying that zero intercept. They shouldn't.
 * [164912958](http://www.pivotaltracker.com/projects/1055240/stories/164912958) Build 478: Lab interactives can't send data to CODAP
 
-
 # Build 0473
 
 CODAP Build 0473 was completed on Monday, January 28, 2019 and released on 
@@ -1786,7 +1816,6 @@ bugs...
 * [163131894](http://www.pivotaltracker.com/projects/1055240/stories/163131894) Old shared documents are Unable to Load.
 * [163279993](http://www.pivotaltracker.com/projects/1055240/stories/163279993) For some documents a formula editor dialog box opens when the document opens. It shouldn't.
 * [163528759](http://www.pivotaltracker.com/projects/1055240/stories/163528759) Document open should not fail in absence of metadata field.
-
 
 # Build 0470
 
@@ -1828,7 +1857,6 @@ bugs...
 * [162611825](http://www.pivotaltracker.com/projects/1055240/stories/162611825) Numeric legend should display units when available
 * [162645017](http://www.pivotaltracker.com/projects/1055240/stories/162645017) Hidden cases in map are not saved and restored
 * [162684232](http://www.pivotaltracker.com/projects/1055240/stories/162684232) Horizontally oriented mean, median, SD, and box plots appearing in wrong order
-
 
 # Build 0466
 
@@ -1880,7 +1908,6 @@ Build 464: Documents with guideIndex fail in LARA
 * [161598470](http://www.pivotaltracker.com/projects/1055240/stories/161598470) 
 Connecting line can change color for continuous range of data
 
-
 # Build 0464
 
 CODAP Build 0464 was completed on Tuesday, October 23, 2018 and released on 
@@ -1899,7 +1926,6 @@ bugs...
 Major performance issue with only 27 cases.
 * [161430716](http://www.pivotaltracker.com/projects/1055240/stories/161430716) 
 Doc-store-staging: Sharing is not working.
-
 
 # Build 0462
 
@@ -1958,7 +1984,6 @@ bugs...
 
 chores...
 
-
 # Build 0460
 
 CODAP Build 0460 was completed on Thursday, September 11, 2018 and released on 
@@ -1978,7 +2003,6 @@ bugs...
 * [160362616](http://www.pivotaltracker.com/projects/1055240/stories/160362616) Inserting a case in the middle of a case table crashes
 * [160434164](http://www.pivotaltracker.com/projects/1055240/stories/160434164) map marquee and grid size controls not showing (due to git merge human error)
 
-
 # Build 0458
 
 CODAP Build 0458 was completed on Thursday, September 6, 2018 and released on 
@@ -1994,7 +2018,6 @@ bugs...
 * [159998853](http://www.pivotaltracker.com/projects/1055240/stories/159998853) Collapse/expand is broken in 0455
 * [160294942](http://www.pivotaltracker.com/projects/1055240/stories/160294942) Table shrinks when trying to edit it.
 * [160332705](http://www.pivotaltracker.com/projects/1055240/stories/160332705) React error bringing up CODAP - Build 457
-
 
 # Build 0455
 
@@ -2016,7 +2039,6 @@ bugs...
 * [158769723](http://www.pivotaltracker.com/projects/1055240/stories/158769723) Plugin API: get/itemBySearch fails to find numeric string
 * [159676633](http://www.pivotaltracker.com/projects/1055240/stories/159676633) Touch on graph does not select the component:
 * [159973384](http://www.pivotaltracker.com/projects/1055240/stories/159973384) Default graph with large number of cases should start displaying soon and go through multiple \"sprays\" of a relatively small number of points.
-
 
 # Build 0454
 
@@ -2073,7 +2095,6 @@ bugs...
 * [159451147](http://www.pivotaltracker.com/projects/1055240/stories/159451147) Marquee select can freeze CODAP
 * [159533207](http://www.pivotaltracker.com/projects/1055240/stories/159533207) When assigning colors to categories, don't allow one of the colors to be the 'missing value' color.
 * [159580013](http://www.pivotaltracker.com/projects/1055240/stories/159580013) Undo of delete attribute gets an exception
-
 
 # Build 0449
 
@@ -2178,7 +2199,6 @@ bugs...
 * [157759124](http://www.pivotaltracker.com/projects/1055240/stories/157759124) Restored items remain selected even when they are not highlighted
 * [157780336](http://www.pivotaltracker.com/projects/1055240/stories/157780336) Restore of set asides with parent collection is inconsistent
 
-
 # Build 0441
 
 CODAP Build 0441 was completed on Wednesday, April 25, 2018 and released
@@ -2196,9 +2216,6 @@ bugs...
 * [154782940](http://www.pivotaltracker.com/projects/1055240/stories/154782940) TP-Sampler Slows with Collector mode and multiple formulae.
 * [156766962](http://www.pivotaltracker.com/projects/1055240/stories/156766962) Close and min should be in front of component title
 * [157002914](http://www.pivotaltracker.com/projects/1055240/stories/157002914) Graph snapshot tool crashes CODAP in Chrome
-
-
-
 
 # Build 0440
 
@@ -2224,7 +2241,6 @@ bugs...
 * [156547042](http://www.pivotaltracker.com/projects/1055240/stories/156547042) Undo of delete case causes crash.
 * [156765710](http://www.pivotaltracker.com/projects/1055240/stories/156765710) Neither boundary data nor point data  appear in maps when not in rightmost collection.
 * [156765786](http://www.pivotaltracker.com/projects/1055240/stories/156765786) Undo move attribute from parent collection to child collection causes graph to crash.
-
 
 # Build 0438
 
@@ -2270,8 +2286,6 @@ bugs...
 * [155944183](http://www.pivotaltracker.com/projects/1055240/stories/155944183) Legend does not match what is showing in the graph
 * [156061169](http://www.pivotaltracker.com/projects/1055240/stories/156061169) CODAP crashes with new hierarchical level on Lab-based simulations
 * [156116063](http://www.pivotaltracker.com/projects/1055240/stories/156116063) Document with Sage re-opens with all graphs open even closed ones
-
-
 
 # Build 0435
 
@@ -2371,7 +2385,6 @@ bugs...
 * [154677824](http://www.pivotaltracker.com/projects/1055240/stories/154677824) Bar graph icon is in the map component.
 * [154682059](http://www.pivotaltracker.com/projects/1055240/stories/154682059) TypeError when bar graph is added to a Cat v Cat.
 
-
 # Build 0424
 
 CODAP Build 0424 was completed on Wednesday, January 17, 2018 and released
@@ -2452,7 +2465,6 @@ bugs...
 * [153412472](http://www.pivotaltracker.com/projects/1055240/stories/153412472) Sage and RampGame state saving fails.
 * [153429300](http://www.pivotaltracker.com/projects/1055240/stories/153429300) Hurricanes sample document crashes CODAP.
 * [153686730](http://www.pivotaltracker.com/projects/1055240/stories/153686730) Clicking on legend title gets a javascript exception.
-
 
 # Build 0415
 
@@ -2616,7 +2628,6 @@ bugs...
 * [150726368](http://www.pivotaltracker.com/projects/1055240/stories/150726368) Graph rescales when attribute is moved to parent collection
 * [150930373](http://www.pivotaltracker.com/projects/1055240/stories/150930373) Cannot press \"new attribute\" plus icon on iPad
 
-
 # Build 0400
 
 CODAP build 0400 was completed on Friday, September 14, 2017 and released
@@ -2632,7 +2643,6 @@ bugs...
 * [150930373](http://www.pivotaltracker.com/projects/1055240/stories/150930373) Cannot press \"new attribute\" plus icon on iPad
 * [151133806](http://www.pivotaltracker.com/projects/1055240/stories/151133806) Ability to delete a component from a plugin
 * [151133909](http://www.pivotaltracker.com/projects/1055240/stories/151133909) Ability to update any settable component property from plugin
-
 
 # Build 0399
 
@@ -2669,7 +2679,6 @@ bugs...
 * [150574017](http://www.pivotaltracker.com/projects/1055240/stories/150574017) Webviews are not restored to the position in which they were saved.
 * [150831906](http://www.pivotaltracker.com/projects/1055240/stories/150831906) Error in Log generation in Data Flow
 
-
 # Build 0397
 
 CODAP build 0397 was completed on Thursday, August 17, 2017 and released
@@ -2702,7 +2711,6 @@ bugs...
 * [150229554](http://www.pivotaltracker.com/projects/1055240/stories/150229554) Plugin API: get/allCases broken
 * [150343461](http://www.pivotaltracker.com/projects/1055240/stories/150343461) Dates coming from OceanTracks are not being interpreted properly in embedded CODAP
 
-
 # Build 0396
 
 CODAP build 0396 was completed on Friday, August 4, 2017 and released
@@ -2721,7 +2729,6 @@ bugs...
 * [149812109](http://www.pivotaltracker.com/projects/1055240/stories/149812109) Create CSV should quote embedded commas
 * [149823555](http://www.pivotaltracker.com/projects/1055240/stories/149823555) Attributes disappear on move after collection emptied
 * [149889848](http://www.pivotaltracker.com/projects/1055240/stories/149889848) Can't move parent attribute back when there is no data entered
-
 
 # Build 0395
 
@@ -2940,7 +2947,6 @@ bugs...
 * [144043981](http://www.pivotaltracker.com/projects/1055240/stories/144043981) Show squares is broken for lsrl
 * [144044077](http://www.pivotaltracker.com/projects/1055240/stories/144044077) Show squares state not being saved and restored.
 
-
 # Build 0383
 
 CODAP build 0383 was completed on Friday, April 14, 2017 and released
@@ -2979,7 +2985,6 @@ bugs...
 * [138457943](http://www.pivotaltracker.com/projects/1055240/stories/138457943) Number() doesn't convert string with a unicode representation of minus sign
 * [142185063](http://www.pivotaltracker.com/projects/1055240/stories/142185063) Deleted cases is restored when attribute is moved back to child table
 * [143334497](http://www.pivotaltracker.com/projects/1055240/stories/143334497) Cannot create graph with legend through Plugin API
-
 
 # Build 0381
 
@@ -3093,39 +3098,38 @@ the codeline since Build 0375.
 
 features...
 * Sampler Features
-  * [138756229](http://www.pivotaltracker.com/projects/1055240/stories/138756229) Results are streamed to CODAP from the Mixer in the Sampler plug-in.
-  * [138756611](http://www.pivotaltracker.com/projects/1055240/stories/138756611) The user can Run, pause, and stop the simulation for the Sampler. 
-  * [138756889](http://www.pivotaltracker.com/projects/1055240/stories/138756889) Save state for Sampler plugin
-  * [138757367](http://www.pivotaltracker.com/projects/1055240/stories/138757367) The user can replace the default mixer with a spinner modeled on the TinkerPlots Sampler
-  * [138859323](http://www.pivotaltracker.com/projects/1055240/stories/138859323) A user can add and subtract balls in the Mixer in the Sampler plug-in.
-  * [138859933](http://www.pivotaltracker.com/projects/1055240/stories/138859933) A user can edit ball labels in the Mixer in the Sampler plug-in
-  * [138859985](http://www.pivotaltracker.com/projects/1055240/stories/138859985) The user sees a convincingly randomized animation of the balls in the Mixer of the Sampler plug-in.
-  * [138860077](http://www.pivotaltracker.com/projects/1055240/stories/138860077) The user can specify how many balls to draw in the Mixer in the Sampler plug-in.
-  * [138860135](http://www.pivotaltracker.com/projects/1055240/stories/138860135) The user can specify the number of times to repeat mixing in the Mixer in the Sampler plug-in.
-  * [139833307](http://www.pivotaltracker.com/projects/1055240/stories/139833307) Add stop/reset button to halt an experiment
-  * [139838905](http://www.pivotaltracker.com/projects/1055240/stories/139838905) The user can add and delete wedges from the spinner.
-  * [139839019](http://www.pivotaltracker.com/projects/1055240/stories/139839019) The user can edit labels in the spinner.
-  * [139839275](http://www.pivotaltracker.com/projects/1055240/stories/139839275) The user can adjust the speed of the Sampler simulation.
-  * [140188809](http://www.pivotaltracker.com/projects/1055240/stories/140188809) The labels shown in the collection area take advantage of whatever space there is
-  * [140187729](http://www.pivotaltracker.com/projects/1055240/stories/140187729) Spinner is grayscale, not color
-  * [140190187](http://www.pivotaltracker.com/projects/1055240/stories/140190187) When sampling begins the case table is forced to appear
-  * [140345487](http://www.pivotaltracker.com/projects/1055240/stories/140345487) Indication on hover over balls that editing is possible
-  * [140520605](http://www.pivotaltracker.com/projects/1055240/stories/140520605) Mixer balls are all blue
+    * [138756229](http://www.pivotaltracker.com/projects/1055240/stories/138756229) Results are streamed to CODAP from the Mixer in the Sampler plug-in.
+    * [138756611](http://www.pivotaltracker.com/projects/1055240/stories/138756611) The user can Run, pause, and stop the simulation for the Sampler. 
+    * [138756889](http://www.pivotaltracker.com/projects/1055240/stories/138756889) Save state for Sampler plugin
+    * [138757367](http://www.pivotaltracker.com/projects/1055240/stories/138757367) The user can replace the default mixer with a spinner modeled on the TinkerPlots Sampler
+    * [138859323](http://www.pivotaltracker.com/projects/1055240/stories/138859323) A user can add and subtract balls in the Mixer in the Sampler plug-in.
+    * [138859933](http://www.pivotaltracker.com/projects/1055240/stories/138859933) A user can edit ball labels in the Mixer in the Sampler plug-in
+    * [138859985](http://www.pivotaltracker.com/projects/1055240/stories/138859985) The user sees a convincingly randomized animation of the balls in the Mixer of the Sampler plug-in.
+    * [138860077](http://www.pivotaltracker.com/projects/1055240/stories/138860077) The user can specify how many balls to draw in the Mixer in the Sampler plug-in.
+    * [138860135](http://www.pivotaltracker.com/projects/1055240/stories/138860135) The user can specify the number of times to repeat mixing in the Mixer in the Sampler plug-in.
+    * [139833307](http://www.pivotaltracker.com/projects/1055240/stories/139833307) Add stop/reset button to halt an experiment
+    * [139838905](http://www.pivotaltracker.com/projects/1055240/stories/139838905) The user can add and delete wedges from the spinner.
+    * [139839019](http://www.pivotaltracker.com/projects/1055240/stories/139839019) The user can edit labels in the spinner.
+    * [139839275](http://www.pivotaltracker.com/projects/1055240/stories/139839275) The user can adjust the speed of the Sampler simulation.
+    * [140188809](http://www.pivotaltracker.com/projects/1055240/stories/140188809) The labels shown in the collection area take advantage of whatever space there is
+    * [140187729](http://www.pivotaltracker.com/projects/1055240/stories/140187729) Spinner is grayscale, not color
+    * [140190187](http://www.pivotaltracker.com/projects/1055240/stories/140190187) When sampling begins the case table is forced to appear
+    * [140345487](http://www.pivotaltracker.com/projects/1055240/stories/140345487) Indication on hover over balls that editing is possible
+    * [140520605](http://www.pivotaltracker.com/projects/1055240/stories/140520605) Mixer balls are all blue
 * [139984977](http://www.pivotaltracker.com/projects/1055240/stories/139984977) In component mode, graph shows undo/redo icons
 * [139985395](http://www.pivotaltracker.com/projects/1055240/stories/139985395) In embedded mode components can be made to _always_ show their menu palette; i.e. without the user having to click on them.
 * [139985563](http://www.pivotaltracker.com/projects/1055240/stories/139985563) In embedded mode, leaving the page happens without the warning dialog box that asks whether it's OK to lose your changes.
 
 bugs...
 * Sampler
-  * [140188795](http://www.pivotaltracker.com/projects/1055240/stories/140188795) Sampler breaks with 100 Draws
-  * [140188819](http://www.pivotaltracker.com/projects/1055240/stories/140188819) With 50 balls everything breaks down
-  * [140188837](http://www.pivotaltracker.com/projects/1055240/stories/140188837) Spinner shows only the number of wedges for distinct labels.
-  * [140519981](http://www.pivotaltracker.com/projects/1055240/stories/140519981) In the spinner, if you have 2 a's and a b, if you click on the label for the a segment, half the a segment disappears.
+    * [140188795](http://www.pivotaltracker.com/projects/1055240/stories/140188795) Sampler breaks with 100 Draws
+    * [140188819](http://www.pivotaltracker.com/projects/1055240/stories/140188819) With 50 balls everything breaks down
+    * [140188837](http://www.pivotaltracker.com/projects/1055240/stories/140188837) Spinner shows only the number of wedges for distinct labels.
+    * [140519981](http://www.pivotaltracker.com/projects/1055240/stories/140519981) In the spinner, if you have 2 a's and a b, if you click on the label for the a segment, half the a segment disappears.
 * [100740428](http://www.pivotaltracker.com/projects/1055240/stories/100740428) Can't add multiple y-axis when there is more than one data context
 * [139645251](http://www.pivotaltracker.com/projects/1055240/stories/139645251) Garbled scatterplot when lots of cases
 * [139842463](http://www.pivotaltracker.com/projects/1055240/stories/139842463) Stella runs very slowly in Build 373
 * [140190065](http://www.pivotaltracker.com/projects/1055240/stories/140190065) On Windows 10, Chrome, Thinkpad, layout of +/- overlaps mixer
-
 
 # Build 0375
 
@@ -3167,7 +3171,6 @@ bugs...
 * [137894189](http://www.pivotaltracker.com/projects/1055240/stories/137894189) Second add of movable value does not create a shaded region
 * [138275859](http://www.pivotaltracker.com/projects/1055240/stories/138275859) Saving an image of a graph with a legend outputs the legend above the graph, not below.
 * [139045091](http://www.pivotaltracker.com/projects/1055240/stories/139045091) Undo of move component causes the component to shrink to nothing.
-
 
 # Build 0371
 
@@ -3243,8 +3246,6 @@ bugs...
 * [126756029](http://www.pivotaltracker.com/projects/1055240/stories/126756029) CODAP crashes at closing when a data point is hidden by using the slider
 * [135442523](http://www.pivotaltracker.com/projects/1055240/stories/135442523) Multiple y-axis does not get removed when x-axis is removed 
 
-
-
 # Build 0369
 
 CODAP build 0369 was completed Thursday, December 15, 2016 and released on 
@@ -3281,7 +3282,6 @@ bugs...
 * [135919397](http://www.pivotaltracker.com/projects/1055240/stories/135919397) Equation of least squares line left over after removing y-attribute.
 * [136226381](http://www.pivotaltracker.com/projects/1055240/stories/136226381) CODAP crashes when box plot is displayed and user selects 'Hide selected cases'
 * [136226439](http://www.pivotaltracker.com/projects/1055240/stories/136226439) CODAP crashes when box plot is displayed and user selects 'Hide unselected cases'
-
 
 # Build 0368
 
@@ -3411,7 +3411,6 @@ bugs...
 * [134568775](http://www.pivotaltracker.com/projects/1055240/stories/134568775) Files opened from Google Drive can't be saved to local file
 * [134815037](http://www.pivotaltracker.com/projects/1055240/stories/134815037) Map connecting lines crashes CODAP
 
-
 # Build 0361
 
 CODAP build 0361 was completed Wednesday, November 9, 2016 and released Thursday,
@@ -3488,8 +3487,6 @@ bugs...
 * [132374669](http://www.pivotaltracker.com/projects/1055240/stories/132374669) Duplicated attribute names in text files cause problems on import
 * [132616347](http://www.pivotaltracker.com/projects/1055240/stories/132616347) Component creation is always at the center top of the document
 * [132773067](http://www.pivotaltracker.com/projects/1055240/stories/132773067) Data Interactive Title not displayed.
-
-
 
 # Build 0358
 
@@ -3572,7 +3569,6 @@ bugs...
 * [131496627](http://www.pivotaltracker.com/projects/1055240/stories/131496627) On open, document selects all text in text component (0356)
 * [131496653](http://www.pivotaltracker.com/projects/1055240/stories/131496653) Data tip in graph gets in the way of point selection
 * [131647773](http://www.pivotaltracker.com/projects/1055240/stories/131647773) Creating a new graph causes error to appear in console about svg element not being able to have negative width.
-
 
 # Build 0354
 
@@ -3688,7 +3684,6 @@ bugs...
 * [128078749](http://www.pivotaltracker.com/projects/1055240/stories/128078749) Graph of lookup attribute fails on document open
 * [128184351](http://www.pivotaltracker.com/projects/1055240/stories/128184351) Opening CODAP can lose hash properties on redirect
 
-
 # Build 0347
 
 CODAP build 0347 was completed Thursday, July 28, 2016.
@@ -3709,7 +3704,6 @@ bugs...
 * [126541327](http://www.pivotaltracker.com/projects/1055240/stories/126541327) Windows: Toolbar icons are cutoff at the top
 * [127041149](https://www.pivotaltracker.com/story/show/127041149) Changing formula from DI fails when no formula in document.
 
-
 # Build 0344a
 
 CODAP build 0344a was completed Monday, July 25, 2016.
@@ -3717,7 +3711,7 @@ It can be found here:
 http://codap.concord.org/releases/build_0344a.
 It was built on the branch, "build_0344a", to quickly address a single issue:
 
- * [127041149](https://www.pivotaltracker.com/story/show/127041149) Changing formula from DI fails when no formula in document.
+* [127041149](https://www.pivotaltracker.com/story/show/127041149) Changing formula from DI fails when no formula in document.
 
 # Build 0344
 
@@ -3748,7 +3742,6 @@ bugs...
 * [126067325](http://www.pivotaltracker.com/projects/1055240/stories/126067325) Moving an attribute column in the table with a data interactive causes caseID error 
 * [126145293](http://www.pivotaltracker.com/projects/1055240/stories/126145293) Data Interactive version and title not updated
 * [126271561](http://www.pivotaltracker.com/projects/1055240/stories/126271561) Data interactive's load error message not removed after connection
-
 
 # Build 0342
 
@@ -3815,7 +3808,6 @@ bugs...
 * [121972213](http://www.pivotaltracker.com/projects/1055240/stories/121972213) Component title editing should terminate when user clicks outside the editing area.
 * [122009713](http://www.pivotaltracker.com/projects/1055240/stories/122009713) Should not show data tip during marquee select
 
-
 # Build 0338
 
 CODAP build 0338 was completed Friday, June 10, 2016.
@@ -3862,7 +3854,6 @@ bugs...
 * [116386817](http://www.pivotaltracker.com/projects/1055240/stories/116386817) Document titles do not stick on saved files
 * [117374301](http://www.pivotaltracker.com/projects/1055240/stories/117374301) CFM version of CODAP launched from Lara doesn't autosave
 * [119086839](http://www.pivotaltracker.com/projects/1055240/stories/119086839) Patch saving gets error in a number of instances
-
 
 # Build 0335
 
@@ -3957,13 +3948,12 @@ bugs...
 * [115786297](http://www.pivotaltracker.com/projects/1055240/stories/115786297) Adding an attribute to '+' and right y axis crashes CODAP
 * [116034521](http://www.pivotaltracker.com/projects/1055240/stories/116034521) Web view should not refresh when brought frontmost.
 * [116064089](http://www.pivotaltracker.com/projects/1055240/stories/116064089) Moving attribute to a parent group only takes the first case in the group
-* [116263911](http://www.pivotaltracker.com/projects/1055240/stories/116263911) Fix typo in Parachute Model sample 
-document: Getting STarted
-* [116470405](http://www.pivotaltracker.com/projects/1055240/stories/116470405) When importing data from a JSON 
-document, CODAP imports and shows two tables instead of one.
+* [116263911](http://www.pivotaltracker.com/projects/1055240/stories/116263911) Fix typo in Parachute Model sample
+  document: Getting STarted
+* [116470405](http://www.pivotaltracker.com/projects/1055240/stories/116470405) When importing data from a JSON
+  document, CODAP imports and shows two tables instead of one.
 * [116495191](http://www.pivotaltracker.com/projects/1055240/stories/116495191) Deleting collapsed cases corrupts document
 * [116537911](http://www.pivotaltracker.com/projects/1055240/stories/116537911) Editing the name of the data table disables additional generation of data by a data interactive.
-
 
 # Build 0331
 
@@ -4002,16 +3992,16 @@ additions or changes to the codeline since Build 0329:
 
 features:
 * Support for qualitative data
-  * [111171580](http://www.pivotaltracker.com/projects/1055240/stories/111171580) Allow an attribute to be declared with type 'qualitative' so that it displays to be qualitative rather than numeric.
-  * [111171772](http://www.pivotaltracker.com/projects/1055240/stories/111171772) Qualitative graphs—iteration 0: In qualitative mode display numeric axes with no numbers, only 'low' corresponding to a value of zero and 'high' corresponding to a value of 100.
-  * [111172714](http://www.pivotaltracker.com/projects/1055240/stories/111172714) Qualitative case table—iteration 1: Display numeric values as bars.
+    * [111171580](http://www.pivotaltracker.com/projects/1055240/stories/111171580) Allow an attribute to be declared with type 'qualitative' so that it displays to be qualitative rather than numeric.
+    * [111171772](http://www.pivotaltracker.com/projects/1055240/stories/111171772) Qualitative graphs—iteration 0: In qualitative mode display numeric axes with no numbers, only 'low' corresponding to a value of zero and 'high' corresponding to a value of 100.
+    * [111172714](http://www.pivotaltracker.com/projects/1055240/stories/111172714) Qualitative case table—iteration 1: Display numeric values as bars.
 * Support for stand-alone mode
-  * [112073351](http://www.pivotaltracker.com/projects/1055240/stories/112073351) A URL parameter, standalone=true, tells CODAP not to display the tool shelf
-  * [112073765](http://www.pivotaltracker.com/projects/1055240/stories/112073765) In standalone mode, the data interactive should fill the document window and resize with the browser window. CODAP components should float on top of the DI and the space-finding algorithm should not regard the DI as taking up space.
-  * [112074333](http://www.pivotaltracker.com/projects/1055240/stories/112074333) A data interactive should be able to specify attributes by name and axis that get plotted on a graph when using the createComponent API.
-  * [112074575](http://www.pivotaltracker.com/projects/1055240/stories/112074575) In standalone mode a data interactive, when requesting that a component should be created, should be able to specify the 'position' as 'bottom' (default is 'top'), and a 'size'. If position is 'bottom' then the newly created component will be positioned as close to the bottom as possible.
-  * [112074877](http://www.pivotaltracker.com/projects/1055240/stories/112074877) In standalone mode, the data interactive should be allowed to make as many components of a given type as desired, unlike in normal mode where the interactive can only make one component of a given type.
-  * [112077117](http://www.pivotaltracker.com/projects/1055240/stories/112077117) Component inspectors should pin themselves to the right side of components instead of the right edge of the browser window.
+    * [112073351](http://www.pivotaltracker.com/projects/1055240/stories/112073351) A URL parameter, standalone=true, tells CODAP not to display the tool shelf
+    * [112073765](http://www.pivotaltracker.com/projects/1055240/stories/112073765) In standalone mode, the data interactive should fill the document window and resize with the browser window. CODAP components should float on top of the DI and the space-finding algorithm should not regard the DI as taking up space.
+    * [112074333](http://www.pivotaltracker.com/projects/1055240/stories/112074333) A data interactive should be able to specify attributes by name and axis that get plotted on a graph when using the createComponent API.
+    * [112074575](http://www.pivotaltracker.com/projects/1055240/stories/112074575) In standalone mode a data interactive, when requesting that a component should be created, should be able to specify the 'position' as 'bottom' (default is 'top'), and a 'size'. If position is 'bottom' then the newly created component will be positioned as close to the bottom as possible.
+    * [112074877](http://www.pivotaltracker.com/projects/1055240/stories/112074877) In standalone mode, the data interactive should be allowed to make as many components of a given type as desired, unlike in normal mode where the interactive can only make one component of a given type.
+    * [112077117](http://www.pivotaltracker.com/projects/1055240/stories/112077117) Component inspectors should pin themselves to the right side of components instead of the right edge of the browser window.
 * [113242533](http://www.pivotaltracker.com/projects/1055240/stories/113242533) Users can drag attributes not just from tables but from wherever their names appear; e.g. graph axes.
 * [113310447](http://www.pivotaltracker.com/projects/1055240/stories/113310447) No reordering or deleting of case attributes if data interactive connected to context
 * [113690729](http://www.pivotaltracker.com/projects/1055240/stories/113690729) A graph with no attributes has text that tells the user to drop attributes
@@ -4062,7 +4052,6 @@ bugs...
 * [112485897](http://www.pivotaltracker.com/projects/1055240/stories/112485897) Area map colored by legend does not update when legend values change
 * [112557563](http://www.pivotaltracker.com/projects/1055240/stories/112557563) Disable auto-save if there are already pending save requests
 * [112992153](http://www.pivotaltracker.com/projects/1055240/stories/112992153) Error retrieving sample documents
-
 
 # Build 0326
 
@@ -4134,9 +4123,9 @@ additions or changes to the codeline since Build 0321:
 Features:
 * [108987616] Remove right-hand drop zone from case table
 * [98217546] CODAP should notify the interactive when it clears its undo or
-redo stack.
+  redo stack.
 * [108019510] Capture Building Models log messages when Ivy sends undoable
-events.
+  events.
 * [107437596] Save Case Table Component State
 
 Bugs:
@@ -4145,13 +4134,13 @@ Bugs:
 * [106506964] Gradient legend should not go too light as they are hard to see
 * [108412072] Can't enter values into created cells after re-open
 * [109193646] Marquee selection of grid is messed up by resizing component
-and/or panning/zooming map
+  and/or panning/zooming map
 * [109036560] Attribute units are not being saved in document.
 * [108340232] In map, if the user hides points, don’t show them again when
-data is added
+  data is added
 * [80421744] Closing a data interactive cannot be undone
 * [108358142] Grid data tips appear in a further location when map window is
-resized
+  resized
 * [108815218] Map does not show grid when map has a legend
 * [108910464] Data points may become invisible when there is a numeric legend.
 
@@ -4164,8 +4153,8 @@ additions or changes to the codeline since Build 0316:
 
 Features:
 * This build includes initial support for flexible grouping. Case tables can
-be reorganized by the user. A user can drag a column header to a new position
- in the same case table, from one table to another, or to the left to create a new case table in the same hierarchy. [97052848], [107435904], [98748712], [107434014]
+  be reorganized by the user. A user can drag a column header to a new position
+  in the same case table, from one table to another, or to the left to create a new case table in the same hierarchy. [97052848], [107435904], [98748712], [107434014]
 * With this build, the undo and redo feature is substantially complete.
     * [107315094] Undo minimize tile
     * [107316766] Change in transparency of plot within a graph should be undoable
@@ -4259,9 +4248,9 @@ additions or changes to the codeline since Build 0313:
 
 Features:
 * Undo/Redo is enabled by default. Most user significant actions can be
-undone and redone. The undo stack has no upper limit, but can be cleared if
-a user performs a significant action for which undo/redo has not yet been
-implemented. This constraint is in place to avoid corruption of the document.
+  undone and redone. The undo stack has no upper limit, but can be cleared if
+  a user performs a significant action for which undo/redo has not yet been
+  implemented. This constraint is in place to avoid corruption of the document.
 * [104674906] If data interactive has no title, user has no way of knowing they can name the tile
 
 Bugs:
@@ -4392,7 +4381,6 @@ Bug Fixes:
 * [99617616] Reduce description text for sample documents in user entry dialog box
 * [99716630] Clicking on "save" in the file menu does nothing if the only changes are in the data interactive.
 
-
 # Build 0301
 
 CODAP build 0301 was completed Friday, July 17, 2015. It can be found here:
@@ -4486,11 +4474,11 @@ http://codap.concord.org/releases/build_0296. It includes the following
 additions or changes to the codeline since Build 0295:
 
 Features:
-*  [89568890] When user chooses File/Close, present confirmation dialog box if there have been unsaved changes.
+* [89568890] When user chooses File/Close, present confirmation dialog box if there have been unsaved changes.
 
 Optimizations:
-*  [93568886] Apply RTree and Incremental optimizations to graphs
-*  [95665374] Splash screen image file too big. Make it smaller so it loads faster.
+* [93568886] Apply RTree and Incremental optimizations to graphs
+* [95665374] Splash screen image file too big. Make it smaller so it loads faster.
 
 Bug Fixes:
 * [93831782] Adding attribute to graph while it is animating causes crash.
@@ -4506,9 +4494,9 @@ Bug Fixes:
 * [95169764] IS CODAP: CODAP crashes when user clicks on Graph button before data has be sent from the interactive
 
 Test:
-*  [93042392] Create a spreadsheet to store performance results
-*  [93663190] Add additional command line controls for Performance Test
-*  [93663344] Add defaults to Performance Test
+* [93042392] Create a spreadsheet to store performance results
+* [93663190] Add additional command line controls for Performance Test
+* [93663344] Add defaults to Performance Test
 * [94506416] Add details to codap selenium repository ReadMe with details on how to run the performance harness automation.
 * [93042060] Run Performance Test with Table Open
 * [93666402] Tests should be runnable by anyone
@@ -4535,7 +4523,7 @@ additions or changes to the codeline since Build 0293:
 Features:
 * [94464126] Case Table scrolls to expose selected objects.
 * [92390340] Validate internal references and expected top level members of
-a document before loading
+  a document before loading
 
 Optimizations:
 * [93705044] Delete Selected Objects in the Case Table
@@ -4546,12 +4534,11 @@ Optimizations:
 Bug Fixes:
 * [93849168] User entry dialog briefly appeared even when document known
 * [90653112] Fix crash when changing axes and certain graph adornments
-were present.
+  were present.
 * [90755756] Fix crash when changing axes and plot count shown.
 * [84431058] Fix case table: was sometimes displaying new data as blank.
 * [92170232] Remove misleading confirmation panel when importing data files.
 * [92169536] Document revert was not working.
-
 
 # Build 0293
 
@@ -4576,18 +4563,18 @@ http://codap.concord.org/releases/build_0292. It includes the following
 additions or changes to the codeline since Build 0286:
 
 * *Feature* Second vertical axis. For numeric graphs you can drag an attribute
-to create a new axis on the right side, the range of which is independent of the
-lefthand axis.
+  to create a new axis on the right side, the range of which is independent of the
+  lefthand axis.
 * *Feature* 'User Entry' dialog. At start-up or document close we present a dialog that presents all the ways a user can find a new document to work with,
-including example documents, file system documents, and Concord cloud documents.
+  including example documents, file system documents, and Concord cloud documents.
 * *Feature* Add a wait cursor during document load.[PT 83859012]
 * *Infrastructure* Reorganize document related functionality to be more modular
-and support storage plugins.
+  and support storage plugins.
 * *Data Interactive API* Add deleteCases action. Supports Ocean Tracks Track Selector Tool.
 * *Bug Fixes* [PT 89563146, 89464236, 89715094, 89563146, 89714850, 85718994,
-88171616, 89224096, 89563146, 89568576,
-89570550, 89576510, 89966622, 90154940, 90201376, 90315114, 90530596,
-90595014, 90595172, 90733844, 90786658, 91229718, 91286396, 91612558 ]
+  88171616, 89224096, 89563146, 89568576,
+  89570550, 89576510, 89966622, 90154940, 90201376, 90315114, 90530596,
+  90595014, 90595172, 90733844, 90786658, 91229718, 91286396, 91612558 ]
 
 # Build 0286
 
@@ -4596,25 +4583,25 @@ http://codap.concord.org/releases/build_0286. It includes the following
 additions or changes to the codeline since Build 0280:
 
 * *Feature* Multiple Data Contexts and Data Interactives: CODAP had been
-restricted to a single one- or two-level data hierarchy and to a single Data
-Interactive providing this data. These restrictions have been removed. Now,
-an instance of CODAP can manage multiple Data Contexts (data sets) and multiple
-Data Interactives simultaneously. This work was done to support the Building
-Models project. This change incorporates a number of UI changes, including:
+  restricted to a single one- or two-level data hierarchy and to a single Data
+  Interactive providing this data. These restrictions have been removed. Now,
+  an instance of CODAP can manage multiple Data Contexts (data sets) and multiple
+  Data Interactives simultaneously. This work was done to support the Building
+  Models project. This change incorporates a number of UI changes, including:
 
-  * The "Case Table" button has been changed to "Case Tables" and will display
-one Case Table for each existing Data Context.
-  * Case Tables now has a heading with the name of its data context.
-  * The "Clear All Data" button has been removed.
-  * A Case Table gear menu item, "select all",  has been added.
-  * Graphs will only display their default axes if there is only one Data
-Context.
-  * Each graph presents data from a single Data Context, so if you drag
-an attribute from a different Case Table than the attributes on other
-axes, all existing attribute associations will be removed.
+    * The "Case Table" button has been changed to "Case Tables" and will display
+      one Case Table for each existing Data Context.
+    * Case Tables now has a heading with the name of its data context.
+    * The "Clear All Data" button has been removed.
+    * A Case Table gear menu item, "select all",  has been added.
+    * Graphs will only display their default axes if there is only one Data
+      Context.
+    * Each graph presents data from a single Data Context, so if you drag
+      an attribute from a different Case Table than the attributes on other
+      axes, all existing attribute associations will be removed.
 * *Feature* Graphs initialize with an "explosion of dots" animation.
 * *Feature* Better error handling for errors on file load or import [PT
-86659222](https://www.pivotaltracker.com/story/show/86659222)
+  86659222](https://www.pivotaltracker.com/story/show/86659222)
 * *Feature* Splash screen [PT 87225000](https://www.pivotaltracker
 .com/story/show/87225000)
 * *Feature* Busy cursor during document load.[PT 83859012](https://www.pivotaltracker
@@ -4625,21 +4612,21 @@ axes, all existing attribute associations will be removed.
 * *Integration* CODAP now logs user messages to the Log Manager.
 * *Integration* Tracking of production CODAP enabled for Google Analytics.
 * *Bug Fix* Attributes marked as categorical in initGame are plotted as such.
- [PT 88927776](https://www.pivotaltracker.com/story/show/88927776)
+  [PT 88927776](https://www.pivotaltracker.com/story/show/88927776)
 * *Bug Fixes* Numerous improvements to document operations involving the
-Document Server, including
-  * [PT 87584868](https://www.pivotaltracker.com/story/show/87584868) CODAP crash attempting to autosave after session time out
-  * [PT 88182120](https://www.pivotaltracker.com/story/show/88182120),
-  * [PT 88253392](https://www.pivotaltracker.com/story/show/88253392) Firefox doesn't support synchronous sub-document loading
-  * [PT 88750194](https://www.pivotaltracker.com/story/show/88750194) Untitled document in URL causes error message to pop up
-  * [PT 87726326](https://www.pivotaltracker.com/story/show/87726326)
-  * [PT ](https://www.pivotaltracker.com/story/show/) Data fork and resource fork files should be deleted at the same time in the document server
-  * [PT 87583594](https://www.pivotaltracker.com/story/show/87583594) Revert to original of an imported document reverts to the first auto-saved state
-  * [PT 88253392](https://www.pivotaltracker.com/story/show/88253392)
-  * [PT 88660014](https://www.pivotaltracker.com/story/show/88660014) Ensure the document server url has a trailing slash
-  * [PT 85027774](https://www.pivotaltracker.com/story/show/85027774) Proactively update the url shown in the browser nav bar
-  * [PT  87580028](https://www.pivotaltracker.com/story/show/87580028) Export through the file menu should export everything within one file
-  * [PT 86637300](https://www.pivotaltracker.com/story/show/86637300) Only call rename on the document server if we have an external document id
+  Document Server, including
+    * [PT 87584868](https://www.pivotaltracker.com/story/show/87584868) CODAP crash attempting to autosave after session time out
+    * [PT 88182120](https://www.pivotaltracker.com/story/show/88182120),
+    * [PT 88253392](https://www.pivotaltracker.com/story/show/88253392) Firefox doesn't support synchronous sub-document loading
+    * [PT 88750194](https://www.pivotaltracker.com/story/show/88750194) Untitled document in URL causes error message to pop up
+    * [PT 87726326](https://www.pivotaltracker.com/story/show/87726326)
+    * [PT ](https://www.pivotaltracker.com/story/show/) Data fork and resource fork files should be deleted at the same time in the document server
+    * [PT 87583594](https://www.pivotaltracker.com/story/show/87583594) Revert to original of an imported document reverts to the first auto-saved state
+    * [PT 88253392](https://www.pivotaltracker.com/story/show/88253392)
+    * [PT 88660014](https://www.pivotaltracker.com/story/show/88660014) Ensure the document server url has a trailing slash
+    * [PT 85027774](https://www.pivotaltracker.com/story/show/85027774) Proactively update the url shown in the browser nav bar
+    * [PT  87580028](https://www.pivotaltracker.com/story/show/87580028) Export through the file menu should export everything within one file
+    * [PT 86637300](https://www.pivotaltracker.com/story/show/86637300) Only call rename on the document server if we have an external document id
 * [PT 88960384](https://www.pivotaltracker.com/story/show/88960384) Parent and child case counts do not come up in the table title bar if no change has happened to the data.
 * *Bug Fix* Workaround for Safari refusal to download export [PT 77733392](https://www.pivotaltracker.com/story/show/77733392)
 
@@ -4661,21 +4648,21 @@ http://codap.concord.org/releases/build_0279. It includes the following
 additions or changes to the codeline since Build 0277:
 
 * *Feature* Various enhancements to improve handling of autosave.
-  * Transfers to and from the document server are compressed.
-  [PT 85099042](https://www.pivotaltracker.com/story/show/85099042)
-  * Data portion of document is handled separately so changes to data do not
-  require autosave of main document and changes not involving data do not
-  require autosave of the data portion.
-  [PT 84488450](https://www.pivotaltracker.com/story/show/84488450)
-  * The data portion can save incrementally. The unchanging portion no longer
-  is transferred every time.
-  [PT 84489824](https://www.pivotaltracker.com/story/show/84489824)
+    * Transfers to and from the document server are compressed.
+      [PT 85099042](https://www.pivotaltracker.com/story/show/85099042)
+    * Data portion of document is handled separately so changes to data do not
+      require autosave of main document and changes not involving data do not
+      require autosave of the data portion.
+      [PT 84488450](https://www.pivotaltracker.com/story/show/84488450)
+    * The data portion can save incrementally. The unchanging portion no longer
+      is transferred every time.
+      [PT 84489824](https://www.pivotaltracker.com/story/show/84489824)
 * *Feature* Add the ability to drag the URL for a Data Interactive or web page
-to the workspace. [PT
-84647078](https://www.pivotaltracker.com/story/show/84647078)
+  to the workspace. [PT
+  84647078](https://www.pivotaltracker.com/story/show/84647078)
 * *Feature* When not in Document Server environment, default to guest
-authorization and omit login page.[PT
-85035120](https://www.pivotaltracker.com/story/show/85035120)
+  authorization and omit login page.[PT
+  85035120](https://www.pivotaltracker.com/story/show/85035120)
 * *Bug Fix* Global Values could break document save.
 [PT 85331400](https://www.pivotaltracker.com/story/show/85331400)
 
@@ -4686,7 +4673,7 @@ http://codap.concord.org/releases/build_0277. It includes the following
 additions or changes to the codeline since Build 0276:
 
 * *Bug Fix* It is now possible to specify http or https links in the Guide
-authoring dialog. [PT 84773846](https://www.pivotaltracker.com/story/show/84773846)
+  authoring dialog. [PT 84773846](https://www.pivotaltracker.com/story/show/84773846)
 
 # Build 0276
 
@@ -4695,28 +4682,28 @@ http://codap.concord.org/releases/build_0276. It includes the following
 additions or changes to the codeline since Build 0274:
 
 * *Feature* Drag and drop to import CODAP Documents: Drag a document from the
-file system to the CODAP work area to open the document. [PT
-74242252](https://www.pivotaltracker.com/story/show/74242252)
+  file system to the CODAP work area to open the document. [PT
+  74242252](https://www.pivotaltracker.com/story/show/74242252)
 * *Feature* Drag and drop to import CSV Documents: Drag a CSV file (comma
-separated values) or a tab delimited file from the
-file system to the CODAP work area to open as a new CODAP document. [PT
-84590044](https://www.pivotaltracker.com/story/show/84590044)
+  separated values) or a tab delimited file from the
+  file system to the CODAP work area to open as a new CODAP document. [PT
+  84590044](https://www.pivotaltracker.com/story/show/84590044)
 * *Usability* Reorder items in case table gear menu to be more natural. Add
-column to parent table now comes before add column to child table.
+  column to parent table now comes before add column to child table.
 * *Usability* Category labels align with bottom of univariate stacks.
 [PT 79906178](https://www.pivotaltracker.com/story/show/79906178)
 * *Bug Fixes* 'prev', 'next', 'first', and 'last' formula functions, and the
 'caseIndex' formula value now produce correct results. [PT
-84052752](https://www.pivotaltracker.com/story/show/84052752), [PT
-84108898](https://www.pivotaltracker.com/story/show/84108898), [PT
-84146702](https://www.pivotaltracker.com/story/show/84146702), and [PT
-84069882](https://www.pivotaltracker.com/story/show/84069882).
+  84052752](https://www.pivotaltracker.com/story/show/84052752), [PT
+  84108898](https://www.pivotaltracker.com/story/show/84108898), [PT
+  84146702](https://www.pivotaltracker.com/story/show/84146702), and [PT
+  84069882](https://www.pivotaltracker.com/story/show/84069882).
 * *Bug Fix* Close document after rename now works. [PT
-84134420](https://www.pivotaltracker.com/story/show/84134420)
+  84134420](https://www.pivotaltracker.com/story/show/84134420)
 * *Bug Fix* Suppress inappropriate file menu items for documents not yet saved.
 [PT 81150058](https://www.pivotaltracker.com/story/show/81150058)
 * *Bug Fix* Delay autosave to prevent race conditions on slow networks. [PT
-83217612](https://www.pivotaltracker.com/story/show/83217612)
+  83217612](https://www.pivotaltracker.com/story/show/83217612)
 
 # Build 0274
 
@@ -4727,20 +4714,20 @@ additions or changes to the codeline since Build 0271:
 * *Performance* Reformed and simplified how CODAP manages case data collections.
 [PT 80746938](https://www.pivotaltracker.com/story/show/80746938)
 * *Usability* Synchronize page title with document name. Previously page title
-was associated with the Data Interactive and did not necessarily update
-properly. [PT 79811988](https://www.pivotaltracker.com/story/show/79811988)
+  was associated with the Data Interactive and did not necessarily update
+  properly. [PT 79811988](https://www.pivotaltracker.com/story/show/79811988)
 * *Usability* Options Menu updated [PT
-74730434]((https://www.pivotaltracker.com/story/show/74730434)
+  74730434]((https://www.pivotaltracker.com/story/show/74730434)
 * *Bug Fix* Remove reference to games from "clear data" button. [PT
-77890436](https://www.pivotaltracker.com/story/show/77890436)
+  77890436](https://www.pivotaltracker.com/story/show/77890436)
 * *Bug Fix* Fix crash on unsuccessful rename. [PT
-81497420](https://www.pivotaltracker.com/story/show/81497420)
+  81497420](https://www.pivotaltracker.com/story/show/81497420)
 * *Bug Fix* Map component changes not triggering autosave. [PT
-80417690](https://www.pivotaltracker.com/story/show/80417690)
+  80417690](https://www.pivotaltracker.com/story/show/80417690)
 * *Bug Fix* Hiding all cases in a map caused a crash [PT
-82219920](https://www.pivotaltracker.com/story/show/82219920)
+  82219920](https://www.pivotaltracker.com/story/show/82219920)
 * *Bug Fix* Show connecting lines caused a crash [PT
-83343306](https://www.pivotaltracker.com/story/show/83343306)
+  83343306](https://www.pivotaltracker.com/story/show/83343306)
 * *Bug Fix* Improved Importer handling of malformed or unexpected CSV format.
 
 # Build 0271
@@ -4750,9 +4737,9 @@ http://codap.concord.org/releases/build_0271. It includes the following
 additions or changes to the codeline since Build 0270:
 
 * *Feature*: Map Grids. Defines a grid overlay on a map. The grid cells are
-colored proportionally to the population of cases within. The size of grid cells
-is adjustable from a slider control. When a grid is present, the dots
-representing cases can be hidden or displayed.
+  colored proportionally to the population of cases within. The size of grid cells
+  is adjustable from a slider control. When a grid is present, the dots
+  representing cases can be hidden or displayed.
 
 * Favicon has been updated to the new CODAP logo.
 
@@ -4763,12 +4750,12 @@ http://codap.concord.org/releases/build_0270. It includes the following
 additions or changes to the codeline since Build 0269:
 
 * Revert [PT 80227482](https://www.pivotaltracker.com/story/show/80227482). It
-was found that this optimization caused saved documents to omit some components.
+  was found that this optimization caused saved documents to omit some components.
 * *Usability*: Run number toggles in graph displays now behave as true toggles.
 [PT 80848944](https://www.pivotaltracker.com/story/show/80848944)
 * *Performance*: Implemented a couple of optimizations to existing data model:
 (a) avoid cloning cases when creating model, and (b) remove is-sorted test from
-DG.query. [PT 80867286](https://www.pivotaltracker.com/story/show/80867286)
+  DG.query. [PT 80867286](https://www.pivotaltracker.com/story/show/80867286)
 
 # Build 0269
 
@@ -4777,33 +4764,33 @@ http://codap.concord.org/releases/build_0269. It includes the following
 additions or changes to the codeline since Build 0265:
 
 * *Pull Request*: Merge work from wip-autosave. This is a batch of changes
-including support for auto-save and improved integration between CODAP, and
-Concord Consortium's LARA, and the Document Manager. User controls around
-document management were adjusted accordingly. When autosave is active, the
-normal save button is suppressed. A title bar was added above the toolshelf. See
+  including support for auto-save and improved integration between CODAP, and
+  Concord Consortium's LARA, and the Document Manager. User controls around
+  document management were adjusted accordingly. When autosave is active, the
+  normal save button is suppressed. A title bar was added above the toolshelf. See
 [Pivotal Tracker Epic](https://www.pivotaltracker.com/epic/show/1378916) for
-details.
+  details.
 * *Pull Request*: Save and restore cross-domain interactives via postMessage.
-Add support for save and restore of Data Interactive state when using the
-PostMessage Data Interactive API.
+  Add support for save and restore of Data Interactive state when using the
+  PostMessage Data Interactive API.
 
 * *Usability*: [PT #80161868](https://www.pivotaltracker.com/story/show/80161868)
 In DG.mainPage.addGraph removed check for &#39;gameIsReady&#39; as an obstacle
-to being able to creating a graph in these documents.
+  to being able to creating a graph in these documents.
 * *Formulas*: [PT #80229148](https://www.pivotaltracker.com/story/show/80229148)
 Added *secondsToDate* and *month* to the list of functions available in the
-formula editor. Implemented these functions in FormulaContext.
+  formula editor. Implemented these functions in FormulaContext.
 * *Performance*: [PT #80227482](https://www.pivotaltracker.com/story/show/80227482)
 Removed call to DG.store.commitRecords in DG.Component.createComponent because
-it caused (apparently unnecessary) performance degradation in creation of
-components.
+  it caused (apparently unnecessary) performance degradation in creation of
+  components.
 * *Bug Fix*: [PT #80161868](https://www.pivotaltracker.com/story/show/80161868)
 Connect documents to their proper contexts when opening.
 * *Bug Fixes*: Fix several bugs where CODAP state changes did not mark
-the current document as 'dirty' and in need of save. These bugs were exposed by
-the auto-save changes.
+  the current document as 'dirty' and in need of save. These bugs were exposed by
+  the auto-save changes.
 * *Bug Fix*: "sum function is fooled by numbers masquerading as strings" [PT
-76152402](https://www.pivotaltracker.com/story/show/76152402)
+  76152402](https://www.pivotaltracker.com/story/show/76152402)
 
 # Build 0265
 
@@ -4824,7 +4811,6 @@ Build 0261 was completed Wednesday, August 27. It can be found here: http://coda
 * *Usability*: Implement save and restore of map state [PT 74789326](https://www.pivotaltracker.com/story/show/74789326)
 * *Bug fix*: Fixed bug where map zoom controls were always on top, even with respect to other components. [PT 72746948](https://www.pivotaltracker.com/story/show/72746948)
 * *Bug fix*: Column names 'LAT' and 'LONG' were not recognized as indicating coordinate types. [PT 77589342](https://www.pivotaltracker.com/story/show/77589342)
-
 
 # Build 0259
 
@@ -4892,5 +4878,5 @@ Build 0252 was completed Tuesday July 8. It can be found here: http://codap.conc
 * Enable export of CODAP document as a file. This replaces export to a selection string. Completes [PT #73843462](https://www.pivotaltracker.com/story/show/73843462)
 * Always expose developer menu items in the "File" menu. Previously these were suppressed in the production web sites. This is a transitional change until work on the document server is completed and rules for the file open and file save menu items are settled.
 * Added windows build instructions to github readme. Fixes [PT# 70523472](https://www.pivotaltracker.com/story/show/70523472).
-Uniformly handle empty values in simple popups. We now disable the submit button. Before various dialogs handled the situation in a variety of ways.
+  Uniformly handle empty values in simple popups. We now disable the submit button. Before various dialogs handled the situation in a variety of ways.
 * Remove misleading hint from unvariate graph "plot value" feature. Fixes [PT #70093080](https://www.pivotaltracker.com/story/show/70093080) and [github #3](https://github.com/concord-consortium/codap/issues/3).
