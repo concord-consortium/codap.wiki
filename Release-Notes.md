@@ -1,3 +1,18 @@
+# Build 0616
+
+CODAP Build 0616 was completed on Monday, January 21, 2022, and released
+February 1. It can be found here:
+http://codap.concord.org/releases/build_0616. The release includes the following
+additions or changes to the codeline since Build 0615.
+
+bugs...
+
+* [181048477](http://www.pivotaltracker.com/projects/1055240/stories/181048477)
+  Plugin API: delete/itemSearch doesn't delete items
+* [181097559](http://www.pivotaltracker.com/projects/1055240/stories/181097559) **[CFM/CODAP]**
+  Choosing make a copy does not add .codap extension to new doc if name is
+  changed before save
+
 # Build 0615
 
 CODAP Build 0615 was completed on Tuesday, January 25, 2022, and released
