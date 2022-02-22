@@ -1,6 +1,29 @@
+# Build 0619
+
+CODAP Build 0619 was completed on Tuesday, February 15, 2022, and released
+that day. It can be found here:
+http://codap.concord.org/releases/build_0619. The release includes the following
+additions or changes to the codeline since Build 0616.
+
+features...
+* [133062801](http://www.pivotaltracker.com/projects/1055240/stories/133062801) Data Interactive that populates CODAP Data Set from a Google Sheet
+* [168180081](http://www.pivotaltracker.com/projects/1055240/stories/168180081) Importer plugin imports from Google Sheets
+* [180971008](http://www.pivotaltracker.com/projects/1055240/stories/180971008) Show commas in datapoint tips for numeric values that show commas in the casetables
+* [180971035](http://www.pivotaltracker.com/projects/1055240/stories/180971035) Show commas in axis labels for numeric attributes
+
+bugs...
+* [162423765](http://www.pivotaltracker.com/projects/1055240/stories/162423765) Hover over attribute name on graph shows \"null\" if there is no attribute description.
+* [163306764](http://www.pivotaltracker.com/projects/1055240/stories/163306764) Documents with map layers do not load correctly
+* [174961861](http://www.pivotaltracker.com/projects/1055240/stories/174961861) Restore of saved moment that involved moved attribute to a parent collection crashes CODAP
+* [178526229](http://www.pivotaltracker.com/projects/1055240/stories/178526229) Drawing tool fails on setBackgroundImage in Safari. Was: 'Choosing “Open in Draw Tool” for a graph is broken on Safari'
+* [179760254](http://www.pivotaltracker.com/projects/1055240/stories/179760254) Redo of graph move fails
+* [180908502](http://www.pivotaltracker.com/projects/1055240/stories/180908502) Point caption in graph is incorrect
+* [181062137](http://www.pivotaltracker.com/projects/1055240/stories/181062137) linRegrPredicted(x,y) doesn't produce values unless there is a y-value for the given x-value.
+* [181114225](http://www.pivotaltracker.com/projects/1055240/stories/181114225) Case table: shouldn't format numeric values with group separators if smaller than 10,000
+
 # Build 0616
 
-CODAP Build 0616 was completed on Monday, January 21, 2022, and released
+CODAP Build 0616 was completed on Monday, January 31, 2022, and released
 February 1. It can be found here:
 http://codap.concord.org/releases/build_0616. The release includes the following
 additions or changes to the codeline since Build 0615.
