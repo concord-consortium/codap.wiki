@@ -1,3 +1,17 @@
+# Build 0621
+
+CODAP Build 0621 was completed on Tuesday, February 22, 2022, and released
+that day. It can be found here:
+http://codap.concord.org/releases/build_0621. The release includes the following
+additions or changes to the codeline since Build 0619.
+
+bugs...
+* [174962597](http://www.pivotaltracker.com/projects/1055240/stories/174962597) Collection stays in table after an attribute is hidden
+* [175290646](http://www.pivotaltracker.com/projects/1055240/stories/175290646) Plotting attribute on second y-axis doesn't produce points if there are no corresponding values for the first y-axis attribute
+* [175771525](http://www.pivotaltracker.com/projects/1055240/stories/175771525) Data tip does not use the leftmost attribute if the previous leftmost attribute is moved to a new collection
+* [181238705](http://www.pivotaltracker.com/projects/1055240/stories/181238705) Label for median not showing in a split layout
+* [181349340](http://www.pivotaltracker.com/projects/1055240/stories/181349340) CODAP throws error and fails to load the graph components from this dataset
+
 # Build 0619
 
 CODAP Build 0619 was completed on Tuesday, February 15, 2022, and released
