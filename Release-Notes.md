@@ -1,3 +1,20 @@
+# Build 0622
+
+CODAP Build 0622 was completed on Monday, February 28, 2022, and released
+March 1. It can be found here:
+http://codap.concord.org/releases/build_0622. The release includes the following
+additions or changes to the codeline since Build 0621.
+
+features...
+* [175743952](http://www.pivotaltracker.com/projects/1055240/stories/175743952) The formula editor window can be resized
+* [179823819](http://www.pivotaltracker.com/projects/1055240/stories/179823819) Choosy when opened, if there is one dataset in the document, defaults to the Attributes tab
+* [181290086](http://www.pivotaltracker.com/projects/1055240/stories/181290086) In a new graph show dots when there is only one dataset visible even if there are others that have no card or table.
+* [181408424](http://www.pivotaltracker.com/projects/1055240/stories/181408424) Crash on showing parent toggles in graph
+
+bugs...
+* [179632148](http://www.pivotaltracker.com/projects/1055240/stories/179632148) Choosy doesn't show attribute description
+* [181376354](http://www.pivotaltracker.com/projects/1055240/stories/181376354) Adding **age** as a legend to a graph in [this document](https://codap.concord.org/releases/latest/static/dg/en/cert/index.html?url=https://concord-consortium.github.io/codap-data/SampleDocs/Education/School_Children/School_Children.json#shared=https%3A%2F%2Fcfm-shared.concord.org%2FxYOKoF5Ufuj9eNWAjrmf%2Ffile.json) causes the points to disappear.
+
 # Build 0621
 
 CODAP Build 0621 was completed on Tuesday, February 22, 2022, and released
