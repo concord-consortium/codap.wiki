@@ -1,3 +1,22 @@
+# Build 0624
+
+CODAP Build 0624 was completed on Monday, March 14, 2022, and released
+March 15. It can be found here:
+http://codap.concord.org/releases/build_0624. The release includes the following
+additions or changes to the codeline since Build 0622.
+
+bugs...
+* [137930719](http://www.pivotaltracker.com/projects/1055240/stories/137930719) Graph takes overlong to render when there are many categorical points like a timestamp.
+* [153412424](http://www.pivotaltracker.com/projects/1055240/stories/153412424) CSV crashes CODAP
+* [174181746](http://www.pivotaltracker.com/projects/1055240/stories/174181746) Split plot with parent toggle and bin view crashes CODAP
+* [181283951](http://www.pivotaltracker.com/projects/1055240/stories/181283951) Label for median not showing in a split layout
+* [181286785](http://www.pivotaltracker.com/projects/1055240/stories/181286785) Count in graph gets confused when toggling between binned and unbinned dot plot
+* [181385568](http://www.pivotaltracker.com/projects/1055240/stories/181385568) Connecting lines don't show in split plot
+* [181434744](http://www.pivotaltracker.com/projects/1055240/stories/181434744) Squares of residuals are wrong
+* [181439982](http://www.pivotaltracker.com/projects/1055240/stories/181439982) Count in graph is showing a number that includes cases that are not plotted; i.e. those with missing values
+* [181452588](http://www.pivotaltracker.com/projects/1055240/stories/181452588) Choropleth legend doesn't encompass all cases
+* [181460726](http://www.pivotaltracker.com/projects/1055240/stories/181460726) Loading and re-saving a file increases the saved idCount, making saves not idempotent
+
 # Build 0622
 
 CODAP Build 0622 was completed on Monday, February 28, 2022, and released
