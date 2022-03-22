@@ -1,31 +1,73 @@
-# Build 0624
+# Build 0625
 
-CODAP Build 0624 was completed on Monday, March 14, 2022, and released
-March 15. It can be found here:
+CODAP Build 0625 was completed on Monday, March 21, 2022, and released the next
+day. It can be found here:
+http://codap.concord.org/releases/build_0624. The release includes the following
+additions or changes to the codeline since Build 0622.
+
+features...
+
+* [181129936](https://www.pivotaltracker.com/story/show/181129936) User can drag
+  an attribute to an empty spot in the workspace to open a graph at that
+  position
+
+bugs...
+
+* [173155259](http://www.pivotaltracker.com/projects/1055240/stories/173155259)
+  Case table doesn't display data from plugin until component selection
+* [180970718](http://www.pivotaltracker.com/projects/1055240/stories/180970718)
+  Creating graph from API sometimes fails autoscale axes.
+* [181518084](http://www.pivotaltracker.com/projects/1055240/stories/181518084)
+  Map Data document opens but doesn't show the map
+
+# Build 0624 (Reverted)
+
+CODAP Build 0624 was completed on Monday, March 14, 2022, and released March 15.
+It can be found here:
 http://codap.concord.org/releases/build_0624. The release includes the following
 additions or changes to the codeline since Build 0622.
 
 bugs...
-* [137930719](http://www.pivotaltracker.com/projects/1055240/stories/137930719) Graph takes overlong to render when there are many categorical points like a timestamp.
-* [153412424](http://www.pivotaltracker.com/projects/1055240/stories/153412424) CSV crashes CODAP
-* [174181746](http://www.pivotaltracker.com/projects/1055240/stories/174181746) Split plot with parent toggle and bin view crashes CODAP
-* [181283951](http://www.pivotaltracker.com/projects/1055240/stories/181283951) Label for median not showing in a split layout
-* [181286785](http://www.pivotaltracker.com/projects/1055240/stories/181286785) Count in graph gets confused when toggling between binned and unbinned dot plot
-* [181385568](http://www.pivotaltracker.com/projects/1055240/stories/181385568) Connecting lines don't show in split plot
-* [181434744](http://www.pivotaltracker.com/projects/1055240/stories/181434744) Squares of residuals are wrong
-* [181439982](http://www.pivotaltracker.com/projects/1055240/stories/181439982) Count in graph is showing a number that includes cases that are not plotted; i.e. those with missing values
-* [181452588](http://www.pivotaltracker.com/projects/1055240/stories/181452588) Choropleth legend doesn't encompass all cases
-* [181460726](http://www.pivotaltracker.com/projects/1055240/stories/181460726) Loading and re-saving a file increases the saved idCount, making saves not idempotent
+
+* [137930719](http://www.pivotaltracker.com/projects/1055240/stories/137930719)
+  Graph takes overlong to render when there are many categorical points like a
+  timestamp.
+* [153412424](http://www.pivotaltracker.com/projects/1055240/stories/153412424)
+  CSV crashes CODAP
+* [174181746](http://www.pivotaltracker.com/projects/1055240/stories/174181746)
+  Split plot with parent toggle and bin view crashes CODAP
+* [181283951](http://www.pivotaltracker.com/projects/1055240/stories/181283951)
+  Label for median not showing in a split layout
+* [181286785](http://www.pivotaltracker.com/projects/1055240/stories/181286785)
+  Count in graph gets confused when toggling between binned and unbinned dot
+  plot
+* [181385568](http://www.pivotaltracker.com/projects/1055240/stories/181385568)
+  Connecting lines don't show in split plot
+* [181434744](http://www.pivotaltracker.com/projects/1055240/stories/181434744)
+  Squares of residuals are wrong
+* [181439982](http://www.pivotaltracker.com/projects/1055240/stories/181439982)
+  Count in graph is showing a number that includes cases that are not plotted;
+  i.e. those with missing values
+* [181452588](http://www.pivotaltracker.com/projects/1055240/stories/181452588)
+  Choropleth legend doesn't encompass all cases
+* [181460726](http://www.pivotaltracker.com/projects/1055240/stories/181460726)
+  Loading and re-saving a file increases the saved idCount, making saves not
+  idempotent
+
+Build 0624 was reverted on March 17 because
+of [this bug](http://www.pivotaltracker.com/projects/1055240/stories/181598398).
 
 # Build 0622
 
-CODAP Build 0622 was completed on Monday, February 28, 2022, and released
-March 1. It can be found here:
+CODAP Build 0622 was completed on Monday, February 28, 2022, and released March
+1. It can be found here:
 http://codap.concord.org/releases/build_0622. The release includes the following
 additions or changes to the codeline since Build 0621.
 
 features...
-* [175743952](http://www.pivotaltracker.com/projects/1055240/stories/175743952) The formula editor window can be resized
+
+* [175743952](http://www.pivotaltracker.com/projects/1055240/stories/175743952)
+  The formula editor window can be resized
 * [179823819](http://www.pivotaltracker.com/projects/1055240/stories/179823819) Choosy when opened, if there is one dataset in the document, defaults to the Attributes tab
 * [181290086](http://www.pivotaltracker.com/projects/1055240/stories/181290086) In a new graph show dots when there is only one dataset visible even if there are others that have no card or table.
 * [181408424](http://www.pivotaltracker.com/projects/1055240/stories/181408424) Crash on showing parent toggles in graph
