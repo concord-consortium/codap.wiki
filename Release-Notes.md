@@ -1,8 +1,20 @@
 # Build 0625
 
+CODAP Build 0626 was completed on Monday, March 28, 2022, and released the next
+day. It can be found here:
+http://codap.concord.org/releases/build_0626. 
+The release temporarily reverts the feature from Build 0625, 
+[181129936](https://www.pivotaltracker.com/story/show/181129936)
+"User can drag an attribute to an empty spot in the workspace to open a 
+graph at that position."
+
+
+# Build 0625
+
 CODAP Build 0625 was completed on Monday, March 21, 2022, and released the next
 day. It can be found here:
-http://codap.concord.org/releases/build_0624. The release includes the following
+http://codap.concord.org/releases/build_0625. 
+The release includes the following
 additions or changes to the codeline since Build 0622.
 
 features...
