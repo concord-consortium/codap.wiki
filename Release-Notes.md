@@ -1,4 +1,47 @@
-# Build 0625
+
+# Build 0628
+
+CODAP Build 0628 was completed on Monday, April 11, 2022, and released 
+the April 13. 
+It can be found here:
+http://codap.concord.org/releases/build_0628.
+The release includes the following additions or changes to the codeline since 
+Build 0627:
+
+features...
+* [181504032](http://www.pivotaltracker.com/projects/1055240/stories/181504032) Internationalize Importer Plugin
+* [181707140](http://www.pivotaltracker.com/projects/1055240/stories/181707140) Provide means for plugins to get localized strings from the PoEditor
+* [181774658](http://www.pivotaltracker.com/projects/1055240/stories/181774658) Pull latest CFM into CODAP
+* [181855027](http://www.pivotaltracker.com/projects/1055240/stories/181855027) Remove drag attribute to create graph feature
+
+bugs...
+* [157061022](http://www.pivotaltracker.com/projects/1055240/stories/157061022) Undo of editing a formula does not restore previous values
+* [170089156](http://www.pivotaltracker.com/projects/1055240/stories/170089156) Undo of change legend attribute in presence of two y-attributes on the left axis does undo the color change for the second of the two attributes.
+* [181115558](http://www.pivotaltracker.com/projects/1055240/stories/181115558) Graph interprets years as seconds after 1970 when type: date
+* [181143448](http://www.pivotaltracker.com/projects/1055240/stories/181143448) A graph of parent collection cases should be retitled to reflect the name of that collection when the dots represent the cases in that collection
+* [181701084](http://www.pivotaltracker.com/projects/1055240/stories/181701084) Drop attribute to create tables is causing problems with arbor plugin
+* [181756019](http://www.pivotaltracker.com/projects/1055240/stories/181756019) Crash in changing moments with Story Builder
+* [181799667](http://www.pivotaltracker.com/projects/1055240/stories/181799667) Crash in Markov when dragging attribute
+* [181836399](http://www.pivotaltracker.com/projects/1055240/stories/181836399) Crash on attribute removal
+* [181837899](http://www.pivotaltracker.com/projects/1055240/stories/181837899) Undo of drag measures label crashes
+* [181837944](http://www.pivotaltracker.com/projects/1055240/stories/181837944) Dragging measure labels outside view causes problems for users.
+* [181840021](http://www.pivotaltracker.com/projects/1055240/stories/181840021) The date function always returns a day in January
+
+# Build 0627
+
+CODAP Build 0627 was completed on Monday, April 4, 2022, 
+and released the next day. 
+It can be found here:
+http://codap.concord.org/releases/build_0627.
+The release includes the following
+additions or changes to the codeline since Build 0626:
+
+bugs...
+* [161925568](http://www.pivotaltracker.com/projects/1055240/stories/161925568) Table tool palette gets in the way of the graph y-axis dropzone
+* [181389681](http://www.pivotaltracker.com/projects/1055240/stories/181389681) Stranded point in Roller Coaster Inversions versus Duration.
+* [181432275](http://www.pivotaltracker.com/projects/1055240/stories/181432275) Connecting lines don't show in split plot
+
+# Build 0626
 
 CODAP Build 0626 was completed on Monday, March 28, 2022, and released the next
 day. It can be found here:
