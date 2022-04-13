@@ -12,7 +12,7 @@ features...
 * [181504032](http://www.pivotaltracker.com/projects/1055240/stories/181504032) Internationalize Importer Plugin
 * [181707140](http://www.pivotaltracker.com/projects/1055240/stories/181707140) Provide means for plugins to get localized strings from the PoEditor
 * [181774658](http://www.pivotaltracker.com/projects/1055240/stories/181774658) Pull latest CFM into CODAP
-* [181855027](http://www.pivotaltracker.com/projects/1055240/stories/181855027) Remove drag attribute to create graph feature
+* [181855027](http://www.pivotaltracker.com/projects/1055240/stories/181855027) Remove "drag attribute to create" graph feature
 
 bugs...
 * [157061022](http://www.pivotaltracker.com/projects/1055240/stories/157061022) Undo of editing a formula does not restore previous values
