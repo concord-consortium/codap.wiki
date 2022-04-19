@@ -1,3 +1,14 @@
+# Build 0629
+
+CODAP Build 0628 was completed on Monday, April 13, 2022, and released
+that day.
+It can be found here:
+http://codap.concord.org/releases/build_0629.
+The release includes the following additions or changes to the codeline since
+Build 0628:
+
+bugs:
+* [181890622](https://www.pivotaltracker.com/story/show/181890622) Equations for lines display html code instead of formatted text.
 
 # Build 0628
 
