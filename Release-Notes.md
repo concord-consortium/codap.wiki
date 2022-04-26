@@ -1,6 +1,31 @@
+# Build 0630
+
+CODAP Build 0630
+was completed on Monday, April 25, 2022, 
+and released
+the next day.
+It can be found here:
+https://codap.concord.org/releases/build_0630.
+The release includes the following additions or changes to the codeline since
+Build 0629:
+
+features...
+* [181861778](http://www.pivotaltracker.com/projects/1055240/stories/181861778) Save to CSV should save formulas and open from CSV should restore them.
+
+bugs...
+* [116541767](http://www.pivotaltracker.com/projects/1055240/stories/116541767) Undo of an attribute move does not bring back values.
+* [162719710](http://www.pivotaltracker.com/projects/1055240/stories/162719710) Undo of a delete lat or long does not bring the points back to the map.
+* [178798915](http://www.pivotaltracker.com/projects/1055240/stories/178798915) Story Builder gives feedback when external image is being dragged over it
+* [178978297](http://www.pivotaltracker.com/projects/1055240/stories/178978297) Undo of Edit Formula doesn't restore previous values
+* [181909831](http://www.pivotaltracker.com/projects/1055240/stories/181909831) The lowest quintile of a choropleth (numeric) legend is not showing
+* [181952847](http://www.pivotaltracker.com/projects/1055240/stories/181952847) Error replaying Story Builder moments in restored document.
+* [181964672](http://www.pivotaltracker.com/projects/1055240/stories/181964672) Story Builder not restoring map positioning
+
 # Build 0629
 
-CODAP Build 0628 was completed on Monday, April 13, 2022, and released
+CODAP Build 0629
+was completed on Monday, April 13, 2022, 
+and released
 that day.
 It can be found here:
 http://codap.concord.org/releases/build_0629.
