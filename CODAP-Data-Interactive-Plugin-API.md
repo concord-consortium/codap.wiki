@@ -2718,7 +2718,7 @@ Send:
   "action": "notify",
   "resource": "component[mySlider]",
   "values": {
-    "select": true
+    "request": "select"
   }
 }
 ```
