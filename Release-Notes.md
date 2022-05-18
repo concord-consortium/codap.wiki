@@ -1,3 +1,39 @@
+# Build 0632
+
+CODAP Build 0632
+was completed on Monday, May 16, 2022,
+and released
+the next day.
+It can be found here:
+https://codap.concord.org/releases/build_0632.
+The release includes the following additions or changes to the codeline since
+Build 0631:
+
+features...
+* [181938806](http://www.pivotaltracker.com/projects/1055240/stories/181938806) weather plugin: default to std units, not metric
+* [181938816](http://www.pivotaltracker.com/projects/1055240/stories/181938816) weather plugin has unit selection on main page
+* [181938863](http://www.pivotaltracker.com/projects/1055240/stories/181938863) weather plugin: open map button
+* [181938888](http://www.pivotaltracker.com/projects/1055240/stories/181938888) weather plugin: \"stations near me\" button
+
+bugs...
+* [176197108](http://www.pivotaltracker.com/projects/1055240/stories/176197108) weather plugin: open to nearest _active_ weather station
+* [181706465](http://www.pivotaltracker.com/projects/1055240/stories/181706465) Toolshelf text clipping problems
+* [181962897](http://www.pivotaltracker.com/projects/1055240/stories/181962897) NOAA Weather plugin reports elevation in **meters** instead of **feet** when standard units are chosen
+* [182013650](http://www.pivotaltracker.com/projects/1055240/stories/182013650) Import of large CSV results in garbled dialog.
+* [182014153](http://www.pivotaltracker.com/projects/1055240/stories/182014153) Moving attributes in case table doesn't account for hidden attributes.
+* [182031580](http://www.pivotaltracker.com/projects/1055240/stories/182031580) Crash when discarding changes in Story Builder document
+* [182115887](http://www.pivotaltracker.com/projects/1055240/stories/182115887) Arbor plugin misbehaves when attributes are dragged in
+
+# Build 0631
+
+CODAP Build 0631
+was completed on Monday, May 2, 2022,
+and released
+May 4.
+It can be found here:
+https://codap.concord.org/releases/build_0631.
+
+
 # Build 0630
 
 CODAP Build 0630
