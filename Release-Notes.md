@@ -1,3 +1,51 @@
+# Build 0636
+CODAP Build 0636
+was completed on Monday, June 13, 2022,
+and released
+the next day.
+It can be found here:
+https://codap.concord.org/releases/build_0636
+The release includes the following additions or changes to the codeline since
+Build 0634:
+
+features...
+* [181707226](http://www.pivotaltracker.com/projects/1055240/stories/181707226) Sonification Plugins: Microrhythm plugin should save state
+* [181730262](http://www.pivotaltracker.com/projects/1055240/stories/181730262) Sonification plugins: Microrhythm should open info component selected
+* [181730283](http://www.pivotaltracker.com/projects/1055240/stories/181730283) Sonification plugins: Microrhythm should come forward if clicked
+* [181730300](http://www.pivotaltracker.com/projects/1055240/stories/181730300) Micro rhythm plugin should sequence through every case, if none selected
+* [181731382](http://www.pivotaltracker.com/projects/1055240/stories/181731382) Sonification plugins: Microrhythm should set dataset, if only one
+* [182067588](http://www.pivotaltracker.com/projects/1055240/stories/182067588) Sonification plugins: Micro-rhythm should support DragDrop from CODAP via CODAP API
+* [182068041](http://www.pivotaltracker.com/projects/1055240/stories/182068041) Micro-rhythm plugin should autodetect attribute is Date/Time attribute
+* [182222132](http://www.pivotaltracker.com/projects/1055240/stories/182222132) Disable CFM dirty sync during document load
+* [182280354](http://www.pivotaltracker.com/projects/1055240/stories/182280354) Sonification: MicroRhythm plugin should scroll contents
+* [182334651](http://www.pivotaltracker.com/projects/1055240/stories/182334651) Micro Rhythm Plugin: Ability to deselect attribute
+* [182335171](http://www.pivotaltracker.com/projects/1055240/stories/182335171) Micro Rhythm controls have tool tips
+* [182406642](http://www.pivotaltracker.com/projects/1055240/stories/182406642) Sonification: MicroRhythm plugin: Remove controls to simplify
+
+bugs...
+* [182075804](http://www.pivotaltracker.com/projects/1055240/stories/182075804) Sonification plugins: Micro-rhythm plugin should respond to initial selection
+* [182144121](http://www.pivotaltracker.com/projects/1055240/stories/182144121) Getting Started Part 2 fails on mobile devices
+* [182338474](http://www.pivotaltracker.com/projects/1055240/stories/182338474) **Start over** button in **Getting Started** example document is not working
+
+# Build 0634
+CODAP Build 0634
+was completed on Monday, May 31, 2022,
+and released
+June 3rd.
+It can be found here:
+https://codap.concord.org/releases/build_0634
+The release includes the following additions or changes to the codeline since
+Build 0632:
+
+features...
+* [182068568](http://www.pivotaltracker.com/projects/1055240/stories/182068568) Distinguish active weather stations in Weather x maps
+* [182068572](http://www.pivotaltracker.com/projects/1055240/stories/182068572) weather-x plugin should notify user if current weather station/timerange would result in no data
+* [182215139](http://www.pivotaltracker.com/projects/1055240/stories/182215139) Weather plugin: make daily the default interval
+
+bugs...
+* [182214332](http://www.pivotaltracker.com/projects/1055240/stories/182214332) Weather plugin: clear data: status msg \"undefined\"
+* [182272087](http://www.pivotaltracker.com/projects/1055240/stories/182272087) CODAP crashes upon clicking \"Map\" from the toolbar in build 0633
+
 # Build 0632
 
 CODAP Build 0632
