@@ -587,6 +587,7 @@ for the Data Interactive to exist.
 Notifications are the means by which the plugin communicates transient
 occurrence that CODAP may wish to, or even _should_, respond to.
 
+Notification values:
   * dirty: true
 
       The user has altered the internal state of the plugin, so its state is no
@@ -594,15 +595,22 @@ occurrence that CODAP may wish to, or even _should_, respond to.
 
   * image: data url
 
-      Communicates a snapshot image of the plugin.
+    Communicates a snapshot image of the plugin.
 
   * request: action
 
-      The plugin would like CODAP to initiate a change in the UI that can neither
-      be captured by a component update nor a data operation. E.g. a request to
-      invoke a toolbar button.
+    The plugin would like CODAP to initiate a change in the UI that can neither
+    be captured by a component update nor a data operation. E.g. a request to
+    invoke a toolbar button.
 
-      Currently (as of CODAP Build 0477), one request is possible: "openGuideConfiguration".
+    possible requests:
+      * "openGuideConfiguration": requests that CODAP open the Guide
+        Configuration Dialog
+      * "indicateBusy": requests that CODAP disable inputs and provide an
+        indication of ongoing activity (e.g. a splash screen or wait cursor).
+      * "indicateIdle": requests that CODAP remove its busy indication.
+  * cursorMode: requests that the busy indicator be a wait cursor and not a
+    splash screen.
 
 #### Example: Update Interactive Frame
 
@@ -705,6 +713,7 @@ Send:
 ```
 
 Receive:
+
 ```json
 {
   "success": true
@@ -712,13 +721,36 @@ Receive:
 ```
 
 #### Example: Request Guide Configuration Menu
+
+Requests that CODAP display the Guide Configuration dialog.
+
+Send:
+
+```json
+{
+  "action": "notify",
+  "resource": "interactiveFrame",
+  "values": {
+    "request": "openGuideConfiguration"
+  }
+}
+```
+
+Receive:
+
+```json
+{
+  "success": true
+}
+```
+
 ### DataContexts
 
 Specifies the properties of the set of collections that are organized in a
-hierarchy. An interactive may create more than one data context.
-A data context will be created by default for each data interactive at the
-time it is first requested. The default data context can be referred to by
-the name _dataContext_ without brackets.
+hierarchy. An interactive may create more than one data context. A data context
+will be created by default for each data interactive at the time it is first
+requested. The default data context can be referred to by the name _dataContext_
+without brackets.
 
 The API permits a plugin to create a Data Context from a URL referencing a
 data set that CODAP can interpret. Most often, this data set is a CSV formatted
