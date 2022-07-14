@@ -744,6 +744,71 @@ Receive:
 }
 ```
 
+#### Example: Request Busy Indication
+
+Requests that CODAP display an indication of non-interruptable activity, by
+default, the splash screen. This command will lock out user activity until the
+plugin requests 'indicateIdle', then the busy indication will be removed. It is
+the responsibility of the plugin to request 'indicateIdle'.
+
+For a Splash screen indication, send:
+
+```json
+{
+  "action": "notify",
+  "resource": "interactiveFrame",
+  "values": {
+    "request": "indicateBusy"
+  }
+}
+```
+
+For a translucent screen with a wait cursor, send:
+
+```json
+{
+  "action": "notify",
+  "resource": "interactiveFrame",
+  "values": {
+    "request": "indicateBusy",
+    "cursorMode": true
+  }
+}
+```
+
+Receive:
+
+```json
+{
+  "success": true
+}
+```
+
+#### Example: Request Idle Indication
+
+Requests that CODAP restore its normal view and normal interaction, removing the
+translucent screens that block user interaction.
+
+Send:
+
+```json
+{
+  "action": "notify",
+  "resource": "interactiveFrame",
+  "values": {
+    "request": "indicateIdle"
+  }
+}
+```
+
+Receive:
+
+```json
+{
+  "success": true
+}
+```
+
 ### DataContexts
 
 Specifies the properties of the set of collections that are organized in a
