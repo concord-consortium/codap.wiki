@@ -1,3 +1,44 @@
+# Build 0639
+CODAP Build 0639
+was completed on Monday, July 18, 2022,
+and released
+that day.
+It can be found here:
+https://codap.concord.org/releases/build_0639
+The release includes the following additions or changes to the codeline since
+Build 0637:
+
+features...
+* [181562631](http://www.pivotaltracker.com/projects/1055240/stories/181562631) Incorporate sonification links in codap-data-interactives index page.
+* [182586253](http://www.pivotaltracker.com/projects/1055240/stories/182586253) Use CFM 1.5.8 in CODAP
+* [182657825](http://www.pivotaltracker.com/projects/1055240/stories/182657825) CODAP API supports ability to set wait cursor and disable input
+* [182726998](http://www.pivotaltracker.com/projects/1055240/stories/182726998) In Story Builder there is a busy cursor that shows when moving from one moment to another
+* [182751125](http://www.pivotaltracker.com/projects/1055240/stories/182751125) Incorporate changes to Transformer plugin
+
+bugs...
+* [181754960](http://www.pivotaltracker.com/projects/1055240/stories/181754960) TRUE and FALSE should be recognized as booleans
+* [182470786](http://www.pivotaltracker.com/projects/1055240/stories/182470786) Sonification: MicroRhythm plugin should save slider state
+* [182470820](http://www.pivotaltracker.com/projects/1055240/stories/182470820) Weather plugin: network error message is confusing
+* [182530991](http://www.pivotaltracker.com/projects/1055240/stories/182530991) Choosy screws up long attribute names
+* [182682692](http://www.pivotaltracker.com/projects/1055240/stories/182682692) **[SageModeler]** multiple tables confuses the ability to graph model variable data.
+* [182701605](http://www.pivotaltracker.com/projects/1055240/stories/182701605) In Story Builder graphs don't always get their names saved in moments.
+
+# Build 0637
+CODAP Build 0637
+was completed on Tuesday, June 28, 2022,
+and released
+the next day.
+It can be found here:
+https://codap.concord.org/releases/build_0637
+The release includes the following additions or changes to the codeline since
+Build 0636:
+
+features...
+* [182350162](http://www.pivotaltracker.com/projects/1055240/stories/182350162) Story Builder has two modes: one in which it asks about changes and one in which it always saves changes.
+
+bugs...
+* [182373465](http://www.pivotaltracker.com/projects/1055240/stories/182373465) **[CFM/AP]** Getting an additional dialog when trying to navigate from the page which shows previewUI difference popup dialog
+
 # Build 0636
 CODAP Build 0636
 was completed on Monday, June 13, 2022,
