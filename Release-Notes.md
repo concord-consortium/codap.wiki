@@ -1,3 +1,17 @@
+# Build 0640
+
+CODAP Build 0640
+was completed on Monday, July 25, 2022,
+and released
+July 29.
+It can be found here:
+https://codap.concord.org/releases/build_0640
+The release includes the following additions or changes to the codeline since
+Build 0639:
+
+bugs...
+* [182799792](http://www.pivotaltracker.com/projects/1055240/stories/182799792) Story Builder broke unexpectedly near start of demo
+
 # Build 0639
 CODAP Build 0639
 was completed on Monday, July 18, 2022,
