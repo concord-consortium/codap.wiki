@@ -1,8 +1,30 @@
+# Build 0641
+
+CODAP Build 0641
+was completed on Tuesday, August 16, 2022,
+and released
+that day.
+It can be found here:
+https://codap.concord.org/releases/build_0641
+The release includes the following additions or changes to the codeline since
+Build 0640:
+
+features...
+* [181754906](http://www.pivotaltracker.com/projects/1055240/stories/181754906) QP can export current values and formulas to CODAP
+* [181937045](http://www.pivotaltracker.com/projects/1055240/stories/181937045) Stringify Sampler plugin
+* [182748779](http://www.pivotaltracker.com/projects/1055240/stories/182748779) Stringify Story Builders
+* [182844929](http://www.pivotaltracker.com/projects/1055240/stories/182844929) Tim's Scrambler is a builtin plugin
+
+bugs...
+* [182798671](http://www.pivotaltracker.com/projects/1055240/stories/182798671) Undo add formula doesn't work for a dataset from a newly dragged in csv
+* [182799765](http://www.pivotaltracker.com/projects/1055240/stories/182799765) <return> in attribute description causes exported csv not to reload
+* [182819434](http://www.pivotaltracker.com/projects/1055240/stories/182819434) Story Builder should place itself in empty space rather than top left corner of document.
+
 # Build 0640
 
 CODAP Build 0640
 was completed on Monday, July 25, 2022,
-and released
+and releasedj
 July 29.
 It can be found here:
 https://codap.concord.org/releases/build_0640
