@@ -1,3 +1,24 @@
+# Build 0642
+
+CODAP Build 0642
+was completed on Friday, August 26, 2022,
+and released
+that day.
+It can be found here:
+https://codap.concord.org/releases/build_0642
+The release includes the following additions or changes to the codeline since
+Build 0641:
+
+features...
+* (No CODAP PT Story) Incorporate CFM changes to permit Bluetooth in sensor plugin.
+* (No CODAP PT Story) Allow plugins to access Bluetooth.
+
+bugs...
+* [182669945](http://www.pivotaltracker.com/projects/1055240/stories/182669945) Data tips aren't showing in graph
+* [183006130](http://www.pivotaltracker.com/projects/1055240/stories/183006130) Sampler should omit it's own dataset in Collector list
+* [183006147](http://www.pivotaltracker.com/projects/1055240/stories/183006147) Sampler plugin should correctly handle attribute renames in translated versions
+* [183061657](http://www.pivotaltracker.com/projects/1055240/stories/183061657) Sampler broken in Collector mode.
+
 # Build 0641
 
 CODAP Build 0641
