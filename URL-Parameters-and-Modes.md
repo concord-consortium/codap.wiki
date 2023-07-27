@@ -6,6 +6,7 @@ The following query parameters may be useful or may once have been useful for ge
 * __[componentMode](https://github.com/concord-consortium/codap/wiki/CODAP-Query-Param:-componentMode)__ --
 Opens a CODAP document without a navigational bar or file manager bar with the scope of the display narrowed to a single component. It is used to present a single CODAP graph or table in an IFrame in an HTML document.
 * __di__ -- Opens codap with a ("data interactive") plugin as specified by the URL that is the value of the parameter.
+* __di-override__ -- Takes a string value that specifies the name (or part of the name) of data interactive in the CODAP document to replace. It is used in conjunction with the __di__ param, which specifies the data interactive to load in place of the named one using the __di-override__ param.
 * __embeddedMode, embeddedServer__ Opens CODAP with no file manager bar with optional capability to communicate with the hosting page. Intended to be used to embed CODAP in a page of lesson sequence.
 * __[guideIndex](https://github.com/concord-consortium/codap/wiki/CODAP-Query-Param:-guideIndex)__ -- Opens a CODAP document with specific Guide Page made visible.
 * __[inbounds](https://github.com/concord-consortium/codap/wiki/CODAP-Inbounds-Mode)__ -— When opening a CODAP document, makes sure that all components are positioned within the visible workspace without scrolling.
