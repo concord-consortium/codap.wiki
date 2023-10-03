@@ -946,6 +946,30 @@ Receive:
 }
 ```
 
+#### Example: Update Data Context causing rerandomization
+
+Notes:
+  * A data context may contain formulas that make use of functions that produce random values. Such data contexts may form the bases of a simulation. In such situations, a plugin can cause the data context's formulas to be re-evaluated, generating new random values. It does so by passing a `rerandomize` property with a value of `true` in an update. In response CODAP will re-evaluate all formulas that depend on functions that produce random values. It will do this once. If there are no such formulas, the update will have no effect.
+  * The value of `rerandomize` is treated as "truthy" or "falsy," thus values of 1 and 0 will be treated the same as `true` and `false`.
+
+Send:
+```json
+{
+  "action": "update",
+  "resource": "dataContext[DataSet]",
+  "values": {
+    "rerandomize": true
+  }
+}
+```
+
+Receive:
+```json
+{
+  "success": true
+}
+```
+
 #### Example: Delete Data Context
 
 Notes:
