@@ -31,6 +31,7 @@
       - [Example: Create Data Context](#example-create-data-context)
       - [Example: create dataContext from URL](#example-create-datacontext-from-url)
       - [Example: Update Data Context](#example-update-data-context)
+      - [Example: Rerandomize Data Context](#example-update-data-context-causing-rerandomization)
       - [Example: Delete Data Context](#example-delete-data-context)
       - [Example: Get Data Context](#example-get-data-context)
       - [Example: Get Data Context List](#example-get-data-context-list)
