@@ -169,7 +169,7 @@ There are several ways to install Ruby.
     root directory, run the following commands:
     
     ```bash
-         % npm install
+         % npm install --legacy-peer-deps
          % npm run build:bundle
     ```
 
@@ -247,13 +247,12 @@ enable <a href="https://msdn.microsoft.com/en-us/commandline/wsl/about" target="
 
 ### Travis Builds
 
-Branches of CODAP pushed to the Github repository instigate an automated 
-[Travis](https://travis-ci.org) build
+Branches of CODAP pushed to the Github repository instigate an automated CI build
 of CODAP and create a development instance of CODAP. If the build is named "foo",
 the development instance will be "https://codap-dev.concord.org/branch/foo/". The 
 terminating slash("/") in the URL is required. Pushes to the master branch create
 an instance at "https://codap-dev.concord.org/". The builds can take some time, 
-and can be monitored (assuming one has permission) on the Travis site.
+and can be monitored on the GitHub Actions page.
 
 ## Updating the Cloud File Manager ##
 
