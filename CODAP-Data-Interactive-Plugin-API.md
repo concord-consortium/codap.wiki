@@ -1510,6 +1510,7 @@ Receive:
 ```
 
 #### Example: attribute list get
+Note that the objects in the returned list have id, name and title as properties.
 
 Send:
 ```json
@@ -1524,11 +1525,27 @@ Receive:
 {
   "success": true,
   "values": [
-      "SampleDate",
-      "Height",
-      "Age",
-      "Flavor"
-  ]
+    {
+        "id": 8,
+        "name": "SampleDate",
+        "title": "SampleDate"
+    },
+    {
+        "id": 9,
+        "name": "Height",
+        "title": "Height"
+    },
+    {
+        "id": 12,
+        "name": "Age",
+        "title": "Age"
+    },
+    {
+        "id": 13,
+        "name": "Flavor",
+        "title": "Flavor"
+    }
+]
 }
 ```
 
