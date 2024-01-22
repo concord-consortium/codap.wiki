@@ -3110,6 +3110,88 @@ Receive:
   ]
 }
 ```
+### Configuration
+
+CODAP has very minimal in the way of configuration options. At the time of this writing there is only one configuration parameter that can be set through the plugin API. But this may change in the future.
+
+**Supported Actions**: get, update
+
+**Resource Selector Patterns**:
+
+* configuration[name] (update, get)
+* configurationList (get)
+
+**The configuration object**
+
+```json
+{
+    name: /* {String} */
+    value: /* {String} */
+}
+```
+**Example: Update Configuration Value**
+
+Send:
+
+```json
+{
+"action": "update",
+"resource": "configuration[gaussianFitEnabled]",
+"values": {
+  "value": "yes"
+  }
+}
+```
+Receive:
+
+```json
+{
+"success": true
+}
+```
+**Example: Get Configuration Value**
+
+Send:
+```json
+
+{
+"action": "get",
+"resource": "configuration[gaussianFitEnabled]"
+}
+```
+Receive:
+
+```json
+{
+"success": true,
+"values": {
+    "name": "gaussianFitEnabled",
+    "value": ""
+  }
+}
+```
+**Example: Get Configuration List**
+
+Send:
+
+```json
+{
+"action": "get",
+"resource": "configurationList"
+}
+```
+Receive:
+
+```json
+{
+    "success": true,
+    "values": [{
+      "name": "gaussianFitEnabled",
+      "value": "yes"
+      }
+    ]
+}
+```
 
 ### LogMessages
 
