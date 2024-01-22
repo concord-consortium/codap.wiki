@@ -3123,7 +3123,7 @@ CODAP has very minimal in the way of configuration options. At the time of this 
 
 **The configuration object**
 
-```json
+```
 {
     name: /* {String} */
     value: /* {String} */
