@@ -37,6 +37,7 @@
       - [Example: Get Data Context List](#example-get-data-context-list)
       - [Example: set aside cases](#example-set-aside-cases)
       - [Example: restore set-aside cases](#example-restore-set-aside-cases)
+      - [Example: Sort attribute](#example-sort-attribute)
     - [Collections](#collections)
       - [The collection object](#the-collection-object)
       - [Example: collection create](#example-collection-create)
@@ -468,7 +469,7 @@ Send:
     "action": "get",
     "resource": "interactiveFrame"
   }]
-```          
+```
 
 Receive:
 ```json
@@ -574,11 +575,11 @@ for the Data Interactive to exist.
     controls, it should manage the initiation of Undo and Redo through the UndoButtonPress and RedoButtonPress
     notifications to CODAP. READONLY for the interactive. */
   cannotClose: {Boolean} /* if true, removes the close component control in the
-    right corner of the component title bar. */  
+    right corner of the component title bar. */
   isResizable: { /* If false, the user will not be able to change the flagged dimension. Defaults to true. */
     width: {Boolean}
     height: {Boolean}
-  }   
+  }
   savedState: /* {object} Content determined by data interactive, having been
    saved in a prior response to CODAP interactiveFrame request. READONLY for the interactive. */
 }
@@ -1099,6 +1100,33 @@ Send:
   "resource": "dataContext[Mammals]",
   "values": {
     "request": "restoreSetasides"
+  }
+}
+```
+
+Receive:
+
+```json
+{
+  "success": true
+}
+```
+
+#### Example: Sort attribute
+Notes:
+  * `isDescending` is an optional property, and if absent, will assume sort is ascending.
+
+Send:
+
+```json
+{
+  "action": "update",
+  "resource": "dataContext[Mammals]",
+  "values": {
+    "sort": {
+      "attrId": 12,
+      "isDescending": true
+    }
   }
 }
 ```
@@ -2271,13 +2299,13 @@ Send:
        "values": {
          "Height": "60"
        }
-     },   
+     },
      {
        "id": "id:q3MZKW6nMofQhx_H",
        "values": {
          "Height": "60"
        }
-     }  
+     }
   ]
 }
 ```
@@ -3902,14 +3930,14 @@ Response:
 ### Drag and Drop Notifications
 
 Notifications from CODAP to plugin that the user has dragged an attribute
-over the plugin. Because of trust barriers and technology differences the 
+over the plugin. Because of trust barriers and technology differences the
 plugin cannot receive these events directly so they are transmitted through the
 API. The plugin can handle these notifications in a manner quite similar to the
 way they might handle the corresponding DOM events.
 
 **Supported Actions**: notify
 
-**Resource Selector Patterns**: 
+**Resource Selector Patterns**:
 
   * dragDrop[attribute]
 
@@ -3924,7 +3952,7 @@ way they might handle the corresponding DOM events.
 #### Example: drop attribute
 
 This is, of course the culmination of the drag operation. It occurs when the user
-releases the mouse button and the pointer is over the plugin in question. Note 
+releases the mouse button and the pointer is over the plugin in question. Note
 that the position values are pixel values in the plugin's coordinate space.
 
 CODAP Sends:
