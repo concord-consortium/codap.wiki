@@ -1115,6 +1115,7 @@ Receive:
 #### Example: Sort attribute
 Notes:
   * `isDescending` is an optional property, and if absent, will assume sort is ascending.
+  * `attr` can be either the attribute name or the attribute id.
 
 Send:
 
@@ -1124,7 +1125,7 @@ Send:
   "resource": "dataContext[Mammals]",
   "values": {
     "sort": {
-      "attrId": 12,
+      "attr": "Order",
       "isDescending": true
     }
   }
