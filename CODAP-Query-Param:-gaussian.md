@@ -10,5 +10,5 @@ Takes a value of 'yes' or 'no'. Default is 'no'. The **Gaussian Fit** is availab
 
 ## Example
 
-   https://codap.concord.org/app?gaussian=yes
+   https://codap.concord.org/app?gaussianFit=yes
 
