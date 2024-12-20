@@ -64,6 +64,7 @@
       - [Example: get case by formula search](#example-get-case-by-formula-search)
       - [Example: get case by search](#example-get-case-by-search)
       - [Example: delete case by Index](#example-delete-case-by-index)
+      - [Example: get all cases](#example-get-all-cases)
       - [Example: delete all cases](#example-delete-all-cases)
       - [Example: count cases](#example-count-cases)
     - [Items](#items)
