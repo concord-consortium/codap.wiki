@@ -1963,7 +1963,6 @@ Receive:
         "caseIndex": 0
       },
       // ...
-      }
     ]
   }
 }
