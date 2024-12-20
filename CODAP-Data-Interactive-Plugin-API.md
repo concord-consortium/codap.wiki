@@ -2508,19 +2508,34 @@ should have the value of 'select' or 'autoScale'.
 
 ```
 {
-  type: 'graph',
-  name: /*{String}. Must be unique. */,
-  title: /*{String} Optional. Displayed in graph titlebar. If omitted, graph name is used. */,
+  type: 'graph'
+  name: /*{String}. Must be unique. */
+  title: /*{String} Optional. Displayed in graph titlebar. If omitted, graph name is used. */
   dimensions: {
     width: /* {Number} in pixels*/,
     height: /* {Number in pixels */
-  },
-  position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close
-  to the bottom of the document as it can manage.*/,
+  }
+  backgroundColor: /* {String} The color of the graph's background in hex format */
   cannotClose: /* {Boolean} Whether close button is displayed in upper right */
   captionAttributeName: /* {String} The name of the attribute assigned to the caption */
   captionAttributeID: /* {Number} The id of the attribute assigned to the caption */
   dataContext: /* {String} Name of a data context */
+  displayOnlySelectedCases: /* {Boolean} Whether the graph displays all or only selected cases */
+  enableNumberToggle: /* {Boolean} whether the numberToggle display should be
+  presented in this graph */
+  filterFormula: /* {String} The formula used to filter cases out of the graph */
+  hiddenCases: /* {Number[]} An array of ids of the cases explicitly hidden in the graph */
+  legendAttributeName: /* {String} An attribute name within the data context */
+  legendAttributeID: /* {Number} The id of the attribute assigned to the legend */
+  numberToggleLastMode: /* {Boolean} whether numberToggle display should be in "last mode" */
+  pointColor: /* {String} The color of the graph's points in hex format */
+  pointConfig: /* {points|bars|bins|histogram} The way in which points are being displayed */
+  position: /* {String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as
+  close to the bottom of the document as it can manage. */
+  rightSplitAttributeName: /* {String} The name of the attribute assigned to the right split */
+  rightSplitAttributeID: /* {Number} The id of the attribute assigned to the right split */
+  topSplitAttributeName: /* {String} The name of the attribute assigned to the top split */
+  topSplitAttributeID: /* {Number} The id of the attribute assigned to the top split */
   xAttributeName: /* {String} An attribute name within the data context */
   xAttributeID: /* {Number} The id of the attribute assigned to the x axis */
   xAttributeType: /* {numeric|categorical|date|qualitative|boundary|checkbox|color} The type
@@ -2544,15 +2559,6 @@ should have the value of 'select' or 'autoScale'.
   the attribute's actual type. */
   y2LowerBound: /* {Number} The lower bound of the y2 axis */
   y2UpperBound: /* {Number} The upper bound of the y2 axis */
-  legendAttributeName: /* {String} An attribute name within the data context */
-  legendAttributeID: /* {Number} The id of the attribute assigned to the legend */
-  enableNumberToggle: /* {Boolean} whether the numberToggle display should be
-  presented in this graph */
-  numberToggleLastMode: /* {Boolean} whether numberToggle display should be in "last mode" */
-  rightSplitAttributeName: /* {String} The name of the attribute assigned to the right split */
-  rightSplitAttributeID: /* {Number} The id of the attribute assigned to the right split */
-  topSplitAttributeName: /* {String} The name of the attribute assigned to the top split */
-  topSplitAttributeID: /* {Number} The id of the attribute assigned to the top split */
 }
 ```
 
