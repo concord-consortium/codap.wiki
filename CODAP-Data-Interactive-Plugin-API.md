@@ -1596,7 +1596,7 @@ an attribute from one location to another within the data set.
 
 ```
 {
-  "collection": /* name of the attribute's collection */,
+  "collection": /* name of the attribute's collection or "parent" to move the attribute one collection up */,
   "position": /* zero indexed position of the attribute in the list of attributes
 }
 ```
