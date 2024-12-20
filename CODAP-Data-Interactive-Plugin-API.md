@@ -1614,7 +1614,7 @@ an individual member of a larger aggregate.
 **Resource Selector Patterns**:
 
   * _'dataContext[name].collection[name].case'_ (create, update)
-  * _'dataContext[name].collection[name].allCases'_ (delete)
+  * _'dataContext[name].collection[name].allCases'_ (get, delete)
   * _'dataContext[name].collection[name].caseByID[id]'_ (get, update, delete)
   * _'dataContext[name].collection[name].caseByIndex[index]'_ (get, update, delete)
   * _'dataContext[name].collection[name].caseCount_ (get)
@@ -1923,6 +1923,51 @@ Receive:
   "success": true
 }
 ```
+#### Example: get all cases
+
+Send:
+```json
+{
+  "action": "get",
+  "resource": "dataContext[Mammals].collection[Mammals].allCases"
+}
+```
+
+Receive:
+```json
+{
+  "success": true,
+  "values": {
+    "collection": {
+      "name": "Mammals",
+      "id": 3
+    },
+    "cases": [
+      {
+        "case": {
+          "id": 13,
+          "children": [],
+          "values": {
+            "Mammal": "African Elephant",
+            "Order": "Proboscidae",
+            "LifeSpan": 70,
+            "Height": 4,
+            "Mass": 6400,
+            "Sleep": 3,
+            "Speed": 40,
+            "Habitat": "land",
+            "Diet": "plants"
+          }
+        },
+        "caseIndex": 0
+      },
+      ...
+      }
+    ]
+  }
+}
+```
+
 #### Example: delete all cases
 
 Send:
