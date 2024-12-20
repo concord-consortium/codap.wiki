@@ -1935,7 +1935,7 @@ Send:
 ```
 
 Receive:
-```json
+```
 {
   "success": true,
   "values": {
@@ -1962,7 +1962,7 @@ Receive:
         },
         "caseIndex": 0
       },
-      /* ... */
+      // ...
     ]
   }
 }
