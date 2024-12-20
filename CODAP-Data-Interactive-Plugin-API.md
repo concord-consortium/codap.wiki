@@ -2516,31 +2516,32 @@ should have the value of 'select' or 'autoScale'.
     height: /* {Number in pixels */
   },
   position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close
-to the bottom of the document as it can manage.*/,
+  to the bottom of the document as it can manage.*/,
   cannotClose: /* {Boolean} Whether close button is displayed in upper right */
   captionAttributeName: /* {String} The name of the attribute assigned to the caption */
   captionAttributeID: /* {Number} The id of the attribute assigned to the caption */
   dataContext: /* {String} Name of a data context */
   xAttributeName: /* {String} An attribute name within the data context */
   xAttributeID: /* {Number} The id of the attribute assigned to the x axis */
-  xAttributeType: /* {numeric|categorical|date|qualitative|boundary|checkbox|color} The type interpretation
-of the attribute on the x axis. The attribute may be interpreted differently than the attribute's actual
-type. */
+  xAttributeType: /* {numeric|categorical|date|qualitative|boundary|checkbox|color} The type
+  interpretation of the attribute on the x axis. The attribute may be interpreted differently
+  than the attribute's actual type. */
   xLowerBound: /* {Number} The lower bound of the x axis */
   xUpperBound: /* {Number} The upper bound of the x axis */
   yAttributeName: /* {String} An attribute name within the data context */
   yAttributeNames: /* {String[]} An array of the names of all attributes assigned to the y axis */
   yAttributeID: /* {Number} The id of the first attribute assigned to the y axis */
   yAttributeIDs: /* {Number[]} An array of the ids of all attributes assigned to the y axis */
-  yAttributeType: /* {numeric|categorical|date|qualitative|boundary|checkbox|color} The type interpretation
-of the on the y axis. The attributes may be interpreted differently than the attributes' actual type. */
+  yAttributeType: /* {numeric|categorical|date|qualitative|boundary|checkbox|color} The type
+  interpretation of the on the y axis. The attributes may be interpreted differently than the
+  attributes' actual type. */
   yLowerBound: /* {Number} The lower bound of the y axis */
   yUpperBound: /* {Number} The upper bound of the y axis */
   y2AttributeName: /* {String} An attribute name within the data context */
   y2AttributeID: /* {Number} The id of the attribute assigned to the y2 (right numeric) axis */
-  y2AttributeType: /* {numeric|categorical|date|qualitative|boundary|checkbox|color} The type interpretation
-of the attribute on the y2 axis. The attribute may be interpreted differently than the attribute's actual
-type. */
+  y2AttributeType: /* {numeric|categorical|date|qualitative|boundary|checkbox|color} The type
+  interpretation of the attribute on the y2 axis. The attribute may be interpreted differently than
+  the attribute's actual type. */
   y2LowerBound: /* {Number} The lower bound of the y2 axis */
   y2UpperBound: /* {Number} The upper bound of the y2 axis */
   legendAttributeName: /* {String} An attribute name within the data context */
