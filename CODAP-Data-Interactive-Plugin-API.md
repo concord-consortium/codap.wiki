@@ -2516,15 +2516,28 @@ should have the value of 'select' or 'autoScale'.
     height: /* {Number in pixels */
   },
   position: /*{String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as close to the bottom of the document as it can manage.*/,
-  cannotClose: /* {Boolean} Whether close button is displayed in upper right
+  cannotClose: /* {Boolean} Whether close button is displayed in upper right */
+  captionAttributeName: /* {String} The name of the attribute assigned to the caption */
+  captionAttributeID: /* {Number} The id of the attribute assigned to the caption */
   dataContext: /* {String} Name of a data context */
-  xAttributeName: /* {String} An attribute name within the data context */,
-  yAttributeName: /* {String} An attribute name within the data context */,
-  y2AttributeName: /* {String} An attribute name within the data context */,
+  xAttributeName: /* {String} An attribute name within the data context */
+  xAttributeID: /* {Number} The id of the attribute assigned to the x axis */
+  xAttributeType: /* {numeric|categorical|date|qualitative|boundary|checkbox|color} The type interpretation of the attribute on the x axis. The attribute may be interpreted differently than the attribute's actual type. */
+  yAttributeName: /* {String} An attribute name within the data context */
+  yAttributeID: /* {Number} The id of the first attribute assigned to the y axis */
+  yAttributeType: /* {numeric|categorical|date|qualitative|boundary|checkbox|color} The type interpretation of the attributes on the y axis. The attributes may be interpreted differently than the attributes' actual type. */
+  y2AttributeName: /* {String} An attribute name within the data context */
+  y2AttributeID: /* {Number} The id of the attribute assigned to the y2 (right numeric) axis */
+  y2AttributeType: /* {numeric|categorical|date|qualitative|boundary|checkbox|color} The type interpretation of the attribute on the y2 axis. The attribute may be interpreted differently than the attribute's actual type. */
   legendAttributeName: /* {String} An attribute name within the data context */
+  legendAttributeID: /* {Number} The id of the attribute assigned to the legend */
   enableNumberToggle: /* {Boolean} whether the numberToggle display should be
   presented in this graph */
   numberToggleLastMode: /* {Boolean} whether numberToggle display should be in "last mode" */
+  rightSplitAttributeName: /* {String} The name of the attribute assigned to the right split */
+  rightSplitAttributeID: /* {Number} The id of the attribute assigned to the right split */
+  topSplitAttributeName: /* {String} The name of the attribute assigned to the top split */
+  topSplitAttributeID: /* {Number} The id of the attribute assigned to the top split */
 }
 ```
 
