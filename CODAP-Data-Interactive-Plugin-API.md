@@ -2522,7 +2522,7 @@ should have the value of 'select' or 'autoScale'.
   dataContext: /* {String} Name of a data context */
   displayOnlySelectedCases: /* {Boolean} Whether the graph displays all or only selected cases */
   enableNumberToggle: /* {Boolean} whether the numberToggle display should be
-  presented in this graph */
+    presented in this graph */
   filterFormula: /* {String} The formula used to filter cases out of the graph */
   hiddenCases: /* {Number[]} An array of ids of the cases explicitly hidden in the graph */
   legendAttributeName: /* {String} An attribute name within the data context */
@@ -2530,17 +2530,23 @@ should have the value of 'select' or 'autoScale'.
   numberToggleLastMode: /* {Boolean} whether numberToggle display should be in "last mode" */
   pointColor: /* {String} The color of the graph's points in hex format */
   pointConfig: /* {points|bars|bins|histogram} The way in which points are being displayed */
+  pointsFusedIntoBars: /* {Boolean} Whether the graph's points should be displayed as bars */
+  pointSize: /* {Number} The size of the graph's points. 1 is normal, 0.5 is half, 2 is double. */
   position: /* {String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as
-  close to the bottom of the document as it can manage. */
+    close to the bottom of the document as it can manage. */
   rightSplitAttributeName: /* {String} The name of the attribute assigned to the right split */
   rightSplitAttributeID: /* {Number} The id of the attribute assigned to the right split */
+  showMeasuresForSelection: /* {Boolean} Whether or not measurements are displayed for selected cases */
+  strokeColor: /* {String} The color of the graph's points' outlines in hex format */
+  strokeSameAsFill: /* {Boolean} Whether the graph's points should have the same outline as fill color */
   topSplitAttributeName: /* {String} The name of the attribute assigned to the top split */
   topSplitAttributeID: /* {Number} The id of the attribute assigned to the top split */
+  transparent: /* {Boolean} Whether the graph should have a transparent background */
   xAttributeName: /* {String} An attribute name within the data context */
   xAttributeID: /* {Number} The id of the attribute assigned to the x axis */
   xAttributeType: /* {numeric|categorical|date|qualitative|boundary|checkbox|color} The type
-  interpretation of the attribute on the x axis. The attribute may be interpreted differently
-  than the attribute's actual type. */
+    interpretation of the attribute on the x axis. The attribute may be interpreted differently
+    than the attribute's actual type. */
   xLowerBound: /* {Number} The lower bound of the x axis */
   xUpperBound: /* {Number} The upper bound of the x axis */
   yAttributeName: /* {String} An attribute name within the data context */
@@ -2548,15 +2554,15 @@ should have the value of 'select' or 'autoScale'.
   yAttributeID: /* {Number} The id of the first attribute assigned to the y axis */
   yAttributeIDs: /* {Number[]} An array of the ids of all attributes assigned to the y axis */
   yAttributeType: /* {numeric|categorical|date|qualitative|boundary|checkbox|color} The type
-  interpretation of the on the y axis. The attributes may be interpreted differently than the
-  attributes' actual type. */
+    interpretation of the on the y axis. The attributes may be interpreted differently than the
+    attributes' actual type. */
   yLowerBound: /* {Number} The lower bound of the y axis */
   yUpperBound: /* {Number} The upper bound of the y axis */
   y2AttributeName: /* {String} An attribute name within the data context */
   y2AttributeID: /* {Number} The id of the attribute assigned to the y2 (right numeric) axis */
   y2AttributeType: /* {numeric|categorical|date|qualitative|boundary|checkbox|color} The type
-  interpretation of the attribute on the y2 axis. The attribute may be interpreted differently than
-  the attribute's actual type. */
+    interpretation of the attribute on the y2 axis. The attribute may be interpreted differently than
+    the attribute's actual type. */
   y2LowerBound: /* {Number} The lower bound of the y2 axis */
   y2UpperBound: /* {Number} The upper bound of the y2 axis */
 }
