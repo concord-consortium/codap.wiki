@@ -1429,7 +1429,7 @@ They may be numeric or categorical (numbers or strings).
 - Numerical values should not be wrapped in quotation marks
   - Correct formatting: ` "formula": "LifeSpan > 30" `
   - Incorrect formatting: ` "formula": "LifeSpan > '30'" `
-- Regardless of what collection level the new attribute with its formula is being created within, any attribute being used in the formula should be referenced ONLY by its name (i.e. Diet, not CollectionName.Diet)
+- Regardless of what collection level the new attribute with its formula is being created within, any attribute being used in the formula should be referenced ONLY by its name and not its collection path (i.e. Diet, not CollectionName.Diet)
   - Correct formatting:
      ``` 
        "action": "create",
@@ -1441,7 +1441,7 @@ They may be numeric or categorical (numbers or strings).
           "title": "Average LifeSpan",
           "description": "The average lifespan for mammals that eat this diet",
           "editable": false,
-          **"formula": "mean(LifeSpan)"**
+          "formula": "mean(LifeSpan)"
         }
        ]
      ```
@@ -1456,7 +1456,7 @@ They may be numeric or categorical (numbers or strings).
           "title": "Average LifeSpan",
           "description": "The average lifespan for mammals that eat this diet",
           "editable": false,
-          **"formula": "mean(Cases.LifeSpan)"**
+          "formula": "mean(Cases.LifeSpan)"
         }
        ]
      ```
