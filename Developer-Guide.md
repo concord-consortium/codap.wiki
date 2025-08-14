@@ -354,15 +354,18 @@ but it is rendered like an empty string.
 
 To add a new language:
 
-1. Add the language to the POEditor project
-2. Add the language code to the list of languages in `bin/strings-pull-project.sh`
-3. Create a new `{lang}.lproj` folder for the language, e.g. `es.lproj` for 
-Spanish.
-4. Copy the English `function_strings.json` (at `apps/dg/english.lproj/function_strings.json`) i
-nto the new `{lang}.lproj` folder. Translation of the `function_strings.json` 
-is not currently supported.
-5. There may at some point be another step for configuring which builds should 
-contain the new language, but for now all languages are built by default.
+1. Add the language to the POEditor projects for `codap` and `cloud-file-manager`.
+2. Add the language code to the list of languages in `bin/strings-pull-project.sh` in the `codap` repository.
+3. Run `bin/strings-pull-project.sh`, which will create the corresponding `{lang}.lproj` folder.
+4. Add an entry for the new language to the `locales` array in `core.js` in the `codap` repository, which is used to configure the language-switching menu for CFM.
+5. Update `bin/strings-pull-project.sh` in the `cloud-file-manager` repository and update the list of languages in the `translate.ts` file. This will require an updated CFM build as well.
+6. Add the new language code to the list in the `bin/build` script in the `codap-data` repository.
+7. ~~Create a new `{lang}.lproj` folder for the language, e.g. `es.lproj` for
+Spanish.~~
+8. ~~Copy the English `function_strings.json` (at `apps/dg/english.lproj/function_strings.json`) into the new `{lang}.lproj` folder. Translation of the `function_strings.json`
+is not currently supported.~~
+9. ~~There may at some point be another step for configuring which builds should
+contain the new language, but for now all languages are built by default.~~
 
 ## Testing with Sage Modeler
 
