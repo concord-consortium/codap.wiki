@@ -2585,8 +2585,24 @@ They may add additional configuration properties according to their type.
 
 The position property can specify a positioning rule ('top' or 'bottom') or
 specify an explicit location.
-If the former, the layout manager will place the
-component so to avoid overlap with existing components.
+If the former, the layout manager will attempt to place the
+component to avoid overlap with existing components.
+For the latter, the position property is an object with 'left', 'top',
+as in
+```json
+{
+  "left": 100,
+  "top": 200
+}
+```
+To specify the size of a component use a 'dimensions' property with 'width' and 'height' as in
+```json
+{
+  "width": 400,
+  "height": 300
+}
+```
+Both position and dimensions can be specified in the `create` and `update` actions. 
 
 **Supported Actions**: create, update, delete, get, notify
 
@@ -2830,6 +2846,27 @@ Send:
   	"yAttributeName": "Height",
   	"legendAttributeName": "Studio",
   	"enableNumberToggle": false
+  }
+}
+```
+
+Receive:
+```json
+{
+  "success": true
+}
+```
+
+#### Example: update graph component to include a least squares line
+In this example we assume the graph has a numeric attribute on both the x and y axes.
+
+Send:
+```json
+{
+  "action": "update",
+  "resource": "component[Diet].adornment",
+  "values": {
+    "type": "LSRL"
   }
 }
 ```
