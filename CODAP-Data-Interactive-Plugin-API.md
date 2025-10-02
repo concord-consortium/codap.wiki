@@ -2858,6 +2858,8 @@ Receive:
 ```
 
 #### Example: update graph component to include a least squares line
+**Requires CODAP 3.0 or later.**
+
 In this example we assume the graph has a numeric attribute on both the x and y axes.
 
 Send:
@@ -2879,6 +2881,8 @@ Receive:
 ```
 
 #### Example: fuse points in a binned dot plot or dot chart into bars
+**Requires CODAP 3.0 or later.**
+
 Note that an error will be returned if the graph is not a binned dot plot or dot chart or if there is an attribute on the "secondary" axis.
 
 Send:
