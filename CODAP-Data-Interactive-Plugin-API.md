@@ -2878,6 +2878,36 @@ Receive:
 }
 ```
 
+#### Example: fuse points in a binned dot plot or dot chart into bars
+Note that an error will be returned if the graph is not a binned dot plot or dot chart or if there is an attribute on the "secondary" axis.
+
+Send:
+```json
+{
+  "action": "update",
+  "resource": "component[Diet]",
+  "values": {
+    "pointsAreFusedIntoBars": true
+  }
+}
+```
+
+If points can be fused receive:
+```json
+{
+  "success": true
+}
+```
+If parameter is false or points cannot be fused receive:
+```json
+{
+  "success": false,
+  "values": {
+    "error": "Current plot type does not support fusing points into bars"
+  }
+}
+```
+
 #### Example: create slider component
 
 Send:
