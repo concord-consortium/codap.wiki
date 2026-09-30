@@ -7,6 +7,7 @@
     - [About Data Interactive Plugins](#about-data-interactive-plugins)
     - [About IFramePhone](#about-iframephone)
     - [Definitions](#definitions)
+  - [Where this reference lives](#where-this-reference-lives)
   - [Renamed, removed, and non-existent](#renamed-removed-and-non-existent)
   - [API Overview](#api-overview)
     - [About Data Interactive-CODAP Communication Patterns](#about-data-interactive-codap-communication-patterns)
@@ -225,6 +226,29 @@ interchange are the same in either case.
   collections in a data context. A typical data interactive will interact
   with a single data context. In CODAP a Data Context is synonymous with a
   data set.
+
+## Where this reference lives
+
+This reference is moving into the CODAP repository, one resource at a time, so that each
+resource is a complete self-contained page instead of a section of a 4,000-line document. The
+new home is [`v3/doc/plugin-api/`](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/README.md), which also carries the terminology, the
+request envelope, and the resource selector rules.
+
+**Documented in the repository.** These pages are current for CODAP v3 — prefer them over
+anything below.
+
+| Resource | Page |
+|---|---|
+| `adornment`, `adornmentList` | [resources/adornment.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/adornment.md) |
+| `dataDisplay` | [resources/data-display.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/data-display.md) |
+| `document` | [resources/document.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/document.md) |
+| `interactiveApi` | [resources/interactive-api.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/interactive-api.md) |
+
+**Everything else is still documented on this page**, which remains accurate for it.
+
+When the migration finishes, this page will be frozen as the **CODAP v2** reference and the
+repository will hold the v3 reference. Until then, start here — this section lists each resource
+as it moves.
 
 ## Renamed, removed, and non-existent
 
