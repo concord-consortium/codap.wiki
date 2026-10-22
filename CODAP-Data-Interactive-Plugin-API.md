@@ -240,9 +240,19 @@ anything below.
 | Resource | Page |
 |---|---|
 | `adornment`, `adornmentList` | [resources/adornment.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/adornment.md) |
+| `attribute` | [resources/attribute.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/attribute.md) |
+| `attributeList` | [resources/attribute-list.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/attribute-list.md) |
+| `component` | [resources/component.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/component.md) |
+| `componentList` | [resources/component-list.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/component-list.md) |
+| `dataContext` | [resources/data-context.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/data-context.md) |
 | `dataDisplay` | [resources/data-display.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/data-display.md) |
 | `document` | [resources/document.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/document.md) |
 | `interactiveApi` | [resources/interactive-api.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/interactive-api.md) |
+| `interactiveFrame` | [resources/interactive-frame.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/interactive-frame.md) |
+| `selectionList` | [resources/selection-list.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/selection-list.md) |
+
+Behavior that spans resources — how CODAP processes requests, undo and redo, language and
+locale, and embedding CODAP in a page — is covered by the [guides](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/guides/README.md).
 
 **Everything else is still documented on this page**, which remains accurate for it.
 
