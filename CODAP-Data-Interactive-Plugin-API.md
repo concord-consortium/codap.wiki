@@ -2,7 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [The Data Interactive Plugin API](#the-data-interactive-plugin-api)
+- [The Data Interactive Plugin API (CODAP v2)](#the-data-interactive-plugin-api-codap-v2)
   - [Introduction](#introduction)
     - [About Data Interactive Plugins](#about-data-interactive-plugins)
     - [About IFramePhone](#about-iframephone)
@@ -19,7 +19,6 @@
       - [Compound requests](#compound-requests)
     - [Data Types and Typeless Data](#data-types-and-typeless-data)
     - [Drag and Drop of Attributes](#drag-and-drop-of-attributes)
-      - [Cross-origin attribute drag (CODAP v3)](#cross-origin-attribute-drag-codap-v3)
   - [Data Interactive-Initiated Actions](#data-interactive-initiated-actions)
     - [InteractiveFrames](#interactiveframes)
       - [The interactiveFrame object](#the-interactiveframe-object)
@@ -162,7 +161,12 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# The Data Interactive Plugin API
+# The Data Interactive Plugin API (CODAP v2)
+
+> **This page is the reference for CODAP v2, and is no longer updated.** The reference for
+> CODAP v3 is [`v3/doc/plugin-api/`](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/README.md) in the CODAP repository.
+> [Where the wiki page's sections went](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/wiki-section-map.md) lists every section of this
+> page and the v3 page that covers the same subject.
 
 ## Introduction
 
@@ -229,79 +233,28 @@ interchange are the same in either case.
 
 ## Where this reference lives
 
-This reference has moved into the CODAP repository, so that each resource is a complete
-self-contained page instead of a section of a 4,000-line document. The new home is
-[`v3/doc/plugin-api/`](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/README.md), which also carries the terminology, the request envelope, and the
-resource selector rules.
-
-**Documented in the repository.** These pages are current for CODAP v3 — prefer them over
-anything below.
-
-| Resource | Page |
-|---|---|
-| `adornment`, `adornmentList` | [resources/adornment.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/adornment.md) |
-| `allCases` | [resources/all-cases.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/all-cases.md) |
-| `attribute` | [resources/attribute.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/attribute.md) |
-| `attributeList` | [resources/attribute-list.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/attribute-list.md) |
-| `attributeLocation` | [resources/attribute-location.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/attribute-location.md) |
-| `case` | [resources/case.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/case.md) |
-| `caseByID` | [resources/case-by-id.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/case-by-id.md) |
-| `caseByIndex` | [resources/case-by-index.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/case-by-index.md) |
-| `caseCount` | [resources/case-count.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/case-count.md) |
-| `caseFormulaSearch` | [resources/case-formula-search.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/case-formula-search.md) |
-| `caseSearch` | [resources/case-search.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/case-search.md) |
-| `collection`, `collectionList` | [resources/collection.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/collection.md) |
-| `component` | [resources/component.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/component.md) |
-| `componentList` | [resources/component-list.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/component-list.md) |
-| `configuration`, `configurationList` | [resources/configuration.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/configuration.md) |
-| `dataContext` | [resources/data-context.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/data-context.md) |
-| `dataContextFromURL` | [resources/data-context-from-url.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/data-context-from-url.md) |
-| `dataContextList` | [resources/data-context-list.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/data-context-list.md) |
-| `dataDisplay` | [resources/data-display.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/data-display.md) |
-| `document` | [resources/document.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/document.md) |
-| `formulaEngine` | [resources/formula-engine.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/formula-engine.md) |
-| `global`, `globalList` | [resources/global.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/global.md) |
-| `interactiveApi` | [resources/interactive-api.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/interactive-api.md) |
-| `interactiveFrame` | [resources/interactive-frame.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/interactive-frame.md) |
-| `item` | [resources/item.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/item.md) |
-| `itemByCaseID` | [resources/item-by-case-id.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/item-by-case-id.md) |
-| `itemByID` | [resources/item-by-id.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/item-by-id.md) |
-| `itemCount` | [resources/item-count.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/item-count.md) |
-| `itemSearch` | [resources/item-search.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/item-search.md) |
-| `logMessage` | [resources/log-message.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/log-message.md) |
-| `logMessageMonitor` | [resources/log-message-monitor.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/log-message-monitor.md) |
-| `selectionList` | [resources/selection-list.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/selection-list.md) |
-| `undoChangeNotice` | [resources/undo-change-notice.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/undo-change-notice.md) |
-
-Behavior that spans resources — how CODAP processes requests, undo and redo, language and
-locale, and embedding CODAP in a page — is covered by the [guides](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/guides/README.md).
-
-**Only `tourElements` is still documented on this page alone.** It moves to the repository
-once the tour work that changes it is merged.
-
-This page will soon be frozen as the **CODAP v2** reference, and the repository will hold the
-v3 reference.
+This page describes CODAP v2 and is no longer updated. The reference for CODAP v3 is
+[`v3/doc/plugin-api/`](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/README.md) in the CODAP repository, with a page for each
+resource, a notification catalog and guides to behavior that spans resources. To go from a
+section of this page to the v3 page on the same subject, use
+[Where the wiki page's sections went](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/wiki-section-map.md).
 
 ## Renamed, removed, and non-existent
 
 Some names that have appeared in older revisions of this page, in the legacy Game
 API documentation, or in code generated by AI assistants trained on them are **not
-part of the CODAP API**. If you saw one of these elsewhere, it is wrong — use the
-replacement.
+part of the CODAP API**. If you saw one of these elsewhere, it is wrong.
 
 | Name you may have seen | Status | Use instead |
 |---|---|---|
-| `pointsFusedIntoBars` (graph) | Never existed. Appeared on this page from 2024-12-19; no released CODAP has accepted it. | `pointsAreFusedIntoBars` |
-| `pointConfig` (graph) | Never existed. Same origin as above. | `plotType` |
-| `openCase` | Legacy **Game API** verb, not part of the Data Interactive API. Supported by CODAP v2's Game API; **not implemented in CODAP v3**. | `create item` / `create items` |
+| `pointsFusedIntoBars` (graph) | Never existed. Appeared on this page from 2024-12-19; no released CODAP has accepted it. | Nothing: CODAP v2's API has no property for fusing points into bars |
+| `pointConfig` (graph) | Never existed. Same origin as above. | Nothing: CODAP v2's API has no property for the plot type |
+| `openCase` | Legacy **Game API** verb, not part of the Data Interactive API. CODAP v2 supports it only through the Game API. | `create item` / `create items` |
 | `createCase` | Same as above. | `create item` / `create items` |
 | `closeCase` | Same as above. | `create item` / `create items` — there is no parent case to close; CODAP derives the hierarchy from item values. |
 
 **IDs are numbers.** Everywhere this API accepts or returns an `id` — attribute
-ids, case ids, collection ids, component ids — the value is a **number**. CODAP v3
-uses prefixed strings internally (e.g. `ATTR...`), but those never cross the API
-boundary; they are converted on the way in and out. A request built with a v3
-internal string id will not resolve.
+ids, case ids, collection ids, component ids — the value is a **number**.
 
 ## API Overview
 
@@ -352,11 +305,9 @@ regularly.
 > this page described a loop built from *openCase*, *createCase* and *closeCase*.
 > Those verbs belong to the legacy
 > [Game API](https://github.com/concord-consortium/codap/wiki/CODAP-Game-API-(Deprecated)),
-> not to the Data Interactive API, and CODAP v3 does not implement them. Use
-> *create item* / *create items* instead: you send flat items and CODAP derives
-> the case hierarchy, so there is no parent case to open or close. Consecutive
-> single-item *create item* requests are coalesced into one model change, so
-> streaming items one at a time is efficient.
+> not to the Data Interactive API. Use *create item* / *create items* instead:
+> you send flat items and CODAP derives the case hierarchy, so there is no parent
+> case to open or close.
 
 ### Required Dependencies
 
@@ -625,54 +576,6 @@ with the id of the attribute that you have previously retrieved from CODAP. Like
   dataTransfer.setData('application/x-codap-attr-' + id, id)
 ```
 The value of is of this datatransfer item is not consulted, only the type.
-
-#### Cross-origin attribute drag (CODAP v3)
-
-The dataTransfer approach above requires the plugin and CODAP to share an origin,
-because the browser will not expose the dataTransfer types across origins. CODAP
-v3 adds a second path that works regardless of origin: the plugin reports pointer
-positions to CODAP with `notify` on the attribute, and CODAP synthesizes the drag
-on its side.
-
-Send `dragStart` when the drag begins, `dragMove` as the pointer moves, and
-`dragEnd` when it is released:
-
-```json
-{
-  "action": "notify",
-  "resource": "dataContext[Mammals].collection[Cases].attribute[Height]",
-  "values": {
-    "request": "dragStart",
-    "overlayWidth": 100,
-    "overlayHeight": 24
-  }
-}
-```
-
-```json
-{
-  "action": "notify",
-  "resource": "dataContext[Mammals].collection[Cases].attribute[Height]",
-  "values": {
-    "request": "dragMove",
-    "mouseX": 210,
-    "mouseY": 148
-  }
-}
-```
-
-`mouseX` and `mouseY` are in the plugin's own coordinate space; CODAP translates
-them using the plugin frame's position. `overlayWidth` and `overlayHeight`
-describe the drag image the plugin is displaying, so CODAP can center the drag
-correctly. Send `dragEnd` with the same `mouseX`/`mouseY` fields to drop.
-
-| Field | Type | Sent with | Meaning |
-|---|---|---|---|
-| `request` | String | all | `"dragStart"`, `"dragMove"` or `"dragEnd"` |
-| `mouseX` | Number | `dragMove`, `dragEnd` | Pointer x, relative to the plugin frame |
-| `mouseY` | Number | `dragMove`, `dragEnd` | Pointer y, relative to the plugin frame |
-| `overlayWidth` | Number | `dragStart` | Width of the plugin's drag image |
-| `overlayHeight` | Number | `dragStart` | Height of the plugin's drag image |
 
 ## Data Interactive-Initiated Actions
 
@@ -1503,10 +1406,7 @@ Receive:
 Attributes are typed properties of cases.
 They may be numeric or categorical (numbers or strings).
 
-**Supported Actions**: create, update, get, delete, notify
-
-`notify` drives the cross-origin attribute drag described under
-[Drag and Drop of Attributes](#drag-and-drop-of-attributes).
+**Supported Actions**: create, update, get, delete
 
 **Resource Selector Patterns**:
   * _'collection[name].attribute'_ (create)<sup>1</sup>
@@ -2785,12 +2685,6 @@ should have the value of 'select' or 'autoScale'.
   legendAttributeID: /* {Number} The id of the attribute assigned to the legend */
   numberToggleLastMode: /* {Boolean} whether numberToggle display should be in "last mode" */
   pointColor: /* {String} The color of the graph's points in hex format */
-  plotType: /* {String} The way in which points are being displayed. One of:
-    'casePlot', 'dotChart', 'barChart', 'dotPlot', 'binnedDotPlot', 'histogram',
-    'linePlot', 'scatterPlot'. (Replaces the never-implemented 'pointConfig'.) */
-  pointsAreFusedIntoBars: /* {Boolean} Whether the graph's points should be displayed as bars.
-    Note the spelling: earlier revisions of this page said 'pointsFusedIntoBars', which CODAP
-    has never accepted. */
   pointSize: /* {Number} The size of the graph's points. 1 is normal, 0.5 is half, 2 is double. */
   position: /* {String} Default is 'top'. If 'bottom' CODAP will position the graph in empty space as
     close to the bottom of the document as it can manage. */
@@ -3464,11 +3358,10 @@ Receive:
 
 CODAP has very minimal in the way of configuration options. There is exactly one
 configuration parameter that can be set through the plugin API,
-`gaussianFitEnabled`. This has been true of both CODAP v2 and CODAP v3, though it
-may change in the future.
+`gaussianFitEnabled`.
 
-Requesting any other name returns `success: false` with the error
-`unknown configuration "<name>"`.
+Getting any other name returns `success: false` with the error `Not found`; updating
+one, or updating without a `value`, returns `not found or missing value`.
 
 **Supported Actions**: get, update
 
