@@ -229,10 +229,10 @@ interchange are the same in either case.
 
 ## Where this reference lives
 
-This reference is moving into the CODAP repository, one resource at a time, so that each
-resource is a complete self-contained page instead of a section of a 4,000-line document. The
-new home is [`v3/doc/plugin-api/`](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/README.md), which also carries the terminology, the
-request envelope, and the resource selector rules.
+This reference has moved into the CODAP repository, so that each resource is a complete
+self-contained page instead of a section of a 4,000-line document. The new home is
+[`v3/doc/plugin-api/`](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/README.md), which also carries the terminology, the request envelope, and the
+resource selector rules.
 
 **Documented in the repository.** These pages are current for CODAP v3 — prefer them over
 anything below.
@@ -240,25 +240,47 @@ anything below.
 | Resource | Page |
 |---|---|
 | `adornment`, `adornmentList` | [resources/adornment.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/adornment.md) |
+| `allCases` | [resources/all-cases.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/all-cases.md) |
 | `attribute` | [resources/attribute.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/attribute.md) |
 | `attributeList` | [resources/attribute-list.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/attribute-list.md) |
+| `attributeLocation` | [resources/attribute-location.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/attribute-location.md) |
+| `case` | [resources/case.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/case.md) |
+| `caseByID` | [resources/case-by-id.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/case-by-id.md) |
+| `caseByIndex` | [resources/case-by-index.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/case-by-index.md) |
+| `caseCount` | [resources/case-count.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/case-count.md) |
+| `caseFormulaSearch` | [resources/case-formula-search.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/case-formula-search.md) |
+| `caseSearch` | [resources/case-search.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/case-search.md) |
+| `collection`, `collectionList` | [resources/collection.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/collection.md) |
 | `component` | [resources/component.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/component.md) |
 | `componentList` | [resources/component-list.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/component-list.md) |
+| `configuration`, `configurationList` | [resources/configuration.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/configuration.md) |
 | `dataContext` | [resources/data-context.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/data-context.md) |
+| `dataContextFromURL` | [resources/data-context-from-url.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/data-context-from-url.md) |
+| `dataContextList` | [resources/data-context-list.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/data-context-list.md) |
 | `dataDisplay` | [resources/data-display.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/data-display.md) |
 | `document` | [resources/document.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/document.md) |
+| `formulaEngine` | [resources/formula-engine.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/formula-engine.md) |
+| `global`, `globalList` | [resources/global.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/global.md) |
 | `interactiveApi` | [resources/interactive-api.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/interactive-api.md) |
 | `interactiveFrame` | [resources/interactive-frame.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/interactive-frame.md) |
+| `item` | [resources/item.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/item.md) |
+| `itemByCaseID` | [resources/item-by-case-id.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/item-by-case-id.md) |
+| `itemByID` | [resources/item-by-id.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/item-by-id.md) |
+| `itemCount` | [resources/item-count.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/item-count.md) |
+| `itemSearch` | [resources/item-search.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/item-search.md) |
+| `logMessage` | [resources/log-message.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/log-message.md) |
+| `logMessageMonitor` | [resources/log-message-monitor.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/log-message-monitor.md) |
 | `selectionList` | [resources/selection-list.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/selection-list.md) |
+| `undoChangeNotice` | [resources/undo-change-notice.md](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/resources/undo-change-notice.md) |
 
 Behavior that spans resources — how CODAP processes requests, undo and redo, language and
 locale, and embedding CODAP in a page — is covered by the [guides](https://github.com/concord-consortium/codap/blob/main/v3/doc/plugin-api/guides/README.md).
 
-**Everything else is still documented on this page**, which remains accurate for it.
+**Only `tourElements` is still documented on this page alone.** It moves to the repository
+once the tour work that changes it is merged.
 
-When the migration finishes, this page will be frozen as the **CODAP v2** reference and the
-repository will hold the v3 reference. Until then, start here — this section lists each resource
-as it moves.
+This page will soon be frozen as the **CODAP v2** reference, and the repository will hold the
+v3 reference.
 
 ## Renamed, removed, and non-existent
 
